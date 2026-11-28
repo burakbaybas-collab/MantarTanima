@@ -12,6 +12,7 @@ import com.burakbaybas.mantartanima.data.Species
 import com.burakbaybas.mantartanima.data.SpeciesCatalog
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -124,8 +125,9 @@ fun ExamplePhotos(speciesId: String) {
         val img = images.getOrNull(i)
         if (img != null) {
             Dialog(onDismissRequest = { open = null }) {
+                // Fotoğraflar 256 piksel; çok büyütülünce bulanıklaşmasın diye en çok 260dp genişlikte gösterilir
                 Column(
-                    Modifier.clip(RoundedCornerShape(14.dp)).background(Color.White).clickable { open = null },
+                    Modifier.widthIn(max = 260.dp).clip(RoundedCornerShape(14.dp)).background(Color.White).clickable { open = null },
                 ) {
                     Image(img, null, contentScale = ContentScale.FillWidth, modifier = Modifier.fillMaxWidth())
                     Text(
@@ -174,7 +176,7 @@ fun SpeciesPhotosDialog(species: Species, onDismiss: () -> Unit) {
     var sel by remember(species.id) { mutableStateOf(0) }
     Dialog(onDismissRequest = onDismiss) {
         Column(
-            Modifier.clip(RoundedCornerShape(18.dp)).background(Color.White)
+            Modifier.widthIn(max = 300.dp).clip(RoundedCornerShape(18.dp)).background(Color.White)
                 .verticalScroll(rememberScrollState()).padding(16.dp),
         ) {
             Text(species.latinName, fontStyle = FontStyle.Italic, fontWeight = FontWeight.ExtraBold, fontSize = 21.sp,
