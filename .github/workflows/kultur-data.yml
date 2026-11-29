@@ -1,0 +1,26 @@
+name: Kültür mantarı fotoğrafları
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow
+      - run: python training/fetch_cultivated.py
+      - name: Paketle ve yükle
+        run: |
+          cd out && tar -cf ../gbif-veri-kultur-0.tar data_gbif && cd ..
+          ls -la gbif-veri-kultur-0.tar
+          gh release upload egitim-verisi gbif-veri-kultur-0.tar --clobber
