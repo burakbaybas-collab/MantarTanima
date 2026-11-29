@@ -199,6 +199,7 @@ fun QuizScreen(onBack: () -> Unit) {
     var rootPos by remember { mutableStateOf(Offset.Zero) }
     var scorePulse by remember { mutableIntStateOf(0) }
     val sound = rememberCoinSound()
+    val tick = rememberTickSound()
     var index by remember { mutableIntStateOf(0) }
     var score by remember { mutableIntStateOf(0) }
     var correct by remember { mutableIntStateOf(0) }
@@ -249,6 +250,7 @@ fun QuizScreen(onBack: () -> Unit) {
             return@Column
         }
         if (finished) {
+            LaunchedEffect(Unit) { tick.stop() }
             Finish(score, correct, best, lv.name) {
                 best = QuizPrefs.best(context); started = false
             }
@@ -266,7 +268,8 @@ fun QuizScreen(onBack: () -> Unit) {
             if (chosen != null) { delay(1000); goNext() }
         }
         LaunchedEffect(started, index, chosen) {
-            if (!started || chosen != null) return@LaunchedEffect
+            if (!started || chosen != null) { tick.stop(); return@LaunchedEffect }
+            tick.start() // her soruda saniye sesi baştan başlar
             val t0 = System.currentTimeMillis()
             remaining = LIMIT_MS
             while (true) {
@@ -274,6 +277,7 @@ fun QuizScreen(onBack: () -> Unit) {
                 if (remaining == 0L) break
                 delay(50)
             }
+            tick.stop()
             goNext() // süre doldu: cevapsız, doğrudan sonraki soru
         }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
@@ -586,4 +590,24 @@ private fun ModeButton(title: String, sub: String, selected: Boolean, onClick: (
         }
         if (selected) Icon(Icons.Filled.CheckCircle, null, tint = Color.White, modifier = Modifier.size(22.dp))
     }
+}
+
+/** Geri sayım tıkırtısı (res/raw/tick.ogg, 10 sn): her soruda baştan başlar, cevap verilince durur. */
+private class TickSound(private val pool: SoundPool, private val id: Int) {
+    private var stream = 0
+    fun start() { stop(); stream = pool.play(id, 0.9f, 0.9f, 1, 0, 1f) }
+    fun stop() { if (stream != 0) { pool.stop(stream); stream = 0 } }
+}
+
+@Composable
+private fun rememberTickSound(): TickSound {
+    val context = LocalContext.current
+    val pool = remember {
+        SoundPool.Builder().setMaxStreams(1).setAudioAttributes(
+            AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build()
+        ).build()
+    }
+    val tick = remember { TickSound(pool, pool.load(context, com.burakbaybas.mantartanima.R.raw.tick, 1)) }
+    DisposableEffect(Unit) { onDispose { tick.stop(); pool.release() } }
+    return tick
 }
