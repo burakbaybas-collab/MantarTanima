@@ -40,6 +40,13 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material.icons.outlined.Timer
 import kotlinx.coroutines.delay
@@ -78,8 +85,38 @@ private val QText = Color(0xFF33373D)
 private class Question(val answer: Species, val options: List<Species>)
 
 private object QuizPrefs {
-    fun best(c: Context) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE).getInt("sinav_en_iyi_puan", 0)
-    fun save(c: Context, v: Int) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE).edit().putInt("sinav_en_iyi_puan", v).apply()
+    private fun p(c: Context) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE)
+    /** Pazartesi başlayan hafta numarası (yerel saat). */
+    fun weekNo(): Long {
+        val now = System.currentTimeMillis()
+        val day = Math.floorDiv(now + java.util.TimeZone.getDefault().getOffset(now), 86_400_000L)
+        return Math.floorDiv(day + 3, 7L)
+    }
+    private fun rollWeek(c: Context) {
+        val w = weekNo(); val pr = p(c)
+        val saved = pr.getLong("puan_hafta_no", w)
+        if (saved != w) {
+            val last = if (saved == w - 1) pr.getInt("puan_hafta", 0) else 0
+            pr.edit().putInt("puan_gecen_hafta", last).putInt("puan_hafta", 0).putLong("puan_hafta_no", w).apply()
+        } else if (!pr.contains("puan_hafta_no")) pr.edit().putLong("puan_hafta_no", w).apply()
+    }
+    fun best(c: Context) = p(c).getInt("sinav_en_iyi_puan", 0)
+    fun week(c: Context): Int { rollWeek(c); return p(c).getInt("puan_hafta", 0) }
+    fun lastWeek(c: Context): Int { rollWeek(c); return p(c).getInt("puan_gecen_hafta", 0) }
+    fun total(c: Context) = p(c).getInt("puan_toplam", 0)
+    fun weekRecord(c: Context) = p(c).getInt("hafta_rekor", 0)
+    /** Tur bitince puanı haftalık ve genel toplama ekler. */
+    fun addRound(c: Context, score: Int) {
+        rollWeek(c); val pr = p(c)
+        val wk = pr.getInt("puan_hafta", 0) + score
+        pr.edit()
+            .putInt("puan_hafta", wk)
+            .putInt("puan_toplam", pr.getInt("puan_toplam", 0) + score)
+            .putInt("hafta_rekor", maxOf(pr.getInt("hafta_rekor", 0), wk))
+            .putInt("tur_sayisi", pr.getInt("tur_sayisi", 0) + 1)
+            .putInt("sinav_en_iyi_puan", maxOf(pr.getInt("sinav_en_iyi_puan", 0), score))
+            .apply()
+    }
 }
 
 /** 10 soruluk tur: örnek fotoğraflardan 3'ü gösterilir, 4 seçenekten doğru tür bulunur.
@@ -129,7 +166,17 @@ fun QuizScreen(onBack: () -> Unit) {
     var finished by remember { mutableStateOf(false) }
     var best by remember { mutableIntStateOf(QuizPrefs.best(context)) }
 
-    BackHandler { onBack() }
+    BackHandler { if (started && !finished) started = false else onBack() }
+    if (!started) {
+        StartScreen(
+            hard = hard, onHard = { hard = it }, onBack = onBack,
+            onStart = {
+                round = makeRound(context, hard); index = 0; score = 0; correct = 0; chosen = null; finished = false
+                started = true
+            },
+        )
+        return
+    }
 
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).safeDrawingPadding()) {
         Image(
@@ -149,14 +196,14 @@ fun QuizScreen(onBack: () -> Unit) {
         }
         if (finished) {
             Finish(score, correct, best) {
-                round = makeRound(context, hard); index = 0; score = 0; correct = 0; chosen = null; finished = false; started = false
+                best = QuizPrefs.best(context); started = false
             }
             return@Column
         }
         val q = round[index]
         val goNext = {
             if (index == ROUND - 1) {
-                if (score > best) { best = score; QuizPrefs.save(context, score) }
+                QuizPrefs.addRound(context, score)
                 finished = true
             } else { index++; chosen = null }
         }
@@ -170,33 +217,6 @@ fun QuizScreen(onBack: () -> Unit) {
                 delay(50)
             }
             goNext() // süre doldu: cevapsız, doğrudan sonraki soru
-        }
-        if (!started) {
-            Column(Modifier.fillMaxWidth().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                Text("Her turda $ROUND soru var.", fontSize = 16.sp, color = QText, fontWeight = FontWeight.SemiBold)
-                Spacer(Modifier.height(6.dp))
-                Text("Her soru için ${LIMIT_MS / 1000} saniyeniz var. Doğru cevap 100 puan, ne kadar hızlı cevaplarsanız 50 puana kadar bonus. Süre dolarsa sonraki soruya geçilir.",
-                    fontSize = 14.sp, color = QText, lineHeight = 20.sp, textAlign = TextAlign.Center)
-                Spacer(Modifier.height(18.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    listOf(false to "Kolay", true to "Zor").forEach { (h, label) ->
-                        val sel = hard == h
-                        Text(
-                            label, fontWeight = FontWeight.Bold, fontSize = 15.sp,
-                            color = if (sel) Color.White else QGreen,
-                            modifier = Modifier.clip(RoundedCornerShape(50)).background(if (sel) QGreen else Color(0xFFE6EFE2))
-                                .clickable { if (!sel) { hard = h; round = makeRound(context, h) } }
-                                .padding(horizontal = 22.dp, vertical = 8.dp),
-                        )
-                    }
-                }
-                Spacer(Modifier.height(10.dp))
-                Text("En iyi puanınız: $best", fontSize = 14.sp, color = Color(0xFF6B716C))
-                Spacer(Modifier.height(20.dp))
-                Button(onClick = { started = true }, colors = ButtonDefaults.buttonColors(containerColor = QGreen),
-                    modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Başla", fontWeight = FontWeight.Bold, fontSize = 17.sp) }
-            }
-            return@Column
         }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             Text("Soru ${index + 1} / $ROUND", color = QText, fontSize = 14.sp)
@@ -332,12 +352,121 @@ private fun Finish(score: Int, correct: Int, best: Int, onAgain: () -> Unit) {
             fontSize = 17.sp, color = QText, fontWeight = FontWeight.SemiBold,
         )
         Spacer(Modifier.height(6.dp))
-        Text(if (score >= best && score > 0) "Yeni rekor!" else "En iyi puanınız: $best", fontSize = 14.sp, color = Color(0xFF6B716C))
+        Text(if (score >= best && score > 0) "Yeni tur rekoru!" else "En iyi turunuz: $best puan", fontSize = 14.sp, color = Color(0xFF6B716C))
+        Spacer(Modifier.height(4.dp))
+        Text("Bu hafta toplam: ${QuizPrefs.week(LocalContext.current)} puan", fontSize = 15.sp, color = QGreen, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(24.dp))
         Button(onClick = onAgain, colors = ButtonDefaults.buttonColors(containerColor = QGreen),
-            modifier = Modifier.fillMaxWidth().height(50.dp)) { Text("Tekrar oyna", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
+            modifier = Modifier.fillMaxWidth().height(50.dp)) { Text("Ana ekran", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
         Spacer(Modifier.height(12.dp))
         Text("Unutmayın: bu bir oyundur; mantarları yemeden önce mutlaka uzmana danışın.",
             fontSize = 12.sp, color = Color(0xFF8C1D18))
+    }
+}
+
+@Composable
+private fun StartScreen(hard: Boolean, onHard: (Boolean) -> Unit, onBack: () -> Unit, onStart: () -> Unit) {
+    val context = LocalContext.current
+    var showHelp by remember { mutableStateOf(false) }
+    val week = remember { QuizPrefs.week(context) }
+    val total = remember { QuizPrefs.total(context) }
+    val record = remember { QuizPrefs.weekRecord(context) }
+    Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color(0xFFEFF6EA), Color(0xFFD9EBCF)))).safeDrawingPadding()) {
+        IconButton(onClick = onBack, modifier = Modifier.align(Alignment.TopStart)) {
+            Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen)
+        }
+        Column(
+            Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 32.dp, vertical = 24.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+        ) {
+            Image(painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu", modifier = Modifier.size(120.dp))
+            Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 36.sp, color = QGreen)
+            Text("Mantar bilgini sına, puanları topla!", fontSize = 15.sp, color = Color(0xFFA0522D), fontWeight = FontWeight.SemiBold)
+            Spacer(Modifier.height(18.dp))
+            Row(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.85f))
+                    .border(1.dp, QGreen.copy(alpha = 0.15f), RoundedCornerShape(16.dp)).padding(vertical = 10.dp),
+            ) {
+                Stat("Bu hafta", week, Modifier.weight(1f))
+                Stat("Haftalık rekor", record, Modifier.weight(1f))
+                Stat("Toplam", total, Modifier.weight(1f))
+            }
+            Spacer(Modifier.height(24.dp))
+            ModeButton("Kolay", "Bilinen türler, farklı seçenekler", !hard) { onHard(false) }
+            Spacer(Modifier.height(10.dp))
+            ModeButton("Zor", "Birbirine benzeyen türler", hard) { onHard(true) }
+            Spacer(Modifier.height(22.dp))
+            Box(
+                Modifier.fillMaxWidth().height(60.dp).shadow(8.dp, RoundedCornerShape(50)).clip(RoundedCornerShape(50))
+                    .background(Brush.verticalGradient(listOf(Color(0xFF3E9A47), QGreen))).clickable(onClick = onStart),
+                contentAlignment = Alignment.Center,
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(Icons.Filled.PlayArrow, null, tint = Color.White, modifier = Modifier.size(30.dp))
+                    Spacer(Modifier.width(6.dp))
+                    Text("BAŞLA", color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, letterSpacing = 2.sp)
+                }
+            }
+            Spacer(Modifier.height(18.dp))
+            Text(
+                "Nasıl oynanır?", color = QGreen, fontWeight = FontWeight.Bold, fontSize = 15.sp,
+                textDecoration = TextDecoration.Underline,
+                modifier = Modifier.clip(RoundedCornerShape(6.dp)).clickable { showHelp = true }.padding(8.dp),
+            )
+        }
+    }
+    if (showHelp) {
+        AlertDialog(
+            onDismissRequest = { showHelp = false },
+            confirmButton = { TextButton(onClick = { showHelp = false }) { Text("Anladım", color = QGreen, fontWeight = FontWeight.Bold) } },
+            title = { Text("Nasıl oynanır?", fontWeight = FontWeight.Bold, color = QGreen) },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    listOf(
+                        "Kolay veya Zor seviyesini seçip BAŞLA'ya dokunun.",
+                        "Her turda $ROUND soru vardır. Her soruda bir mantarın 3 fotoğrafı ve 4 seçenek gösterilir.",
+                        "Fotoğraflara dokunarak büyütebilirsiniz.",
+                        "Her soru için ${LIMIT_MS / 1000} saniyeniz var. Süre dolarsa soru boş geçer ve sonraki soruya geçilir.",
+                        "Doğru cevap 100 puan kazandırır. Ne kadar hızlı cevaplarsanız 50 puana kadar bonus alırsınız.",
+                        "Kolay: bilinen türler sorulur, seçenekler birbirinden çok farklıdır.",
+                        "Zor: seçenekler aynı cins veya aileden, birbirine benzeyen türlerdir.",
+                        "Kazandığınız puanlar birikir. Haftalık puan her pazartesi sıfırlanır; en yüksek haftanız rekor olarak saklanır.",
+                        "Bu bir bilgi oyunudur. Doğadan topladığınız mantarları uzman onayı olmadan yemeyin.",
+                    ).forEachIndexed { i, t ->
+                        Row(Modifier.padding(vertical = 3.dp)) {
+                            Text("${i + 1}.", fontWeight = FontWeight.Bold, color = QGreen, modifier = Modifier.width(22.dp))
+                            Text(t, fontSize = 14.sp, color = QText, lineHeight = 19.sp)
+                        }
+                    }
+                }
+            },
+            containerColor = Color.White,
+        )
+    }
+}
+
+@Composable
+private fun Stat(label: String, value: Int, modifier: Modifier = Modifier) {
+    Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
+        Text("$value", fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = QGreen)
+        Text(label, fontSize = 12.sp, color = Color(0xFF5F6660))
+    }
+}
+
+@Composable
+private fun ModeButton(title: String, sub: String, selected: Boolean, onClick: () -> Unit) {
+    val shape = RoundedCornerShape(18.dp)
+    Row(
+        Modifier.fillMaxWidth().clip(shape)
+            .background(if (selected) QGreen else Color.White)
+            .border(2.dp, if (selected) QGreen else QGreen.copy(alpha = 0.3f), shape)
+            .clickable(onClick = onClick).padding(horizontal = 18.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(title, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = if (selected) Color.White else QGreen)
+            Text(sub, fontSize = 13.sp, color = if (selected) Color.White.copy(alpha = 0.85f) else Color(0xFF5F6660))
+        }
+        if (selected) Icon(Icons.Filled.CheckCircle, null, tint = Color.White, modifier = Modifier.size(26.dp))
     }
 }
