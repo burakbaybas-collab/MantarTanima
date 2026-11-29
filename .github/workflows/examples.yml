@@ -2,6 +2,10 @@ name: Örnek fotoğrafları seç
 
 on:
   workflow_dispatch:
+    inputs:
+      desen:
+        description: "Yalnızca bu adla başlayan paketler (ör. veri-yama-ek5); boşsa hepsi"
+        default: ""
 
 permissions:
   contents: write
@@ -19,6 +23,8 @@ jobs:
         run: |
           P=$(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi \
             -q '[.assets[].name | select(startswith("veri-inat-") or startswith("veri-yama"))]')
+          D="${{ inputs.desen }}"
+          if [ -n "$D" ]; then P=$(echo "$P" | jq -c --arg d "$D" '[.[] | select(startswith($d))]'); fi
           echo "paketler=$P" >> "$GITHUB_OUTPUT"
           echo "$P"
 
@@ -68,7 +74,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Birleştir
-        run: python training/merge_examples.py parcalar app/src/main/assets
+        run: python training/merge_examples.py parcalar app/src/main/assets ${{ inputs.desen != '' && 'ekle' || '' }}
       - name: Kaydet ve APK derlemesini başlat
         env:
           GH_TOKEN: ${{ github.token }}

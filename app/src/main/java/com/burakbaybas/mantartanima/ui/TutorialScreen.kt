@@ -104,7 +104,7 @@ private val pages = listOf(
     TPage("Ana sayfa", "home.jpg", listOf(
         Mark(Rect(45f, 788f, 1035f, 925f), "Bu karta dokununca iyi fotoğraf çekme ipuçları açılır."),
         Mark(Rect(45f, 962f, 1035f, 1662f), "Mantarın üstten, yandan ve alttan fotoğrafını ekleyin. Karta dokunup kamerayla çekin ya da galeriden seçin. Köşedeki X fotoğrafı kaldırır."),
-        Mark(Rect(118f, 1708f, 962f, 1878f), "Üç fotoğraf eklenince \"Tanımla\"ya basın. Uygulama fotoğrafları 1000 türle karşılaştırır."),
+        Mark(Rect(118f, 1708f, 962f, 1878f), "Üç fotoğraf eklenince \"Tanımla\"ya basın. Uygulama fotoğrafları 1000'i aşkın türle karşılaştırır."),
         Mark(Rect(300f, 1912f, 780f, 1992f), "Uygulama ve geliştirici bilgileri, iletişim, fotoğraf lisansları ve bu rehber buradan açılır."),
         Mark(Rect(290f, 2068f, 515f, 2232f), "Geçmiş: önceki tanımlamalarınız fotoğraf, tarih ve konumla saklanır."),
         Mark(Rect(565f, 2068f, 790f, 2232f), "Atlas: uygulamanın tanıdığı tüm türleri fotoğraf ve bilgileriyle inceleyin."),

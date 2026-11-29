@@ -72,10 +72,21 @@ private val ScanGreen = Color(0xFF5BE36B)
 private val Deep = Color(0xFF17502A)
 private val Fresh = Color(0xFF4E9A2F)
 
-private val steps = listOf(
+/** Modelin tanıdığı tür sayısı (labels.txt satır sayısı). */
+internal object ModelSpecies {
+    @Volatile private var n = 0
+    fun count(context: android.content.Context): Int {
+        if (n == 0) n = runCatching {
+            context.assets.open("labels.txt").bufferedReader().useLines { l -> l.count { it.isNotBlank() } }
+        }.getOrDefault(1000)
+        return n
+    }
+}
+
+private fun stepTexts(n: Int) = listOf(
     "Fotoğraflar inceleniyor…",
     "Şapka, sap ve lameller karşılaştırılıyor…",
-    "1000 türle karşılaştırılıyor…",
+    "$n türle karşılaştırılıyor…",
     "En olası türler sıralanıyor…",
 )
 
@@ -83,7 +94,9 @@ private val steps = listOf(
 @Composable
 fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
     val context = LocalContext.current
-    // Uygulamadaki 1000 türün örnek fotoğrafları hızla akar (aranıyor görüntüsü)
+    val nSp = remember { ModelSpecies.count(context) }
+    val steps = remember { stepTexts(nSp) }
+    // Uygulamadaki türlerin örnek fotoğrafları hızla akar (aranıyor görüntüsü)
     val files = remember { runCatching { context.assets.list("examples")?.toList().orEmpty() }.getOrDefault(emptyList()).shuffled() }
     var frame by remember { mutableStateOf<Pair<ImageBitmap, String>?>(null) }
     LaunchedEffect(files, found) {
@@ -201,7 +214,7 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
             )
             Spacer(Modifier.height(12.dp))
             Text(
-                "Taranan tür: ${if (found != null) 1000 else (progress / 0.97f * 1000).toInt().coerceIn(0, 1000)} / 1000",
+                "Taranan tür: ${if (found != null) nSp else (progress / 0.97f * nSp).toInt().coerceIn(0, nSp)} / $nSp",
                 color = Deep.copy(alpha = 0.8f), fontSize = 14.sp, fontWeight = FontWeight.Medium,
             )
             Spacer(Modifier.height(20.dp))
