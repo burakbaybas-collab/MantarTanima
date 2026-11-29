@@ -1,0 +1,21 @@
+name: Aday seçimi (GBIF + eş ad kontrolü)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow
+      - run: |
+          gh release download denetim -p sayilar.csv -D .
+          python training/cand_select.py sayilar.csv aday_secim.csv
+          gh release upload denetim aday_secim.csv --clobber
