@@ -89,7 +89,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
     val state by vm.state.collectAsState()
     val photos by vm.photos.collectAsState()
     val history by vm.history.collectAsState()
-    // Alt menü: 0 Keşfet, 1 Geçmiş, 2 Akademi, 3 Kendini Sına
+    // Alt menü: 0 Keşfet, 1 Geçmiş, 2 Atlas, 3 Kendini Sına
     var tab by rememberSaveable { mutableIntStateOf(0) }
     LaunchedEffect(state) {
         if (state is UiState.History) tab = 1 else if (tab == 1 && state is UiState.Home) tab = 0
@@ -108,7 +108,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
                     val items = listOf(
                         Triple("Keşfet", Icons.Outlined.PhotoCamera, 0),
                         Triple("Geçmiş", Icons.Outlined.History, 1),
-                        Triple("Akademi", Icons.AutoMirrored.Outlined.MenuBook, 2),
+                        Triple("Atlas", Icons.AutoMirrored.Outlined.MenuBook, 2),
                         Triple("Kendini Sına", Icons.Outlined.EmojiEvents, 3),
                     )
                     items.forEach { (label, icon, i) ->

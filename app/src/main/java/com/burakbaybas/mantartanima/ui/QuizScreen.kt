@@ -1,5 +1,7 @@
 package com.burakbaybas.mantartanima.ui
 
+import androidx.compose.ui.res.painterResource
+
 import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
@@ -120,6 +122,10 @@ fun QuizScreen(onBack: () -> Unit) {
     BackHandler { onBack() }
 
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).safeDrawingPadding()) {
+        Image(
+            painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu",
+            modifier = Modifier.padding(top = 6.dp).size(56.dp).align(Alignment.CenterHorizontally),
+        )
         Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen) }
             Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = QGreen, modifier = Modifier.weight(1f))

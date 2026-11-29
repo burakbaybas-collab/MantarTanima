@@ -59,7 +59,7 @@ private fun norm(s: String) = Normalizer.normalize(s.lowercase()
     .replace('ı', 'i').replace('ğ', 'g').replace('ü', 'u').replace('ş', 's').replace('ö', 'o').replace('ç', 'c'),
     Normalizer.Form.NFD).replace(Regex("\\p{M}"), "")
 
-/** Akademi: uygulamanın tanıdığı tüm türlerin listesi; arama, yenilebilirlik filtresi, tür sayfası. */
+/** Atlas: uygulamanın tanıdığı tüm türlerin listesi; arama, yenilebilirlik filtresi, tür sayfası. */
 @Composable
 fun AtlasScreen() {
     val context = LocalContext.current
@@ -76,7 +76,7 @@ fun AtlasScreen() {
     }
 
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).statusBarsPadding()) {
-        Text("Akademi", fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = AGreen,
+        Text("Atlas", fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = AGreen,
             modifier = Modifier.padding(start = 16.dp, top = 12.dp))
         Text("${all.size} türü inceleyin; dokununca fotoğrafları ve bilgileri açılır.", fontSize = 13.sp,
             color = Color(0xFF5F6660), modifier = Modifier.padding(horizontal = 16.dp))

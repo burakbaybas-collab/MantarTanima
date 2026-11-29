@@ -225,7 +225,12 @@ fun HomeScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(Icons.Outlined.Info, "İpuçları", tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
-                        Text("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın", fontSize = 13.sp, color = Color(0xFF33373D))
+                        var tipFont by remember { mutableStateOf(13.sp) }
+                        Text(
+                            "Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın",
+                            fontSize = tipFont, color = Color(0xFF33373D), maxLines = 1, softWrap = false,
+                            onTextLayout = { r -> if (r.hasVisualOverflow && tipFont.value > 9f) tipFont = (tipFont.value - 0.5f).sp },
+                        )
                     }
                 }
             }
@@ -260,19 +265,6 @@ fun HomeScreen(
 
 
             Spacer(Modifier.height(14.dp))
-            Row(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color(0xFFFFF6E5))
-                    .border(1.dp, Color(0xFFF0C98A), RoundedCornerShape(14.dp)).padding(12.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Icon(Icons.Filled.Warning, null, tint = Color(0xFFE08A00), modifier = Modifier.size(26.dp))
-                Spacer(Modifier.width(10.dp))
-                Text(
-                    "Yapay zekâ tahminleri kesinlik taşımaz; doğadan toplanan mantarları uzman onayı olmadan tüketmeyin.",
-                    color = Color(0xFF8A4B00), fontSize = 13.sp, lineHeight = 18.sp,
-                )
-            }
-            Spacer(Modifier.height(10.dp))
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier
