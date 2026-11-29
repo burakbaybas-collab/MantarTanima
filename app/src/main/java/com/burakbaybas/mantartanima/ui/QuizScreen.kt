@@ -94,7 +94,7 @@ import com.burakbaybas.mantartanima.data.Species
 import com.burakbaybas.mantartanima.data.SpeciesCatalog
 
 private const val ROUND = 10
-private const val LIMIT_MS = 10_000L
+private const val LIMIT_MS = 15_000L
 /** Seviyeler: ad, açıklama, doğru cevap puanı, en fazla hız bonusu. */
 private class Level(val name: String, val sub: String, val base: Int, val bonus: Int)
 private val LEVELS = listOf(
@@ -593,7 +593,7 @@ private fun ModeButton(title: String, sub: String, selected: Boolean, onClick: (
     }
 }
 
-/** Geri sayım tıkırtısı (res/raw/tick.ogg, 10 sn): her soruda baştan başlar, cevap verilince durur. */
+/** Geri sayım tıkırtısı (res/raw/tick.ogg, 15 sn): her soruda baştan başlar, cevap verilince durur. */
 private class TickSound(private val pool: SoundPool, private val id: Int) {
     private var stream = 0
     fun start() { stop(); stream = pool.play(id, 0.9f, 0.9f, 1, 0, 1f) }

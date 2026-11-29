@@ -136,7 +136,7 @@ private val pages = listOf(
     TPage("Kendini Sına", "sinav.jpg", listOf(
         Mark(Rect(90f, 828f, 990f, 1018f), "Bu haftaki, en iyi haftanızdaki ve toplam puanınız. Haftalık puan her pazartesi sıfırlanır."),
         Mark(Rect(90f, 1087f, 990f, 1522f), "Seviyeyi seçin. Kolay: birbirinden farklı türler. Zor: birbirine benzeyen türler."),
-        Mark(Rect(90f, 1585f, 990f, 1755f), "Oyunu başlatır: 10 soru, her soru için 10 saniye. Hızlı cevap bonus puan kazandırır."),
+        Mark(Rect(90f, 1585f, 990f, 1755f), "Oyunu başlatır: 10 soru, her soru için 15 saniye. Hızlı cevap bonus puan kazandırır."),
         Mark(Rect(380f, 1825f, 700f, 1900f), "Kuralları ve puanlamayı ayrıntılı anlatır."),
     )),
 )
