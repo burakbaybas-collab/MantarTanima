@@ -102,14 +102,13 @@ private val CROP = Rect(0f, 130f, 1080f, 2268f)  // durum çubuğu ve alt gezinm
 
 private val pages = listOf(
     TPage("Ana sayfa", "home.jpg", listOf(
-        Mark(Rect(45f, 788f, 1035f, 940f), "Ne yapacağınızı hatırlatır. Sağdaki (i) düğmesi iyi fotoğraf çekme ipuçlarını açar."),
-        Mark(Rect(45f, 975f, 1035f, 1678f), "Mantarın üstten, yandan ve alttan fotoğrafını ekleyin. Kutuya dokunup kamerayla çekin ya da galeriden seçin."),
-        Mark(Rect(62f, 995f, 342f, 1276f), "Yeşil tik fotoğrafın eklendiğini gösterir. Köşedeki X fotoğrafı kaldırır."),
-        Mark(Rect(60f, 1458f, 344f, 1662f), "\"Değiştir\" ile fotoğrafı yenisiyle değiştirin."),
-        Mark(Rect(118f, 1720f, 962f, 1892f), "Üç fotoğraf eklenince \"Tanımla\"ya basın. Uygulama 1000 türle karşılaştırır."),
-        Mark(Rect(220f, 1926f, 860f, 2024f), "Önceki tanımlamalarınız fotoğraf, tarih ve konumla saklanır; dışa aktarabilir ya da silebilirsiniz."),
-        Mark(Rect(360f, 2050f, 720f, 2124f), "\"Nasıl kullanılır?\" bu rehberi istediğiniz zaman yeniden açar."),
-        Mark(Rect(300f, 2132f, 780f, 2204f), "Geliştiriciye dokununca uygulama ve geliştirici hakkındaki bilgiler, iletişim adresleri ve fotoğraf lisansları açılır."),
+        Mark(Rect(45f, 788f, 1035f, 925f), "Bu karta dokununca iyi fotoğraf çekme ipuçları açılır."),
+        Mark(Rect(45f, 962f, 1035f, 1662f), "Mantarın üstten, yandan ve alttan fotoğrafını ekleyin. Karta dokunup kamerayla çekin ya da galeriden seçin. Köşedeki X fotoğrafı kaldırır."),
+        Mark(Rect(118f, 1708f, 962f, 1878f), "Üç fotoğraf eklenince \"Tanımla\"ya basın. Uygulama fotoğrafları 1000 türle karşılaştırır."),
+        Mark(Rect(300f, 1912f, 780f, 1992f), "Uygulama ve geliştirici bilgileri, iletişim, fotoğraf lisansları ve bu rehber buradan açılır."),
+        Mark(Rect(290f, 2068f, 515f, 2232f), "Geçmiş: önceki tanımlamalarınız fotoğraf, tarih ve konumla saklanır."),
+        Mark(Rect(565f, 2068f, 790f, 2232f), "Atlas: uygulamanın tanıdığı tüm türleri fotoğraf ve bilgileriyle inceleyin."),
+        Mark(Rect(845f, 2068f, 1060f, 2232f), "Kendini Sına: mantar bilginizi sınayan puanlı oyun."),
     )),
     TPage("Sonuç", "sonuc1.jpg", listOf(
         Mark(Rect(80f, 395f, 740f, 550f), "En olası tür: büyük yazı Latince adı, altındaki Türkçe adı."),
@@ -128,6 +127,17 @@ private val pages = listOf(
         Mark(Rect(42f, 1155f, 1038f, 1772f), "Bu türün örnek fotoğrafları. Dokununca büyür; fotoğrafçının adı ve lisansı yazar."),
         Mark(Rect(42f, 1800f, 1038f, 2030f), "Unutmayın: hiçbir mantarı yalnızca uygulamaya bakarak yemeyin, mutlaka uzmana danışın."),
         Mark(Rect(42f, 2058f, 1038f, 2228f), "\"Fotoğrafları değiştir\" aynı mantarı yeniden dener; \"Yeni tanıma\" baştan başlar."),
+    )),
+    TPage("Atlas", "atlas.jpg", listOf(
+        Mark(Rect(45f, 400f, 1035f, 558f), "Türkçe veya Latince adla arayın; Türkçe karakter yazmanız gerekmez."),
+        Mark(Rect(40f, 580f, 1080f, 685f), "Türleri yenilebilirliğe göre süzün."),
+        Mark(Rect(40f, 785f, 1040f, 955f), "Bir türe dokununca fotoğrafları ve tüm bilgileri açılır."),
+    )),
+    TPage("Kendini Sına", "sinav.jpg", listOf(
+        Mark(Rect(90f, 828f, 990f, 1018f), "Bu haftaki, en iyi haftanızdaki ve toplam puanınız. Haftalık puan her pazartesi sıfırlanır."),
+        Mark(Rect(90f, 1087f, 990f, 1522f), "Seviyeyi seçin. Kolay: birbirinden farklı türler. Zor: birbirine benzeyen türler."),
+        Mark(Rect(90f, 1585f, 990f, 1755f), "Oyunu başlatır: 10 soru, her soru için 10 saniye. Hızlı cevap bonus puan kazandırır."),
+        Mark(Rect(380f, 1825f, 700f, 1900f), "Kuralları ve puanlamayı ayrıntılı anlatır."),
     )),
 )
 
