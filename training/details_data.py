@@ -82,8 +82,8 @@ put("MUSKARIN", "inocybe_geophylla inocybe_petiginosa inocybe_cincinnata inocybe
                 "clitocybe_diatreta clitocybe_phyllophila clitocybe_fragrans leucocybe_candicans mycena_pura mycena_rosea "
                 "mycena_pelianthina")
 put("PANTERIN", "amanita_muscaria amanita_pantherina amanita_gemmata")
-put("PAXILLUS", "paxillus_involutus paxillus_cuprinus paxillus_ammoniavirescens")
-put("KOPRIN", "coprinopsis_atramentaria")
+put("PAXILLUS", "paxillus_involutus paxillus_cuprinus paxillus_ammoniavirescens paxillus_rubicundulus")
+put("KOPRIN", "coprinopsis_atramentaria ampulloclitocybe_clavipes")
 put("RABDOMIYOLIZ", "tricholoma_equestre")
 put("PSIKOAKTIF", "psilocybe_semilanceata panaeolus_papilionaceus pluteus_salicinus gymnopilus_junonius")
 put("PROXIMA", "amanita_proxima")
