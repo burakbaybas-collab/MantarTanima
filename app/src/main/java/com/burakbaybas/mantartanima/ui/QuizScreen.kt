@@ -55,6 +55,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import com.burakbaybas.mantartanima.data.Edibility
 import com.burakbaybas.mantartanima.data.Species
 import com.burakbaybas.mantartanima.data.SpeciesCatalog
 
@@ -72,17 +74,33 @@ private object QuizPrefs {
 }
 
 /** 10 soruluk tur: örnek fotoğraflardan 3'ü gösterilir, 4 seçenekten doğru tür bulunur.
- *  Yanlış seçenekler mümkünse aynı aileden seçilir (benzer türleri ayırt etmeyi öğretir). */
-private fun makeRound(context: Context): List<Question> {
+ *  Kolay: sorular bilinen (yenen/zehirli) türlerden, yanlış seçenekler başka ailelerden (birbirine benzemez).
+ *  Zor: tüm türler; yanlış seçenekler mümkünse aynı cins/aileden (benzer türleri ayırt etmeyi öğretir). */
+private fun makeRound(context: Context, hard: Boolean): List<Question> {
     val pool = SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).size >= 3 }
     if (pool.size < 4) return emptyList()
     val family = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.family.orEmpty() }
     val genus = { s: Species -> s.latinName.substringBefore(' ') }
-    return pool.shuffled().take(ROUND).map { ans ->
+    val known = pool.filter {
+        it.details != null || it.edibility in setOf(Edibility.EDIBLE, Edibility.DEADLY, Edibility.POISONOUS)
+    }
+    val answers = (if (hard || known.size < ROUND) pool else known).shuffled().take(ROUND)
+    return answers.map { ans ->
         val others = pool.filter { it.id != ans.id }
-        val sameGenus = others.filter { genus(it) == genus(ans) }.shuffled()
-        val sameFamily = others.filter { family(it).isNotBlank() && family(it) == family(ans) && genus(it) != genus(ans) }.shuffled()
-        val picks = (sameGenus.take(2) + sameFamily).distinctBy { it.id }.take(2).toMutableList()
+        val picks = mutableListOf<Species>()
+        if (hard) {
+            val sameGenus = others.filter { genus(it) == genus(ans) }.shuffled()
+            val sameFamily = others.filter { family(it).isNotBlank() && family(it) == family(ans) && genus(it) != genus(ans) }.shuffled()
+            picks += (sameGenus.take(2) + sameFamily).distinctBy { it.id }.take(2)
+        } else {
+            // Her seçenek farklı bir aileden: görünüşleri belirgin şekilde ayrışır
+            val used = mutableSetOf(family(ans).ifBlank { genus(ans) })
+            for (o in (known.filter { it.id != ans.id } + others).shuffled()) {
+                val f = family(o).ifBlank { genus(o) }
+                if (f !in used) { picks += o; used += f }
+                if (picks.size == 3) break
+            }
+        }
         others.shuffled().forEach { if (picks.size < 3 && picks.none { p -> p.id == it.id }) picks += it }
         Question(ans, (picks + ans).shuffled())
     }
@@ -91,7 +109,8 @@ private fun makeRound(context: Context): List<Question> {
 @Composable
 fun QuizScreen(onBack: () -> Unit) {
     val context = LocalContext.current
-    var round by remember { mutableStateOf(makeRound(context)) }
+    var hard by remember { mutableStateOf(false) }
+    var round by remember { mutableStateOf(makeRound(context, false)) }
     var index by remember { mutableIntStateOf(0) }
     var score by remember { mutableIntStateOf(0) }
     var chosen by remember { mutableStateOf<String?>(null) }
@@ -114,11 +133,25 @@ fun QuizScreen(onBack: () -> Unit) {
         }
         if (finished) {
             Finish(score, best) {
-                round = makeRound(context); index = 0; score = 0; chosen = null; finished = false
+                round = makeRound(context, hard); index = 0; score = 0; chosen = null; finished = false
             }
             return@Column
         }
         val q = round[index]
+        if (index == 0 && chosen == null) {
+            Row(Modifier.padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf(false to "Kolay", true to "Zor").forEach { (h, label) ->
+                    val sel = hard == h
+                    Text(
+                        label, fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                        color = if (sel) Color.White else QGreen,
+                        modifier = Modifier.clip(RoundedCornerShape(50)).background(if (sel) QGreen else Color(0xFFE6EFE2))
+                            .clickable { if (!sel) { hard = h; round = makeRound(context, h); score = 0 } }
+                            .padding(horizontal = 18.dp, vertical = 6.dp),
+                    )
+                }
+            }
+        }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             Text("Soru ${index + 1} / $ROUND", color = QText, fontSize = 14.sp)
             Spacer(Modifier.height(4.dp))
@@ -188,9 +221,9 @@ private fun QuizPhotos(sp: Species) {
     Text("Büyütmek için fotoğrafa dokunun.", fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(top = 4.dp))
     open?.let { i ->
         images.getOrNull(i)?.let { img ->
-            Dialog(onDismissRequest = { open = null }) {
-                Image(img, null, contentScale = ContentScale.FillWidth,
-                    modifier = Modifier.widthIn(max = 340.dp).clip(RoundedCornerShape(14.dp)).clickable { open = null })
+            Dialog(onDismissRequest = { open = null }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+                Image(img, null, contentScale = ContentScale.Crop,
+                    modifier = Modifier.fillMaxWidth(0.94f).aspectRatio(1f).clip(RoundedCornerShape(14.dp)).clickable { open = null })
             }
         }
     }
