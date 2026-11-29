@@ -28,6 +28,7 @@ jobs:
         run: |
           mkdir -p training/out
           gh release download pc-egitim -D training/out -p best_model.pt -p per_class.json -p rapor_fungi.md --clobber
+          gh release download pc-egitim -D training/out -p temperature.txt --clobber || echo "temperature.txt yok"
           ls -la training/out
           cp training/out/rapor_fungi.md training/rapor_fungi.md
       - uses: actions/setup-python@v5
@@ -49,10 +50,12 @@ jobs:
         if: ${{ steps.compare.outputs.better == 'true' || inputs.force }}
         run: |
           cp training/out/model.tflite training/out/labels.txt app/src/main/assets/
+          [ -f training/out/temperature.txt ] && cp training/out/temperature.txt app/src/main/assets/ || true
           cp training/rapor_fungi.md training/rapor.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add training/rapor_fungi.md training/rapor.md app/src/main/assets/model.tflite app/src/main/assets/labels.txt
+          git add app/src/main/assets/temperature.txt 2>/dev/null || true
           git commit -m "Bilgisayarda eğitilen model uygulamaya alındı"
           git pull --rebase
           git push
@@ -63,3 +66,4 @@ jobs:
           [ -f training/out/model.tflite ] || exit 0
           gh release view son-egitim >/dev/null 2>&1 || gh release create son-egitim --title "Son eğitim (yedek)" --notes "-" --prerelease
           gh release upload son-egitim training/out/best_model.pt training/rapor_fungi.md training/out/model.tflite training/out/labels.txt --clobber
+          [ -f training/out/temperature.txt ] && gh release upload son-egitim training/out/temperature.txt --clobber || true
