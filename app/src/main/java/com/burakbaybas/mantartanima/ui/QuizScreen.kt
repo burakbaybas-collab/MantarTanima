@@ -261,6 +261,10 @@ fun QuizScreen(onBack: () -> Unit) {
                 finished = true
             } else { index++; chosen = null }
         }
+        // Cevap verilince doğru/yanlış kısa bir an gösterilir, sonra kendiliğinden sonraki soruya geçilir
+        LaunchedEffect(index, chosen) {
+            if (chosen != null) { delay(1000); goNext() }
+        }
         LaunchedEffect(started, index, chosen) {
             if (!started || chosen != null) return@LaunchedEffect
             val t0 = System.currentTimeMillis()
@@ -320,21 +324,8 @@ fun QuizScreen(onBack: () -> Unit) {
                     if (right) "Doğru! +${lv.base} puan" + (((lv.bonus * remaining / LIMIT_MS).toInt()).takeIf { it > 0 }?.let { ", +$it hız bonusu" } ?: "") else "Yanlış. Doğru cevap: ${q.answer.latinName}",
                     color = if (right) QFresh else QRed, fontWeight = FontWeight.Bold, fontSize = 15.sp,
                 )
-                if (q.answer.description.isNotBlank()) {
-                    Spacer(Modifier.height(4.dp))
-                    Text(q.answer.description, color = QText, fontSize = 13.sp, lineHeight = 18.sp)
-                }
-                Spacer(Modifier.height(6.dp))
-                EdibilityBadge(q.answer.edibility)
             }
             Spacer(Modifier.height(12.dp))
-        }
-        if (chosen != null) {
-            Button(
-                onClick = { goNext() },
-                colors = ButtonDefaults.buttonColors(containerColor = QGreen),
-                modifier = Modifier.fillMaxWidth().padding(16.dp).height(50.dp),
-            ) { Text(if (index == ROUND - 1) "Sonucu gör" else "Sonraki soru", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
         }
     }
     coin?.let { ev ->
@@ -500,29 +491,29 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
             Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen)
         }
         Column(
-            Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 32.dp, vertical = 24.dp),
+            Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 28.dp, vertical = 8.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
         ) {
-            Image(painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu", modifier = Modifier.size(120.dp))
-            Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 36.sp, color = QGreen)
+            Image(painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu", modifier = Modifier.size(84.dp))
+            Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 30.sp, color = QGreen, lineHeight = 34.sp)
             Text("Mantar bilgini sına, puanları topla!", fontSize = 15.sp, color = Color(0xFFA0522D), fontWeight = FontWeight.SemiBold)
-            Spacer(Modifier.height(18.dp))
+            Spacer(Modifier.height(12.dp))
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.85f))
-                    .border(1.dp, QGreen.copy(alpha = 0.15f), RoundedCornerShape(16.dp)).padding(vertical = 10.dp),
+                    .border(1.dp, QGreen.copy(alpha = 0.15f), RoundedCornerShape(16.dp)).padding(vertical = 6.dp),
             ) {
                 Stat("Bu hafta", week, Modifier.weight(1f))
                 Stat("Haftalık rekor", record, Modifier.weight(1f))
                 Stat("Toplam", total, Modifier.weight(1f))
             }
-            Spacer(Modifier.height(24.dp))
+            Spacer(Modifier.height(14.dp))
             LEVELS.forEachIndexed { i, l ->
-                if (i > 0) Spacer(Modifier.height(10.dp))
+                if (i > 0) Spacer(Modifier.height(8.dp))
                 ModeButton(l.name, "${l.sub}\nSoru başı ${l.base} puan + ${l.bonus}'e kadar bonus", level == i) { onLevel(i) }
             }
-            Spacer(Modifier.height(22.dp))
+            Spacer(Modifier.height(14.dp))
             Box(
-                Modifier.fillMaxWidth().height(60.dp).shadow(8.dp, RoundedCornerShape(50)).clip(RoundedCornerShape(50))
+                Modifier.fillMaxWidth().height(54.dp).shadow(8.dp, RoundedCornerShape(50)).clip(RoundedCornerShape(50))
                     .background(Brush.verticalGradient(listOf(Color(0xFF3E9A47), QGreen))).clickable(onClick = onStart),
                 contentAlignment = Alignment.Center,
             ) {
@@ -532,7 +523,7 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
                     Text("BAŞLA", color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, letterSpacing = 2.sp)
                 }
             }
-            Spacer(Modifier.height(18.dp))
+            Spacer(Modifier.height(4.dp))
             Text(
                 "Nasıl oynanır?", color = QGreen, fontWeight = FontWeight.Bold, fontSize = 15.sp,
                 textDecoration = TextDecoration.Underline,
@@ -574,7 +565,7 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
 @Composable
 private fun Stat(label: String, value: Int, modifier: Modifier = Modifier) {
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
-        Text("$value", fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = QGreen)
+        Text("$value", fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = QGreen)
         Text(label, fontSize = 12.sp, color = Color(0xFF5F6660))
     }
 }
@@ -586,13 +577,13 @@ private fun ModeButton(title: String, sub: String, selected: Boolean, onClick: (
         Modifier.fillMaxWidth().clip(shape)
             .background(if (selected) QGreen else Color.White)
             .border(2.dp, if (selected) QGreen else QGreen.copy(alpha = 0.3f), shape)
-            .clickable(onClick = onClick).padding(horizontal = 18.dp, vertical = 12.dp),
+            .clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 7.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f)) {
-            Text(title, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = if (selected) Color.White else QGreen)
-            Text(sub, fontSize = 13.sp, color = if (selected) Color.White.copy(alpha = 0.85f) else Color(0xFF5F6660))
+            Text(title, fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = if (selected) Color.White else QGreen)
+            Text(sub, fontSize = 12.sp, lineHeight = 15.sp, color = if (selected) Color.White.copy(alpha = 0.85f) else Color(0xFF5F6660))
         }
-        if (selected) Icon(Icons.Filled.CheckCircle, null, tint = Color.White, modifier = Modifier.size(26.dp))
+        if (selected) Icon(Icons.Filled.CheckCircle, null, tint = Color.White, modifier = Modifier.size(22.dp))
     }
 }
