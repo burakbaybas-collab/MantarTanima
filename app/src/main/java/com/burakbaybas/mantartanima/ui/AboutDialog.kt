@@ -21,6 +21,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.outlined.Email
+import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.PersonOutline
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material.icons.outlined.PhotoLibrary
@@ -61,7 +62,7 @@ private val OutlineGreen = Color(0xFFCFE2C3)
 
 /** Geliştirici adına dokununca açılan "Hakkımda" penceresi. */
 @Composable
-fun AboutDialog(onDismiss: () -> Unit) {
+fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
     val uriHandler = LocalUriHandler.current
     val cardShape = RoundedCornerShape(30.dp)
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
@@ -194,6 +195,10 @@ fun AboutDialog(onDismiss: () -> Unit) {
                 Spacer(Modifier.height(8.dp))
                 var showCredits by remember { mutableStateOf(false) }
                 LinkBox(Icons.Outlined.PhotoLibrary, "Fotoğraf kaynakları ve lisanslar") { showCredits = true }
+                if (onOpenTutorial != null) {
+                    Spacer(Modifier.height(8.dp))
+                    LinkBox(Icons.Outlined.Info, "Nasıl kullanılır?") { onOpenTutorial() }
+                }
                 if (showCredits) PhotoCreditsDialog { showCredits = false }
             }
         }

@@ -239,19 +239,6 @@ fun HomeScreen(
                 label = if (allReady) "Tanımla" else "Tanımla (${photos.size}/3)",
                 onClick = analyzeWithLocation,
             )
-            Spacer(Modifier.height(12.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
-                Surface(
-                    shape = RoundedCornerShape(50), color = PillGlass,
-                    border = BorderStroke(1.dp, DeepGreen.copy(alpha = 0.25f)), onClick = onOpenTutorial,
-                ) {
-                    Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Icon(Icons.Outlined.HelpOutline, null, tint = DeepGreen, modifier = Modifier.size(18.dp))
-                        Spacer(Modifier.width(6.dp))
-                        Text("Nasıl Kullanılır?", color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
-                    }
-                }
-            }
             if (isDemo) {
                 Spacer(Modifier.height(8.dp))
                 Text(
@@ -321,7 +308,7 @@ fun HomeScreen(
     }
 
     if (showAbout) {
-        AboutDialog(onDismiss = { showAbout = false })
+        AboutDialog(onDismiss = { showAbout = false }, onOpenTutorial = { showAbout = false; onOpenTutorial() })
     }
 
     if (showTips) {
