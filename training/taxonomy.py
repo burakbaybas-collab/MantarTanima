@@ -16,6 +16,8 @@ MANUAL = {
     "Cyathus striatus": ["Fungi", "Basidiomycota", "Agaricomycetes", "Agaricales", "Nidulariaceae"],
     "Clavulina rugosa": ["Fungi", "Basidiomycota", "Agaricomycetes", "Cantharellales", "Clavulinaceae"],
     "Lactarius atlanticus": ["Fungi", "Basidiomycota", "Agaricomycetes", "Russulales", "Russulaceae"],
+    "Laeticutis cristata": ["Fungi", "Basidiomycota", "Agaricomycetes", "Russulales", "Albatrellaceae"],
+    "Postia stiptica": ["Fungi", "Basidiomycota", "Agaricomycetes", "Polyporales", "Postiaceae"],
 }
 
 
