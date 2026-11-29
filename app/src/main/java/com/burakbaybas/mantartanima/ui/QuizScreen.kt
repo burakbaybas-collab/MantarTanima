@@ -40,6 +40,25 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import kotlinx.coroutines.launch
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.Canvas
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.Animatable
+import android.media.SoundPool
+import android.media.AudioAttributes
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.AlertDialog
@@ -76,7 +95,14 @@ import com.burakbaybas.mantartanima.data.SpeciesCatalog
 
 private const val ROUND = 10
 private const val LIMIT_MS = 10_000L
-private const val MAX_PTS = 150 // 100 doğru + 50'ye kadar hız bonusu
+/** Seviyeler: ad, açıklama, doğru cevap puanı, en fazla hız bonusu. */
+private class Level(val name: String, val sub: String, val base: Int, val bonus: Int)
+private val LEVELS = listOf(
+    Level("Kolay", "Bilinen türler, çok farklı seçenekler", 50, 25),
+    Level("Orta", "Bilinen türler, aynı takımdan seçenekler", 75, 35),
+    Level("Zor", "Tüm türler, aynı cins veya aileden seçenekler", 100, 50),
+)
+private class CoinEvent(val id: Int, val start: Offset, val base: Int, val bonus: Int)
 private val QGreen = Color(0xFF17502A)
 private val QFresh = Color(0xFF4E9A2F)
 private val QRed = Color(0xFFB3261E)
@@ -121,11 +147,14 @@ private object QuizPrefs {
 
 /** 10 soruluk tur: örnek fotoğraflardan 3'ü gösterilir, 4 seçenekten doğru tür bulunur.
  *  Kolay: sorular bilinen (yenen/zehirli) türlerden, yanlış seçenekler başka ailelerden (birbirine benzemez).
+ *  Orta: bilinen türler, yanlış seçenekler aynı takımdan farklı cinslerden.
  *  Zor: tüm türler; yanlış seçenekler mümkünse aynı cins/aileden (benzer türleri ayırt etmeyi öğretir). */
-private fun makeRound(context: Context, hard: Boolean): List<Question> {
+private fun makeRound(context: Context, level: Int): List<Question> {
+    val hard = level == 2
     val pool = SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).size >= 3 }
     if (pool.size < 4) return emptyList()
     val family = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.family.orEmpty() }
+    val order = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.order.orEmpty() }
     val genus = { s: Species -> s.latinName.substringBefore(' ') }
     val known = pool.filter {
         it.details != null || it.edibility in setOf(Edibility.EDIBLE, Edibility.DEADLY, Edibility.POISONOUS)
@@ -138,6 +167,11 @@ private fun makeRound(context: Context, hard: Boolean): List<Question> {
             val sameGenus = others.filter { genus(it) == genus(ans) }.shuffled()
             val sameFamily = others.filter { family(it).isNotBlank() && family(it) == family(ans) && genus(it) != genus(ans) }.shuffled()
             picks += (sameGenus.take(2) + sameFamily).distinctBy { it.id }.take(2)
+        } else if (level == 1) {
+            // Orta: aynı takımdan, farklı cinslerden seçenekler (benzer ama ayırt edilebilir)
+            val sameOrder = others.filter { order(it).isNotBlank() && order(it) == order(ans) && genus(it) != genus(ans) }.shuffled()
+            val usedG = mutableSetOf(genus(ans))
+            for (o in sameOrder) { if (usedG.add(genus(o))) picks += o; if (picks.size == 3) break }
         } else {
             // Her seçenek farklı bir aileden: görünüşleri belirgin şekilde ayrışır
             val used = mutableSetOf(family(ans).ifBlank { genus(ans) })
@@ -155,8 +189,16 @@ private fun makeRound(context: Context, hard: Boolean): List<Question> {
 @Composable
 fun QuizScreen(onBack: () -> Unit) {
     val context = LocalContext.current
-    var hard by remember { mutableStateOf(false) }
-    var round by remember { mutableStateOf(makeRound(context, false)) }
+    var level by remember { mutableIntStateOf(0) }
+    var round by remember { mutableStateOf(makeRound(context, 0)) }
+    var shownScore by remember { mutableIntStateOf(0) }
+    var coin by remember { mutableStateOf<CoinEvent?>(null) }
+    var coinSeq by remember { mutableIntStateOf(0) }
+    var optCenters by remember { mutableStateOf(mapOf<String, Offset>()) }
+    var scorePos by remember { mutableStateOf(Offset.Zero) }
+    var rootPos by remember { mutableStateOf(Offset.Zero) }
+    var scorePulse by remember { mutableIntStateOf(0) }
+    val sound = rememberCoinSound()
     var index by remember { mutableIntStateOf(0) }
     var score by remember { mutableIntStateOf(0) }
     var correct by remember { mutableIntStateOf(0) }
@@ -169,15 +211,17 @@ fun QuizScreen(onBack: () -> Unit) {
     BackHandler { if (started && !finished) started = false else onBack() }
     if (!started) {
         StartScreen(
-            hard = hard, onHard = { hard = it }, onBack = onBack,
+            level = level, onLevel = { level = it }, onBack = onBack,
             onStart = {
-                round = makeRound(context, hard); index = 0; score = 0; correct = 0; chosen = null; finished = false
+                round = makeRound(context, level); index = 0; score = 0; shownScore = 0; correct = 0; chosen = null; finished = false; coin = null
                 started = true
             },
         )
         return
     }
 
+    val lv = LEVELS[level]
+    Box(Modifier.fillMaxSize().onGloballyPositioned { rootPos = it.positionInRoot() }) {
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).safeDrawingPadding()) {
         Image(
             painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu",
@@ -187,7 +231,17 @@ fun QuizScreen(onBack: () -> Unit) {
             IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen) }
             Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = QGreen, modifier = Modifier.weight(1f))
             if (!finished && round.isNotEmpty()) {
-                Text("Puan: $score", fontWeight = FontWeight.Bold, color = QFresh, modifier = Modifier.padding(end = 16.dp))
+                val pulse = remember { Animatable(1f) }
+                LaunchedEffect(scorePulse) { if (scorePulse > 0) { pulse.snapTo(1.35f); pulse.animateTo(1f, tween(350)) } }
+                Row(
+                    Modifier.padding(end = 16.dp).graphicsLayer { scaleX = pulse.value; scaleY = pulse.value }
+                        .onGloballyPositioned { val b = it.boundsInRoot(); scorePos = Offset(b.left + 12f, b.center.y) },
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    CoinIcon(20.dp)
+                    Spacer(Modifier.width(5.dp))
+                    Text("$shownScore", fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = Color(0xFFB07800))
+                }
             }
         }
         if (round.isEmpty()) {
@@ -195,7 +249,7 @@ fun QuizScreen(onBack: () -> Unit) {
             return@Column
         }
         if (finished) {
-            Finish(score, correct, best) {
+            Finish(score, correct, best, lv.name) {
                 best = QuizPrefs.best(context); started = false
             }
             return@Column
@@ -219,7 +273,7 @@ fun QuizScreen(onBack: () -> Unit) {
             goNext() // süre doldu: cevapsız, doğrudan sonraki soru
         }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
-            Text("Soru ${index + 1} / $ROUND", color = QText, fontSize = 14.sp)
+            Text("Soru ${index + 1} / $ROUND  ·  ${lv.name}", color = QText, fontSize = 14.sp)
             Spacer(Modifier.height(4.dp))
             LinearProgressIndicator(
                 progress = { (index + if (chosen != null) 1 else 0).toFloat() / ROUND },
@@ -246,12 +300,15 @@ fun QuizScreen(onBack: () -> Unit) {
             QuizPhotos(q.answer)
             Spacer(Modifier.height(14.dp))
             q.options.forEach { opt ->
-                OptionCard(opt, chosen, q.answer.id) {
+                OptionCard(opt, chosen, q.answer.id,
+                    Modifier.onGloballyPositioned { optCenters = optCenters + (opt.id to it.boundsInRoot().center) }) {
                     if (chosen == null) {
                         chosen = opt.id
                         if (opt.id == q.answer.id) {
                             correct++
-                            score += 100 + (50 * remaining / LIMIT_MS).toInt()
+                            val b = (lv.bonus * remaining / LIMIT_MS).toInt()
+                            score += lv.base + b
+                            coin = CoinEvent(++coinSeq, optCenters[opt.id] ?: Offset.Zero, lv.base, b)
                         }
                     }
                 }
@@ -260,7 +317,7 @@ fun QuizScreen(onBack: () -> Unit) {
             if (chosen != null) {
                 val right = chosen == q.answer.id
                 Text(
-                    if (right) "Doğru! +${100 + (50 * remaining / LIMIT_MS).toInt()} puan" else "Yanlış. Doğru cevap: ${q.answer.latinName}",
+                    if (right) "Doğru! +${lv.base} puan" + (((lv.bonus * remaining / LIMIT_MS).toInt()).takeIf { it > 0 }?.let { ", +$it hız bonusu" } ?: "") else "Yanlış. Doğru cevap: ${q.answer.latinName}",
                     color = if (right) QFresh else QRed, fontWeight = FontWeight.Bold, fontSize = 15.sp,
                 )
                 if (q.answer.description.isNotBlank()) {
@@ -279,6 +336,73 @@ fun QuizScreen(onBack: () -> Unit) {
                 modifier = Modifier.fillMaxWidth().padding(16.dp).height(50.dp),
             ) { Text(if (index == ROUND - 1) "Sonucu gör" else "Sonraki soru", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
         }
+    }
+    coin?.let { ev ->
+        CoinFlight(ev, ev.start - rootPos, scorePos - rootPos) {
+            sound(ev.bonus > 0)
+            shownScore = score; scorePulse++
+            if (coin?.id == ev.id) coin = null
+        }
+    }
+    }
+}
+
+/** Doğru cevapta seçenekten puan sayacına uçan altın paralar (bonus varsa ikinci para da birlikte). */
+@Composable
+private fun CoinFlight(ev: CoinEvent, from: Offset, to: Offset, onArrive: () -> Unit) {
+    val t = remember(ev.id) { Animatable(0f) }
+    LaunchedEffect(ev.id) {
+        t.animateTo(1f, tween(850, easing = FastOutSlowInEasing))
+        onArrive()
+    }
+    val density = LocalDensity.current
+    val coins = buildList { add("+${ev.base}" to 0f); if (ev.bonus > 0) add("+${ev.bonus}" to 1f) }
+    coins.forEach { (label, k) ->
+        val p = t.value
+        val lift = with(density) { 90.dp.toPx() } * kotlin.math.sin(Math.PI * p).toFloat()
+        val side = with(density) { (if (k > 0) 34.dp else 0.dp).toPx() } * (1f - p)
+        val x = from.x + (to.x - from.x) * p + side
+        val y = from.y + (to.y - from.y) * p - lift
+        val sc = 1.3f - 0.7f * p
+        Box(
+            Modifier.offset { IntOffset((x - with(density) { 22.dp.toPx() }).toInt(), (y - with(density) { 22.dp.toPx() }).toInt()) }
+                .graphicsLayer { scaleX = sc; scaleY = sc; alpha = if (p > 0.85f) (1f - p) / 0.15f else 1f },
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                CoinIcon(44.dp, if (k > 0) Color(0xFFFFE082) else Color(0xFFFFD54F))
+                Text(label, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = Color(0xFFB07800),
+                    modifier = Modifier.padding(start = 4.dp))
+            }
+        }
+    }
+}
+
+@Composable
+private fun CoinIcon(size: Dp, light: Color = Color(0xFFFFD54F)) {
+    Canvas(Modifier.size(size)) {
+        val r = this.size.minDimension / 2
+        drawCircle(Brush.radialGradient(listOf(light, Color(0xFFF4A300)), center = center - Offset(r * 0.3f, r * 0.3f), radius = r * 1.4f), r)
+        drawCircle(Color(0xFFC77C00), r, style = Stroke(r * 0.12f))
+        drawCircle(Color(0xFFE09400), r * 0.62f, style = Stroke(r * 0.08f))
+        drawCircle(Color.White.copy(alpha = 0.55f), r * 0.16f, center = center - Offset(r * 0.35f, r * 0.38f))
+    }
+}
+
+/** Bozuk para sesi (res/raw/coin.wav); bonus varsa iki kez çalar. */
+@Composable
+private fun rememberCoinSound(): (Boolean) -> Unit {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val pool = remember {
+        SoundPool.Builder().setMaxStreams(3).setAudioAttributes(
+            AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build()
+        ).build()
+    }
+    val id = remember { pool.load(context, com.burakbaybas.mantartanima.R.raw.coin, 1) }
+    DisposableEffect(Unit) { onDispose { pool.release() } }
+    return { double ->
+        pool.play(id, 1f, 1f, 1, 0, 1f)
+        if (double) scope.launch { delay(110); pool.play(id, 0.8f, 0.8f, 1, 0, 1.12f) }
     }
 }
 
@@ -308,7 +432,7 @@ private fun QuizPhotos(sp: Species) {
 }
 
 @Composable
-private fun OptionCard(opt: Species, chosen: String?, answerId: String, onClick: () -> Unit) {
+private fun OptionCard(opt: Species, chosen: String?, answerId: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val isAnswer = opt.id == answerId
     val isChosen = opt.id == chosen
     val (bg, border) = when {
@@ -318,7 +442,7 @@ private fun OptionCard(opt: Species, chosen: String?, answerId: String, onClick:
         else -> Color.White to Color(0xFFE3E7E1)
     }
     Row(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(bg)
+        modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(bg)
             .border(BorderStroke(if (chosen != null && (isAnswer || isChosen)) 2.dp else 1.dp, border), RoundedCornerShape(14.dp))
             .clickable(enabled = chosen == null, onClick = onClick).padding(horizontal = 14.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -336,12 +460,12 @@ private fun OptionCard(opt: Species, chosen: String?, answerId: String, onClick:
 }
 
 @Composable
-private fun Finish(score: Int, correct: Int, best: Int, onAgain: () -> Unit) {
+private fun Finish(score: Int, correct: Int, best: Int, levelName: String, onAgain: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
         Icon(Icons.Outlined.EmojiEvents, null, tint = Color(0xFFC79A00), modifier = Modifier.size(72.dp))
         Spacer(Modifier.height(12.dp))
         Text("$score puan", fontWeight = FontWeight.ExtraBold, fontSize = 44.sp, color = QGreen)
-        Text("$correct / $ROUND doğru", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QFresh)
+        Text("$correct / $ROUND doğru · $levelName", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QFresh)
         Text(
             when {
                 correct == ROUND -> "Mükemmel! Gerçek bir mantar uzmanısınız."
@@ -365,7 +489,7 @@ private fun Finish(score: Int, correct: Int, best: Int, onAgain: () -> Unit) {
 }
 
 @Composable
-private fun StartScreen(hard: Boolean, onHard: (Boolean) -> Unit, onBack: () -> Unit, onStart: () -> Unit) {
+private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, onStart: () -> Unit) {
     val context = LocalContext.current
     var showHelp by remember { mutableStateOf(false) }
     val week = remember { QuizPrefs.week(context) }
@@ -392,9 +516,10 @@ private fun StartScreen(hard: Boolean, onHard: (Boolean) -> Unit, onBack: () -> 
                 Stat("Toplam", total, Modifier.weight(1f))
             }
             Spacer(Modifier.height(24.dp))
-            ModeButton("Kolay", "Bilinen türler, farklı seçenekler", !hard) { onHard(false) }
-            Spacer(Modifier.height(10.dp))
-            ModeButton("Zor", "Birbirine benzeyen türler", hard) { onHard(true) }
+            LEVELS.forEachIndexed { i, l ->
+                if (i > 0) Spacer(Modifier.height(10.dp))
+                ModeButton(l.name, "${l.sub}\nSoru başı ${l.base} puan + ${l.bonus}'e kadar bonus", level == i) { onLevel(i) }
+            }
             Spacer(Modifier.height(22.dp))
             Box(
                 Modifier.fillMaxWidth().height(60.dp).shadow(8.dp, RoundedCornerShape(50)).clip(RoundedCornerShape(50))
@@ -423,13 +548,14 @@ private fun StartScreen(hard: Boolean, onHard: (Boolean) -> Unit, onBack: () -> 
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState())) {
                     listOf(
-                        "Kolay veya Zor seviyesini seçip BAŞLA'ya dokunun.",
+                        "Kolay, Orta veya Zor seviyesini seçip BAŞLA'ya dokunun.",
                         "Her turda $ROUND soru vardır. Her soruda bir mantarın 3 fotoğrafı ve 4 seçenek gösterilir.",
                         "Fotoğraflara dokunarak büyütebilirsiniz.",
                         "Her soru için ${LIMIT_MS / 1000} saniyeniz var. Süre dolarsa soru boş geçer ve sonraki soruya geçilir.",
-                        "Doğru cevap 100 puan kazandırır. Ne kadar hızlı cevaplarsanız 50 puana kadar bonus alırsınız.",
-                        "Kolay: bilinen türler sorulur, seçenekler birbirinden çok farklıdır.",
-                        "Zor: seçenekler aynı cins veya aileden, birbirine benzeyen türlerdir.",
+                        "Doğru cevap altın kazandırır; ne kadar hızlı cevaplarsanız o kadar hız bonusu alırsınız.",
+                        "Kolay: bilinen türler, seçenekler birbirinden çok farklı. Soru başı 50 puan + 25'e kadar bonus.",
+                        "Orta: bilinen türler, seçenekler aynı takımdan. Soru başı 75 puan + 35'e kadar bonus.",
+                        "Zor: tüm türler, seçenekler aynı cins veya aileden. Soru başı 100 puan + 50'ye kadar bonus.",
                         "Kazandığınız puanlar birikir. Haftalık puan her pazartesi sıfırlanır; en yüksek haftanız rekor olarak saklanır.",
                         "Bu bir bilgi oyunudur. Doğadan topladığınız mantarları uzman onayı olmadan yemeyin.",
                     ).forEachIndexed { i, t ->
