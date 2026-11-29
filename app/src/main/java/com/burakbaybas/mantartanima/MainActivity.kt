@@ -25,6 +25,7 @@ import com.burakbaybas.mantartanima.ui.TutorialScreen
 import com.burakbaybas.mantartanima.ui.Tutorial
 import com.burakbaybas.mantartanima.ui.ResultScreen
 import com.burakbaybas.mantartanima.ui.ScanScreen
+import com.burakbaybas.mantartanima.ui.QuizScreen
 import com.burakbaybas.mantartanima.ui.theme.MantarTanimaTheme
 
 class MainActivity : ComponentActivity() {
@@ -59,6 +60,11 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 private fun AppContent(onOpenTutorial: () -> Unit = {}) {
+    var showQuiz by remember { mutableStateOf(false) }
+    if (showQuiz) {
+        QuizScreen(onBack = { showQuiz = false })
+        return
+    }
     val vm: MainViewModel = viewModel()
     val state by vm.state.collectAsState()
     val photos by vm.photos.collectAsState()
@@ -76,6 +82,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
             onAnalyze = vm::analyze,
             historyCount = history.size,
             onOpenHistory = vm::openHistory,
+            onOpenQuiz = { showQuiz = true },
         )
         is UiState.Analyzing -> ScanScreen(photos, s.found)
         is UiState.Result -> ResultScreen(

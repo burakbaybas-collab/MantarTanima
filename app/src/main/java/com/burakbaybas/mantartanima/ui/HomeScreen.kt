@@ -3,6 +3,7 @@ package com.burakbaybas.mantartanima.ui
 import com.burakbaybas.mantartanima.data.PlaceFinder
 
 import androidx.compose.material.icons.outlined.History
+import androidx.compose.material.icons.outlined.Quiz
 
 import android.Manifest
 
@@ -125,6 +126,7 @@ fun HomeScreen(
     historyCount: Int = 0,
     onOpenHistory: () -> Unit = {},
     onOpenTutorial: () -> Unit = {},
+    onOpenQuiz: () -> Unit = {},
 ) {
     val context = LocalContext.current
     // Konum izni ilk tanımada bir kez sorulur; verilmese de tanıma yapılır.
@@ -251,23 +253,9 @@ fun HomeScreen(
                 onClick = analyzeWithLocation,
             )
             Spacer(Modifier.height(6.dp))
-            Surface(
-                shape = RoundedCornerShape(50),
-                color = PillGlass,
-                border = BorderStroke(1.dp, Color.White.copy(alpha = 0.7f)),
-                onClick = onOpenHistory,
-            ) {
-                Row(
-                    Modifier.padding(horizontal = 16.dp, vertical = 5.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Icon(Icons.Outlined.History, null, tint = DeepGreen, modifier = Modifier.size(20.dp))
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        if (historyCount > 0) "Geçmiş Tanımlamalar ($historyCount)" else "Geçmiş Tanımlamalar",
-                        color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp,
-                    )
-                }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Pill(Icons.Outlined.History, if (historyCount > 0) "Geçmiş ($historyCount)" else "Geçmiş", onOpenHistory)
+                Pill(Icons.Outlined.Quiz, "Kendini Sına", onOpenQuiz)
             }
             if (isDemo) {
                 Spacer(Modifier.height(8.dp))
@@ -548,4 +536,21 @@ private fun createCameraUri(context: Context): Uri {
     val dir = File(context.cacheDir, "images").apply { mkdirs() }
     val file = File(dir, "photo_${System.currentTimeMillis()}.jpg")
     return FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", file)
+}
+
+
+@Composable
+private fun Pill(icon: androidx.compose.ui.graphics.vector.ImageVector, label: String, onClick: () -> Unit) {
+    Surface(
+        shape = RoundedCornerShape(50),
+        color = PillGlass,
+        border = BorderStroke(1.dp, Color.White.copy(alpha = 0.7f)),
+        onClick = onClick,
+    ) {
+        Row(Modifier.padding(horizontal = 14.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(icon, null, tint = DeepGreen, modifier = Modifier.size(20.dp))
+            Spacer(Modifier.width(6.dp))
+            Text(label, color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
+        }
+    }
 }

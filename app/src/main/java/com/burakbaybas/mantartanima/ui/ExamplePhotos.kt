@@ -161,7 +161,7 @@ object TaxonomyCatalog {
     }.getOrDefault(emptyMap())
 }
 
-private fun loadExampleImages(context: Context, photos: List<ExamplePhoto>): List<ImageBitmap?> = photos.map { p ->
+internal fun loadExampleImages(context: Context, photos: List<ExamplePhoto>): List<ImageBitmap?> = photos.map { p ->
     runCatching {
         context.assets.open("examples/${p.file}").use { BitmapFactory.decodeStream(it).asImageBitmap() }
     }.getOrNull()
