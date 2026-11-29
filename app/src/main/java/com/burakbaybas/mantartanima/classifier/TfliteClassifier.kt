@@ -44,6 +44,17 @@ class TfliteClassifier(
         inputWidth = shape[2]
     }
 
+    /** Tür -> aile (assets/taxonomy.tsv). Farklı fotoğraf kontrolünde cins yerine aile karşılaştırılır:
+     *  ör. Bovista ve Calvatia (puf mantarları) aynı ailede olduğu için "farklı mantar" sayılmaz. */
+    private val family: Map<String, String> = runCatching {
+        context.assets.open("taxonomy.tsv").bufferedReader().readLines().drop(1).mapNotNull { line ->
+            val c = line.split('\t')
+            if (c.size >= 6 && c[5].isNotBlank()) c[0] to c[5] else null
+        }.toMap()
+    }.getOrDefault(emptyMap())
+
+    private fun groupOf(label: String) = family[label] ?: label.substringBefore('_')
+
     override var lastPhotoGuesses: List<Prediction> = emptyList()
         private set
     override var photosDisagree: Boolean = false
@@ -58,12 +69,12 @@ class TfliteClassifier(
         }
         val tops = each.map { p -> p.indices.maxByOrNull { p[it] } ?: 0 }
         lastPhotoGuesses = each.mapIndexed { k, p -> Prediction(labels[tops[k]], p[tops[k]]) }
-        // Türler yerine cinsler karşılaştırılır: bir fotoğraf tür düzeyinde kararsız kalsa da
-        // (ör. birçok Russula türüne bölünmüş olasılık) cins düzeyinde genelde emindir.
+        // Türler yerine aileler karşılaştırılır: bir fotoğraf tür/cins düzeyinde kararsız kalsa da
+        // (ör. puf mantarları, Russula türleri) aile düzeyinde genelde emindir.
         val genusProbs = each.map { p ->
             val m = HashMap<String, Float>()
             for (i in p.indices) {
-                val g = labels[i].substringBefore('_')
+                val g = groupOf(labels[i])
                 m[g] = (m[g] ?: 0f) + p[i]
             }
             m
