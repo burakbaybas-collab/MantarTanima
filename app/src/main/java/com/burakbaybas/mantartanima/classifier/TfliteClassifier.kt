@@ -62,11 +62,18 @@ class TfliteClassifier(
 
     override fun classify(bitmaps: List<Bitmap>, topK: Int): List<Prediction> {
         if (bitmaps.isEmpty()) return emptyList()
-        val probs = FloatArray(labels.size)
         val each = bitmaps.map { probabilitiesFor(it) }
+        // Geometrik ortalama: üç fotoğrafın birlikte desteklediği tür öne çıkar, bir fotoğraf "olamaz"
+        // diyorsa o tür geriler. 2633 görülmemiş gözlemde eşit ortalamaya göre daha doğru (%77,0 / %75,8),
+        // yüzdeler gerçeğe daha yakın ve zehirliyi yenir sanma hatası daha az (fusion_test.py).
+        val logSum = DoubleArray(labels.size)
         for (p in each) {
-            for (i in probs.indices) probs[i] += p[i] / bitmaps.size
+            for (i in logSum.indices) logSum[i] += kotlin.math.ln(p[i].toDouble().coerceAtLeast(1e-9)) / bitmaps.size
         }
+        val maxLog = logSum.maxOrNull() ?: 0.0
+        val probs = FloatArray(labels.size) { kotlin.math.exp(logSum[it] - maxLog).toFloat() }
+        val total = probs.sum()
+        for (i in probs.indices) probs[i] /= total
         val tops = each.map { p -> p.indices.maxByOrNull { p[it] } ?: 0 }
         lastPhotoGuesses = each.mapIndexed { k, p -> Prediction(labels[tops[k]], p[tops[k]]) }
         // Türler yerine aileler karşılaştırılır: bir fotoğraf tür/cins düzeyinde kararsız kalsa da
