@@ -40,6 +40,11 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.material.icons.outlined.Timer
+import kotlinx.coroutines.delay
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -63,6 +68,8 @@ import com.burakbaybas.mantartanima.data.Species
 import com.burakbaybas.mantartanima.data.SpeciesCatalog
 
 private const val ROUND = 10
+private const val LIMIT_MS = 10_000L
+private const val MAX_PTS = 150 // 100 doğru + 50'ye kadar hız bonusu
 private val QGreen = Color(0xFF17502A)
 private val QFresh = Color(0xFF4E9A2F)
 private val QRed = Color(0xFFB3261E)
@@ -71,8 +78,8 @@ private val QText = Color(0xFF33373D)
 private class Question(val answer: Species, val options: List<Species>)
 
 private object QuizPrefs {
-    fun best(c: Context) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE).getInt("sinav_en_iyi", 0)
-    fun save(c: Context, v: Int) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE).edit().putInt("sinav_en_iyi", v).apply()
+    fun best(c: Context) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE).getInt("sinav_en_iyi_puan", 0)
+    fun save(c: Context, v: Int) = c.getSharedPreferences("ayarlar", Context.MODE_PRIVATE).edit().putInt("sinav_en_iyi_puan", v).apply()
 }
 
 /** 10 soruluk tur: örnek fotoğraflardan 3'ü gösterilir, 4 seçenekten doğru tür bulunur.
@@ -115,6 +122,9 @@ fun QuizScreen(onBack: () -> Unit) {
     var round by remember { mutableStateOf(makeRound(context, false)) }
     var index by remember { mutableIntStateOf(0) }
     var score by remember { mutableIntStateOf(0) }
+    var correct by remember { mutableIntStateOf(0) }
+    var started by remember { mutableStateOf(false) }
+    var remaining by remember { mutableLongStateOf(LIMIT_MS) }
     var chosen by remember { mutableStateOf<String?>(null) }
     var finished by remember { mutableStateOf(false) }
     var best by remember { mutableIntStateOf(QuizPrefs.best(context)) }
@@ -138,25 +148,55 @@ fun QuizScreen(onBack: () -> Unit) {
             return@Column
         }
         if (finished) {
-            Finish(score, best) {
-                round = makeRound(context, hard); index = 0; score = 0; chosen = null; finished = false
+            Finish(score, correct, best) {
+                round = makeRound(context, hard); index = 0; score = 0; correct = 0; chosen = null; finished = false; started = false
             }
             return@Column
         }
         val q = round[index]
-        if (index == 0 && chosen == null) {
-            Row(Modifier.padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                listOf(false to "Kolay", true to "Zor").forEach { (h, label) ->
-                    val sel = hard == h
-                    Text(
-                        label, fontWeight = FontWeight.Bold, fontSize = 14.sp,
-                        color = if (sel) Color.White else QGreen,
-                        modifier = Modifier.clip(RoundedCornerShape(50)).background(if (sel) QGreen else Color(0xFFE6EFE2))
-                            .clickable { if (!sel) { hard = h; round = makeRound(context, h); score = 0 } }
-                            .padding(horizontal = 18.dp, vertical = 6.dp),
-                    )
-                }
+        val goNext = {
+            if (index == ROUND - 1) {
+                if (score > best) { best = score; QuizPrefs.save(context, score) }
+                finished = true
+            } else { index++; chosen = null }
+        }
+        LaunchedEffect(started, index, chosen) {
+            if (!started || chosen != null) return@LaunchedEffect
+            val t0 = System.currentTimeMillis()
+            remaining = LIMIT_MS
+            while (true) {
+                remaining = (LIMIT_MS - (System.currentTimeMillis() - t0)).coerceAtLeast(0)
+                if (remaining == 0L) break
+                delay(50)
             }
+            goNext() // süre doldu: cevapsız, doğrudan sonraki soru
+        }
+        if (!started) {
+            Column(Modifier.fillMaxWidth().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("Her turda $ROUND soru var.", fontSize = 16.sp, color = QText, fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.height(6.dp))
+                Text("Her soru için ${LIMIT_MS / 1000} saniyeniz var. Doğru cevap 100 puan, ne kadar hızlı cevaplarsanız 50 puana kadar bonus. Süre dolarsa sonraki soruya geçilir.",
+                    fontSize = 14.sp, color = QText, lineHeight = 20.sp, textAlign = TextAlign.Center)
+                Spacer(Modifier.height(18.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf(false to "Kolay", true to "Zor").forEach { (h, label) ->
+                        val sel = hard == h
+                        Text(
+                            label, fontWeight = FontWeight.Bold, fontSize = 15.sp,
+                            color = if (sel) Color.White else QGreen,
+                            modifier = Modifier.clip(RoundedCornerShape(50)).background(if (sel) QGreen else Color(0xFFE6EFE2))
+                                .clickable { if (!sel) { hard = h; round = makeRound(context, h) } }
+                                .padding(horizontal = 22.dp, vertical = 8.dp),
+                        )
+                    }
+                }
+                Spacer(Modifier.height(10.dp))
+                Text("En iyi puanınız: $best", fontSize = 14.sp, color = Color(0xFF6B716C))
+                Spacer(Modifier.height(20.dp))
+                Button(onClick = { started = true }, colors = ButtonDefaults.buttonColors(containerColor = QGreen),
+                    modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Başla", fontWeight = FontWeight.Bold, fontSize = 17.sp) }
+            }
+            return@Column
         }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             Text("Soru ${index + 1} / $ROUND", color = QText, fontSize = 14.sp)
@@ -166,6 +206,20 @@ fun QuizScreen(onBack: () -> Unit) {
                 modifier = Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(50)),
                 color = QFresh, trackColor = QGreen.copy(alpha = 0.12f),
             )
+            Spacer(Modifier.height(10.dp))
+            val frac = remaining.toFloat() / LIMIT_MS
+            val tColor = if (frac > 0.5f) QFresh else if (frac > 0.25f) Color(0xFFE08A00) else QRed
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Outlined.Timer, null, tint = tColor, modifier = Modifier.size(20.dp))
+                Spacer(Modifier.width(6.dp))
+                LinearProgressIndicator(
+                    progress = { frac },
+                    modifier = Modifier.weight(1f).height(10.dp).clip(RoundedCornerShape(50)),
+                    color = tColor, trackColor = tColor.copy(alpha = 0.15f),
+                )
+                Spacer(Modifier.width(8.dp))
+                Text("${(remaining + 999) / 1000} sn", fontWeight = FontWeight.Bold, color = tColor, fontSize = 14.sp)
+            }
             Spacer(Modifier.height(12.dp))
             Text("Bu mantar hangisi?", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QText)
             Spacer(Modifier.height(8.dp))
@@ -175,7 +229,10 @@ fun QuizScreen(onBack: () -> Unit) {
                 OptionCard(opt, chosen, q.answer.id) {
                     if (chosen == null) {
                         chosen = opt.id
-                        if (opt.id == q.answer.id) score++
+                        if (opt.id == q.answer.id) {
+                            correct++
+                            score += 100 + (50 * remaining / LIMIT_MS).toInt()
+                        }
                     }
                 }
                 Spacer(Modifier.height(8.dp))
@@ -183,7 +240,7 @@ fun QuizScreen(onBack: () -> Unit) {
             if (chosen != null) {
                 val right = chosen == q.answer.id
                 Text(
-                    if (right) "Doğru! " else "Yanlış. Doğru cevap: ${q.answer.latinName}",
+                    if (right) "Doğru! +${100 + (50 * remaining / LIMIT_MS).toInt()} puan" else "Yanlış. Doğru cevap: ${q.answer.latinName}",
                     color = if (right) QFresh else QRed, fontWeight = FontWeight.Bold, fontSize = 15.sp,
                 )
                 if (q.answer.description.isNotBlank()) {
@@ -197,12 +254,7 @@ fun QuizScreen(onBack: () -> Unit) {
         }
         if (chosen != null) {
             Button(
-                onClick = {
-                    if (index == ROUND - 1) {
-                        if (score > best) { best = score; QuizPrefs.save(context, score) }
-                        finished = true
-                    } else { index++; chosen = null }
-                },
+                onClick = { goNext() },
                 colors = ButtonDefaults.buttonColors(containerColor = QGreen),
                 modifier = Modifier.fillMaxWidth().padding(16.dp).height(50.dp),
             ) { Text(if (index == ROUND - 1) "Sonucu gör" else "Sonraki soru", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
@@ -264,25 +316,26 @@ private fun OptionCard(opt: Species, chosen: String?, answerId: String, onClick:
 }
 
 @Composable
-private fun Finish(score: Int, best: Int, onAgain: () -> Unit) {
+private fun Finish(score: Int, correct: Int, best: Int, onAgain: () -> Unit) {
     Column(Modifier.fillMaxSize().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
         Icon(Icons.Outlined.EmojiEvents, null, tint = Color(0xFFC79A00), modifier = Modifier.size(72.dp))
         Spacer(Modifier.height(12.dp))
-        Text("$score / $ROUND", fontWeight = FontWeight.ExtraBold, fontSize = 44.sp, color = QGreen)
+        Text("$score puan", fontWeight = FontWeight.ExtraBold, fontSize = 44.sp, color = QGreen)
+        Text("$correct / $ROUND doğru", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QFresh)
         Text(
             when {
-                score == ROUND -> "Mükemmel! Gerçek bir mantar uzmanısınız."
-                score >= 8 -> "Çok iyi!"
-                score >= 5 -> "Fena değil, biraz daha pratik."
+                correct == ROUND -> "Mükemmel! Gerçek bir mantar uzmanısınız."
+                correct >= 8 -> "Çok iyi!"
+                correct >= 5 -> "Fena değil, biraz daha pratik."
                 else -> "Mantarlar zordur; tekrar deneyin."
             },
             fontSize = 17.sp, color = QText, fontWeight = FontWeight.SemiBold,
         )
         Spacer(Modifier.height(6.dp))
-        Text("En iyi puanınız: $best / $ROUND", fontSize = 14.sp, color = Color(0xFF6B716C))
+        Text(if (score >= best && score > 0) "Yeni rekor!" else "En iyi puanınız: $best", fontSize = 14.sp, color = Color(0xFF6B716C))
         Spacer(Modifier.height(24.dp))
         Button(onClick = onAgain, colors = ButtonDefaults.buttonColors(containerColor = QGreen),
-            modifier = Modifier.fillMaxWidth().height(50.dp)) { Text("Yeni tur", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
+            modifier = Modifier.fillMaxWidth().height(50.dp)) { Text("Tekrar oyna", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
         Spacer(Modifier.height(12.dp))
         Text("Unutmayın: bu bir oyundur; mantarları yemeden önce mutlaka uzmana danışın.",
             fontSize = 12.sp, color = Color(0xFF8C1D18))
