@@ -198,19 +198,6 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-                Surface(
-                    shape = RoundedCornerShape(50), color = PillGlass,
-                    border = BorderStroke(1.dp, DeepGreen.copy(alpha = 0.25f)), onClick = onOpenTutorial,
-                ) {
-                    Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Icon(Icons.Outlined.HelpOutline, null, tint = DeepGreen, modifier = Modifier.size(18.dp))
-                        Spacer(Modifier.width(6.dp))
-                        Text("Nasıl Kullanılır?", color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
-                    }
-                }
-            }
-            Spacer(Modifier.height(6.dp))
             Header()
             Spacer(Modifier.height(14.dp))
             Surface(
@@ -220,8 +207,6 @@ fun HomeScreen(
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
-                    Text("Doğayı Keşfet, Mantarları Tanı", color = Color(0xFFA0522D), fontWeight = FontWeight.ExtraBold, fontSize = 20.sp)
-                    Spacer(Modifier.height(4.dp))
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(Icons.Outlined.Info, "İpuçları", tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
@@ -254,6 +239,19 @@ fun HomeScreen(
                 label = if (allReady) "Tanımla" else "Tanımla (${photos.size}/3)",
                 onClick = analyzeWithLocation,
             )
+            Spacer(Modifier.height(12.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
+                Surface(
+                    shape = RoundedCornerShape(50), color = PillGlass,
+                    border = BorderStroke(1.dp, DeepGreen.copy(alpha = 0.25f)), onClick = onOpenTutorial,
+                ) {
+                    Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Outlined.HelpOutline, null, tint = DeepGreen, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text("Nasıl Kullanılır?", color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
+                    }
+                }
+            }
             if (isDemo) {
                 Spacer(Modifier.height(8.dp))
                 Text(
@@ -333,19 +331,49 @@ fun HomeScreen(
 
 @Composable
 private fun Header() {
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Image(painterResource(R.drawable.logo_mark), "FungiLens logosu", modifier = Modifier.size(64.dp))
-        Spacer(Modifier.width(10.dp))
-        Column {
-            Text(
-                buildAnnotatedString {
-                    withStyle(SpanStyle(color = DeepGreen)) { append("Fungi") }
-                    withStyle(SpanStyle(color = FreshGreen)) { append("Lens") }
-                },
-                fontSize = 32.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 34.sp,
-            )
-            Text("Yapay Zekâ Destekli Mantar Tanımlama", fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = DeepGreen)
-        }
+    Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
+        Image(
+            painter = painterResource(R.drawable.logo_mark),
+            contentDescription = "FungiLens logosu",
+            modifier = Modifier.size(110.dp),
+        )
+        Text(
+            buildAnnotatedString {
+                withStyle(SpanStyle(color = DeepGreen)) { append("Fungi") }
+                withStyle(SpanStyle(color = FreshGreen)) { append("Lens") }
+            },
+            fontSize = 40.sp,
+            fontWeight = FontWeight.ExtraBold,
+            lineHeight = 44.sp,
+            textAlign = TextAlign.Center,
+        )
+        Text(
+            "Yapay Zekâ Destekli Mantar Tanımlama Sistemi",
+            style = MaterialTheme.typography.titleSmall,
+            fontWeight = FontWeight.SemiBold,
+            color = DeepGreen,
+            textAlign = TextAlign.Center,
+        )
+        Spacer(Modifier.height(6.dp))
+        Box(
+            Modifier
+                .width(160.dp)
+                .height(2.dp)
+                .background(
+                    Brush.horizontalGradient(
+                        listOf(FreshGreen.copy(alpha = 0f), FreshGreen, FreshGreen.copy(alpha = 0f))
+                    ),
+                    RoundedCornerShape(1.dp),
+                )
+        )
+        Spacer(Modifier.height(6.dp))
+        Text(
+            "Doğayı Keşfet, Mantarları Tanı.",
+            style = MaterialTheme.typography.bodyMedium,
+            fontStyle = FontStyle.Italic,
+            color = MaterialTheme.colorScheme.secondary,
+            textAlign = TextAlign.Center,
+        )
     }
 }
 
