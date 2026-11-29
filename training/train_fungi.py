@@ -85,6 +85,31 @@ def cross_class_duplicates(data_dir, only=None):
     return dup
 
 
+def observation_map(c, data_dir, gbif_dir):
+    """Dosya adı -> gözlem kimliği (iNaturalist, GBIF kaydı, kültür gözlemi). Bilinmiyorsa dosyanın kendisi."""
+    photo_obs = {}
+    for root, fname in ((data_dir, "_kaynaklar.csv"), (gbif_dir, "_kaynaklar_kultur.csv")):
+        f = os.path.join(root, c, fname) if root else None
+        if f and os.path.exists(f):
+            try:
+                with open(f, encoding="utf-8") as fh:
+                    for r in csv.DictReader(fh):
+                        photo_obs[str(r.get("photo_id"))] = r.get("observation", "")
+            except Exception:  # noqa: BLE001
+                pass
+
+    def obs_of(name):
+        base = os.path.splitext(name)[0]
+        if base.startswith("inat_"):
+            return photo_obs.get(base[5:]) or name
+        if base.startswith("gbif_kultur_"):
+            return photo_obs.get(base[12:]) or name
+        if base.startswith("gbif_gbif_"):
+            return "gbif:" + base[10:].rsplit("_", 1)[0]
+        return name
+    return obs_of
+
+
 def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None, df20_dir=None, exclude=None,
                   gbif_dir=None):
     """Her türü ayrı ayrı eğitim/doğrulama olarak böler (train.py ile aynı bölme)."""
@@ -131,9 +156,24 @@ def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None
         else:
             files = own + ft + inat
         rng.shuffle(files)
+        # Gözlem bazlı ayrım: aynı mantarın (aynı gözlemin) fotoğrafları hep aynı tarafta kalır;
+        # yoksa doğrulama fotoğrafının "kardeşi" eğitimde olur ve doğruluk şişkin çıkar.
+        obs_of = observation_map(c, data_dir, gbif_dir)
+        groups = {}
+        for item in files:
+            groups.setdefault(obs_of(item[1]), []).append(item)
+        keys = list(groups)
+        rng.shuffle(keys)
         n_val = max(1, int(len(files) * val_frac))
-        for i, (path, name) in enumerate(files):
-            split = "val" if i < n_val else "train"
+        val_names, got = set(), 0
+        for k in keys:
+            if got >= n_val:
+                break
+            for _, name in groups[k]:
+                val_names.add(name)
+            got += len(groups[k])
+        for path, name in files:
+            split = "val" if name in val_names else "train"
             dst = os.path.join(tmp, split, c)
             os.makedirs(dst, exist_ok=True)
             link(path, os.path.join(dst, name))

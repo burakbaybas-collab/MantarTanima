@@ -7,7 +7,7 @@ Ne yapar:
   3. Büyük fotoğrafları bir kez 448 piksele küçültür (eğitim hızlanır).
   4. Eğitimi başlatır (384 piksel, RTX 5060 ile ~12-18 saat). Kapanırsa yeniden çalıştırın:
      kaldığı yerden devam eder.
-  5. Sonuç: C:\\FungiLens\\egitim\\out384\\best_model.pt ve rapor_fungi.md
+  5. Sonuç: C:\\FungiLens\\egitim\\out1091\\best_model.pt ve rapor_fungi.md
 
 Çalıştırma (C:\\FungiLens\\sunucu klasöründe):
     venv\\Scripts\\python egit_pc.py --deneme     (yaklaşık 20 dk hız denemesi)
@@ -33,7 +33,7 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-OUT = WORK / "out384"
+OUT = WORK / "out1091"
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
@@ -133,7 +133,10 @@ def step_data():
     stamp = ",".join(f'{a["name"]}:{a["updated_at"]}' for a in yama)
     if yama and (not yama_marker.exists() or yama_marker.read_text() != stamp):
         print("  Yama paketi uygulanıyor (yeniden indirilen türler)", flush=True)
+        done = set(yama_marker.read_text().split(",")) if yama_marker.exists() else set()
         for a in yama:
+            if f'{a["name"]}:{a["updated_at"]}' in done:
+                continue  # daha önce uygulanmış paket
             data = requests.get(a["browser_download_url"], timeout=600).content
             with tarfile.open(fileobj=io.BytesIO(data)) as tf:
                 species = {m.name.split("/")[1] for m in tf.getmembers() if m.name.startswith("data/") and m.name.count("/") >= 2}
