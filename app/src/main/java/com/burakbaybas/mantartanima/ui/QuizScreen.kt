@@ -211,6 +211,7 @@ fun QuizScreen(onBack: () -> Unit) {
 
     BackHandler { if (started && !finished) started = false else onBack() }
     if (!started) {
+        LaunchedEffect(Unit) { tick.stop() }
         StartScreen(
             level = level, onLevel = { level = it }, onBack = onBack,
             onStart = {
