@@ -397,8 +397,10 @@ private fun rememberCoinSound(): (Boolean) -> Unit {
     val id = remember { pool.load(context, com.burakbaybas.mantartanima.R.raw.coin, 1) }
     DisposableEffect(Unit) { onDispose { pool.release() } }
     return { double ->
-        pool.play(id, 1f, 1f, 1, 0, 1f)
-        if (double) scope.launch { delay(110); pool.play(id, 0.8f, 0.8f, 1, 0, 1.12f) }
+        if (AppSound.enabled(context)) {
+            pool.play(id, 1f, 1f, 1, 0, 1f)
+            if (double) scope.launch { delay(110); pool.play(id, 0.8f, 0.8f, 1, 0, 1.12f) }
+        }
     }
 }
 
@@ -495,6 +497,7 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
         IconButton(onClick = onBack, modifier = Modifier.align(Alignment.TopStart)) {
             Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen)
         }
+        SoundToggle(QGreen, Modifier.align(Alignment.TopEnd))
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 28.dp, vertical = 8.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
@@ -594,9 +597,9 @@ private fun ModeButton(title: String, sub: String, selected: Boolean, onClick: (
 }
 
 /** Geri sayım tıkırtısı (res/raw/tick.ogg, 15 sn): her soruda baştan başlar, cevap verilince durur. */
-private class TickSound(private val pool: SoundPool, private val id: Int) {
+private class TickSound(private val context: Context, private val pool: SoundPool, private val id: Int) {
     private var stream = 0
-    fun start() { stop(); stream = pool.play(id, 0.9f, 0.9f, 1, 0, 1f) }
+    fun start() { stop(); if (AppSound.enabled(context)) stream = pool.play(id, 0.9f, 0.9f, 1, 0, 1f) }
     fun stop() { if (stream != 0) { pool.stop(stream); stream = 0 } }
 }
 
@@ -608,7 +611,7 @@ private fun rememberTickSound(): TickSound {
             AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build()
         ).build()
     }
-    val tick = remember { TickSound(pool, pool.load(context, com.burakbaybas.mantartanima.R.raw.tick, 1)) }
+    val tick = remember { TickSound(context, pool, pool.load(context, com.burakbaybas.mantartanima.R.raw.tick, 1)) }
     DisposableEffect(Unit) { onDispose { tick.stop(); pool.release() } }
     return tick
 }

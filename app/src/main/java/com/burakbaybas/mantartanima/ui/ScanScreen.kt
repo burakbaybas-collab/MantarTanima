@@ -32,6 +32,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableFloatStateOf
@@ -135,6 +136,30 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
             progress = (t.toFloat() / total).coerceAtMost(0.97f)
             idx = ((t / (total / 4)).toInt()).coerceAtMost(3)
         }
+    }
+    // Sesler: tarama boyunca kısık, giderek incelen tarayıcı uğultusu; tür bulununca "di-ding"
+    val soundOn = remember { AppSound.enabled(context) }
+    val pool = remember { AppSound.newPool(2) }
+    var loadedIds by remember { mutableStateOf(setOf<Int>()) }
+    val scanId = remember { pool.load(context, com.burakbaybas.mantartanima.R.raw.scan, 1) }
+    val foundId = remember { pool.load(context, com.burakbaybas.mantartanima.R.raw.found, 1) }
+    var scanStream by remember { mutableIntStateOf(0) }
+    DisposableEffect(Unit) {
+        pool.setOnLoadCompleteListener { _, id, status -> if (status == 0) loadedIds = loadedIds + id }
+        onDispose { pool.release() }
+    }
+    LaunchedEffect(scanId in loadedIds, found) {
+        if (!soundOn) return@LaunchedEffect
+        if (found == null && scanId in loadedIds && scanStream == 0) {
+            scanStream = pool.play(scanId, 0.35f, 0.35f, 1, -1, 0.9f)
+        }
+        if (found != null) {
+            if (scanStream != 0) { pool.stop(scanStream); scanStream = 0 }
+            if (foundId in loadedIds) pool.play(foundId, 0.9f, 0.9f, 2, 0, 1f)
+        }
+    }
+    LaunchedEffect(progress) {
+        if (scanStream != 0) pool.setRate(scanStream, 0.9f + 0.35f * progress)
     }
     val inf = rememberInfiniteTransition(label = "tarama")
     val line by inf.animateFloat(0f, 1f, infiniteRepeatable(tween(1100, easing = LinearEasing), RepeatMode.Reverse), label = "çizgi")

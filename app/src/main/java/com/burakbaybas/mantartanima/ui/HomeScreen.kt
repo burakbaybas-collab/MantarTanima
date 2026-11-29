@@ -198,7 +198,10 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Header()
+            Box(Modifier.fillMaxWidth()) {
+                SoundToggle(DeepGreen.copy(alpha = 0.8f), Modifier.align(Alignment.TopEnd))
+                Header()
+            }
             Spacer(Modifier.height(14.dp))
             Surface(
                 shape = RoundedCornerShape(18.dp), color = Glass,
