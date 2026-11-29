@@ -1,0 +1,110 @@
+name: Üç fotoğraf birleştirme testi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      paketler: ${{ steps.l.outputs.paketler }}
+    steps:
+      - id: l
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          P=$(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi \
+            -q '[.assets[].name | select(startswith("veri-inat-") or startswith("veri-yama"))]')
+          echo "paketler=$P" >> "$GITHUB_OUTPUT"
+
+  egitim-gozlemleri:
+    needs: liste
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        paket: ${{ fromJson(needs.liste.outputs.paketler) }}
+    steps:
+      - name: Eğitimde kullanılan gözlem numaraları
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download egitim-verisi -R ${{ github.repository }} -p "${{ matrix.paket }}" -D /tmp/pk
+          mkdir -p /tmp/k && tar -xf "/tmp/pk/${{ matrix.paket }}" -C /tmp/k --wildcards '*_kaynaklar.csv' || true
+          mkdir -p out
+          find /tmp/k -name '_kaynaklar.csv' -exec cat {} + | grep -oE 'observations/[0-9]+' | cut -d/ -f2 | sort -u > "out/${{ matrix.paket }}.txt"
+          wc -l out/*.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gozlem-${{ matrix.paket }}
+          path: out/
+          retention-days: 2
+
+  topla:
+    needs: egitim-gozlemleri
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: gozlem-*
+          path: egitim_gozlem
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow numpy
+      - run: python training/fusion_test.py --collect --obs obs.json --exclude 'egitim_gozlem/*.txt'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: obs
+          path: obs.json
+          retention-days: 2
+
+  tahmin:
+    needs: topla
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: obs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q ai-edge-litert requests pillow numpy
+      - run: python training/fusion_test.py --infer --obs obs.json --shard ${{ matrix.shard }} --shards 6 --out probs_${{ matrix.shard }}.npz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probs-${{ matrix.shard }}
+          path: probs_${{ matrix.shard }}.npz
+          retention-days: 3
+
+  rapor:
+    needs: tahmin
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: probs-*
+          path: parcalar
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow numpy
+      - run: |
+          python training/fusion_test.py --report --parts 'parcalar/*.npz' --rapor fusion_rapor.md
+          cat fusion_rapor.md >> "$GITHUB_STEP_SUMMARY"
