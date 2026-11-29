@@ -10,6 +10,7 @@ Kullanım:
 """
 import argparse
 import csv
+import io
 import os
 import random
 
@@ -18,6 +19,48 @@ from PIL import Image
 
 LICENSE_TEXT = {"cc0": "CC0", "cc-by": "CC BY", "cc-by-nc": "CC BY-NC", "cc-by-sa": "CC BY-SA",
                 "cc-by-nc-sa": "CC BY-NC-SA"}
+
+
+def fetch_large(url):
+    """Seçilen fotoğrafın iNaturalist'teki büyük (1024 px) sürümü; kırpınca net kalsın diye."""
+    if "inaturalist" not in url and "static" not in url:
+        return None
+    big = url.replace("/medium.", "/large.")
+    try:
+        import requests
+        r = requests.get(big, timeout=60, headers={"User-Agent": "FungiLens-ornek/1.0"})
+        if r.status_code == 200:
+            return Image.open(io.BytesIO(r.content)).convert("RGB")
+    except Exception:  # noqa: BLE001
+        pass
+    return None
+
+
+def smart_crop(img, k_idx, probs):
+    """Mantarın bulunduğu kare kesiti modelle bulur: farklı ölçek ve konumlardaki kesitlerden
+    türün olasılığı en yüksek olanı seçer (küçük kesitler yalnızca belirgin kazanç sağlarsa)."""
+    w, h = img.size
+    side0 = min(w, h)
+    best = (probs(img.crop(((w - side0) // 2, (h - side0) // 2, (w + side0) // 2, (h + side0) // 2)))[k_idx],
+            1.0, ((w - side0) // 2, (h - side0) // 2, side0))
+    for scale in (0.8, 0.62, 0.48):
+        side = int(side0 * scale)
+        for fx in (0.0, 0.5, 1.0):
+            for fy in (0.0, 0.5, 1.0):
+                x = int((w - side) * fx)
+                y = int((h - side) * fy)
+                pr = probs(img.crop((x, y, x + side, y + side)))[k_idx]
+                # Küçük kesit ancak olasılığı belirgin artırıyorsa seçilir (mantarı kesmemek için)
+                if pr > best[0] + 0.04 * (best[1] - scale) / 0.2:
+                    best = (pr, scale, (x, y, side))
+    _, scale, (x, y, side) = best
+    if scale < 1.0:  # kenarlara pay bırak
+        pad = int(side * 0.12)
+        cx, cy = x + side // 2, y + side // 2
+        side = min(side0, side + 2 * pad)
+        x = max(0, min(w - side, cx - side // 2))
+        y = max(0, min(h - side, cy - side // 2))
+    return img.crop((x, y, x + side, y + side))
 
 
 def main():
@@ -110,8 +153,9 @@ def main():
             if n >= args.per:
                 break
             n += 1
-            img = Image.open(p).convert("RGB")
-            img.thumbnail((args.size, args.size), Image.LANCZOS)
+            img = fetch_large(r.get("url", "")) or Image.open(p).convert("RGB")
+            img = smart_crop(img, k_idx=index[sp], probs=probs)
+            img = img.resize((args.size, args.size), Image.LANCZOS) if img.width > args.size else img
             name = f"{sp}_{n}.webp"
             img.save(os.path.join(args.out, name), "WEBP", quality=args.quality, method=6)
             rows.append({"id": sp, "n": n, "file": name, "score": f"{score:.3f}", "top1": int(top1),

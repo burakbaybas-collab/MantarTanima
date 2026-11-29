@@ -44,7 +44,7 @@ jobs:
           echo "Tür klasörü: $(ls /tmp/veri/data | wc -l)"
       - name: Örnekleri seç
         run: |
-          pip install -q ai-edge-litert pillow numpy
+          pip install -q ai-edge-litert pillow numpy requests
           N="${{ matrix.paket }}"; N="${N%.tar}"
           python training/make_examples.py --data /tmp/veri/data --out "out/$N" --kaynak "$N"
       - uses: actions/upload-artifact@v4
