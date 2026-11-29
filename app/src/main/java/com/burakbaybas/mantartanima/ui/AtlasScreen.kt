@@ -1,0 +1,157 @@
+package com.burakbaybas.mantartanima.ui
+
+import android.graphics.BitmapFactory
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Search
+import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.burakbaybas.mantartanima.data.Edibility
+import com.burakbaybas.mantartanima.data.Species
+import com.burakbaybas.mantartanima.data.SpeciesCatalog
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.text.Normalizer
+
+private val AGreen = Color(0xFF17502A)
+
+private fun norm(s: String) = Normalizer.normalize(s.lowercase()
+    .replace('ı', 'i').replace('ğ', 'g').replace('ü', 'u').replace('ş', 's').replace('ö', 'o').replace('ç', 'c'),
+    Normalizer.Form.NFD).replace(Regex("\\p{M}"), "")
+
+/** Akademi: uygulamanın tanıdığı tüm türlerin listesi; arama, yenilebilirlik filtresi, tür sayfası. */
+@Composable
+fun AtlasScreen() {
+    val context = LocalContext.current
+    val all = remember { SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).isNotEmpty() } }
+    var query by remember { mutableStateOf("") }
+    var filter by remember { mutableStateOf<Edibility?>(null) }
+    var open by remember { mutableStateOf<Species?>(null) }
+    val q = norm(query.trim())
+    val shown = remember(q, filter) {
+        all.filter { s ->
+            (filter == null || s.edibility == filter) &&
+                (q.isEmpty() || norm(s.latinName).contains(q) || norm(s.turkishName).contains(q) || norm(s.otherNames).contains(q))
+        }
+    }
+
+    Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).statusBarsPadding()) {
+        Text("Akademi", fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = AGreen,
+            modifier = Modifier.padding(start = 16.dp, top = 12.dp))
+        Text("${all.size} türü inceleyin; dokununca fotoğrafları ve bilgileri açılır.", fontSize = 13.sp,
+            color = Color(0xFF5F6660), modifier = Modifier.padding(horizontal = 16.dp))
+        OutlinedTextField(
+            value = query, onValueChange = { query = it },
+            placeholder = { Text("Tür ara (Türkçe veya Latince)") },
+            leadingIcon = { Icon(Icons.Outlined.Search, null) },
+            singleLine = true,
+            shape = RoundedCornerShape(50),
+            colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = AGreen, unfocusedContainerColor = Color.White,
+                focusedContainerColor = Color.White),
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
+        )
+        Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            val opts = listOf(null) + listOf(Edibility.EDIBLE, Edibility.EDIBLE_WITH_CAUTION, Edibility.INEDIBLE, Edibility.POISONOUS, Edibility.DEADLY)
+            opts.forEach { e ->
+                val sel = filter == e
+                val label = e?.style?.label ?: "Tümü"
+                Text(
+                    label, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
+                    color = if (sel) Color.White else (e?.style?.color ?: AGreen),
+                    modifier = Modifier.clip(RoundedCornerShape(50))
+                        .background(if (sel) (e?.style?.color ?: AGreen) else Color.White)
+                        .border(1.dp, e?.style?.border ?: Color(0xFFCFE2C3), RoundedCornerShape(50))
+                        .clickable { filter = if (sel) null else e }
+                        .padding(horizontal = 12.dp, vertical = 6.dp),
+                )
+            }
+        }
+        Text("${shown.size} tür", fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(start = 16.dp, top = 6.dp))
+        LazyColumn(Modifier.fillMaxSize()) {
+            items(shown, key = { it.id }) { s -> SpeciesRow(s) { open = s } }
+        }
+    }
+    open?.let { SpeciesPhotosDialog(it) { open = null } }
+}
+
+@Composable
+private fun SpeciesRow(s: Species, onClick: () -> Unit) {
+    val context = LocalContext.current
+    val thumb by produceState<ImageBitmap?>(null, s.id) {
+        value = withContext(Dispatchers.IO) {
+            ExampleCatalog.forSpecies(context, s.id).firstOrNull()?.let { p ->
+                runCatching {
+                    context.assets.open("examples/${p.file}").use {
+                        BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = 3 })?.asImageBitmap()
+                    }
+                }.getOrNull()
+            }
+        }
+    }
+    Row(
+        Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(56.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFFE6EBE3))) {
+            thumb?.let { Image(it, null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize()) }
+        }
+        Spacer(Modifier.width(12.dp))
+        Column(Modifier.weight(1f)) {
+            Text(s.latinName, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF22262A))
+            if (s.turkishName.isNotBlank()) Text(s.turkishName, fontSize = 13.sp, color = Color(0xFF5F6660))
+        }
+        Spacer(Modifier.width(8.dp))
+        val st = s.edibility.style
+        Row(
+            Modifier.clip(RoundedCornerShape(50)).background(st.background).border(1.dp, st.border, RoundedCornerShape(50))
+                .padding(horizontal = 8.dp, vertical = 3.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            EdibilityIcon(s.edibility, 14.dp)
+            Spacer(Modifier.width(4.dp))
+            Text(st.label, color = st.color, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+        }
+    }
+    Spacer(Modifier.height(0.dp))
+}

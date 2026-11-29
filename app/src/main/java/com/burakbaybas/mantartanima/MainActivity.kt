@@ -26,6 +26,31 @@ import com.burakbaybas.mantartanima.ui.Tutorial
 import com.burakbaybas.mantartanima.ui.ResultScreen
 import com.burakbaybas.mantartanima.ui.ScanScreen
 import com.burakbaybas.mantartanima.ui.QuizScreen
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.outlined.EmojiEvents
+import androidx.compose.material.icons.outlined.History
+import androidx.compose.material.icons.outlined.PhotoCamera
+import androidx.compose.material3.Icon
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.burakbaybas.mantartanima.ui.AtlasScreen
+import com.burakbaybas.mantartanima.data.HistoryEntry
 import com.burakbaybas.mantartanima.ui.theme.MantarTanimaTheme
 
 class MainActivity : ComponentActivity() {
@@ -60,18 +85,72 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 private fun AppContent(onOpenTutorial: () -> Unit = {}) {
-    var showQuiz by remember { mutableStateOf(false) }
-    if (showQuiz) {
-        QuizScreen(onBack = { showQuiz = false })
-        return
-    }
     val vm: MainViewModel = viewModel()
     val state by vm.state.collectAsState()
     val photos by vm.photos.collectAsState()
     val history by vm.history.collectAsState()
+    // Alt menü: 0 Keşfet, 1 Geçmiş, 2 Akademi, 3 Kendini Sına
+    var tab by rememberSaveable { mutableIntStateOf(0) }
+    LaunchedEffect(state) {
+        if (state is UiState.History) tab = 1 else if (tab == 1 && state is UiState.Home) tab = 0
+    }
+    val showBar = tab >= 2 || state is UiState.Home || state is UiState.History
 
-    BackHandler(enabled = state !is UiState.Home) { vm.back() }
+    BackHandler(enabled = tab >= 2) { tab = 0 }
+    BackHandler(enabled = tab < 2 && state !is UiState.Home) { vm.back() }
 
+    Scaffold(
+        containerColor = Color(0xFFF7FAF5),
+        contentWindowInsets = WindowInsets(0),
+        bottomBar = {
+            if (showBar) {
+                NavigationBar(containerColor = Color.White, tonalElevation = 4.dp) {
+                    val items = listOf(
+                        Triple("Keşfet", Icons.Outlined.PhotoCamera, 0),
+                        Triple("Geçmiş", Icons.Outlined.History, 1),
+                        Triple("Akademi", Icons.AutoMirrored.Outlined.MenuBook, 2),
+                        Triple("Kendini Sına", Icons.Outlined.EmojiEvents, 3),
+                    )
+                    items.forEach { (label, icon, i) ->
+                        NavigationBarItem(
+                            selected = tab == i,
+                            onClick = {
+                                tab = i
+                                when (i) {
+                                    0 -> if (state !is UiState.Home) vm.backToHome()
+                                    1 -> vm.openHistory()
+                                }
+                            },
+                            icon = { Icon(icon, label) },
+                            label = { Text(label, fontSize = 11.sp, maxLines = 1) },
+                            colors = NavigationBarItemDefaults.colors(
+                                selectedIconColor = Color(0xFF17502A), selectedTextColor = Color(0xFF17502A),
+                                indicatorColor = Color(0xFFDDEBD5),
+                            ),
+                        )
+                    }
+                }
+            }
+        },
+    ) { pad ->
+        Box(Modifier.fillMaxSize().padding(pad).consumeWindowInsets(pad)) {
+            when (tab) {
+                2 -> AtlasScreen()
+                3 -> QuizScreen(onBack = { tab = 0 })
+                else -> MainContent(vm, state, photos, history, onOpenTutorial)
+            }
+        }
+    }
+}
+
+@Composable
+private fun MainContent(
+    vm: MainViewModel,
+    state: UiState,
+    photos: Map<PhotoAngle, Uri>,
+    history: List<HistoryEntry>,
+    onOpenTutorial: () -> Unit,
+) {
     when (val s = state) {
         UiState.Home -> HomeScreen(
             onOpenTutorial = onOpenTutorial,
@@ -82,7 +161,6 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
             onAnalyze = vm::analyze,
             historyCount = history.size,
             onOpenHistory = vm::openHistory,
-            onOpenQuiz = { showQuiz = true },
         )
         is UiState.Analyzing -> ScanScreen(photos, s.found)
         is UiState.Result -> ResultScreen(

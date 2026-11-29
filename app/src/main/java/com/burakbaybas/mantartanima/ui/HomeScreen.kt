@@ -3,6 +3,8 @@ package com.burakbaybas.mantartanima.ui
 import com.burakbaybas.mantartanima.data.PlaceFinder
 
 import androidx.compose.material.icons.outlined.History
+import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material.icons.outlined.HelpOutline
 import androidx.compose.material.icons.outlined.Quiz
 
 import android.Manifest
@@ -98,9 +100,9 @@ private val Glass = Color(0xE6FBF8F2)       // buzlu cam kart rengi
 private val PillGlass = Color(0xD9E6EFDC)
 
 private fun PhotoAngle.exampleRes() = when (this) {
-    PhotoAngle.TOP -> R.drawable.example_top
-    PhotoAngle.SIDE -> R.drawable.example_side
-    PhotoAngle.BOTTOM -> R.drawable.example_bottom
+    PhotoAngle.TOP -> R.drawable.ill_top
+    PhotoAngle.SIDE -> R.drawable.ill_side
+    PhotoAngle.BOTTOM -> R.drawable.ill_bottom
 }
 
 private fun PhotoAngle.cardTitle() = when (this) {
@@ -196,39 +198,34 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                Surface(
+                    shape = RoundedCornerShape(50), color = PillGlass,
+                    border = BorderStroke(1.dp, DeepGreen.copy(alpha = 0.25f)), onClick = onOpenTutorial,
+                ) {
+                    Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Outlined.HelpOutline, null, tint = DeepGreen, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text("Nasıl Kullanılır?", color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
+                    }
+                }
+            }
+            Spacer(Modifier.height(6.dp))
             Header()
-            Spacer(Modifier.height(12.dp))
-
-            // Bilgi şeridi
+            Spacer(Modifier.height(14.dp))
             Surface(
-                shape = RoundedCornerShape(50),
-                color = PillGlass,
-                border = BorderStroke(1.dp, Color.White.copy(alpha = 0.7f)),
+                shape = RoundedCornerShape(18.dp), color = Glass,
+                border = BorderStroke(1.dp, Color.White.copy(alpha = 0.8f)),
                 onClick = { showTips = true },
                 modifier = Modifier.fillMaxWidth(),
             ) {
-                Row(
-                    Modifier.padding(start = 12.dp, end = 2.dp, top = 2.dp, bottom = 2.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Icon(Icons.Outlined.Collections, null, tint = DeepGreen, modifier = Modifier.size(20.dp))
-                    Spacer(Modifier.width(8.dp))
-                    // Tek satıra sığana kadar yazı boyutunu küçült
-                    var pillFont by remember { mutableStateOf(14.sp) }
-                    Text(
-                        "Mantarın üç farklı açıdan fotoğrafını yükleyin",
-                        fontSize = pillFont,
-                        fontWeight = FontWeight.SemiBold,
-                        color = DeepGreen,
-                        maxLines = 1,
-                        softWrap = false,
-                        onTextLayout = { r ->
-                            if (r.hasVisualOverflow && pillFont.value > 10f) pillFont = (pillFont.value - 0.5f).sp
-                        },
-                        modifier = Modifier.weight(1f),
-                    )
-                    IconButton(onClick = { showTips = true }) {
-                        Icon(Icons.Outlined.Info, "İpuçları", tint = DeepGreen)
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
+                    Text("Doğayı Keşfet, Mantarları Tanı", color = Color(0xFFA0522D), fontWeight = FontWeight.ExtraBold, fontSize = 20.sp)
+                    Spacer(Modifier.height(4.dp))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(Icons.Outlined.Info, "İpuçları", tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın", fontSize = 13.sp, color = Color(0xFF33373D))
                     }
                 }
             }
@@ -252,11 +249,6 @@ fun HomeScreen(
                 label = if (allReady) "Tanımla" else "Tanımla (${photos.size}/3)",
                 onClick = analyzeWithLocation,
             )
-            Spacer(Modifier.height(6.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Pill(Icons.Outlined.History, if (historyCount > 0) "Geçmiş ($historyCount)" else "Geçmiş", onOpenHistory)
-                Pill(Icons.Outlined.Quiz, "Kendini Sına", onOpenQuiz)
-            }
             if (isDemo) {
                 Spacer(Modifier.height(8.dp))
                 Text(
@@ -267,14 +259,20 @@ fun HomeScreen(
             }
 
 
-            Text(
-                "Nasıl kullanılır?",
-                color = DeepGreen, fontWeight = FontWeight.SemiBold, fontSize = 14.sp,
-                modifier = Modifier
-                    .clip(RoundedCornerShape(6.dp))
-                    .clickable { onOpenTutorial() }
-                    .padding(horizontal = 8.dp, vertical = 4.dp),
-            )
+            Spacer(Modifier.height(14.dp))
+            Row(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color(0xFFFFF6E5))
+                    .border(1.dp, Color(0xFFF0C98A), RoundedCornerShape(14.dp)).padding(12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Icon(Icons.Filled.Warning, null, tint = Color(0xFFE08A00), modifier = Modifier.size(26.dp))
+                Spacer(Modifier.width(10.dp))
+                Text(
+                    "Yapay zekâ tahminleri kesinlik taşımaz; doğadan toplanan mantarları uzman onayı olmadan tüketmeyin.",
+                    color = Color(0xFF8A4B00), fontSize = 13.sp, lineHeight = 18.sp,
+                )
+            }
+            Spacer(Modifier.height(10.dp))
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier
@@ -343,49 +341,19 @@ fun HomeScreen(
 
 @Composable
 private fun Header() {
-    Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
-        Image(
-            painter = painterResource(R.drawable.logo_mark),
-            contentDescription = "FungiLens logosu",
-            modifier = Modifier.size(110.dp),
-        )
-        Text(
-            buildAnnotatedString {
-                withStyle(SpanStyle(color = DeepGreen)) { append("Fungi") }
-                withStyle(SpanStyle(color = FreshGreen)) { append("Lens") }
-            },
-            fontSize = 40.sp,
-            fontWeight = FontWeight.ExtraBold,
-            lineHeight = 44.sp,
-            textAlign = TextAlign.Center,
-        )
-        Text(
-            "Yapay Zekâ Destekli Mantar Tanımlama Sistemi",
-            style = MaterialTheme.typography.titleSmall,
-            fontWeight = FontWeight.SemiBold,
-            color = DeepGreen,
-            textAlign = TextAlign.Center,
-        )
-        Spacer(Modifier.height(6.dp))
-        Box(
-            Modifier
-                .width(160.dp)
-                .height(2.dp)
-                .background(
-                    Brush.horizontalGradient(
-                        listOf(FreshGreen.copy(alpha = 0f), FreshGreen, FreshGreen.copy(alpha = 0f))
-                    ),
-                    RoundedCornerShape(1.dp),
-                )
-        )
-        Spacer(Modifier.height(6.dp))
-        Text(
-            "Doğayı Keşfet, Mantarları Tanı.",
-            style = MaterialTheme.typography.bodyMedium,
-            fontStyle = FontStyle.Italic,
-            color = MaterialTheme.colorScheme.secondary,
-            textAlign = TextAlign.Center,
-        )
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Image(painterResource(R.drawable.logo_mark), "FungiLens logosu", modifier = Modifier.size(64.dp))
+        Spacer(Modifier.width(10.dp))
+        Column {
+            Text(
+                buildAnnotatedString {
+                    withStyle(SpanStyle(color = DeepGreen)) { append("Fungi") }
+                    withStyle(SpanStyle(color = FreshGreen)) { append("Lens") }
+                },
+                fontSize = 32.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 34.sp,
+            )
+            Text("Yapay Zekâ Destekli Mantar Tanımlama", fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = DeepGreen)
+        }
     }
 }
 
@@ -445,21 +413,9 @@ private fun AngleCard(
             } else {
                 Image(
                     painter = painterResource(angle.exampleRes()),
-                    contentDescription = "${angle.title} örnek fotoğraf",
+                    contentDescription = "${angle.title} çizimi",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize(),
-                )
-                Text(
-                    "Örnek",
-                    color = Color.White,
-                    fontSize = 11.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .padding(6.dp)
-                        .background(DeepGreen.copy(alpha = 0.75f), RoundedCornerShape(50))
-                        .border(1.dp, Color.White.copy(alpha = 0.7f), RoundedCornerShape(50))
-                        .padding(horizontal = 8.dp, vertical = 2.dp),
                 )
             }
         }
