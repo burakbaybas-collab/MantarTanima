@@ -176,7 +176,7 @@ fun SpeciesPhotosDialog(species: Species, onDismiss: () -> Unit) {
     var sel by remember(species.id) { mutableStateOf(0) }
     Dialog(onDismissRequest = onDismiss) {
         Column(
-            Modifier.widthIn(max = 300.dp).clip(RoundedCornerShape(18.dp)).background(Color.White)
+            Modifier.widthIn(max = 340.dp).clip(RoundedCornerShape(18.dp)).background(Color.White)
                 .verticalScroll(rememberScrollState()).padding(16.dp),
         ) {
             Text(species.latinName, fontStyle = FontStyle.Italic, fontWeight = FontWeight.ExtraBold, fontSize = 21.sp,
@@ -211,6 +211,7 @@ fun SpeciesPhotosDialog(species: Species, onDismiss: () -> Unit) {
                     repeat(3 - images.size) { Spacer(Modifier.weight(1f)) }
                 }
             }
+            SpeciesInfo(species)
             Spacer(Modifier.height(10.dp))
             TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) {
                 Text("Kapat", color = Color(0xFF17502A), fontWeight = FontWeight.Bold)
@@ -252,6 +253,61 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
             }
             TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) {
                 Text("Kapat", color = Color(0xFF17502A), fontWeight = FontWeight.Bold)
+            }
+        }
+    }
+}
+
+
+/** Benzer tür penceresinde fotoğrafların altında türün kısa bilgileri. */
+@Composable
+private fun SpeciesInfo(species: Species) {
+    val context = LocalContext.current
+    val tax = remember(species.id) { TaxonomyCatalog.forSpecies(context, species.id) }
+    val d = species.details
+    val green = Color(0xFF17502A)
+    val text = Color(0xFF33373D)
+    Spacer(Modifier.height(12.dp))
+    if (species.description.isNotBlank()) {
+        Text(species.description, fontSize = 14.sp, color = text, lineHeight = 19.sp)
+    }
+    d?.syndrome?.let { syn ->
+        Spacer(Modifier.height(8.dp))
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFFBE9E7)).padding(10.dp)) {
+            Text(syn.title, fontWeight = FontWeight.Bold, color = Color(0xFF8C1D18), fontSize = 14.sp)
+            if (syn.toxin.isNotBlank()) Text("Zehir: ${syn.toxin}", fontSize = 13.sp, color = text)
+            if (syn.onset.isNotBlank()) Text("Belirtiler başlar: ${syn.onset}", fontSize = 13.sp, color = text)
+        }
+    }
+    if (species.note.isNotBlank()) {
+        Spacer(Modifier.height(8.dp))
+        Text(species.note, fontSize = 13.sp, color = Color(0xFF5F4B1E), lineHeight = 18.sp,
+            modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFFFF8E1)).padding(10.dp))
+    }
+    d?.features?.takeIf { it.isNotEmpty() }?.let { feats ->
+        Spacer(Modifier.height(10.dp))
+        Text("Ayırt edici özellikler", fontWeight = FontWeight.Bold, color = green, fontSize = 15.sp)
+        feats.forEach { Text("• $it", fontSize = 13.sp, color = text, lineHeight = 18.sp) }
+    }
+    val rows = buildList {
+        tax?.let { t -> if (t.family.isNotBlank()) add("Aile" to t.family) }
+        if (species.season.isNotBlank()) add("Sezon" to species.season)
+        if (species.habitat.isNotBlank()) add("Habitat" to species.habitat)
+        if (species.sporePrint.isNotBlank()) add("Spor izi" to species.sporePrint)
+        d?.smell?.takeIf { it.isNotBlank() }?.let { add("Koku" to it) }
+        d?.taste?.takeIf { it.isNotBlank() }?.let { add("Tat" to it) }
+        d?.colorChange?.takeIf { it.isNotBlank() }?.let { add("Renk değişimi" to it) }
+    }
+    if (rows.isNotEmpty()) {
+        Spacer(Modifier.height(10.dp))
+        Text("Temel Bilgiler", fontWeight = FontWeight.Bold, color = green, fontSize = 15.sp)
+        Spacer(Modifier.height(4.dp))
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).border(1.dp, Color(0xFFDDE5D8), RoundedCornerShape(10.dp))) {
+            rows.forEachIndexed { i, (k, v) ->
+                Row(Modifier.fillMaxWidth().background(if (i % 2 == 0) Color(0xFFF4F7F2) else Color.White).padding(horizontal = 10.dp, vertical = 6.dp)) {
+                    Text(k, fontWeight = FontWeight.Bold, fontSize = 13.sp, color = text, modifier = Modifier.width(92.dp))
+                    Text(v, fontSize = 13.sp, color = text, modifier = Modifier.weight(1f))
+                }
             }
         }
     }
