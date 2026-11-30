@@ -17,7 +17,7 @@ for p in range(1, n + 1):
         time.sleep(5)
     if r is None or r.status_code != 200:
         print("sayfa", p, r.status_code if r is not None else "yanıt yok"); break
-    links = re.findall(r'<h[23][^>]*class="[^"]*(?:entry-title|post-title)[^"]*"[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S)
+    links = re.findall(r'<h\d[^>]*class="post-title"[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S)
     if not links:
         links = re.findall(r'<a[^>]+href="(https://mantarliyasam\.com/[^"#?]+/)"[^>]*rel="bookmark"[^>]*>(.*?)</a>', r.text, re.S)
     for href, t in links:
