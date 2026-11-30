@@ -36,3 +36,11 @@ off=collections.Counter()
 for o in common[:500]:
     i=on[o]; t=lab_new.index(In[i]); off[int(Pn[i][0].argmax())-t]+=1
 print('indeks farkı dağılımı', off.most_common(8))
+fp=collections.Counter(); tp=collections.Counter(); tot=collections.Counter()
+for o in on:
+    i=on[o]; t=In[i]; p=lab_new[int(Pn[i][0].argmax())]
+    if t in newset: tot[t]+=1; tp[t]+=p==t
+    if p in newset and p!=t: fp[p]+=1
+print('YENI_TUR_ANALIZ')
+for s in sorted(newset, key=lambda s:-fp[s]):
+    print(f'{s}\tyanlış_çekme={fp[s]}\ttest_doğru={tp[s]}/{tot[s]}')
