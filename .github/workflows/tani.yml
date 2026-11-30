@@ -1,0 +1,25 @@
+name: Veri tanı (temas sayfası)
+on:
+  workflow_dispatch:
+    inputs:
+      turler: {description: "virgülle tür kimlikleri", required: true}
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/x
+          T="${{ inputs.turler }}"
+          for a in $(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi -q '.assets[].name | select(startswith("veri-yama-ek5") or startswith("gbif-veri-13-"))'); do
+            gh release download egitim-verisi -p "$a" -O - | tar -x -C /tmp/x $(for s in ${T//,/ }; do echo "--wildcards */$s/*"; done) 2>/dev/null || true
+          done
+          find /tmp/x -maxdepth 4 -type d | head -40
+          pip install -q pillow
+          python training/tani_sheet.py tani "$T"
+          git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git checkout -b tani && git add tani && git commit -qm tani && git push -f origin tani
