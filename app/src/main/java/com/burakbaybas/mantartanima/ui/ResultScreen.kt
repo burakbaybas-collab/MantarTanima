@@ -578,7 +578,7 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
     fun st(x: Edibility) = x.style
     val V = { t: String, sub: String, ic: Edibility?, c: Color, bg: Color, br: Color ->
         Verdict(t, sub, ic, c, bg, br, sp?.latinName ?: name, sp?.turkishName?.takeIf { it.isNotBlank() }, top.confidence,
-            sp?.otherNames?.takeIf { it.isNotBlank() }, com.burakbaybas.mantartanima.data.Synonyms.of(sp?.id),
+            sp?.otherNames?.takeIf { it.isNotBlank() }, com.burakbaybas.mantartanima.data.Synonyms.label(sp?.id)?.let { "${it.first}: ${it.second}" },
             com.burakbaybas.mantartanima.data.Synonyms.currentOf(sp?.id))
     }
     return when {
@@ -661,7 +661,7 @@ private fun VerdictHeader(v: Verdict) {
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 if (v.oldName != null) {
-                    Text("Eski adı: ${v.oldName}", fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280),
+                    Text(v.oldName, fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280),
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 if (v.otherNames != null) {

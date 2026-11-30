@@ -86,5 +86,12 @@ object Synonyms {
     )
     /** Eski bilimsel ad (uygulama güncel iNaturalist adını kullanır; Ara 2026, training/isim_inat.tsv). */
     fun of(id: String?): String? = id?.let { map[it] }
+    /** Eski olmayan ama yaygın kullanılan diğer bilimsel adlar (eş anlamlılar). */
+    private val alt = mapOf(
+        "hapalopilus_rutilans" to "Hapalopilus nidulans",
+    )
     fun currentOf(id: String?): String? = null
+    /** Gösterim: ("Eski adı" | "Diğer adı", ad) */
+    fun label(id: String?): Pair<String, String>? =
+        of(id)?.let { "Eski adı" to it } ?: id?.let { alt[it] }?.let { "Diğer adı" to it }
 }
