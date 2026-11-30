@@ -87,7 +87,7 @@ coprinopsis_atramentaria	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrel
 coprinellus_micaceus	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae
 calocybe_gambosa	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Lyophyllaceae
 lepista_nuda	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
-lepista_saeva	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
+lepista_saeva	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Omphalotaceae
 clitocybe_nebularis	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
 clitocybe_dealbata	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
 infundibulicybe_geotropa	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
@@ -226,7 +226,6 @@ sarcoscypha_coccinea	Fungi	Ascomycota	Pezizomycetes	Pezizales	Sarcoscyphaceae
 otidea_onotica	Fungi	Ascomycota	Pezizomycetes	Pezizales	Otideaceae
 disciotis_venosa	Fungi	Ascomycota	Pezizomycetes	Pezizales	Morchellaceae
 helvella_lacunosa	Fungi	Ascomycota	Pezizomycetes	Pezizales	Helvellaceae
-gyromitra_infula	Fungi	Ascomycota	Pezizomycetes	Pezizales	Discinaceae
 tuber_aestivum	Fungi	Ascomycota	Pezizomycetes	Pezizales	Tuberaceae
 daldinia_concentrica	Fungi	Ascomycota	Sordariomycetes	Xylariales	Hypoxylaceae
 xylaria_hypoxylon	Fungi	Ascomycota	Sordariomycetes	Xylariales	Xylariaceae
@@ -605,7 +604,7 @@ rhodophana_nitellina	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomatacea
 clitopilus_geminus	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae
 clitopilus_cystidiatus	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae
 clitopilus_scyphoides	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae
-clitocella_mundula	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae
+clitocella_mundula	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
 pluteus_ephebeus	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Pluteaceae
 lepiota_castanea	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae
 lepiota_boudieri	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae
@@ -1045,7 +1044,7 @@ tricholoma_fracticum	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomatac
 russula_betularum	Fungi	Basidiomycota	Agaricomycetes	Russulales	Russulaceae
 boletopsis_grisea	Fungi	Basidiomycota	Agaricomycetes	Thelephorales	Bankeraceae
 collybia_cookei	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
-postia_stiptica	Fungi	Basidiomycota	Agaricomycetes	Polyporales	Postiaceae
+postia_stiptica	Fungi	Basidiomycota	Agaricomycetes	Polyporales	
 exidia_pithya	Fungi	Basidiomycota	Agaricomycetes	Auriculariales	Auriculariaceae
 ramariopsis_pulchella	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Clavariaceae
 hypsizygus_tessulatus	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Lyophyllaceae
@@ -1091,3 +1090,11 @@ paragalactinia_michelii	Fungi	Ascomycota	Pezizomycetes	Pezizales	Pezizaceae
 lactarius_serifluus	Fungi	Basidiomycota	Agaricomycetes	Russulales	Russulaceae
 coprinopsis_melanthina	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae
 clitocybe_rivulosa	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae
+mutinus_ravenelii	Fungi	Basidiomycota	Agaricomycetes	Phallales	Phallaceae
+stereum_ostrea	Fungi	Basidiomycota	Agaricomycetes	Russulales	Stereaceae
+mycosarcoma_maydis	Fungi	Basidiomycota	Ustilaginomycetes	Ustilaginales	Ustilaginaceae
+hemitrichia_decipiens	Protozoa	Mycetozoa	Myxomycetes	Trichiales	Arcyriaceae
+lanmaoa_fragrans	Fungi	Basidiomycota	Agaricomycetes	Boletales	Boletaceae
+lachnum_virgineum	Fungi	Ascomycota	Leotiomycetes	Helotiales	Lachnaceae
+russula_adusta	Fungi	Basidiomycota	Agaricomycetes	Russulales	Russulaceae
+metatrichia_floriformis	Protozoa	Mycetozoa	Myxomycetes	Trichiales	Trichiaceae
