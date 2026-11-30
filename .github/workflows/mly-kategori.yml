@@ -3,17 +3,17 @@ on:
   workflow_dispatch:
     inputs:
       sayfa: {description: "sayfa sayısı", default: "75"}
+      eslestir: {description: "iNat eşleştirme", type: boolean, default: false}
 permissions:
   contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - run: |
           pip install -q requests
-          python training/mly_kategori.py ${{ inputs.sayfa }}
-          head -15 training/mly_turkiye.tsv
+          if [ "${{ inputs.eslestir }}" = "true" ]; then python training/mly_eslestir.py; else python training/mly_kategori.py ${{ inputs.sayfa }}; fi
           git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add training/mly_turkiye.tsv && git commit -qm "Mantarlı Yaşam Türkiye mantarları listesi" && git pull -q --rebase origin main && git push -q origin main || true
+          git add training/mly_turkiye.tsv training/mly_eslesme.tsv 2>/dev/null; git add training/mly_turkiye.tsv && git commit -qm "Mantarlı Yaşam Türkiye mantarları listesi" && git pull -q --rebase origin main && git push -q origin main || true
