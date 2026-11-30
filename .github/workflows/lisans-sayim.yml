@@ -1,0 +1,46 @@
+name: Lisans sayımı
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      p: ${{ steps.l.outputs.p }}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - id: l
+        run: |
+          P=$(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi -q '[.assets[] | select(.name|test("^(veri-inat-|veri-yama|gbif-veri-)")) | .name]')
+          echo "p=$P" >> $GITHUB_OUTPUT
+  say:
+    needs: liste
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 40
+      matrix:
+        paket: ${{ fromJson(needs.liste.outputs.p) }}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p x
+          gh release download egitim-verisi -R ${{ github.repository }} -p "${{ matrix.paket }}" -O - | tar -x -C x --wildcards '*_kaynaklar*.csv' 2>/dev/null || true
+          python training/lisans_say.py x "${{ matrix.paket }}.json"
+      - uses: actions/upload-artifact@v4
+        with: {name: "l-${{ matrix.paket }}", path: "${{ matrix.paket }}.json"}
+  rapor:
+    needs: say
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: parcalar, pattern: "l-*", merge-multiple: true}
+      - run: |
+          for f in parcalar/*.json; do mv "$f" "parcalar/$(basename "$f" .json | sed 's/\.tar$//').json"; done 2>/dev/null; ls parcalar | head
+          gh api repos/${{ github.repository }}/releases/tags/egitim-verisi -q '[.assets[] | {n:.name,t:.created_at}] | sort_by(.t) | .[].n' | sed 's/\.tar$//' > sira.txt
+          python training/lisans_rapor.py
+          git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add training/lisans_sayim.md && git commit -qm "Lisans sayımı" && git pull -q --rebase origin main && git push -q origin main
