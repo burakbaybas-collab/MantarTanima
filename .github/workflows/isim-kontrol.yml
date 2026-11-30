@@ -1,0 +1,20 @@
+name: Tür adı kontrolü (Catalogue of Life)
+on:
+  workflow_dispatch:
+    inputs:
+      turler: {description: "virgülle Latince adlar (boş = hepsi)", default: ""}
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests
+          python training/isim_kontrol.py ${{ inputs.turler != '' && format('"{0}"', inputs.turler) || '' }}
+          cp isim_kontrol.tsv training/isim_kontrol.tsv
+          cat training/isim_kontrol.tsv | head -40
+          git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add training/isim_kontrol.tsv && git commit -qm "Tür adı kontrolü" && git pull -q --rebase origin main && git push -q origin main || true
