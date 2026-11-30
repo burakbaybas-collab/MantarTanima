@@ -231,12 +231,20 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
     }
     Dialog(onDismissRequest = onDismiss) {
         Column(Modifier.clip(RoundedCornerShape(18.dp)).background(Color.White).padding(16.dp)) {
-            Text("Fotoğraf kaynakları ve lisanslar", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
-            Spacer(Modifier.height(6.dp))
+            Text("Kaynaklar ve lisanslar", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
+            Spacer(Modifier.height(8.dp))
+            Text(
+                "Mantarların Türkçe isimlendirmesinde mantarliyasam.com adresinden yararlanılmıştır.",
+                fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF17502A), lineHeight = 18.sp,
+                modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp),
+            )
+            Spacer(Modifier.height(10.dp))
+            Text("Fotoğraflar", fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF17502A))
+            Spacer(Modifier.height(4.dp))
             Text(
                 "Türlerin örnek fotoğrafları iNaturalist kullanıcılarına aittir ve Creative Commons lisanslarıyla " +
                     "kullanılmaktadır: CC0 (kamu malı), CC BY 4.0 (atıf) ve CC BY-NC 4.0 (atıf, ticari olmayan kullanım). " +
-                    "Fotoğraflar uygulamaya sığması için küçültülmüş ve sıkıştırılmıştır; başka bir değişiklik yapılmamıştır. " +
+                    "Fotoğraflar uygulamaya sığması için mantarın çevresinden kırpılmış, küçültülmüş ve sıkıştırılmıştır; başka bir değişiklik yapılmamıştır. " +
                     "Lisans metinleri: creativecommons.org/licenses/by/4.0, creativecommons.org/licenses/by-nc/4.0, " +
                     "creativecommons.org/publicdomain/zero/1.0. Kaynak: inaturalist.org",
                 fontSize = 13.sp, color = Color(0xFF33373D), lineHeight = 18.sp,

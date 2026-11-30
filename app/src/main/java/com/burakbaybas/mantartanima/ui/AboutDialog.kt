@@ -194,7 +194,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                 LinkBox(Icons.Outlined.PhotoCamera, "Instagram: $INSTAGRAM_HANDLE") { uriHandler.openUri(INSTAGRAM_URL) }
                 Spacer(Modifier.height(8.dp))
                 var showCredits by remember { mutableStateOf(false) }
-                LinkBox(Icons.Outlined.PhotoLibrary, "Fotoğraf kaynakları ve lisanslar") { showCredits = true }
+                LinkBox(Icons.Outlined.PhotoLibrary, "Kaynaklar ve lisanslar") { showCredits = true }
                 if (onOpenTutorial != null) {
                     Spacer(Modifier.height(8.dp))
                     LinkBox(Icons.Outlined.Info, "Nasıl kullanılır?") { onOpenTutorial() }
