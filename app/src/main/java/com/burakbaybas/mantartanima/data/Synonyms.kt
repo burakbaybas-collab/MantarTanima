@@ -89,6 +89,7 @@ object Synonyms {
     /** Eski olmayan ama yaygın kullanılan diğer bilimsel adlar (eş anlamlılar). */
     private val alt = mapOf(
         "hapalopilus_rutilans" to "Hapalopilus nidulans",
+        "tricholoma_batschii" to "Tricholoma fracticum (Avrupa kaynaklarında)",
     )
     fun currentOf(id: String?): String? = null
     /** Gösterim: ("Eski adı" | "Diğer adı", ad) */
