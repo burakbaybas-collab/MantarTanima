@@ -110,6 +110,9 @@ def observation_map(c, data_dir, gbif_dir):
     return obs_of
 
 
+FT_SHARE = 0.7  # --ft-share ile değiştirilir
+
+
 def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None, df20_dir=None, exclude=None,
                   gbif_dir=None):
     """Her türü ayrı ayrı eğitim/doğrulama olarak böler (train.py ile aynı bölme)."""
@@ -146,12 +149,16 @@ def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None
         rng.shuffle(inat)
         own, ft = by_src["own"], by_src["df20"]
         if limit:
-            # Uzman fotoğrafları en fazla %70; kalanı iNaturalist'ten (çeşitlilik için),
-            # iNaturalist yetmezse yine uzman fotoğraflarıyla tamamlanır.
+            # Kaynak dengesi: uzman (FungiTastic) fotoğrafları en fazla FT_SHARE oranında.
+            # iNaturalist azsa uzman payı yine bu oranı aşmaz (tür başına en az 150 foto için tamamlanır);
+            # böylece model fotoğraf tarzını değil mantarı öğrenir (E-03 "mıknatıs" dersi).
             room = max(0, limit - len(own))
-            n_ft = min(len(ft), int(room * 0.7))
+            n_ft = min(len(ft), int(room * FT_SHARE))
             n_in = min(len(inat), room - n_ft)
-            n_ft = min(len(ft), room - n_in)
+            if n_in < room - n_ft:  # iNaturalist yetmedi: oran korunur
+                n_ft = min(n_ft, int(n_in * FT_SHARE / max(1e-6, 1 - FT_SHARE)))
+                if n_in + n_ft < 150:
+                    n_ft = min(len(ft), max(n_ft, 150 - n_in))
             files = own + ft[:n_ft] + inat[:n_in]
         else:
             files = own + ft + inat
@@ -264,6 +271,8 @@ def fit_temperature(logits, y):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--species", default="app/src/main/assets/species.tsv")
+    ap.add_argument("--only", default="", help="Yalnızca bu dosyadaki türler (satır başına kimlik)")
+    ap.add_argument("--ft-share", type=float, default=0.7, help="Tür başına en fazla FungiTastic payı")
     ap.add_argument("--data", default="training/data")
     ap.add_argument("--own", default="training/own")
     ap.add_argument("--df20", default="training/data_df20")
@@ -298,6 +307,13 @@ def main():
 
     with open(args.species, encoding="utf-8") as f:
         species_ids = [row["id"] for row in csv.DictReader(f, delimiter="\t")]
+    if args.only:
+        keep = {l.strip() for l in open(args.only, encoding="utf-8") if l.strip()}
+        species_ids = [s for s in species_ids if s in keep]
+        print(f"Tür listesi: {args.only} ({len(species_ids)} tür)", flush=True)
+    global FT_SHARE
+    FT_SHARE = args.ft_share
+    print(f"FungiTastic payı tavanı: %{FT_SHARE * 100:.0f}", flush=True)
     use_df20 = os.path.isdir(args.df20)
     if args.resume and os.path.exists(args.ckpt):
         # Devam ederken önceki aşamayla aynı tür listesi ve aynı veri kaynakları kullanılır;

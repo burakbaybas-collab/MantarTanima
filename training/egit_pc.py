@@ -7,7 +7,7 @@ Ne yapar:
   3. Büyük fotoğrafları bir kez 448 piksele küçültür (eğitim hızlanır).
   4. Eğitimi başlatır (384 piksel, RTX 5060 ile ~12-18 saat). Kapanırsa yeniden çalıştırın:
      kaldığı yerden devam eder.
-  5. Sonuç: C:\\FungiLens\\egitim\\out1091\\best_model.pt ve rapor_fungi.md
+  5. Sonuç: C:\\FungiLens\\egitim\\out_E04\\best_model.pt ve rapor_fungi.md
 
 Çalıştırma (C:\\FungiLens\\sunucu klasöründe):
     venv\\Scripts\\python egit_pc.py --deneme     (yaklaşık 20 dk hız denemesi)
@@ -33,7 +33,10 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-OUT = WORK / "out1091"
+EGITIM = "E-04"                         # protokol: eğitim numarası
+OUT = WORK / "out_E04"
+TURLER = "training/turler_E04.txt"      # E-02 ile aynı 999 tür
+FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
@@ -208,12 +211,13 @@ def step_own():
 
 def step_train():
     print("== 3) Eğitim başlıyor ==", flush=True)
+    print(f"Eğitim {EGITIM}: {TURLER}, FungiTastic tavanı %{float(FT_SHARE) * 100:.0f}, çıktı {OUT}", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONUTF8="1", HF_HUB_DISABLE_SYMLINKS_WARNING="1")
     ckpt = OUT / "ckpt.pt"
     cmd = [
         sys.executable, "training/train_fungi.py",
-        "--species", "app/src/main/assets/species.tsv",
+        "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE,
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
