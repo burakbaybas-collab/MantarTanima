@@ -84,6 +84,8 @@ object Synonyms {
         "cheimonophyllum_candidissimum" to "Cheimonophyllum candidissimum",
         "cortinarius_varius" to "Cortinarius varius",
         "clitocybe_rivulosa" to "Clitocybe rivulosa",
+        "mycosarcoma_maydis" to "Ustilago maydis",
+        "hemitrichia_decipiens" to "Trichia decipiens",
     )
     /** Eski bilimsel ad (uygulama güncel iNaturalist adını kullanır; Ara 2026, training/isim_inat.tsv). */
     fun of(id: String?): String? = id?.let { map[it] }

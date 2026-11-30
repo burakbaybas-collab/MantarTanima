@@ -418,6 +418,7 @@ helvella_monachella
 helvella_solitaria
 hemileccinum_impolitum
 hemimycena_lactea
+hemitrichia_decipiens
 hericium_cirrhatum
 hericium_coralloides
 hericium_erinaceus
@@ -527,6 +528,7 @@ laccaria_bicolor
 laccaria_laccata
 laccaria_macrocystidiata
 laccaria_proxima
+lachnum_virgineum
 lacrymaria_lacrymabunda
 lactarius_acerrimus
 lactarius_acris
@@ -571,6 +573,7 @@ lactifluus_piperatus
 lactifluus_vellereus
 lactifluus_volemus
 laetiporus_sulphureus
+lanmaoa_fragrans
 lasiosphaeria_ovina
 leccinellum_crocipodium
 leccinellum_lepidum
@@ -654,6 +657,7 @@ melanoleuca_melaleuca
 melanoleuca_strictipes
 meottomyces_dissimulans
 meripilus_giganteus
+metatrichia_floriformis
 microstoma_protractum
 montagnea_arenaria
 morchella_deliciosa
@@ -668,6 +672,7 @@ morchella_vulgaris
 mucidula_mucida
 mutinus_caninus
 mutinus_elegans
+mutinus_ravenelii
 mycena_abramsii
 mycena_aetites
 mycena_amicta
@@ -703,6 +708,7 @@ mycena_zephirus
 mycenastrum_corium
 mycetinis_alliaceus
 mycetinis_scorodonius
+mycosarcoma_maydis
 myriostoma_coliforme
 myxarium_nucleatum
 myxomphalia_maura
@@ -854,6 +860,7 @@ rubroboletus_lupinus
 rubroboletus_rhodoxanthus
 rubroboletus_satanas
 russula_acrifolia
+russula_adusta
 russula_aeruginea
 russula_albonigra
 russula_alutacea
@@ -927,6 +934,7 @@ sphaerobolus_stellatus
 spongiporus_floriformis
 steccherinum_ochraceum
 stereum_hirsutum
+stereum_ostrea
 stereum_rugosum
 stereum_sanguinolentum
 stereum_subtomentosum
