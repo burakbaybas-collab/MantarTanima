@@ -83,6 +83,7 @@ object Synonyms {
         "lepista_irina" to "Lepista irina",
         "cheimonophyllum_candidissimum" to "Cheimonophyllum candidissimum",
         "cortinarius_varius" to "Cortinarius varius",
+        "clitocybe_rivulosa" to "Clitocybe rivulosa",
     )
     /** Eski bilimsel ad (uygulama güncel iNaturalist adını kullanır; Ara 2026, training/isim_inat.tsv). */
     fun of(id: String?): String? = id?.let { map[it] }

@@ -14,6 +14,9 @@ on:
       prefix:
         description: "Paket adı eki (veri-yama-<ek>-n.tar)"
         default: "ek"
+      extra:
+        description: "fetch_inat.py ek seçenekleri (ör. --europe-only)"
+        default: ""
 
 permissions:
   contents: write
@@ -41,7 +44,7 @@ jobs:
         run: |
           IDS=$(awk -v s=${{ matrix.shard }} 'NF && (NR-1)%8==s' ${{ inputs.ids_file }} | paste -sd,)
           echo "Türler: $IDS"
-          python training/fetch_inat.py --only "$IDS" --per-species ${{ inputs.per_species }} --workers 16
+          python training/fetch_inat.py --only "$IDS" --per-species ${{ inputs.per_species }} --workers 16 ${{ inputs.extra }}
       - name: Küçült ve paketle
         run: |
           rm -f training/data/*/_kaynaklar.csv.bak

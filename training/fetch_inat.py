@@ -155,8 +155,13 @@ def main():
     ap.add_argument("--shard", type=int, default=0, help="Paralel indirmede bu parçanın sırası")
     ap.add_argument("--shards", type=int, default=1, help="Toplam parça sayısı")
     ap.add_argument("--only", default="", help="Yalnızca bu tür kimlikleri (virgülle)")
+    ap.add_argument("--europe-only", action="store_true", help="Yalnızca Avrupa ve Türkiye gözlemleri (dünya geneline geçme)")
     ap.add_argument("--resolve-only", action="store_true", help="Yalnızca takson eşleşmelerini denetle")
     args = ap.parse_args()
+    if args.europe_only:
+        global REGIONS
+        REGIONS = ["97391,7183"]
+        print("Yalnızca Avrupa + Türkiye gözlemleri", flush=True)
 
     with open(args.species, encoding="utf-8") as f:
         species = list(csv.DictReader(f, delimiter="\t"))
