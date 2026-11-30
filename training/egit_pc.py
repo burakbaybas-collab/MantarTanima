@@ -7,7 +7,7 @@ Ne yapar:
   3. Büyük fotoğrafları bir kez 448 piksele küçültür (eğitim hızlanır).
   4. Eğitimi başlatır (384 piksel, RTX 5060 ile ~12-18 saat). Kapanırsa yeniden çalıştırın:
      kaldığı yerden devam eder.
-  5. Sonuç: C:\\FungiLens\\egitim\\out_E04\\best_model.pt ve rapor_fungi.md
+  5. Sonuç: C:\\FungiLens\\egitim\\out_E05\\best_model.pt ve rapor_fungi.md
 
 Çalıştırma (C:\\FungiLens\\sunucu klasöründe):
     venv\\Scripts\\python egit_pc.py --deneme     (yaklaşık 20 dk hız denemesi)
@@ -33,9 +33,10 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-04"                         # protokol: eğitim numarası
-OUT = WORK / "out_E04"
-TURLER = "training/turler_E04.txt"      # E-02 ile aynı 999 tür
+EGITIM = "E-05"                         # protokol: eğitim numarası
+OUT = WORK / "out_E05"
+TURLER = "training/turler_E05.txt"      # E-04 türleri + 52 yeni tür (Avrupa verisi)
+YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
@@ -217,7 +218,7 @@ def step_train():
     ckpt = OUT / "ckpt.pt"
     cmd = [
         sys.executable, "training/train_fungi.py",
-        "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE,
+        "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE, "--europe-only-gbif", YENI,
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),

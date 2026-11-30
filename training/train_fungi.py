@@ -111,6 +111,20 @@ def observation_map(c, data_dir, gbif_dir):
 
 
 FT_SHARE = 0.7  # --ft-share ile değiştirilir
+EU_ONLY = set()  # --europe-only-gbif: bu türlerde yalnızca Avrupa/Türkiye GBIF kayıtları
+EUROPE = set("""AD AL AT BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GG GI GR HR HU IE IM IS IT JE LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SJ SK SM TR UA VA XK""".split())
+
+
+def gbif_countries(folder):
+    m = {}
+    try:
+        with open(os.path.join(folder, "_kaynaklar.csv"), encoding="utf-8") as f:
+            for row in csv.reader(f):
+                if len(row) >= 6 and row[0].endswith(".jpg"):
+                    m[row[0]] = row[5]
+    except FileNotFoundError:
+        pass
+    return m
 
 
 def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None, df20_dir=None, exclude=None,
@@ -127,8 +141,12 @@ def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None
             src = os.path.join(src_root, c) if src_root else None
             if not src or not os.path.isdir(src):
                 continue
+            cmap = gbif_countries(src) if prefix == "gbif" and c in EU_ONLY else None
             for f in sorted(os.listdir(src)):
                 if f.lower().endswith((".jpg", ".jpeg", ".png")):
+                    if cmap is not None and not f.startswith("kultur_") and cmap.get(f, "") not in EUROPE:
+                        n_excl += 1
+                        continue
                     if (prefix, c, f) in exclude:
                         n_excl += 1
                         continue
@@ -273,6 +291,7 @@ def main():
     ap.add_argument("--species", default="app/src/main/assets/species.tsv")
     ap.add_argument("--only", default="", help="Yalnızca bu dosyadaki türler (satır başına kimlik)")
     ap.add_argument("--ft-share", type=float, default=0.7, help="Tür başına en fazla FungiTastic payı")
+    ap.add_argument("--europe-only-gbif", default="", help="Bu dosyadaki türlerde yalnızca Avrupa/Türkiye GBIF fotoğrafları")
     ap.add_argument("--data", default="training/data")
     ap.add_argument("--own", default="training/own")
     ap.add_argument("--df20", default="training/data_df20")
@@ -311,8 +330,11 @@ def main():
         keep = {l.strip() for l in open(args.only, encoding="utf-8") if l.strip()}
         species_ids = [s for s in species_ids if s in keep]
         print(f"Tür listesi: {args.only} ({len(species_ids)} tür)", flush=True)
-    global FT_SHARE
+    global FT_SHARE, EU_ONLY
     FT_SHARE = args.ft_share
+    if args.europe_only_gbif:
+        EU_ONLY = {l.strip() for l in open(args.europe_only_gbif, encoding="utf-8") if l.strip()}
+        print(f"GBIF yalnızca Avrupa: {len(EU_ONLY)} tür", flush=True)
     print(f"FungiTastic payı tavanı: %{FT_SHARE * 100:.0f}", flush=True)
     use_df20 = os.path.isdir(args.df20)
     if args.resume and os.path.exists(args.ckpt):

@@ -2,7 +2,8 @@ name: Veri tanı (temas sayfası)
 on:
   workflow_dispatch:
     inputs:
-      turler: {description: "virgülle tür kimlikleri", required: true}
+      turler: {description: "virgülle tür kimlikleri veya dosya", required: true}
+      paket: {description: "paket adı önekleri (| ile)", default: "veri-yama-ek5|gbif-veri-13-"}
 permissions:
   contents: write
 jobs:
@@ -14,12 +15,12 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           mkdir -p /tmp/x
-          T="${{ inputs.turler }}"
-          for a in $(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi -q '.assets[].name | select(startswith("veri-yama-ek5") or startswith("gbif-veri-13-"))'); do
+          T="${{ inputs.turler }}"; [ -f "$T" ] && T=$(paste -sd, "$T")
+          for a in $(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi -q '.assets[].name | select(test("^(${{ inputs.paket }})"))'); do
             gh release download egitim-verisi -p "$a" -O - | tar -x -C /tmp/x $(for s in ${T//,/ }; do echo "--wildcards */$s/*"; done) 2>/dev/null || true
           done
           find /tmp/x -maxdepth 4 -type d | head -40
           pip install -q pillow
-          python training/tani_sheet.py tani "$T"
+          python training/tani_sheet.py tani "$T" > /dev/null; cat tani/rapor.txt
           git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git checkout -b tani && git add tani && git commit -qm tani && git push -f origin tani
