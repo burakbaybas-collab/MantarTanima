@@ -297,6 +297,24 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             if (species != null && expanded) {
             if (rank > 0 || unknown) Spacer(Modifier.height(10.dp))
             // Diğer olasılıklarda kutucuk başlıkta zaten var; açılınca yalnızca açıklama kutusu
+            CoverageWarnings.forSpecies(species.id)?.let { msg ->
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .background(Color(0xFFFFF4DC), RoundedCornerShape(12.dp))
+                        .border(1.dp, Color(0xFFE8B84A), RoundedCornerShape(12.dp))
+                        .padding(12.dp),
+                ) {
+                    Icon(Icons.Filled.Warning, contentDescription = null, tint = Color(0xFF9A5B00), modifier = Modifier.size(20.dp))
+                    Spacer(Modifier.width(8.dp))
+                    Column {
+                        Text("Tanınmayan benzer türler", style = MaterialTheme.typography.labelLarge,
+                            fontWeight = FontWeight.Bold, color = Color(0xFF7A4600))
+                        Text(msg, style = MaterialTheme.typography.bodySmall, color = Color(0xFF7A4600))
+                    }
+                }
+                Spacer(Modifier.height(10.dp))
+            }
             EdibilityStatusBox(species.edibility, showBadge = rank == 0 || unknown)
             Spacer(Modifier.height(10.dp))
             Text(species.description, style = MaterialTheme.typography.bodyMedium)
@@ -774,4 +792,22 @@ fun ErrorScreen(message: String, onBack: () -> Unit) {
             OutlinedButton(onClick = onBack) { Text("Geri dön") }
         }
     }
+}
+
+/**
+ * Modelin henüz tanımadığı, ama sonuçtaki türle karıştırılabilecek türler için uyarı.
+ * Model bilmediği bir türü gördüğünde en benzer bildiği türü yüksek güvenle seçebilir.
+ */
+internal object CoverageWarnings {
+    private const val TRUFFLES = "Uygulama şu an yalnızca 2 trüf türünü (Tuber aestivum, T. melanosporum) tanıyor. " +
+        "Beyaz trüf (Tuber magnatum), T. borchii, T. brumale, T. macrosporum ve çöl trüfleri (Terfezia) henüz tanınmıyor; " +
+        "fotoğraf bunlardan birine ait olabilir. Kesin teşhis için uzmana danışın."
+    private val map = mapOf(
+        "choiromyces_meandriformis" to "Uygulama beyaz trüfleri (Tuber magnatum, T. borchii) henüz tanımıyor. " +
+            "Bu fotoğraf değerli ve yenen bir beyaz trüfe ait olabilir; yüksek yüzde bunu dışlamaz. " +
+            "Kesin teşhis için uzmana danışın.",
+        "tuber_aestivum" to TRUFFLES,
+        "tuber_melanosporum" to TRUFFLES,
+    )
+    fun forSpecies(id: String): String? = map[id]
 }
