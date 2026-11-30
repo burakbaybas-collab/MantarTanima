@@ -1,0 +1,19 @@
+name: Mantarlı Yaşam Türkiye mantarları listesi
+on:
+  workflow_dispatch:
+    inputs:
+      sayfa: {description: "sayfa sayısı", default: "75"}
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests
+          python training/mly_kategori.py ${{ inputs.sayfa }}
+          head -15 training/mly_turkiye.tsv
+          git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add training/mly_turkiye.tsv && git commit -qm "Mantarlı Yaşam Türkiye mantarları listesi" && git pull -q --rebase origin main && git push -q origin main || true
