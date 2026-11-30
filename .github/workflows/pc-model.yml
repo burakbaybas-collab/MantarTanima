@@ -11,6 +11,13 @@ on:
         description: "Karşılaştırmadan bağımsız olarak uygulamaya al"
         type: boolean
         default: false
+      aday:
+        description: "Uygulamaya alma; aday-E dalına koy (protokol: önce gerçek gözlem testi)"
+        type: boolean
+        default: false
+      dal:
+        description: "Aday dalının adı"
+        default: "aday"
 
 permissions:
   contents: write
@@ -47,7 +54,7 @@ jobs:
           cat training/out/karsilastirma.md >> training/rapor_fungi.md
           cat training/rapor_fungi.md >> "$GITHUB_STEP_SUMMARY"
       - name: Uygulamaya ekle
-        if: ${{ steps.compare.outputs.better == 'true' || inputs.force }}
+        if: ${{ !inputs.aday && (steps.compare.outputs.better == 'true' || inputs.force) }}
         run: |
           cp training/out/model.tflite training/out/labels.txt app/src/main/assets/
           [ -f training/out/temperature.txt ] && cp training/out/temperature.txt app/src/main/assets/ || true
@@ -60,8 +67,20 @@ jobs:
           git pull --rebase
           git push
           gh workflow run build-apk.yml --ref main
+      - name: Aday dalına koy
+        if: ${{ inputs.aday }}
+        run: |
+          cp training/out/model.tflite training/out/labels.txt app/src/main/assets/
+          [ -f training/out/temperature.txt ] && cp training/out/temperature.txt app/src/main/assets/ || true
+          cp training/rapor_fungi.md training/rapor.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "${{ inputs.dal }}"
+          git add -A training/rapor_fungi.md training/rapor.md app/src/main/assets/model.tflite app/src/main/assets/labels.txt app/src/main/assets/temperature.txt
+          git commit -m "Aday model (${{ inputs.dal }})"
+          git push -f origin "${{ inputs.dal }}"
       - name: Yedekle (son-egitim)
-        if: always()
+        if: ${{ always() && !inputs.aday }}
         run: |
           [ -f training/out/model.tflite ] || exit 0
           gh release view son-egitim >/dev/null 2>&1 || gh release create son-egitim --title "Son eğitim (yedek)" --notes "-" --prerelease

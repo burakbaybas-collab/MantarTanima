@@ -4,6 +4,8 @@ on:
     inputs:
       yeni: {description: "yeni run id", required: true}
       eski: {description: "eski run id", required: true}
+      yeni_ref: {description: "yeni modelin labels.txt kaynağı (commit/dal)", default: "d1cfdfa"}
+      eski_ref: {description: "eski modelin labels.txt kaynağı", default: "695e022"}
 jobs:
   k:
     runs-on: ubuntu-latest
@@ -15,7 +17,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {run-id: "${{ inputs.eski }}", github-token: "${{ github.token }}", path: old, pattern: "probs-*"}
       - run: |
-          git show d1cfdfa:app/src/main/assets/labels.txt > lab_new.txt
-          git show 695e022:app/src/main/assets/labels.txt > lab_old.txt
+          R1="${{ inputs.yeni_ref }}"; R2="${{ inputs.eski_ref }}"
+          git rev-parse -q --verify "$R1" >/dev/null || R1="origin/$R1"
+          git rev-parse -q --verify "$R2" >/dev/null || R2="origin/$R2"
+          git show "$R1":app/src/main/assets/labels.txt > lab_new.txt
+          git show "$R2":app/src/main/assets/labels.txt > lab_old.txt
           pip install -q numpy
           python training/ft_compare.py
