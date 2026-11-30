@@ -1,0 +1,28 @@
+name: Mantar olmayan fotoğrafları ayıkla (yeni türler)
+on:
+  workflow_dispatch:
+    inputs:
+      ids_file: {default: "training/yeni_ids_e05.txt"}
+      paket: {default: "veri-yama-e05|gbif-veri-13-"}
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          pip install -q ai-edge-litert pillow numpy
+          mkdir -p /tmp/x
+          W=$(for s in $(cat ${{ inputs.ids_file }}); do echo "--wildcards */$s/*"; done)
+          for a in $(gh api repos/${{ github.repository }}/releases/tags/egitim-verisi -q '.assets[].name | select(test("^(${{ inputs.paket }})"))'); do
+            gh release download egitim-verisi -p "$a" -O - | tar -x -C /tmp/x $W 2>/dev/null || true
+          done
+          python training/mantar_degil.py /tmp/x ${{ inputs.ids_file }} /tmp/cikar.csv
+          cat /tmp/cikar.csv >> training/haric.csv
+          git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add training/haric.csv && git commit -qm "Yeni türlerde mantar olmayan fotoğraflar haric.csv'ye" && git pull -q --rebase origin main && git push -q origin main

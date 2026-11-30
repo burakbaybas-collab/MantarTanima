@@ -46,7 +46,6 @@ mycena_olivaceomarginata
 leccinum_cyaneobasileucum
 meottomyces_dissimulans
 hypocreopsis_rhododendri
-hortiboletus_bubalinus
 lactarius_serifluus
 coprinopsis_melanthina
 clitocybe_rivulosa

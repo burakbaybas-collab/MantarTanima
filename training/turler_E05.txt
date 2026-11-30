@@ -423,7 +423,6 @@ hericium_coralloides
 hericium_erinaceus
 heterobasidion_annosum
 hohenbuehelia_petaloides
-hortiboletus_bubalinus
 hortiboletus_engelii
 hortiboletus_rubellus
 humaria_hemisphaerica
