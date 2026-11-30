@@ -653,20 +653,17 @@ private fun VerdictHeader(v: Verdict) {
                 Text(v.name, fontWeight = FontWeight.ExtraBold, fontStyle = FontStyle.Italic, fontSize = 26.sp, lineHeight = 30.sp,
                     color = Color(0xFF1F2A1F))
                 if (v.latin != null) {
-                    Text(v.latin, fontWeight = FontWeight.SemiBold, fontSize = 18.sp, color = Color(0xFF374151),
-                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(v.latin, fontWeight = FontWeight.SemiBold, fontSize = 18.sp, color = Color(0xFF374151), lineHeight = 22.sp)
                 }
                 if (v.currentName != null) {
                     Text("Güncel adı: ${v.currentName}", fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280),
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 if (v.oldName != null) {
-                    Text(v.oldName, fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280),
-                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(v.oldName, fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280), lineHeight = 17.sp)
                 }
                 if (v.otherNames != null) {
-                    Text("Diğer yöresel adları: ${v.otherNames}", fontSize = 13.sp, color = Color(0xFF6B7280),
-                        maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text("Diğer yöresel adları: ${v.otherNames}", fontSize = 13.sp, color = Color(0xFF6B7280), lineHeight = 17.sp)
                 }
             }
             Spacer(Modifier.width(8.dp))
