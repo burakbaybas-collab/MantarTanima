@@ -72,7 +72,8 @@ fun AtlasScreen() {
         all.filter { s ->
             (filter == null || s.edibility == filter) &&
                 (q.isEmpty() || norm(s.latinName).contains(q) || norm(s.turkishName).contains(q) || norm(s.otherNames).contains(q) ||
-                    norm(com.burakbaybas.mantartanima.data.Synonyms.of(s.id) ?: "").contains(q))
+                    norm(com.burakbaybas.mantartanima.data.Synonyms.of(s.id) ?: "").contains(q) ||
+                    norm(com.burakbaybas.mantartanima.data.Synonyms.currentOf(s.id) ?: "").contains(q))
         }
     }
 
@@ -141,6 +142,9 @@ private fun SpeciesRow(s: Species, onClick: () -> Unit) {
         Column(Modifier.weight(1f)) {
             Text(s.latinName, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF22262A))
             if (s.turkishName.isNotBlank()) Text(s.turkishName, fontSize = 13.sp, color = Color(0xFF5F6660))
+            com.burakbaybas.mantartanima.data.Synonyms.currentOf(s.id)?.let {
+                Text("güncel adı: $it", fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF8A908B))
+            }
             com.burakbaybas.mantartanima.data.Synonyms.of(s.id)?.let {
                 Text("eski adı: $it", fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF8A908B))
             }
