@@ -13,6 +13,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           pip install -q requests
+          curl -sS -o /tmp/p1.html -w "HTTP %{http_code} %{size_download}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" https://mantarliyasam.com/category/turkiye-mantarlari/ || true
+          grep -o '<h[23][^>]*>' /tmp/p1.html | sort | uniq -c | head; grep -o 'page/[0-9]*/' /tmp/p1.html | sort -u | tail -3
           python training/mly_kategori.py ${{ inputs.sayfa }}
           head -15 training/mly_turkiye.tsv
           git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
