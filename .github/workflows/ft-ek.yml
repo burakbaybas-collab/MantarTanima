@@ -1,0 +1,25 @@
+name: FungiTastic ek paketi (yeni türler)
+on:
+  workflow_dispatch:
+    inputs:
+      ids_file: {default: "training/yeni_ids_e05.txt"}
+      name: {default: "veri-yama-ft-e05"}
+permissions:
+  contents: write
+jobs:
+  ft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install requests stream-unzip
+      - run: python training/fetch_fungitastic.py --only ${{ inputs.ids_file }} --stream --per-species 1000 --out training/data_ft --tmp /tmp/ft
+      - run: |
+          for d in training/data_ft/*/; do echo "$d $(ls $d | wc -l)"; done
+          tar -cf ${{ inputs.name }}.tar -C training data_ft
+          ls -la ${{ inputs.name }}.tar
+          for i in 1 2 3 4 5; do gh release upload egitim-verisi ${{ inputs.name }}.tar --clobber && exit 0; sleep 20; done; exit 1
