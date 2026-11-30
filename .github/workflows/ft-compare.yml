@@ -1,0 +1,21 @@
+name: Füzyon testi karşılaştır
+on:
+  workflow_dispatch:
+    inputs:
+      yeni: {description: "yeni run id", required: true}
+      eski: {description: "eski run id", required: true}
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/download-artifact@v4
+        with: {run-id: "${{ inputs.yeni }}", github-token: "${{ github.token }}", path: new, pattern: "probs-*"}
+      - uses: actions/download-artifact@v4
+        with: {run-id: "${{ inputs.eski }}", github-token: "${{ github.token }}", path: old, pattern: "probs-*"}
+      - run: |
+          git show d1cfdfa:app/src/main/assets/labels.txt > lab_new.txt
+          git show 695e022:app/src/main/assets/labels.txt > lab_old.txt
+          pip install -q numpy
+          python training/ft_compare.py
