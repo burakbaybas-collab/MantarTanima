@@ -29,6 +29,30 @@ from torch.utils.data import DataLoader, Sampler
 from PIL import Image, ImageFile
 from torchvision import datasets, transforms
 
+class KaynakStiliniSil:
+    """E-06: Fotoğrafın kaynağını ele veren izleri (boyut, JPEG sıkıştırması) rastgele bozar.
+    E-03 ve E-05'te yeni türler yalnızca iNaturalist 'medium' (500 px) fotoğraflarla eğitildiği için
+    model 'iNat görünümlü fotoğraf = yeni tür' kısayolunu öğrendi. Her fotoğraf rastgele bir boya
+    küçültülüp rastgele kalitede yeniden sıkıştırılınca bu ipucu ortadan kalkar."""
+
+    def __init__(self, p=0.8, kenar=(280, 640), kalite=(55, 95)):
+        self.p, self.kenar, self.kalite = p, kenar, kalite
+
+    def __call__(self, img):
+        if random.random() > self.p:
+            return img
+        import io
+        from PIL import Image
+        hedef = random.randint(*self.kenar)
+        if max(img.size) > hedef:
+            img = img.copy()
+            img.thumbnail((hedef, hedef), random.choice([Image.BILINEAR, Image.BICUBIC, Image.LANCZOS]))
+        b = io.BytesIO()
+        img.save(b, "JPEG", quality=random.randint(*self.kalite))
+        b.seek(0)
+        return Image.open(b).convert("RGB")
+
+
 # Yarım inmiş / bozuk birkaç fotoğraf yüzünden eğitim durmasın
 ImageFile.LOAD_TRUNCATED_IMAGES = True
 
@@ -291,6 +315,7 @@ def main():
     ap.add_argument("--species", default="app/src/main/assets/species.tsv")
     ap.add_argument("--only", default="", help="Yalnızca bu dosyadaki türler (satır başına kimlik)")
     ap.add_argument("--ft-share", type=float, default=0.7, help="Tür başına en fazla FungiTastic payı")
+    ap.add_argument("--style-aug", action="store_true", help="Kaynak stilini silen boyut/JPEG artırması (E-06)")
     ap.add_argument("--europe-only-gbif", default="", help="Bu dosyadaki türlerde yalnızca Avrupa/Türkiye GBIF fotoğrafları")
     ap.add_argument("--data", default="training/data")
     ap.add_argument("--own", default="training/own")
@@ -388,13 +413,15 @@ def main():
     model.to(DEVICE)
 
     norm = transforms.Normalize(mean, std)
-    train_tf = transforms.Compose([
+    train_tf = transforms.Compose(([KaynakStiliniSil()] if args.style_aug else []) + [
         transforms.RandomResizedCrop(IMG, scale=(0.45, 1.0)),
         transforms.RandomHorizontalFlip(),
         transforms.RandomRotation(15),
         transforms.ColorJitter(0.25, 0.25, 0.2, 0.03),
         transforms.ToTensor(), norm,
     ])
+    if args.style_aug:
+        print("Kaynak stili silme (boyut + JPEG) açık", flush=True)
     # Uygulama fotoğrafı kırpmadan 224x224'e küçültür; doğrulama da aynısını yapar
     val_tf = transforms.Compose([transforms.Resize((IMG, IMG)), transforms.ToTensor(), norm])
 

@@ -33,8 +33,8 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-05"                         # protokol: eğitim numarası
-OUT = WORK / "out_E05"
+EGITIM = "E-06"                         # protokol: eğitim numarası
+OUT = WORK / "out_E06"
 TURLER = "training/turler_E05.txt"      # E-04 türleri + 58 yeni tür (Avrupa verisi)
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
@@ -212,13 +212,13 @@ def step_own():
 
 def step_train():
     print("== 3) Eğitim başlıyor ==", flush=True)
-    print(f"Eğitim {EGITIM}: {TURLER}, FungiTastic tavanı %{float(FT_SHARE) * 100:.0f}, çıktı {OUT}", flush=True)
+    print(f"Eğitim {EGITIM}: {TURLER}, FungiTastic tavanı %{float(FT_SHARE) * 100:.0f}, kaynak stili silme açık, çıktı {OUT}", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONUTF8="1", HF_HUB_DISABLE_SYMLINKS_WARNING="1")
     ckpt = OUT / "ckpt.pt"
     cmd = [
         sys.executable, "training/train_fungi.py",
-        "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE, "--europe-only-gbif", YENI,
+        "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE, "--europe-only-gbif", YENI, "--style-aug",
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
