@@ -50,7 +50,6 @@ lactarius_serifluus
 coprinopsis_melanthina
 clitocybe_rivulosa
 mutinus_ravenelii
-stereum_ostrea
 mycosarcoma_maydis
 hemitrichia_decipiens
 lanmaoa_fragrans

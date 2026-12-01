@@ -934,7 +934,6 @@ sphaerobolus_stellatus
 spongiporus_floriformis
 steccherinum_ochraceum
 stereum_hirsutum
-stereum_ostrea
 stereum_rugosum
 stereum_sanguinolentum
 stereum_subtomentosum
