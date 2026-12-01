@@ -2,6 +2,8 @@ name: Üç fotoğraf birleştirme testi
 
 on:
   workflow_dispatch:
+    inputs:
+      stil: {description: "1 = test fotoğraflarını GBIF tarzına çevir (teşhis)", default: ""}
 
 permissions:
   contents: read
@@ -83,7 +85,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q ai-edge-litert requests pillow numpy
-      - run: python training/fusion_test.py --infer --obs obs.json --shard ${{ matrix.shard }} --shards 6 --out probs_${{ matrix.shard }}.npz
+      - env: {STIL_TEST: "${{ inputs.stil }}"}
+        run: python training/fusion_test.py --infer --obs obs.json --shard ${{ matrix.shard }} --shards 6 --out probs_${{ matrix.shard }}.npz
       - uses: actions/upload-artifact@v4
         with:
           name: probs-${{ matrix.shard }}

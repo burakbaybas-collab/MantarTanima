@@ -85,7 +85,12 @@ def infer(args):
             try:
                 r = requests.get(url, headers=HEADERS, timeout=60)
                 if r.status_code == 200:
-                    return Image.open(io.BytesIO(r.content)).convert("RGB")
+                    im = Image.open(io.BytesIO(r.content)).convert("RGB")
+                    if os.environ.get("STIL_TEST"):  # GBIF tarzı: uzun kenar 448, yeniden JPEG
+                        im.thumbnail((448, 448), Image.BILINEAR)
+                        b = io.BytesIO(); im.save(b, "JPEG", quality=80); b.seek(0)
+                        im = Image.open(b).convert("RGB")
+                    return im
             except Exception:  # noqa: BLE001
                 time.sleep(2)
         return None
