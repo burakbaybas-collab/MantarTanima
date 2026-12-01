@@ -1,0 +1,14 @@
+mutinus_ravenelii data: 499 foto, uzun kenar medyan 500
+mutinus_ravenelii data_gbif: 0
+mycosarcoma_maydis data: 494 foto, uzun kenar medyan 500
+mycosarcoma_maydis data_gbif: 0
+hemitrichia_decipiens data: 497 foto, uzun kenar medyan 500
+hemitrichia_decipiens data_gbif: 0
+lanmaoa_fragrans data: 207 foto, uzun kenar medyan 500
+lanmaoa_fragrans data_gbif: 0
+lachnum_virgineum data: 202 foto, uzun kenar medyan 500
+lachnum_virgineum data_gbif: 0
+russula_adusta data: 223 foto, uzun kenar medyan 500
+russula_adusta data_gbif: 0
+metatrichia_floriformis data: 210 foto, uzun kenar medyan 500
+metatrichia_floriformis data_gbif: 0
