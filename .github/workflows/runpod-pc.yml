@@ -1,0 +1,112 @@
+name: E-06 eğitimi (RunPod, bilgisayardaki eğitimin aynısı)
+
+# Bilgisayarda çalışan egit_pc.py'yi RunPod'daki bir GPU sunucusunda çalıştırır.
+# Bitince 4 dosyayı pc-egitim sürümüne koyar ve modeli aday dalına aktarır (pc-model.yml).
+# Ana uygulamaya dokunmaz. Gizli anahtar: RUNPOD_API_KEY
+
+on:
+  workflow_dispatch:
+    inputs:
+      deneme: {description: "Hız denemesi (tam eğitim yerine)", type: boolean, default: false}
+      dal: {description: "Aday dalı", default: "aday-E06"}
+      min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: {group: gpu-egitimi, cancel-in-progress: false}
+
+env:
+  RUN_TAG: runpod-pc-${{ github.run_id }}
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - name: RunPod bakiyesi
+        env: {RP_KEY: "${{ secrets.RUNPOD_API_KEY }}"}
+        run: |
+          B=$(curl -sS -H "Content-Type: application/json" -H "Authorization: Bearer $RP_KEY" \
+            -d '{"query":"query { myself { clientBalance } }"}' https://api.runpod.io/graphql \
+            | python3 -c "import sys,json; print(json.load(sys.stdin)['data']['myself']['clientBalance'])")
+          echo "### RunPod bakiyesi: $B USD" | tee -a $GITHUB_STEP_SUMMARY
+          python3 -c "import sys; sys.exit(0 if float('$B') >= float('${{ inputs.min_balance }}') else 1)" || { echo "Bakiye yetersiz"; exit 1; }
+
+      - name: Sonuç sürümü
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release create "$RUN_TAG" -R "$GITHUB_REPOSITORY" --title "RunPod eğitimi (geçici)" --notes "geçici" --prerelease
+
+      - name: GPU sunucusu aç, eğitimi bekle
+        env:
+          RP_KEY: ${{ secrets.RUNPOD_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export START_CMD="mkdir -p /work && curl -sSL https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/training/runpod_pc.sh -o /work/job.sh && bash /work/job.sh"
+          export DEADLINE=$(( $(date +%s) + 335 * 60 ))
+          export DENEME=${{ inputs.deneme && '1' || '0' }}
+          body() { python3 - "$1" "$2" <<'PY'
+          import json, os, sys
+          print(json.dumps({"name": "fungilens-" + os.environ["GITHUB_RUN_ID"],
+            "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404", "cloud": sys.argv[2],
+            "gpu": {"id": sys.argv[1], "count": 1, "minRamPerGpu": 32, "minVcpuCountPerGpu": 16, "minCudaVersion": "12.8"},
+            "disk": 220, "entrypoint": ["bash", "-c"], "cmd": [os.environ["START_CMD"]],
+            "env": {k: os.environ[k] for k in ("RUN_TAG", "GH_TOKEN", "RP_KEY", "DEADLINE", "DENEME")} | {"REPO": os.environ["GITHUB_REPOSITORY"]}}))
+          PY
+          }
+          GPUS=("NVIDIA GeForce RTX 4090" "NVIDIA GeForce RTX 5090" "NVIDIA L40S" "NVIDIA RTX 6000 Ada Generation" "NVIDIA RTX A6000" "NVIDIA A40")
+          kill_pod() { curl -sS -X DELETE -H "Authorization: Bearer $RP_KEY" "https://api.runpod.io/v2/pods/$1" >/dev/null || true; }
+          open_pod() {
+            for TRY in 1 2 3; do for CLOUD in COMMUNITY SECURE; do for GPU in "${GPUS[@]}"; do
+              RESP=$(curl -sS -w '\n%{http_code}' -X POST https://api.runpod.io/v2/pods -H "Authorization: Bearer $RP_KEY" \
+                -H "Content-Type: application/json" --data "$(body "$GPU" $CLOUD)")
+              CODE=$(echo "$RESP" | tail -n1); B=$(echo "$RESP" | sed '$d')
+              echo "$CLOUD / $GPU: HTTP $CODE $(echo "$B" | head -c 150)"
+              if [ "$CODE" = 200 ] || [ "$CODE" = 201 ]; then
+                POD_ID=$(echo "$B" | python3 -c "import sys,json; print(json.load(sys.stdin)['id'])")
+                echo "### Sunucu: $GPU ($CLOUD), $(echo "$B" | python3 -c "import sys,json; print(json.load(sys.stdin).get('costPerHr','?'))") USD/saat" | tee -a $GITHUB_STEP_SUMMARY
+                echo "$POD_ID" >> /tmp/podlar.txt; return 0; fi
+              case "$CODE" in 401|403) echo "API anahtarı yetkisiz"; exit 1;; esac
+            done; done; sleep 60; done
+            echo "Uygun GPU bulunamadı"; exit 1
+          }
+          START=$(date +%s)
+          for ATTEMPT in 1 2 3; do
+            open_pod; RESULT=""
+            while true; do
+              sleep 120
+              A=$(gh release view "$RUN_TAG" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' | tr '\n' ' ')
+              E=$(( ($(date +%s) - START) / 60 ))
+              echo "$E dk | $A"
+              case "$A" in *ilerleme.log*) gh release download "$RUN_TAG" -R "$GITHUB_REPOSITORY" -p ilerleme.log -D /tmp --clobber >/dev/null 2>&1 && tail -n 2 /tmp/ilerleme.log | sed 's/^/    > /';; esac
+              case "$A" in *basarili.txt*) RESULT=ok; break;; *hata.txt*) RESULT=hata; break;; *gpuyok.txt*) RESULT=gpuyok; break;; esac
+              [ $E -gt 345 ] && { RESULT=sure; break; }
+            done
+            [ "$RESULT" != gpuyok ] && break
+            kill_pod "$POD_ID"
+            for X in $(gh release view "$RUN_TAG" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name'); do gh release delete-asset "$RUN_TAG" "$X" -R "$GITHUB_REPOSITORY" --yes || true; done
+          done
+          echo "RESULT=$RESULT" >> $GITHUB_ENV
+
+      - name: Sunucuları kapat (her durumda)
+        if: always()
+        env: {RP_KEY: "${{ secrets.RUNPOD_API_KEY }}"}
+        run: |
+          for P in $(cat /tmp/podlar.txt 2>/dev/null); do curl -sS -X DELETE -H "Authorization: Bearer $RP_KEY" "https://api.runpod.io/v2/pods/$P" || true; done
+
+      - name: Sonuçları pc-egitim'e koy, aday dalına aktar
+        if: always()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          R=$GITHUB_REPOSITORY; mkdir s && gh release download "$RUN_TAG" -R $R -D s || true
+          ls -la s; echo "----- günlük -----"; tail -n 80 s/egitim.log | tr '\r' '\n' | tail -n 60 || true
+          tail -n 40 s/egitim.log | tr '\r' '\n' | tail -n 25 | sed 's/^/    /' >> $GITHUB_STEP_SUMMARY || true
+          [ -f s/basarili.txt ] && [ "${{ inputs.deneme }}" != true ] || { echo "Tam sonuç yok ($RESULT)"; [ -f s/basarili.txt ]; exit $?; }
+          for f in best_model.pt per_class.json rapor_fungi.md temperature.txt; do
+            gh release delete-asset pc-egitim $f -R $R --yes || true
+            gh release upload pc-egitim s/$f -R $R
+          done
+          gh workflow run pc-model.yml -R $R --ref main -f aday=true -f dal=${{ inputs.dal }}
+          gh release delete "$RUN_TAG" -R $R --yes --cleanup-tag || true

@@ -216,6 +216,10 @@ def step_train():
     OUT.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONUTF8="1", HF_HUB_DISABLE_SYMLINKS_WARNING="1")
     ckpt = OUT / "ckpt.pt"
+    hours = HOURS
+    if os.environ.get("EGITIM_BITIS"):  # RunPod: eğitim bu saatten (epoch saniye) önce bitsin
+        hours = max(0.5, (float(os.environ["EGITIM_BITIS"]) - time.time()) / 3600)
+        print(f"  Süre sınırı: {hours:.1f} saat", flush=True)
     cmd = [
         sys.executable, "training/train_fungi.py",
         "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE, "--europe-only-gbif", YENI, "--style-aug",
@@ -223,7 +227,7 @@ def step_train():
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
         "--limit-per-class", str(PER_SPECIES), "--head-epochs", "1",
-        "--max-epochs", str(EPOCHS), "--patience", "3", "--hours", str(HOURS), "--per-epoch", str(PER_EPOCH),
+        "--max-epochs", str(EPOCHS), "--patience", "3", "--hours", f"{hours:.2f}", "--per-epoch", str(PER_EPOCH),
         "--out", str(OUT), "--report", str(OUT / "rapor_fungi.md"), "--ckpt", str(ckpt),
         "--final", "--no-export",
     ]

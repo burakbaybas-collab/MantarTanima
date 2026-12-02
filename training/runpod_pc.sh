@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+# RunPod'da bilgisayardaki eğitimin (egit_pc.py) aynısını çalıştırır.
+# runpod-pc.yml başlatır. Ortam: REPO, RUN_TAG, GH_TOKEN, RP_KEY, RUNPOD_POD_ID, DEADLINE, DENEME
+# Sonuç dosyaları "$RUN_TAG" sürümüne yüklenir; iş bitince sunucu kendini kapatır.
+LOG=/work/egitim.log
+mkdir -p /work
+exec > >(tee -a "$LOG") 2>&1
+API="https://api.github.com/repos/$REPO"
+AUTH="Authorization: Bearer $GH_TOKEN"
+export FUNGILENS_KOK=/work/FungiLens PYTHONUTF8=1
+OUT=$FUNGILENS_KOK/egitim/out_E06
+
+upload() {
+  [ -f "$1" ] || return 0
+  for i in 1 2 3 4 5 6 7 8; do
+    curl -sS --retry 3 -X POST -H "$AUTH" -H "Content-Type: application/octet-stream" \
+      --data-binary @"$1" "https://uploads.github.com/repos/$REPO/releases/$RELEASE_ID/assets?name=$2" >/dev/null && return 0
+    echo "Yükleme denemesi $i başarısız: $2"; sleep $((i * 15))
+  done
+}
+finish() {
+  echo "=== Bitiş: $1 ($(date -u)) ==="
+  for f in best_model.pt per_class.json rapor_fungi.md temperature.txt; do upload "$OUT/$f" "$f"; done
+  echo "$1" > /work/durum.txt
+  upload "$LOG" egitim.log
+  upload /work/durum.txt "$1.txt"
+  curl -sS -X DELETE -H "Authorization: Bearer $RP_KEY" "https://api.runpod.io/v2/pods/$RUNPOD_POD_ID" || true
+  sleep 600
+}
+
+echo "=== Başlangıç: $(date -u), GPU: $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader) ==="
+echo "CPU: $(nproc), disk: $(df -h /work | tail -1)"
+RELEASE_ID=$(curl -sS -H "$AUTH" "$API/releases/tags/$RUN_TAG" | python -c "import sys,json; print(json.load(sys.stdin)['id'])")
+
+python -c "import torch,sys; sys.exit(0 if torch.cuda.is_available() else 1)" || finish gpuyok
+
+( while true; do sleep 600
+    tail -n 60 "$LOG" | tr '\r' '\n' | tail -n 40 > /work/ilerleme.log
+    for ID in $(curl -sS -H "$AUTH" "$API/releases/$RELEASE_ID/assets" | python -c "import sys,json; print(' '.join(str(a['id']) for a in json.load(sys.stdin) if a['name']=='ilerleme.log'))"); do
+      curl -sS -X DELETE -H "$AUTH" "$API/releases/assets/$ID" >/dev/null; done
+    upload /work/ilerleme.log ilerleme.log
+  done ) &
+
+pip install -q timm requests pillow numpy || finish hata
+
+# Ana paketleri (temizlik.py'nin bilgisayara indirdikleri) paralel indir
+mkdir -p $FUNGILENS_KOK/veri && cd $FUNGILENS_KOK/veri
+curl -sS -H "$AUTH" "$API/releases/tags/egitim-verisi" | python -c "
+import sys,json
+for a in json.load(sys.stdin)['assets']:
+    n=a['name']
+    if n.startswith('veri-inat-') or n.startswith('veri-ft.tar.part-'): print(a['url'], n)" > liste.txt
+echo "Ana paket sayısı: $(wc -l < liste.txt)"
+t0=$(date +%s)
+cat liste.txt | xargs -P 8 -n 2 sh -c 'curl -sSL --retry 8 --retry-all-errors -H "$0" -H "Accept: application/octet-stream" "$1" -o "$2" || echo "HATA $2"' "$AUTH" || true
+# xargs ile parametre sırası: $0=AUTH, $1=url, $2=ad
+echo "İndirme bitti: $(( ($(date +%s) - t0) / 60 )) dk, $(du -sh . | cut -f1)"
+
+cd /work
+curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/egit_pc.py" -o egit_pc.py || finish hata
+# Eğitim, GitHub işinin süresi dolmadan bitsin (sonuçların yüklenmesi için 25 dk pay)
+export EGITIM_BITIS=$(( DEADLINE - 30 * 60 ))  # sonuçların yüklenmesi için 30 dk pay
+if [ "$DENEME" = "1" ]; then python egit_pc.py --deneme && finish basarili || finish hata
+else python egit_pc.py && finish basarili || finish hata; fi
