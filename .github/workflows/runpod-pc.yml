@@ -28,9 +28,10 @@ jobs:
       - name: RunPod bakiyesi
         env: {RP_KEY: "${{ secrets.RUNPOD_API_KEY }}"}
         run: |
-          B=$(curl -sS -H "Content-Type: application/json" -H "Authorization: Bearer $RP_KEY" \
-            -d '{"query":"query { myself { clientBalance } }"}' https://api.runpod.io/graphql \
-            | python3 -c "import sys,json; print(json.load(sys.stdin)['data']['myself']['clientBalance'])")
+          RESP=$(curl -sS -H "Content-Type: application/json" -H "Authorization: Bearer $RP_KEY" \
+            -d '{"query":"query { myself { clientBalance } }"}' https://api.runpod.io/graphql)
+          B=$(echo "$RESP" | python3 -c "import sys,json; print(json.load(sys.stdin)['data']['myself']['clientBalance'])") \
+            || { echo "RunPod yanıtı: $(echo "$RESP" | head -c 300)"; echo "Anahtar uzunluğu: ${#RP_KEY}"; exit 1; }
           echo "### RunPod bakiyesi: $B USD" | tee -a $GITHUB_STEP_SUMMARY
           python3 -c "import sys; sys.exit(0 if float('$B') >= float('${{ inputs.min_balance }}') else 1)" || { echo "Bakiye yetersiz"; exit 1; }
 
