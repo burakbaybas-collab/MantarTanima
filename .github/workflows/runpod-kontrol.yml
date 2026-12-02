@@ -9,5 +9,4 @@ jobs:
           echo "uzunluk ${#RP_KEY}, baş: ${RP_KEY:0:4}"
           echo "graphql (Bearer):"; curl -sS -H "Content-Type: application/json" -H "Authorization: Bearer $RP_KEY" -d '{"query":"query { myself { clientBalance } }"}' https://api.runpod.io/graphql | head -c 300; echo
           echo "graphql (api_key):"; curl -sS -H "Content-Type: application/json" -d '{"query":"query { myself { clientBalance } }"}' "https://api.runpod.io/graphql?api_key=$RP_KEY" | head -c 300; echo
-          echo "rest v1 pods:"; curl -sS -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer $RP_KEY" https://rest.runpod.io/v1/pods
-          echo "rest v2 pods:"; curl -sS -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer $RP_KEY" https://api.runpod.io/v2/pods
+                    echo "v2 pods:"; curl -sS -w "\nHTTP %{http_code}\n" -H "Authorization: Bearer $RP_KEY" https://api.runpod.io/v2/pods | head -c 400; echo; echo "v2 user:"; curl -sS -w "\nHTTP %{http_code}\n" -H "Authorization: Bearer $RP_KEY" https://api.runpod.io/v2/user | head -c 400; echo; curl -sS -w "\nHTTP %{http_code}\n" -H "Authorization: Bearer $RP_KEY" https://api.runpod.io/v2/billing/balance | head -c 300
