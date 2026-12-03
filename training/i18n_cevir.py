@@ -76,7 +76,11 @@ def translate(a):
     import torch
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
     torch.set_num_threads(os.cpu_count() or 4)
-    if a.hedef in ("en", "zh"):  # Çince: opus-mt-en-zh zayıf kaldı, NLLB kullanılır (İngilizce kaynaktan)
+    if a.hedef == "zh":  # opus-mt-en-zh zayıf, NLLB'nin sözlüğünde bazı Çince karakterler yok (橄榄, 肾 düşüyor)
+        name = "Helsinki-NLP/opus-mt-tc-big-en-zh"
+        tok = AutoTokenizer.from_pretrained(name)
+        gen_kw = {}
+    elif a.hedef == "en":
         name = "facebook/nllb-200-distilled-1.3B"
         tok = AutoTokenizer.from_pretrained(name, src_lang=NLLB["tr" if a.hedef == "en" else "en"])
         gen_kw = {"forced_bos_token_id": tok.convert_tokens_to_ids(NLLB[a.hedef])}
@@ -106,7 +110,7 @@ def translate(a):
     for i in range(0, len(segs), B):
         batch = segs[i:i + B]
         mk = [mask(s) for s in batch]
-        pre = ""
+        pre = ">>cmn_Hans<< " if a.hedef == "zh" else ""  # çok hedefli model: basitleştirilmiş Çince
         # Çincede nadir karakterler bayt parçalarından oluşur; tekrar cezası bu parçaları engelleyip karakter düşürüyor
         rep_kw = {} if a.hedef == "zh" else {"no_repeat_ngram_size": 3, "repetition_penalty": 1.15}
         enc = tok([pre + m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
