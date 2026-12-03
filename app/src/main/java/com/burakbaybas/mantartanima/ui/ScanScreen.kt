@@ -192,7 +192,7 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
                 fontSize = 30.sp, fontWeight = FontWeight.ExtraBold,
             )
             Spacer(Modifier.height(4.dp))
-            Text(t("Tanımlanıyor"), color = Deep, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+            Text(if (found != null) t("Tanımlandı") else t("Tanımlanıyor"), color = Deep, fontWeight = FontWeight.Bold, fontSize = 20.sp)
             Spacer(Modifier.height(16.dp))
 
             // Yuvarlak mercek: foto daire içinde akar, çevresinde dönen yeşil halka (logodaki büyüteç gibi)

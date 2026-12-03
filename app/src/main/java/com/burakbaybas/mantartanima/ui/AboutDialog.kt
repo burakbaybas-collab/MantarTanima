@@ -197,10 +197,6 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                 Spacer(Modifier.height(8.dp))
                 var showCredits by remember { mutableStateOf(false) }
                 LinkBox(Icons.Outlined.PhotoLibrary, t("Kaynaklar ve lisanslar")) { showCredits = true }
-                if (onOpenTutorial != null) {
-                    Spacer(Modifier.height(8.dp))
-                    LinkBox(Icons.Outlined.Info, t("Nasıl kullanılır?")) { onOpenTutorial() }
-                }
                 if (showCredits) PhotoCreditsDialog { showCredits = false }
             }
         }
