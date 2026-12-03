@@ -15,10 +15,13 @@ import java.util.Locale
 /**
  * Bulunulan ülkeye göre acil arama ve zehir danışma numaraları.
  *
- * Ülke sırasıyla şuradan bulunur:
- *  1. Konum koordinatı -> Geocoder ülke kodu (internet gerekir; bulunan ülke saklanır)
- *  2. Telefonun bağlı olduğu şebekenin ülkesi (internetsiz çalışır, yurt dışında o ülkeyi verir)
- *  3. SIM kartın ülkesi, 4. telefonun dil/bölge ayarı
+ * Uygulama DİLİNDEN bağımsızdır: İngilizce kullanan biri Türkiye'deyse Türkiye'nin numaralarını görür.
+ * Ülke sırasıyla şuradan bulunur ([chooseCountry]):
+ *  1. Son 2 saatteki konum koordinatı -> Geocoder ülke kodu (internet gerekir)
+ *  2. Telefonun bağlı olduğu şebekenin ülkesi (internetsiz çalışır, yurt dışında dolaşımda o ülkeyi verir)
+ *  3. SIM kartın ülkesi, 4. telefonun bölge ayarı
+ * Uygulama her öne geldiğinde ([refresh], MainActivity.onResume) yeniden bakılır; yolculukta uygulama
+ * kapatılmasa da ülke güncellenir.
  * Listede olmayan ülkede 112 gösterilir (GSM telefonlarda dünyanın çoğu yerinde yerel acil hatta yönlenir).
  * Kaynak: Vikipedi "Acil telefon numaraları listesi" (ambulans / genel acil numarası).
  */
@@ -80,12 +83,21 @@ object EmergencyNumbers {
     /** Kaydedilmiş ya da şebekeden okunan ülkeyle hemen başlat (ağ/konum beklemeden). */
     fun init(context: Context) {
         val saved = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(KEY, null)
-        current = numbersFor(saved ?: offlineCountry(context) ?: "")
+        // Açılışta önce şebeke ülkesi (şu an bulunulan yer); yoksa son kaydedilen ülke
+        val tm = context.getSystemService(Context.TELEPHONY_SERVICE) as? TelephonyManager
+        current = numbersFor(chooseCountry(null, runCatching { tm?.networkCountryIso }.getOrNull(), saved, null)
+            ?: offlineCountry(context) ?: "")
     }
 
     /** Koordinattan ülkeyi bulur; bulunamazsa şebeke/SIM ülkesine düşer. Arka planda çağrılır. */
     suspend fun refresh(context: Context) = withContext(Dispatchers.IO) {
-        val iso = fromLocation(context) ?: offlineCountry(context) ?: return@withContext
+        val tm = context.getSystemService(Context.TELEPHONY_SERVICE) as? TelephonyManager
+        val iso = chooseCountry(
+            location = fromLocation(context),
+            network = runCatching { tm?.networkCountryIso }.getOrNull(),
+            sim = runCatching { tm?.simCountryIso }.getOrNull(),
+            locale = Locale.getDefault().country,
+        ) ?: return@withContext
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, iso).apply()
         current = numbersFor(iso)
     }
@@ -98,13 +110,22 @@ object EmergencyNumbers {
         }
     }
 
+    /** Ülke seçimi: taze konum > şebeke > SIM > bölge ayarı. Geçersiz/boş değerler atlanır. */
+    internal fun chooseCountry(location: String?, network: String?, sim: String?, locale: String?): String? =
+        listOf(location, network, sim, locale)
+            .map { it?.trim()?.uppercase(Locale.ROOT).orEmpty() }
+            .firstOrNull { it.length == 2 && it.all { c -> c in 'A'..'Z' } }
+
+    /** Konum bundan eskiyse kullanılmaz: uçakla gelindiğinde son konum hâlâ önceki ülkede olabilir. */
+    private const val MAX_FIX_AGE_MS = 2 * 3600_000L
+
     @SuppressLint("MissingPermission")
     private fun fromLocation(context: Context): String? {
         if (!PlaceFinder.hasPermission(context)) return null
         val lm = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager ?: return null
         val loc = listOf(LocationManager.NETWORK_PROVIDER, LocationManager.GPS_PROVIDER, LocationManager.PASSIVE_PROVIDER)
             .mapNotNull { runCatching { lm.getLastKnownLocation(it) }.getOrNull() }
-            .filter { System.currentTimeMillis() - it.time < 24 * 3600_000L }
+            .filter { System.currentTimeMillis() - it.time < MAX_FIX_AGE_MS }
             .maxByOrNull { it.time } ?: return null
         return geocode(context, loc.latitude, loc.longitude)
     }
@@ -119,10 +140,7 @@ object EmergencyNumbers {
 
     private fun offlineCountry(context: Context): String? {
         val tm = context.getSystemService(Context.TELEPHONY_SERVICE) as? TelephonyManager
-        return listOfNotNull(
-            runCatching { tm?.networkCountryIso }.getOrNull(),
-            runCatching { tm?.simCountryIso }.getOrNull(),
-            Locale.getDefault().country,
-        ).map { it.uppercase(Locale.ROOT) }.firstOrNull { it.length == 2 }
+        return chooseCountry(null, runCatching { tm?.networkCountryIso }.getOrNull(),
+            runCatching { tm?.simCountryIso }.getOrNull(), Locale.getDefault().country)
     }
 }

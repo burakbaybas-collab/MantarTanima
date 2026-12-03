@@ -33,4 +33,20 @@ class EmergencyNumbersTest {
         assertEquals("112", EmergencyNumbers.numbersFor("").emergency)
         assertNull(EmergencyNumbers.numbersFor("ZZ").poison)
     }
+
+    // Ülke seçimi uygulama dilinden bağımsızdır; yalnızca konum, şebeke, SIM ve bölge ayarına bakılır.
+    @Test fun freshLocationWinsOverEverything() {
+        assertEquals("DE", EmergencyNumbers.chooseCountry("de", "tr", "tr", "TR"))
+    }
+
+    @Test fun travellerWithoutLocationGetsTheNetworkCountry() {
+        // Türk SIM'li telefon Almanya'da dolaşımda, konum izni yok: Almanya
+        assertEquals("DE", EmergencyNumbers.chooseCountry(null, "de", "tr", "TR"))
+    }
+
+    @Test fun fallsBackToSimThenRegion() {
+        assertEquals("TR", EmergencyNumbers.chooseCountry(null, "", "tr", "US"))
+        assertEquals("US", EmergencyNumbers.chooseCountry(null, null, null, "US"))
+        assertEquals(null, EmergencyNumbers.chooseCountry(null, "", " ", "1"))
+    }
 }

@@ -2,6 +2,8 @@ package com.burakbaybas.mantartanima
 
 import com.burakbaybas.mantartanima.data.t
 import android.net.Uri
+import kotlinx.coroutines.launch
+import androidx.lifecycle.lifecycleScope
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
@@ -55,6 +57,14 @@ import com.burakbaybas.mantartanima.data.HistoryEntry
 import com.burakbaybas.mantartanima.ui.theme.MantarTanimaTheme
 
 class MainActivity : ComponentActivity() {
+    /** Uygulama her öne geldiğinde acil numaraların ülkesi yeniden belirlenir (yolculukta kapatılmasa da güncel kalsın). */
+    override fun onResume() {
+        super.onResume()
+        lifecycleScope.launch {
+            com.burakbaybas.mantartanima.data.EmergencyNumbers.refresh(this@MainActivity)
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge(
@@ -82,8 +92,6 @@ class MainActivity : ComponentActivity() {
                     mutableStateOf(com.burakbaybas.mantartanima.data.I18n.isChosen(context))
                 }
                 var accepted by remember { mutableStateOf(Disclaimer.isAccepted(context)) }
-                // Acil numaralar için ülke: konum koordinatı (varsa) ya da şebeke ülkesi
-                LaunchedEffect(Unit) { com.burakbaybas.mantartanima.data.EmergencyNumbers.refresh(context) }
                 if (!langChosen) {
                     com.burakbaybas.mantartanima.ui.LanguageScreen(onChosen = { langChosen = true })
                 } else if (!accepted) {
