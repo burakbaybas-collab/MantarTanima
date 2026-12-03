@@ -86,11 +86,17 @@ def translate(a):
         def rep(m):
             w = m.group(1)
             if w.split()[0] in genera:
+                if w.endswith(" species"):
+                    keep.append(w.split()[0]); return f"[{len(keep)}] species"
                 keep.append(w); return f"[{len(keep)}]"
             return w
         return latin.sub(rep, s), keep
 
     out, B = {}, 16
+    for s in segs:  # yalnızca Latince ad (ve noktalama) olan parçalar çevrilmez
+        if not re.sub(r"\[\d+\]|[\s/,.()-]", "", mask(s)[0]):
+            out[s] = s
+    segs = [s for s in segs if s not in out]
     for i in range(0, len(segs), B):
         batch = segs[i:i + B]
         mk = [mask(s) for s in batch]
