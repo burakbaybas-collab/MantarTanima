@@ -118,7 +118,9 @@ fun DisclaimerScreen(onAccept: () -> Unit) {
                 Bullet(t("Bir mantarın yenilebilir olduğuna asla yalnızca bu uygulamaya bakarak karar vermeyin."))
                 Bullet(t("Bazı ölümcül zehirli türler, yenen türlere çok benzer. Köygöçüren gibi türlerde tek bir mantar ölüme yol açabilir."))
                 Bullet(t("Toplanan mantarları tüketmeden önce mutlaka bir mantar uzmanına gösterin."))
-                Bullet(t("Zehirlenme şüphesinde vakit kaybetmeden 112'yi veya Ulusal Zehir Danışma Merkezi'ni (114) arayın."))
+                val em = com.burakbaybas.mantartanima.data.EmergencyNumbers.current
+                Bullet(t("Zehirlenme şüphesinde vakit kaybetmeden acil numarayı ({0}) arayın.", em.emergency) +
+                    (em.poison?.let { " " + t("Zehir danışma hattı: {0}.", it) } ?: ""))
 
                 Spacer(Modifier.height(10.dp))
                 Row(

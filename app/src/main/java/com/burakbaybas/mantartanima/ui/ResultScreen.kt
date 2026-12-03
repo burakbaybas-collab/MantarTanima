@@ -428,17 +428,20 @@ private fun PoisoningBox(sy: Syndrome) {
         PoisonLine(t("Zehir"), sy.toxin)
         PoisonLine(t("Belirtiler başlar"), sy.onset)
         PoisonLine(t("Belirtiler"), sy.symptoms)
-        PoisonLine(t("İlk yardım"), t("Belirtileri beklemeden 112'yi arayın; Ulusal Zehir Danışma Merkezi 114. Kalan mantarı ve yemek artığını saklayın, aynı yemeği yiyen herkes başvursun. Kendiliğinizden kusturmaya çalışmayın."))
+        val em = com.burakbaybas.mantartanima.data.EmergencyNumbers.current
+        PoisonLine(t("İlk yardım"), t("Belirtileri beklemeden acil numarayı ({0}) arayın.", em.emergency) +
+            (em.poison?.let { " " + t("Zehir danışma hattı: {0}.", it) } ?: "") + " " +
+            t("Kalan mantarı ve yemek artığını saklayın, aynı yemeği yiyen herkes başvursun. Kendiliğinizden kusturmaya çalışmayın."))
         Spacer(Modifier.height(6.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            // 114 yalnızca Türkiye'deki Ulusal Zehir Danışma Merkezi; diğer dillerde yalnızca 112 gösterilir
-            (if (com.burakbaybas.mantartanima.data.I18n.lang == "tr") listOf("112", "114") else listOf("112")).forEach { n ->
+            // Numaralar bulunulan ülkeye göre (EmergencyNumbers); zehir hattı yalnızca ulusal hattı olan ülkelerde
+            listOfNotNull(em.emergency, em.poison).forEach { n ->
                 OutlinedButton(onClick = {
                     runCatching { context.startActivity(Intent(Intent.ACTION_DIAL, Uri.parse("tel:$n"))) }
                 }) {
                     Icon(Icons.Filled.Call, null, Modifier.size(18.dp), tint = red)
                     Spacer(Modifier.width(6.dp))
-                    Text(if (n == "112") t("112'yi ara") else t("114'ü ara"), color = red)
+                    Text(if (n == em.emergency) t("Acil {0}", n) else t("Zehir hattı {0}", n), color = red)
                 }
             }
         }
@@ -584,7 +587,7 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
         e == Edibility.DEADLY -> V(
             t("ÖLÜMCÜL ZEHİRLİ – kesinlikle yemeyin"),
             if (low) t("Model tam emin değil, ancak bu mantarı kesinlikle tüketmeyin.")
-            else t("Bu mantarı kesinlikle tüketmeyin. Zehirlenme şüphesinde 112'yi arayın."),
+            else t("Bu mantarı kesinlikle tüketmeyin. Zehirlenme şüphesinde acil numarayı ({0}) arayın.", com.burakbaybas.mantartanima.data.EmergencyNumbers.current.emergency),
             Edibility.DEADLY, st(Edibility.DEADLY).color, st(Edibility.DEADLY).background, st(Edibility.DEADLY).border)
         e == Edibility.POISONOUS -> V(
             t("ZEHİRLİ – yemeyin"),

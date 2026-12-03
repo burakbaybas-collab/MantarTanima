@@ -66,9 +66,12 @@ class MainActivity : ComponentActivity() {
                 val context = LocalContext.current
                 var langChosen by remember {
                     com.burakbaybas.mantartanima.data.I18n.init(context)
+                    com.burakbaybas.mantartanima.data.EmergencyNumbers.init(context)
                     mutableStateOf(com.burakbaybas.mantartanima.data.I18n.isChosen(context))
                 }
                 var accepted by remember { mutableStateOf(Disclaimer.isAccepted(context)) }
+                // Acil numaralar için ülke: konum koordinatı (varsa) ya da şebeke ülkesi
+                LaunchedEffect(Unit) { com.burakbaybas.mantartanima.data.EmergencyNumbers.refresh(context) }
                 if (!langChosen) {
                     com.burakbaybas.mantartanima.ui.LanguageScreen(onChosen = { langChosen = true })
                 } else if (!accepted) {

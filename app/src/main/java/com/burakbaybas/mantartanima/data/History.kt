@@ -152,6 +152,7 @@ object PlaceFinder {
         val loc = fromPhoto ?: deviceLocation(ctx)?.let {
             HistoryPlace(it.latitude, it.longitude, if (it.hasAccuracy()) it.accuracy else null, "cihaz", null)
         } ?: return null
+        EmergencyNumbers.setFromCoordinate(ctx, loc.lat, loc.lon)
         return loc.copy(name = placeName(ctx, loc.lat, loc.lon))
     }
 
