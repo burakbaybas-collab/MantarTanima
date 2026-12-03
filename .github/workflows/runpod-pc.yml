@@ -1,4 +1,4 @@
-name: E-06 eğitimi (RunPod, bilgisayardaki eğitimin aynısı)
+name: Model eğitimi (RunPod, egit_pc.py protokolü)
 
 # Bilgisayarda çalışan egit_pc.py'yi RunPod'daki bir GPU sunucusunda çalıştırır.
 # Bitince 4 dosyayı pc-egitim sürümüne koyar ve modeli aday dalına aktarır (pc-model.yml).
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       deneme: {description: "Hız denemesi (tam eğitim yerine)", type: boolean, default: false}
-      dal: {description: "Aday dalı", default: "aday-E06"}
+      dal: {description: "Aday dalı", default: "aday-E07"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
 
 permissions:

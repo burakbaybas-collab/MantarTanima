@@ -33,15 +33,16 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-06"                         # protokol: eğitim numarası
-OUT = WORK / "out_E06"
-TURLER = "training/turler_E05.txt"      # E-04 türleri + 58 yeni tür (Avrupa verisi)
+EGITIM = "E-07"                         # protokol: eğitim numarası
+OUT = WORK / "out_E07"
+TURLER = "training/turler_E07.txt"      # E-06 türleri (1057) + E-07 yeni türler (438)
+TUR_TABLOSU = "training/species_E07.tsv"  # uygulamadaki tür tablosu + E-07 yeni türlerin kimlikleri
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 450, 9, 60.0
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 300, 9, 60.0  # E-07: epoch başı tür tavanı 450->300 (1495 türde E-06 ile aynı süre)
 DENEME = "--deneme" in sys.argv
 
 
@@ -141,13 +142,21 @@ def step_data():
         for a in yama:
             if f'{a["name"]}:{a["updated_at"]}' in done:
                 continue  # daha önce uygulanmış paket
-            data = requests.get(a["browser_download_url"], timeout=600).content
-            with tarfile.open(fileobj=io.BytesIO(data)) as tf:
+            dst = VERI / a["name"]  # büyük yamalar belleğe değil diske indirilir
+            if not dst.exists() or dst.stat().st_size != a["size"]:
+                with requests.get(a["browser_download_url"], stream=True, timeout=600) as resp:
+                    resp.raise_for_status()
+                    with open(dst, "wb") as f:
+                        for chunk in resp.iter_content(1 << 20):
+                            f.write(chunk)
+            with tarfile.open(dst) as tf:
                 species = {m.name.split("/")[1] for m in tf.getmembers() if m.name.startswith("data/") and m.name.count("/") >= 2}
             for s in species:
                 shutil.rmtree(DATA / s, ignore_errors=True)
                 print(f"    {s} yenilendi", flush=True)
-            extract(io.BytesIO(data), a["name"])
+            with open(dst, "rb") as f:
+                extract(f, a["name"])
+            dst.unlink()
         yama_marker.write_text(stamp)
 
     # GBIF fotoğrafları (gbif-data.yml ile hazırlanır); paket değişince yeniden indirilir
@@ -222,7 +231,7 @@ def step_train():
         print(f"  Süre sınırı: {hours:.1f} saat", flush=True)
     cmd = [
         sys.executable, "training/train_fungi.py",
-        "--species", "app/src/main/assets/species.tsv", "--only", TURLER, "--ft-share", FT_SHARE, "--europe-only-gbif", YENI, "--style-aug",
+        "--species", TUR_TABLOSU, "--only", TURLER, "--ft-share", FT_SHARE, "--europe-only-gbif", YENI, "--style-aug",
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
