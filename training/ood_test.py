@@ -45,14 +45,22 @@ def collect(a):
             res = d.get("results", [])
             if not res:
                 break
+            why = Counter()
             for o in res:
                 n = (o.get("taxon") or {}).get("name", "")
-                if n.count(" ") != 1 or n.lower() in names or len(o.get("photos", [])) < 3 or per[n] >= 2:
-                    continue
+                if n.count(" ") != 1:
+                    why["tür değil"] += 1; continue
+                if n.lower() in names:
+                    why["listede"] += 1; continue
+                if len(o.get("photos") or o.get("observation_photos") or []) < 3:
+                    why["<3 foto"] += 1; continue
+                if per[n] >= 2:
+                    why["tür dolu"] += 1; continue
                 per[n] += 1
+                ph = o.get("photos") or [x["photo"] for x in o.get("observation_photos", [])]
                 out.append({"id": "_ood", "name": n, "obs": o["id"],
-                            "urls": [p["url"].replace("square", "medium") for p in o["photos"][:3]]})
-            print(f"{g} sayfa {page}: {len(out)} gözlem, {len(per)} tür", flush=True)
+                            "urls": [p["url"].replace("square", "medium") for p in ph[:3]]})
+            print(f"{g} sayfa {page}: {len(res)} sonuç {dict(why)} -> {len(out)} gözlem, {len(per)} tür", flush=True)
             if len(out) >= a.max:
                 break
         if len(out) >= a.max:
