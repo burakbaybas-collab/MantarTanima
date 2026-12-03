@@ -154,14 +154,18 @@ LANGS = ("de", "fr", "it", "es")
 # Mantar terimlerinin makine çevirisi sonrası düzeltilmesi (regex, yerine)
 FIX = {
 "de": [(r"\bKiemen\b", "Lamellen"), (r"\bKieme\b", "Lamelle"), (r"\bGills\b", "Lamellen"), (r"\bMützen?\b", "Hut"), (r"\bKappen\b", "Hüte"), (r"\bKappe\b", "Hut"),
-       (r"\bStängel\b", "Stiel"), (r"\bSporendruck\b", "Sporenpulver"), (r"\bSporenabdruck\b", "Sporenpulver")],
+       (r"\bStängel\b", "Stiel"), (r"\bSporendruck\b", "Sporenpulver"), (r"\bSporenabdruck\b", "Sporenpulver"),
+       (r"-? ?Nein(, nein)+\.?", "scharf."), (r"Stängel", "Stiel"), (r"\bStamm(es|s)?\b", "Stiel")],
 "fr": [(r"\bbranchies\b", "lames"), (r"\bBranchies\b", "Lames"), (r"\b[Gg]ills\b", "lames"), (r"\bcasquettes?\b", "chapeau"), (r"\bCasquettes?\b", "Chapeau"),
        (r"\bcapuchons?\b", "chapeau"), (r"\bCapuchons?\b", "Chapeau"), (r"\bcouvercles?\b", "chapeau"), (r"\bCouvercles?\b", "Chapeau"), (r"\bculots?\b", "chapeau"), (r"\bCulots?\b", "Chapeau"),
-       (r"\b[Gg]arnitures\b", "lames"), (r"\btiges?\b", "pied"), (r"\bTiges?\b", "Pied"), (r"\bempreinte de spores\b", "sporée"), (r"\bimpression de spores\b", "sporée")],
+       (r"\b[Gg]arnitures\b", "lames"), (r"\btiges?\b", "pied"), (r"\bTiges?\b", "Pied"), (r"\bempreinte de spores\b", "sporée"), (r"\bimpression de spores\b", "sporée"),
+       (r"\b[Aa]cride\b", "âcre"), (r"\bde la pied\b", "du pied"), (r"\bà la pied\b", "au pied"), (r"\bla pied\b", "le pied"), (r"\bLa pied\b", "Le pied"),
+       (r"\bune pied\b", "un pied"), (r"\bdes pied\b", "des pieds"), (r"\bbague\b", "anneau"), (r"\bespèces de ([AEIOUH])", r"espèces d'\1")],
 "it": [(r"\bbranchie\b", "lamelle"), (r"\bBranchie\b", "Lamelle"), (r"\b[Gg]ills\b", "lamelle"), (r"\b[Gg]amberetti\b", "lamelle"), (r"\bcappucci?o?\b", "cappello"), (r"\bCappuccio\b", "Cappello"),
        (r"\btappo\b", "cappello"), (r"\bTappo\b", "Cappello"), (r"\bstelo\b", "gambo"), (r"\bStelo\b", "Gambo"), (r"\bfusto\b", "gambo"), (r"\bFusto\b", "Gambo"), (r"\bstampa di spore\b", "sporata")],
 "es": [(r"\bbranquias\b", "láminas"), (r"\bBranquias\b", "Láminas"), (r"\b[Gg]ills\b", "láminas"), (r"\bgorras?\b", "sombrero"), (r"\bGorras?\b", "Sombrero"), (r"\bcapuchón\b", "sombrero"), (r"\bCapuchón\b", "Sombrero"),
-       (r"\btapas?\b", "sombrero"), (r"\bTapas?\b", "Sombrero"), (r"\btallos?\b", "pie"), (r"\bTallos?\b", "Pie"), (r"\bimpresión de esporas\b", "esporada")],
+       (r"\btapas?\b", "sombrero"), (r"\bTapas?\b", "Sombrero"), (r"\btallos?\b", "pie"), (r"\bTallos?\b", "Pie"), (r"\bimpresión de esporas\b", "esporada"),
+       (r"\bacred\b", "acre"), (r"\bla sombrero\b", "el sombrero"), (r"\bLa sombrero\b", "El sombrero"), (r"\buna sombrero\b", "un sombrero"), (r"\bde el\b", "del"), (r"\ba el\b", "al")],
 }
 # "X species" -> dil kalıbı
 SPECIES = {"de": "{g}-Arten", "fr": "espèces de {g}", "it": "specie di {g}", "es": "especies de {g}"}
