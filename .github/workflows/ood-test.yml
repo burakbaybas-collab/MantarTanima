@@ -1,0 +1,71 @@
+name: Bilinmeyen tür testi
+
+on:
+  workflow_dispatch:
+    inputs:
+      bilinen_run: {description: "Listedeki türler için fusion-test çalışmasının numarası", default: "47043053697"}
+      cins: {description: "Cins kapsam tablosunu da çıkar ve uygulamaya ekle", type: boolean, default: true}
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests pillow numpy
+      - run: python training/ood_test.py --collect --obs ood.json
+      - uses: actions/upload-artifact@v4
+        with: {name: ood, path: ood.json, retention-days: 2}
+
+  cins:
+    if: ${{ inputs.cins }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests pillow numpy
+      - run: python training/ood_test.py --genus
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/src/main/assets/genus_coverage.tsv
+          git commit -m "Cins kapsam tablosu (listede olmayan türlerin payı)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+
+  tahmin:
+    needs: topla
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: {shard: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: ood}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q ai-edge-litert requests pillow numpy
+      - run: python training/fusion_test.py --infer --obs ood.json --shard ${{ matrix.shard }} --shards 4 --out ood_${{ matrix.shard }}.npz
+      - uses: actions/upload-artifact@v4
+        with: {name: "ood-${{ matrix.shard }}", path: "ood_${{ matrix.shard }}.npz", retention-days: 3}
+
+  rapor:
+    needs: tahmin
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "ood-*", path: ood_parca, merge-multiple: true}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh run download ${{ inputs.bilinen_run }} -R $GITHUB_REPOSITORY -p 'probs-*' -D bilinen && find bilinen -name '*.npz' | head
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q numpy requests
+      - run: |
+          python training/ood_test.py --report --known 'bilinen/*/*.npz' --ood 'ood_parca/*.npz'
+          cat ood_rapor.md >> $GITHUB_STEP_SUMMARY

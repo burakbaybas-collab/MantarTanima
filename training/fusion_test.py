@@ -109,10 +109,10 @@ def infer(args):
     with ThreadPoolExecutor(8) as ex:
         for k, o in enumerate(obs):
             imgs = list(ex.map(fetch, o["urls"]))
-            if any(i is None for i in imgs) or o["id"] not in idx:
+            if any(i is None for i in imgs) or (o["id"] not in idx and o["id"] != "_ood"):
                 continue
             P.append(np.stack([probs(i) for i in imgs]).astype(np.float32))
-            Y.append(idx[o["id"]])
+            Y.append(idx.get(o["id"], -1))  # -1 = listede olmayan tür (ood_test.py)
             O.append(o["obs"])
             if k % 100 == 0:
                 print(f"{k}/{len(obs)}", flush=True)
