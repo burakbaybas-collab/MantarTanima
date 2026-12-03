@@ -234,12 +234,14 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
         Column(Modifier.clip(RoundedCornerShape(18.dp)).background(Color.White).padding(16.dp)) {
             Text(t("Kaynaklar ve lisanslar"), fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
             Spacer(Modifier.height(8.dp))
-            Text(
-                t("Mantarların Türkçe isimlendirmesinde mantarliyasam.com adresinden yararlanılmıştır."),
-                fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF17502A), lineHeight = 18.sp,
-                modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp),
-            )
-            Spacer(Modifier.height(10.dp))
+            if (com.burakbaybas.mantartanima.data.I18n.lang == "tr") {  // Türkçe adların kaynağı yalnızca Türkçede gösterilir
+                Text(
+                    "Mantarların Türkçe isimlendirmesinde mantarliyasam.com adresinden yararlanılmıştır.",
+                    fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF17502A), lineHeight = 18.sp,
+                    modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp),
+                )
+                Spacer(Modifier.height(10.dp))
+            }
             Text(t("Fotoğraflar"), fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF17502A))
             Spacer(Modifier.height(4.dp))
             Text(
