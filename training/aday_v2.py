@@ -20,7 +20,7 @@ CLASSES = ["Agaricomycetes", "Pezizomycetes", "Dacrymycetes", "Tremellomycetes",
 SKIP_ORDERS = {"Erysiphales", "Rhytismatales", "Phacidiales", "Taphrinales", "Microascales", "Ophiostomatales",
                "Diaporthales", "Glomerellales", "Magnaporthales", "Coniochaetales", "Chaetosphaeriales",
                "Myrmecridiales", "Togniniales", "Saccharomycetales", "Exobasidiales", "Microbotryales"}
-SKIP_FAMILIES = {"Sclerotiniaceae", "Drepanopezizaceae", "Dermateaceae", "Ploettnerulaceae", "Mollisiaceae",
+SKIP_FAMILIES = {"Erysiphaceae", "Sclerotiniaceae", "Drepanopezizaceae", "Dermateaceae", "Ploettnerulaceae", "Mollisiaceae",
                  "Nectriaceae", "Bionectriaceae"}
 INAT = "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
 
@@ -63,8 +63,17 @@ def main():
     mo = dataset_key("Mushroom Observer", "mushroom observer")
     dk = dataset_key("Danish Mycological Society fungal records", "danish") or dataset_key("Svampeatlas", "svamp")
     labels = {l.strip() for l in open("app/src/main/assets/labels.txt") if l.strip()}
-    app = {r["taxon"].strip().lower() for r in csv.DictReader(open("app/src/main/assets/species.tsv", encoding="utf-8"), delimiter="\t")
-           if r["id"] in labels}
+    rows = [r for r in csv.DictReader(open("app/src/main/assets/species.tsv", encoding="utf-8"), delimiter="\t") if r["id"] in labels]
+    app = {r["taxon"].strip().lower() for r in rows} | {r["id"].replace("_", " ") for r in rows}
+    # Eş adlar: uygulamadaki türlerin GBIF kabul edilen tür anahtarları (ör. Lepista nuda = Collybia nuda)
+    from concurrent.futures import ThreadPoolExecutor
+
+    def key_of(name):
+        m = get("species/match", {"name": name, "kingdom": "Fungi"})
+        return m.get("speciesKey") or m.get("acceptedUsageKey") or m.get("usageKey")
+    with ThreadPoolExecutor(8) as ex:
+        app_keys = set(ex.map(key_of, [r["taxon"] for r in rows] + [r["id"].replace("_", " ") for r in rows])) - {None}
+    print("uygulamadaki türlerin GBIF anahtarı:", len(app_keys), flush=True)
     out = []
     for cname in CLASSES:
         ck = get("species/match", {"name": cname, "rank": "CLASS", "kingdom": "Fungi"})["usageKey"]
@@ -79,7 +88,7 @@ def main():
         for k in keys:
             s = get(f"species/{k}")
             name = s.get("canonicalName") or s.get("species") or ""
-            if s.get("rank") != "SPECIES" or name.lower() in app:
+            if s.get("rank") != "SPECIES" or name.lower() in app or k in app_keys:
                 continue
             if s.get("order") in SKIP_ORDERS or s.get("family") in SKIP_FAMILIES:
                 continue
