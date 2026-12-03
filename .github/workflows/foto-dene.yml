@@ -1,0 +1,18 @@
+name: Fotoğraf dene (iki model)
+on:
+  workflow_dispatch:
+    inputs:
+      eski: {description: "Eski modelin commit'i", default: "56578b3"}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0, lfs: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q ai-edge-litert pillow numpy
+      - run: |
+          mkdir eski && for f in model.tflite labels.txt temperature.txt; do git show ${{ inputs.eski }}:app/src/main/assets/$f > eski/$f; done
+          python training/foto_dene.py app/src/main/assets "YENİ (E-06)"
+          python training/foto_dene.py eski "ESKİ (E-04)"
