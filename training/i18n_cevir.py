@@ -5,7 +5,10 @@
 Türkçe -> İngilizce: NLLB-200 (opus-mt-tr-en mantar terimlerinde zayıf kaldı: "lamel" -> "mascara").
 İngilizce -> de/fr/it/es: opus-mt-en-xx. Latince adlar maskelenir. Zehirlenme metinleri elle çevrilir (burada değil).
 """
-import argparse, csv, glob, json, os, re
+import argparse, csv, glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from i18n_sozluk import D, FIX, SPECIES, LANGS
+SP_RE = re.compile(r"^([A-Z][a-z]+) species$")
 
 A = "app/src/main/assets"
 SP_COLS = ["description", "lookalikes", "season", "habitat", "spore_print", "note"]
@@ -65,7 +68,10 @@ def segments(sp_src, dt_src):
 
 def translate(a):
     sp_src, dt_src, _, genera = source(a.hedef)
-    segs = segments(sp_src, dt_src)[a.shard::a.shards]
+    segs = segments(sp_src, dt_src)
+    if a.hedef != "en":
+        segs = [x for x in segs if x not in D and not SP_RE.match(x)]
+    segs = segs[a.shard::a.shards]
     print(f"{len(segs)} parça çevrilecek (-> {a.hedef}, parça {a.shard}/{a.shards})", flush=True)
     import torch
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
@@ -102,7 +108,8 @@ def translate(a):
         mk = [mask(s) for s in batch]
         enc = tok([m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad():
-            g = model.generate(**enc, num_beams=3, max_new_tokens=256, **gen_kw)
+            g = model.generate(**enc, num_beams=4, max_new_tokens=min(256, int(enc["input_ids"].shape[1] * 2.2) + 8),
+                               no_repeat_ngram_size=3, repetition_penalty=1.15, **gen_kw)
         for s, (m, keep), y in zip(batch, mk, tok.batch_decode(g, skip_special_tokens=True)):
             ok = True
             for k, w in enumerate(keep, 1):
@@ -113,6 +120,9 @@ def translate(a):
             if a.hedef == "en":
                 for pat, r in EN_FIX:
                     y = re.sub(pat, r, y)
+            if len(y) > 2.5 * len(s) + 25 or "need a translation" in y or "probably" in y and "probab" not in s:
+                print("  ! bozuk çeviri, kaynak bırakıldı:", s[:60], "->", y[:80], flush=True)
+                y, ok, keep = s, True, []
             out[s] = y if ok else y  # eksik maske: yine de çeviri tutulur, Latince ad kaybolmuş olabilir
             if not ok:
                 out[s] = y + "  [" + ", ".join(keep) + "]"
@@ -128,8 +138,23 @@ def assemble(a):
         out.update(json.load(open(p)))
     print(len(out), "çeviri")
 
+    li = LANGS.index(a.hedef) if a.hedef in LANGS else -1
+
+    def one(p, col):
+        q = p.strip()
+        if li >= 0 and q in D:
+            y = D[q][li]
+        elif li >= 0 and SP_RE.match(q):
+            y = SPECIES[a.hedef].format(g=SP_RE.match(q).group(1))
+        else:
+            y = out.get(q, p)
+            if li >= 0 and col != "habitat":
+                for pat, r in FIX[a.hedef]:
+                    y = re.sub(pat, r, y)
+        return y
+
     def tr(x, col):
-        return "".join(out.get(p.strip(), p) if p.strip() and not re.fullmatch(r"[§|;\s]*", p) else p for p in split(x, col))
+        return "".join(one(p, col) if p.strip() and not re.fullmatch(r"[§|;\s]*", p) else p for p in split(x, col))
     sp_out = [[r[0]] + [tr(x, c) for c, x in zip(SP_COLS, r[1:])] for r in sp_src]
     dt_out = [[r[0]] + [tr(x, "d%d" % k) for k, x in enumerate(r[1:6])] + r[6:] for r in dt_src]
     write(f"{A}/i18n/{a.hedef}/species.tsv", ["id"] + SP_COLS, sp_out)
