@@ -90,6 +90,24 @@ def extract(fileobj, label):
     print(f"\r  {label}: {n} dosya açıldı                    ", flush=True)
 
 
+def download(a, dst, tries=6):
+    """Sürüm dosyasını indirir; bağlantı koparsa bekleyip yeniden dener (boyut tutana kadar)."""
+    for i in range(tries):
+        if dst.exists() and dst.stat().st_size == a["size"]:
+            return
+        try:
+            with requests.get(a["browser_download_url"], stream=True, timeout=600) as resp:
+                resp.raise_for_status()
+                with open(dst, "wb") as f:
+                    for chunk in resp.iter_content(1 << 20):
+                        f.write(chunk)
+        except requests.RequestException as e:
+            print(f"  indirme kesildi ({a['name']}, deneme {i + 1}): {e}", flush=True)
+            time.sleep(20 * (i + 1))
+    if not (dst.exists() and dst.stat().st_size == a["size"]):
+        raise SystemExit(f"İndirilemedi: {a['name']}")
+
+
 def step_code():
     print("== 1) Güncel eğitim kodu indiriliyor ==", flush=True)
     r = requests.get(f"https://github.com/{REPO}/archive/refs/heads/main.zip", timeout=120)
@@ -143,12 +161,7 @@ def step_data():
             if f'{a["name"]}:{a["updated_at"]}' in done:
                 continue  # daha önce uygulanmış paket
             dst = VERI / a["name"]  # büyük yamalar belleğe değil diske indirilir
-            if not dst.exists() or dst.stat().st_size != a["size"]:
-                with requests.get(a["browser_download_url"], stream=True, timeout=600) as resp:
-                    resp.raise_for_status()
-                    with open(dst, "wb") as f:
-                        for chunk in resp.iter_content(1 << 20):
-                            f.write(chunk)
+            download(a, dst)
             with tarfile.open(dst) as tf:
                 species = {m.name.split("/")[1] for m in tf.getmembers() if m.name.startswith("data/") and m.name.count("/") >= 2}
             for s in species:
@@ -168,12 +181,7 @@ def step_data():
         shutil.rmtree(DATA_GBIF, ignore_errors=True)
         for a in gbif:
             dst = VERI / a["name"]
-            if not dst.exists() or dst.stat().st_size != a["size"]:
-                with requests.get(a["browser_download_url"], stream=True, timeout=600) as resp:
-                    resp.raise_for_status()
-                    with open(dst, "wb") as f:
-                        for chunk in resp.iter_content(1 << 20):
-                            f.write(chunk)
+            download(a, dst)
             with open(dst, "rb") as f:
                 extract(f, a["name"])
         g_marker.write_text(g_stamp)

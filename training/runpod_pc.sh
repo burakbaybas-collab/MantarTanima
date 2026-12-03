@@ -49,11 +49,19 @@ curl -sS -H "$AUTH" "$API/releases/tags/egitim-verisi" | python -c "
 import sys,json
 for a in json.load(sys.stdin)['assets']:
     n=a['name']
-    if n.startswith('veri-inat-') or n.startswith('veri-ft.tar.part-'): print(a['url'], n)" > liste.txt
-echo "Ana paket sayısı: $(wc -l < liste.txt)"
+    if n.startswith(('veri-inat-', 'veri-ft.tar.part-', 'veri-yama', 'gbif-veri-')): print(a['url'], n, a['size'])" > liste.txt
+echo "Paket sayısı (ana + yama + GBIF): $(wc -l < liste.txt)"
 t0=$(date +%s)
-cat liste.txt | xargs -P 8 -n 2 sh -c 'curl -sSL --retry 8 --retry-all-errors -H "$0" -H "Accept: application/octet-stream" "$1" -o "$2" || echo "HATA $2"' "$AUTH" || true
-# xargs ile parametre sırası: $0=AUTH, $1=url, $2=ad
+# Kopan bağlantılar kaldığı yerden sürdürülür; boyutu tutmayan paketler 6 tura kadar yeniden indirilir
+for TUR in 1 2 3 4 5 6; do
+  awk '{print $1, $2, $3}' liste.txt | while read -r U N S; do
+    [ -f "$N" ] && [ "$(stat -c %s "$N")" = "$S" ] || echo "$U $N"; done > eksik.txt
+  [ -s eksik.txt ] || break
+  echo "İndirme turu $TUR: $(wc -l < eksik.txt) paket"
+  cat eksik.txt | xargs -P 8 -n 2 sh -c 'curl -sSL --http1.1 --retry 8 --retry-all-errors --retry-delay 5 -C - -H "$0" -H "Accept: application/octet-stream" "$1" -o "$2" || echo "kesildi: $2"' "$AUTH" || true
+  # xargs ile parametre sırası: $0=AUTH, $1=url, $2=ad
+done
+[ -s eksik.txt ] && { echo "İndirilemeyen paketler:"; cat eksik.txt; finish hata; }
 echo "İndirme bitti: $(( ($(date +%s) - t0) / 60 )) dk, $(du -sh . | cut -f1)"
 
 cd /work
