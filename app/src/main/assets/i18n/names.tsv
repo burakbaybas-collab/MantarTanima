@@ -72,7 +72,7 @@ volvariella_volvacea	Paddy straw mushroom		Volvaire volvacée			草菇
 sparassis_crispa	Cauliflower Fungus	Krause Glucke	Sparassis crépu		Hongo coliflor	绣球菌
 armillaria_mellea	Honey Mushroom	Honiggelber Hallimasch	Armillaire couleur de miel	Chiodino	Hongo cazahuate	蜜环菌
 kuehneromyces_mutabilis	Sheathed Woodtuft	Gemeines Stockschwämmchen	Pholiote changeante			毛柄库恩菌
-galerina_marginata	Funeral Bell	Gift-Häubling	Galère marginée			單色盔孢傘
+galerina_marginata	Funeral Bell	Gift-Häubling	Galère marginée			单色盔孢伞
 hypholoma_fasciculare	Sulphur Tuft	Grünblättriger Schwefelkopf	Hypholome en touffe		Hongo azufroso	簇生垂幕菇
 pholiota_squarrosa	Shaggy scalycap	Sparriger Schüppling	Pholiote écailleuse			翘鳞环锈伞
 morchella_esculenta	Yellow Morel	Speise-Morchel	Morille blonde		Morilla común	羊肚菌
@@ -173,7 +173,7 @@ cortinarius_violaceus	Violet webcap	Violetter Schleierling	Cortinaire violet			�
 cortinarius_caperatus	Wrinkled Cortinarius	Reifpilz	Pholiote ridée			皱盖丝膜菌
 cortinarius_traganus	Gassy webcap	Safranfleischiger Dickfuß	Cortinaire à odeur de poire			退紫丝膜菌
 inocybe_geophylla	White Fibrecap	Erdblättriger Risspilz	Inocybe terreux			污白丝盖伞
-pseudosperma_rimosum	Split fibrecap	Kegeliger Risspilz	Inocybe fastigié			裂絲蓋傘 / 裂毛銹傘
+pseudosperma_rimosum	Split fibrecap	Kegeliger Risspilz	Inocybe fastigié			裂丝盖伞 / 裂毛锈伞
 gymnopilus_junonius	Spectacular Rustgill	Beringter Flämmling	Pholiote remarquable		Hongo de la Risa	桔黄裸伞
 hypholoma_lateritium	Brick Cap	Ziegelroter Schwefelkopf	Hypholome couleur de brique			砖红垂幕菇
 stropharia_aeruginosa	Verdigris Agaric	Grünspan-Träuschling	Strophaire vert-de-gris			铜绿球盖菇
@@ -222,7 +222,7 @@ astraeus_hygrometricus	Hygroscopic Earthstar	Gemeiner Wetterstern	Géastre hygro
 mutinus_caninus	Dog stinkhorn	Gemeine Hundsrute	Phallus de chien			狗蛇头菌
 clathrus_archeri	Devil's-fingers	Tintenfischpilz	Anthurus d'Archer		Dedos del diablo	阿切氏笼头菌
 cyathus_striatus	Fluted bird's nest fungus	Gestreifter Teuerling	Cyathe strié		Hongo nido de pájaro	隆纹黑蛋巢
-sarcoscypha_coccinea	Scarlet Cup	Scharlachroter Kelchbecherling	Pézize écarlate commune		Copa escarlata	緋紅肉杯菌
+sarcoscypha_coccinea	Scarlet Cup	Scharlachroter Kelchbecherling	Pézize écarlate commune		Copa escarlata	绯红肉杯菌
 otidea_onotica	Hare's ear	Eselsohr	Oreille de lièvre			驴耳状侧盘菌
 disciotis_venosa	Veined Cup	Morchelbecherling	Pézize veinée			肋状皱盘菌
 helvella_lacunosa	Elfin Saddle	Grubenlorchel	Helvelle lacuneuse		Hongo chipotle	多洼马鞍菌
@@ -243,7 +243,7 @@ dissingia_leucomelaena	Sooty cup	Schwarzweiße Rippen-Becherlorchel	Helvelle bla
 paralepista_flaccida	Tawny funnel cap	Fuchsiger Röteltrichterling	Clitocybe inversé			萎垂白近香蘑
 phellinus_pomaceus	Cushion Bracket	Pflaumen-Feuerschwamm	Phellin des arbres fruitiers			[拟]欧洲苹果木层孔菌
 cyathus_olla	Field bird's nest fungus	Topf-Teuerling	Cyathe en vase		Nido de Pájaro	壶黑蛋巢菌
-ganoderma_resinaceum		Harziger Lackporling	Ganoderme résineux		Hongo resinoso de repisa	無柄靈芝
+ganoderma_resinaceum		Harziger Lackporling	Ganoderme résineux		Hongo resinoso de repisa	无柄灵芝
 hygrophorus_eburneus	Cowboy's Handkerchief	Elfenbein-Schneckling	Hygrophore blanc d'ivoire			象牙白蜡伞
 russula_risigallina	Golden Brittlegill	Wechselfarbiger Dotter-Täubling	Russule caméléon			鸡冠红菇
 mycena_rosea	Rosy Bonnet	Rosa Rettich-Helmling	Mycène rose			玫色小菇
@@ -253,7 +253,7 @@ mycena_renati	Beautiful bonnet	Gelbstieliger Nitrat-Helmling	Mycène à pied jau
 lentinus_arcularius	Spring Polypore	Weitlöcheriger Stielporling	Polypore alvéolé			漏斗多孔菌
 agrocybe_pediades	Common Fieldcap	Trockener Ackerling	Agrocybe des pelouses		Hongo gorra de campo	平田头菇
 mycena_leptocephala	Nitrous Bonnet	Grauer Nitrat-Helmling	Mycène chlorée		Micena nitrosa	铅灰色小菇
-cyanosporus_caesius	Blue Cheese Polypore	Blauender Saftporling	Polypore bleuté			灰藍波斯特孔菌
+cyanosporus_caesius	Blue Cheese Polypore	Blauender Saftporling	Polypore bleuté			灰蓝波斯特孔菌
 inocybe_petiginosa	Scurfy fibrecap	Graugezonter Rißpilz	Inocybe à chapeau zoné			
 craterellus_undulatus	Sinuous chanterelle	Krause Kraterelle	Chanterelle sinueuse			波假喇叭菌
 chondrostereum_purpureum	Silverleaf Fungus	Violetter Knorpelschichtpilz	Stérée pourpre		Hongo Púrpura de Madera	紫韧革菌
@@ -264,18 +264,18 @@ ganoderma_adspersum		Wulstiger Lackporling	Ganoderme d’Europe			广布灵芝
 sarcosphaera_coronaria	Pink crown	Kronenbecherling	Pézize couronnée			紫星裂盘菌
 pseudoclitocybe_cyathiformis	The Goblet	Kaffeebrauner Gabeltrichterling	Clitocybe en coupe		Seta embudada	灰假杯伞
 parasola_conopilea	Conical brittlestem	Lederbrauner Faserling	Psathyrelle conique			锥盖近地伞
-desarmillaria_tabescens	Ringless honey fungus	Ringloser Hallimasch	Armillaire sans anneau		Hongo de miel	假蜜環菌
+desarmillaria_tabescens	Ringless honey fungus	Ringloser Hallimasch	Armillaire sans anneau		Hongo de miel	假蜜环菌
 bolbitius_titubans	Yellow fieldcap	Goldmistpilz	Bolbitie jaune d’œuf		Hongo huevo estrellado	黄盖粪锈伞
 battarrea_phalloides	Sandy Stilt-puffball	Stelzenstäubling	Battarrée phalloïde		Zanco arenoso	
 lacrymaria_lacrymabunda	Weeping widow	Tränender Saumpilz	Psathyrelle pleureuse			毡毛小脆柄菇
 leccinellum_pseudoscabrum	Hazel Bolete	Hainbuchen-Raufuß	Bolet rude des charmes			假糙小疣柄牛肝菌
 fuscoporia_torulosa	Tufted Bracket	Rotporiger Feuerschwamm	Polypore rouillé			宽棱木层孔菌
-amanita_franchetii	Franchet's Amanita	Rauer Wulstling	Amanite à voile jaune			黃疣膜鵝膏
+amanita_franchetii	Franchet's Amanita	Rauer Wulstling	Amanite à voile jaune			黄疣膜鹅膏
 terana_coerulea	Cobalt Crust	Blauer Rindenpilz	Corticie bleue			蓝伏革菌
 ramaria_stricta						
 exidia_nigricans	Warlock's Butter	Warziger Drüsling	Exidie noirâtre			
 chlorophyllum_brunneum	Shaggy Parasol	Garten-Safranschirmling	Lépiote des jardins		Sombrilla café	
-hygrophorus_chrysodon	Gold Dust Waxy Cap	Goldzahn-Schneckling	Hygrophore à dents jaunes			金粒蠟傘
+hygrophorus_chrysodon	Gold Dust Waxy Cap	Goldzahn-Schneckling	Hygrophore à dents jaunes			金粒蜡伞
 mycena_epipterygia	Yellowleg Bonnet	Dehnbarer Helmling	Mycène à gaine visqueuse			黄柄小菇
 tulostoma_brumale	Winter Stalk-puffball	Winter-Stielbovist	Tulostome des brumes			
 abortiporus_biennis	Blushing Rosette	Rötender Saftwirrling	Polypore bisannuel			二年残孔菌
@@ -287,7 +287,7 @@ mycena_sanguinolenta	Bleeding Bonnet	Purpurschneidiger Bluthelmling	Mycène sang
 auricularia_mesenterica	Tripe Fungus	Gezonter Ohrlappenpilz	Oreille poilue	Fungo mesenterico		毡盖木耳
 tubaria_furfuracea	Scurfy twiglet	Gemeiner Trompetenschnitzling	Tubaire furfuracée			鳞皮假脐菇
 conocybe_apala	Milky conecap	Milchweißes Samthäubchen	Conocybe à pied blanc		Hongo lechoso	阿帕锥盖伞
-mycena_pseudocorticola	Steely Bonnet	Blauer Rindenhelmling	Mycène corticole grise			假樹皮生小菇
+mycena_pseudocorticola	Steely Bonnet	Blauer Rindenhelmling	Mycène corticole grise			假树皮生小菇
 phaeolus_schweinitzii	European Dyer's Polypore	Kiefern-Braunporling	Phéole de Schweinitz	Feolo di Schweinitz		栗褐暗孔菌
 auriscalpium_vulgare	Earpick Fungus	Ohrlöffel-Stacheling	Hydne cure-oreilles		Hongo auricular	耳匙菌
 trametes_hirsuta	Hairy Bracket	Striegelige Tramete	Tramète hirsute		Hongo peludo de repisa	硬毛栓菌
@@ -331,10 +331,10 @@ xylobolus_frustulatus	Ceramic parchment	Mosaikschichtpilz	Xylobolus fragmenté		
 russula_atropurpurea	Purple Brittlegill	Purpurschwarzer Täubling	Russule pourpre et noire			黑紫红菇
 pluteus_romellii	Goldleaf Shield	Gelbstieliger Dachpilz	Plutée de Romell			罗梅尔光柄菇
 pisolithus_arhizus	Dyeball	Gemeiner Erbsenstreuling	Pisolithe du teinturier			豆包菌
-collybiopsis_ramealis	Twig Parachute	Ästchen-Zwergschwindling	Marasme des rameaux			枝生微皮傘
+collybiopsis_ramealis	Twig Parachute	Ästchen-Zwergschwindling	Marasme des rameaux			枝生微皮伞
 tubaria_conspersa	Felted twiglet	Flockiger Trompetenschnitzling	Tubaire voilée			
 mycena_aetites	Drab Bonnet	Graublättriger Ruß-Helmling	Mycène gris-brun			鹰色小菇
-cuphophyllus_virgineus	Snowy Waxcap	Jungfern-Ellerling	Hygrophore blanc de neige			潔白濕傘
+cuphophyllus_virgineus	Snowy Waxcap	Jungfern-Ellerling	Hygrophore blanc de neige			洁白湿伞
 scleroderma_verrucosum	Scaly Earthball	Braunwarziger Hartbovist	Vesse de loup à verrues			多疣硬皮马勃
 suillellus_queletii	Deceiving Bolete	Glattstieliger Hexenröhrling	Bolet de Quélet			红脚小乳牛肝菌
 lactifluus_piperatus	Peppery Milkcap	Pfeffermilchling	Lactaire poivré			多汁辣乳菇
@@ -396,7 +396,7 @@ cantharellus_pallens		Blasser Pfifferling	Girolle pruineuse			苍白鸡油菌
 bulgaria_inquinans	Poor Man's Licorice	Gemeiner Schmutzbecherling	Bulgarie salissante			胶陀螺
 russula_caerulea	Humpback Brittlegill	Buckel-Täubling	Russule mamelonnée			蓝紫红菇
 hydnellum_peckii	Red-juice Tooth	Blutender Korkstachling	Hydnelle de Peck			派克亚齿菌
-lepiota_magnispora	Yellowfoot dapperling	Gelbflockiger Wollstiel-Schirmling	Lépiote à flocons jaunes			梭孢環柄菇
+lepiota_magnispora	Yellowfoot dapperling	Gelbflockiger Wollstiel-Schirmling	Lépiote à flocons jaunes			梭孢环柄菇
 stropharia_caerulea	Blue Roundhead	Grünblauer Träuschling	Strophaire bleutée			
 armillaria_ostoyae	Honey Mushroom	Dunkler Hallimasch	Armillaire d'Ostoya		Hongo de Miel	奥氏蜜环菌
 lepiota_subincarnata	Fatal dapperling	Fleischrosa Schirmling	Lépiote de josserand			近肉红环柄菇
@@ -416,7 +416,7 @@ hericium_coralloides	Coral tooth fungus	Ästiger Stachelbart	Hydne corail			珊�
 tricholoma_sejunctum	Deceiving Knight	Grüngelber Ritterling	Tricholome disjoint			黄绿口蘑
 leccinellum_crocipodium	Saffron Bolete	Gelbporiger Raufuß	Bolet craquelé			黄皮小疣柄牛肝菌
 hydropodia_subalpina	Chipolata Bonnet	Buchenwaldwasserfuß	Mycène subalpine			
-crepidotus_calolepis	Scaly oysterling	Braunschuppiges Stummelfüßchen	Crépidote méchuleux			美鱗靴耳
+crepidotus_calolepis	Scaly oysterling	Braunschuppiges Stummelfüßchen	Crépidote méchuleux			美鳞靴耳
 rubroboletus_rhodoxanthus	Ruddy bolete	Blasshütiger Purpur-Röhrling	Bolet rouge et jaune			
 trichaptum_abietinum	Purplepore Bracket	Gemeiner Violettporling	Tramète lilas			冷杉附毛孔菌
 phlebia_tremellosa	Trembling Crust	Gallertfleischiger Fältling	Mérule tremblante			胶质干朽菌
@@ -433,7 +433,7 @@ armillaria_borealis	Northern honey fungus	Nordischer Hallimasch	Armillaire boré
 pholiota_aurivella	Golden Pholiota	Goldfell-Schüppling	Pholiote adipeuse			金毛环锈伞
 jackrogersella_cohaerens	Beechwood Woodwart	Zusammengedrängte Kohlenbeere	Hypoxyle cohérent			
 helvella_macropus	Long-stalked gray cup	Langstielige Becherlorchel	Helvelle à long pied			大柄马鞍菌
-clavaria_falcata						法卡塔劍形珊瑚菌
+clavaria_falcata						法卡塔剑形珊瑚菌
 peniophora_incarnata	Rosy Crust	Fleischroter Zystidenrindenpilz	Péniophore incarnate			肉色隔孢伏革菌
 stereum_subtomentosum	Yellowing curtain crust	Samtiger Schichtpilz	Stérée remarquable			绒毛韧革菌
 lenzites_betulinus	Gilled Polypore	Birken-Blättling	Lenzite du bouleau			桦革褶菌
@@ -441,7 +441,7 @@ lactarius_pallidus	Pale Milkcap	Fleischblasser Milchling	Lactaire pâle		Níscal
 neofavolus_alveolaris	Hexagonal-pored polypore	Wabenporling	Polypore du mûrier			新棱孔菌
 marasmius_wynneae	Pearly parachute	Violettlicher Schwindling	Marasme globuleux			
 phaeotremella_frondosa						
-calocera_furcata		Gegabelter Nadelholz-Hörnling	Calocère fourchée			叉狀膠角耳
+calocera_furcata		Gegabelter Nadelholz-Hörnling	Calocère fourchée			叉状胶角耳
 geastrum_fimbriatum	Sessile Earthstar	Gewimperter Erdstern	Géastre sessile			毛嘴地星
 pholiota_lenta		Tonweißer Schüppling	Pholiote glutineuse			粘鳞伞
 hypomyces_rosellus	Pink polypore mould	Rosafarbener Schmarotzerpustelpilz	Dermatose rosée			
@@ -455,7 +455,7 @@ mycena_filopes	Iodine Bonnet	Zerbrechlicher Faden-Helmling	Mycène à odeur d'io
 leratiomyces_ceres	Chip Cherries	Orangeroter Träuschling	Strophaire orangée		Hongo cabeza roja	红铅圆头菌
 panaeolus_semiovatus	Shiny Mottlegill	Beringter Düngerling	Panéole coprophile			半卵形斑褶菇
 inonotus_obliquus	Chaga	Schiefer Schillerporling	Polypore incrusté		Nariz de Carbón	桦褐孔菌
-hygrocybe_ceracea	Butter Waxcap	Zerbrechlicher Gold-Saftling	Hygrophore céracé			奶油濕傘
+hygrocybe_ceracea	Butter Waxcap	Zerbrechlicher Gold-Saftling	Hygrophore céracé			奶油湿伞
 leccinellum_lepidum	Neat bolete		Bolet des chênes verts		Boleto agradable	
 ascocoryne_cylichnium		Großsporiger Gallertbecher	Pézize cupulée			紫色囊盾菌
 pluteus_petasatus	Scaly shield	Schuppigseidiger Dachpilz	Plutée en parasol			帽盖光柄菇
@@ -514,7 +514,7 @@ spongiporus_floriformis	Flowery Spongepore
 osteina_undosa						
 boletopsis_leucomelaena			Polypore blanc et noir			白黑拟牛肝孔菌
 discina_ancilis	Pig's ears	Scheiben-Lorchel	Gyromitre en bouclier			平盘菌
-helvella_atra			Helvelle noire			黑馬鞍菌
+helvella_atra			Helvelle noire			黑马鞍菌
 otidea_alutacea	Tan ear	Ledergelber Öhrling	Otidée couleur de cuir			革侧盘菌
 otidea_leporina		Hasenohr				兔耳状侧盘菌
 peziza_arvernensis		Buchenwaldbecherling	Pézize sylvestre			林地盘菌
@@ -525,11 +525,11 @@ geastrum_quadrifidum	Four-rayed Earthstar	Kleiner Nest-Erdstern	Géastre quadrif
 geastrum_nanum	Dwarf Earthstar		Géastre de Schmidel			
 rhizopogon_luteolus	Yellow False Truffle	Gelbliche Wurzeltrüffel	Rhizopogon jaune			浅黄根须腹菌
 cantharellus_amethysteus	Amethyst Chanterelle	Violettschuppiger Pfifferling	Girolle améthyste			
-cantharellus_cinereus	Ashen chanterelle	Graue Kraterelle	Chanterelle cendrée			灰色雞油菌
+cantharellus_cinereus	Ashen chanterelle	Graue Kraterelle	Chanterelle cendrée			灰色鸡油菌
 cantharellus_friesii	Orange chanterelle	Samtiger Pfifferling	Girolle abricot			橙鸡油菌
 cantharellus_melanoxeros	Blackening chanterelle	Schwärzende Kraterelle	Chanterelle noircissante			淡紫鸡油菌
 cantharellus_ferruginascens	Pale chanterelle	Olivgelber Rostfleck-Pfifferling	Girolle ferrugineuse			伤锈鸡油菌
-gyrodon_lividus	Alder Bolete	Erlengrübling	Bolet livide			鉛色圓孢牛肝菌
+gyrodon_lividus	Alder Bolete	Erlengrübling	Bolet livide			鉛色圆孢牛肝菌
 chalciporus_piperatoides			Bolet faux-piperatus			
 suillus_lakei	Western Painted Suillus	Douglasien-Röhrling	Bolet de Lake		Panza babosa de ayarín	
 suillus_mediterraneensis		Mediterraner Röhrling	Bolet méditerranéen			
@@ -554,12 +554,12 @@ russula_queletii	Fruity Brittlegill	Stachelbeer-Täubling	Russule de Quélet
 russula_decolorans	Copper Brittlegill	Orangeroter Graustiel-Täubling	Russule orangée grisonnante			退色红菇
 russula_nauseosa		Geriefter Weich-Täubling				厌味红菇
 russula_luteotacta		Gelbfleckender Täubling	Russule jaunissante			
-cortinarius_anomalus	Variable webcap	Braunvioletter Dickfuß	Cortinaire anormal			煙灰褐絲膜菌
+cortinarius_anomalus	Variable webcap	Braunvioletter Dickfuß	Cortinaire anormal			烟灰褐丝膜菌
 cortinarius_anserinus	Blueleg webcap	Buchen-Klumpfuß	Cortinaire à odeur d'oie rôtie			
 cortinarius_brunneus		Dunkelbrauner Gürtelfuß	Cortinaire brun			
 cortinarius_cinnabarinus	Cinnabar webcap		Cortinaire rouge cinabre			
 cortinarius_cinnamomeus	Cinnamon webcap	Zimt-Hautkopf	Cortinaire cannelle			黄棕丝膜菌
-cortinarius_collinitus	Blue-girdled webcap	Blaustiel-Schleimfuß				黏液絲膜菌
+cortinarius_collinitus	Blue-girdled webcap	Blaustiel-Schleimfuß				黏液丝膜菌
 cortinarius_cotoneus						棕丝膜菌
 cortinarius_croceus	Saffron webcap	Safranblättriger Hautkopf	Cortinaire safrané			深黄丝膜菌
 cortinarius_evernius	Silky webcap	Rettich-Gürtelfuß	Cortinaire châtain			
@@ -618,7 +618,7 @@ cystoderma_carcharias	Pearly Powdercap	Starkriechender Körnchenschirmling	Cysto
 galerina_pumila	Dwarf bell	Glockiger Häubling				
 galerina_atkinsoniana	Hairy bell					
 conocybe_aporos	Nonpored Conecap	Frühlings-Glockenschüppling				
-conocybe_subpubescens	Velveteen Conecap					疏絨毛錐蓋傘
+conocybe_subpubescens	Velveteen Conecap					疏绒毛锥盖伞
 pholiota_gummosa	Sticky scalycap	Gummischüppling	Pholiote gommeuse			
 pholiota_carbonaria	Bonfire Scalycap		Pholiote des charbonnières			高地鳞伞
 pholiota_spumosa	Slender Pholiota	Nadelholz-Schüppling	Pholiote baveuse			黄褐鳞伞
@@ -684,7 +684,7 @@ hemimycena_lactea	Milky Bonnet	Milchweißer Scheinhelmling	Mycène blanc de lait
 roridomyces_roridus	Dripping Bonnet		Mycène à pied gluant			黏柄滴小菇
 xeromphalina_campanella	Pinewood Gingertail	Geselliger Glöckchennabeling	Omphale clochette			黄干脐菇
 myxomphalia_maura	Ash Cap		Omphale des charbonnières			
-chrysomphalina_chrysophylla	False Yellowfoot	Goldblättriger Nabeling	Omphale à lames jaunes			金黃金亞臍菇
+chrysomphalina_chrysophylla	False Yellowfoot	Goldblättriger Nabeling	Omphale à lames jaunes			金黄金亚脐菇
 lichenomphalia_umbellifera	Lichen Agaric	Heide-Flechtennabeling	Omphale lichénisée			帽状藻伞菌
 gymnopus_aquosus	Watery toughshank	Hellhütiger Waldfreundrübling	Collybie aqueuse		Marasmio acuoso blanquecino	
 gymnopus_erythropus	Red-stemmed Gymnopus	Rotstieliger Rübling	Collybie à pied rouge			红柄裸柄伞
@@ -721,7 +721,7 @@ panaeolus_antillarum		Antillen-Düngerling			Hongo variegado norteamericano	无�
 nectria_cinnabarina	Coral Spot	Zinnoberroter Pustelpilz	Nectrie rouge cinabre			朱红丛赤壳菌
 tricholoma_pessundatum	Red-brown Trich	Getropfter Ritterling	Tricholome brun des pins			锈色口蘑
 amanita_vittadinii	Barefoot Amanita	Schuppenstieliger Wulstling	Amanite de Vittadini			
-russula_brevipes	Short-stemmed Russula		Russule à lames glauques		Trompa de puerco	短柄紅菇
+russula_brevipes	Short-stemmed Russula		Russule à lames glauques		Trompa de puerco	短柄红菇
 guepiniopsis_alpina	Alpine jelly cone				Gomita del Bosque	高山胶盘耳
 tricholoma_fulvum	Birch Knight	Gelbblättriger Ritterling	Tricholome fauve			黄褐口蘑
 tricholoma_albobrunneum		Weißbrauner Ritterling	Tricholome brun et blanc			白棕口蘑
@@ -733,7 +733,7 @@ amanita_regalis	Royal fly agaric	Brauner Fliegenpilz	Amanite royale
 amanita_porphyria	Grey-veiled Amanita	Porphyrbrauner Wulstling	Amanite porphyre			褐云斑鹅膏
 marasmius_siccus	Orange Pinwheel				Rehilete naranja	玻珀皮伞
 psathyrella_uliginicola						
-jackrogersella_multiformis	Birch Woodwart	Vielgestaltige Kohlenbeere				多形炭團菌
+jackrogersella_multiformis	Birch Woodwart	Vielgestaltige Kohlenbeere				多形炭团菌
 conocybe_tenera	Common conecap	Roststieliges Samthäubchen	Conocybe commun		Hongo cabeza de cono	柔锥盖伞
 claviceps_purpurea	Rye Ergot	Purpurbrauner Mutterkornpilz	Ergot du seigle		Cornezuelo del centeno	麦角菌
 galerina_vittiformis	Hairy leg bell	Veränderlicher Moos-Häubling	Galère rougeâtre			沟条盔孢菌
@@ -770,19 +770,19 @@ tricholoma_squarrulosum		Schuppenstieliger Erd-Ritterling	Tricholome à pied éc
 rhodocollybia_maculata	Spotted Collybia	Gefleckter Rübling	Collybie maculée			斑粉金钱菌
 russula_violeipes	Velvet brittlegill	Violettstieliger Täubling	Russule à pied violet			紫柄红菇
 cortinarius_decipiens	Sepia webcap					
-pluteus_umbrosus	Velvet Shield	Schwarzflockiger Dachpilz	Plutée ombré			皺蓋光柄菇
+pluteus_umbrosus	Velvet Shield	Schwarzflockiger Dachpilz	Plutée ombré			皱盖光柄菇
 inocybe_flocculosa	Fleecy fibrecap	Flockiger Risspilz	Inocybe flocculeux			
 entoloma_aprile	April pinkgill		Entolome d'avril			
 phyllotopsis_nidulans	Stinking Orange Oyster	Orangeseitling	Pleurote en forme de nid			黄毛黄侧耳（黄毛侧耳）
-helvella_fibrosa						纖絨馬鞍菌
+helvella_fibrosa						纤绒马鞍菌
 phellopilus_nigrolimitatus						
-helvella_corium			Helvelle coriace			革馬鞍菌
+helvella_corium			Helvelle coriace			革马鞍菌
 tricholoma_triste			Tricholome gris sombre			
 crepidotus_applanatus	Flat Crep	Gerieftes Stummelfüßchen	Crépidote applani			平盖锈耳
 hypoxylon_rubiginosum	Rusty woodwart	Ziegelrote Kohlenkruste				赤褐炭团菌
 tricholoma_imbricatum		Feinschuppiger Ritterling	Tricholome imbriqué			鳞盖口蘑
 thaxterogaster_scaurus	Green webcap	Olivblättriger Klumpfuß				
-helvella_solitaria		Rippenstielige Lorchel	Helvelle solitaire			小棱柄馬鞍菌
+helvella_solitaria		Rippenstielige Lorchel	Helvelle solitaire			小棱柄马鞍菌
 trametes_pubescens	White-rot fungus	Samtige Tramete	Tramète pubescente			绒毛栓菌
 chlorophyllum_agaricoides	Puffball parasol	Geschlossener Safranschirmling				陀螺青褶伞
 strobilurus_stephanocystis	Russian conecap	Milder Kiefern-Zapfenrübling	Collybie à cystides couronnées			
@@ -813,7 +813,7 @@ inosperma_adaequatum		Weinrötlicher Risspilz	Inocybe du Jura
 fuscoporia_ferrea	Cinnamon Porecrust					铁色褐孔菌
 armillaria_sinapina	Moptop Armillaria		Armillaire moutarde			芥黄蜜环茵
 marasmius_epiphyllus	Leaf parachute		Marasme des feuilles			叶生皮伞
-panellus_mitis	Elastic Oysterling	Milder Muschelseitling	Panelle doux			白鱗皮扇菇
+panellus_mitis	Elastic Oysterling	Milder Muschelseitling	Panelle doux			白鳞皮扇菇
 russula_cerolens	Pocket-stalked russula				Hongo madroño claro	蜡味红菇
 lepiota_ignivolvata		Feuerfüßiger Schirmling	Lépiote à base couleur de feu			
 ganoderma_australe	Southern bracket	Wulstiger Lackporling	Ganoderme austral		Oreja de palo	南方灵芝
@@ -839,9 +839,9 @@ tricholoma_inamoenum		Lästiger Ritterling	Tricholome à odeur de gaz
 russula_claroflava	Yellow Swamp Brittlegill	Gelber Graustieltäubling	Russule jaune noircissante			亮黄红菇
 entoloma_incanum	Mouse-pee Pinkgill	Braungrüner Rötling	Entolome à pied vert			变绿粉褶蕈
 trametes_trogii		Blasse Borstentramete	Tramète de Trog			特罗格粗毛盖菌
-conocybe_arrhenii	Ringed conecap	Kleinsporiger Ring-Glockenschüppling				環錐蓋傘
+conocybe_arrhenii	Ringed conecap	Kleinsporiger Ring-Glockenschüppling				环锥盖伞
 tricholoma_stiparophyllum		Strohblasser Ritterling	Tricholome blanc des bouleaux			
-tricholoma_sciodes	Beech Knight	Schärflicher Ritterling	Tricholome gris perfide			褶缘黑點口蘑
+tricholoma_sciodes	Beech Knight	Schärflicher Ritterling	Tricholome gris perfide			褶缘黑点口蘑
 leucocoprinus_brebissonii	Skullcap Dapperling		Lépiote de Brébisson			褐顶白鬼伞
 cortinarius_casimirii						
 russula_albonigra	Blackening Russula	Menthol-Schwarztäubling	Russule noire et blanche			白黑红菇
@@ -877,7 +877,7 @@ rhizocybe_pruinosa		Frühlingstrichterling	Clitocybe de mars
 crepidotus_cesatii	Roundspored oysterling	Kugelsporiges Stummelfüßchen	Crépidote à spores sphériques			
 rubroboletus_lupinus		Wolfs-Röhrling	Bolet des loups			狼牛肝菌
 suillus_cavipes	Hollow Bolete	Hohlfuß-Röhrling	Bolet à pied creux			空柄乳牛肝菌
-calvatia_booniana	Western Giant Puffball	Boones Riesenbovist	Calvatie de Boon			美西巨馬勒
+calvatia_booniana	Western Giant Puffball	Boones Riesenbovist	Calvatie de Boon			美西巨马勒
 cerioporus_leptocephalus	Blackfoot Polypore	Löwengelber Stielporling	Polypore variable			雅致多孔菌
 pluteus_hongoi			Plutée de Hongo			
 cortinarius_mucosus	Orange webcap	Heide-Schleimfuß	Cortinaire muqueux			
@@ -919,12 +919,12 @@ coprinopsis_strossmayeri			Coprin du peuplier			斯特罗耶拟鬼伞
 cortinarius_flexipes	Pine pelargonium webcap	Violettlicher Pelargonien-Gürtelfuß	Cortinaire pailleté			
 cystodermella_granulosa		Rostroter Körnchenschirmling	Cystoderme granuleux			颗粒小囊皮菌
 entoloma_neglectum	Forgotten Pinkgill					
-russula_paludosa	Hintapink	Apfel-Täubling	Russule des marais			沼澤紅菇
+russula_paludosa	Hintapink	Apfel-Täubling	Russule des marais			沼泽红菇
 entoloma_sericellum	Cream Pinkgill		Entolome blanc soyeux			
 russula_odorata		Duftender Täubling	Russule odorante			香红菇
 leratiomyces_percevalii	Mulch Maids	Holzmulch-Klebkopf				
 hypomyces_microspermus						小孢菌寄生
-clavaria_argillacea	Moor Club	Heidekeule	Clavaire argilacée			土黃色珊瑚菌
+clavaria_argillacea	Moor Club	Heidekeule	Clavaire argilacée			土黄色珊瑚菌
 tricholoma_acerbum		Gerippter Ritterling	Tricholome acerbe			苦口蘑
 ramariopsis_crocea	Orange coral	Safrangelbe Wiesenkoralle	Clavaire safran			
 lactarius_acerrimus	Two spored milkcap	Queradriger Milchling	Lactaire à lames interveinées			
@@ -956,7 +956,7 @@ geastrum_elegans	Elegant Earthstar
 phlebia_rufa						红射脉菌
 mycena_capillaripes	Pinkedge Bonnet	Filzstieliger Helmling	Mycène à pied grêle			毛状小菇
 agaricus_litoralis	Coastal mushroom	Steppen-Champignon	Agaric épais			
-bolbitius_reticulatus	Netted Fieldcap	Netzadriger Mistpilz	Bolbitie réticulée			網狀糞傘
+bolbitius_reticulatus	Netted Fieldcap	Netzadriger Mistpilz	Bolbitie réticulée			网状粪伞
 pluteus_nanus	Dwarf shield		Plutée nain			
 inocybe_sindonia	Beige fibrecap	Strohfarbener Risspilz	Inocybe couvert			
 tricholoma_viridilutescens		Sägeblättriger Ritterling	Tricholome jaune vert			
@@ -975,7 +975,7 @@ oxyporus_populinus	Poplar Bracket		Oxypore du peuplier			杨锐孔菌
 leccinum_holopus	Ghost Bolete	Moor-Birkenpilz	Bolet blanc des marais			污白疣柄牛肝菌
 entoloma_prunuloides	Mealy pinkgill		Entolome faux-meunier			粉褶蕈
 polyporus_umbellatus	Umbrella polypore	Eichhase	Polypore en ombelle			伞形多孔菌
-pluteus_plautus	Satin Shield	Verschiedenfarbiger Dachpilz	Plutée à pied villeux			裂紋光柄菇
+pluteus_plautus	Satin Shield	Verschiedenfarbiger Dachpilz	Plutée à pied villeux			裂纹光柄菇
 agaricus_devoniensis	Devon Agaricus	Dünen-Champignon	Agaric des dunes			
 xerocomus_ferrugineus	Rusty bolete	Brauner Filzröhrling	Bolet ferrugineux			锈褐牛肝菌
 macrolepiota_excoriata	Frayed Parasol	Ackerschirmpilz	Lépiote excoriée			裂皮大环柄菇
@@ -993,7 +993,7 @@ phellorinia_herculeana
 butyriboletus_appendiculatus	Butter Bolete	Anhängsel-Röhrling	Bolet appendiculé	Boleto appendicolato		
 rubroboletus_legaliae	Bilious bolete	Le Gals Purpur-Röhrling	Bolet chicorée			利格牛肝菌
 imperator_rhodopurpureus	Oldrose Bolete	Blaufleckender Purpur-Röhrling	Bolet vieux-rose			紫红牛肝菌
-porphyrellus_porphyrosporus	Dusky Bolete	Düsterer Röhrling	Bolet porphyre			紅孢牛肝菌
+porphyrellus_porphyrosporus	Dusky Bolete	Düsterer Röhrling	Bolet porphyre			红孢牛肝菌
 aureoboletus_gentilis	Gilded Bolete	Kirschroter Goldröhrling	Bolet cramoisi			
 podaxis_pistillaris	Desert Shaggymane				Soldadito	
 flammulina_elastica		Langsporiger Samtfußrübling				
@@ -1005,7 +1005,7 @@ tyromyces_chioneus	White Cheese Polypore	Kurzröhriger Saftporling	Polypore blan
 ampulloclitocybe_clavipes	Club Foot	Keulenfuß-Trichterling	Clitocybe à pied en massue		Hongos chivitos	棒柄瓶杯伞
 mycena_inclinata	Clustered bonnet	Buntstieliger Helmling	Mycène inclinée		Bonete	美柄小菇
 scutellinia_scutellata	Common Eyelash	Holz-Schildborstling	Pézize en bouclier			红毛盘菌
-exidia_recisa	Amber jelly fungus	Kreisel-Drüsling	Exidie obconique			短膠耳
+exidia_recisa	Amber jelly fungus	Kreisel-Drüsling	Exidie obconique			短胶耳
 rhodocollybia_asema		Horngrauer Rübling	Collybie gris de corne			
 macrotyphula_juncea	Slender Club	Binsen-Röhrenkeule	Clavaire filiforme			
 ischnoderma_benzoinum	Benzoin Bracket	Schwarzgebänderter Harzporling	Polypore balsamique			芳香薄皮孔菌
@@ -1014,11 +1014,11 @@ lentinellus_ursinus	Bear lentinus	Geschichteter Zähling	Lentin couleur d'ours		
 peziza_ammophila	Dune Cup	Dünen-Becherling	Pézize des dunes			沙滩盘菌
 rhodotus_palmatus	Wrinkled Peach	Adernseitling	Rhodotus réticulé			网盖红褶伞
 tricholomopsis_decora	Decorated Mop	Olivgelber Holzritterling	Tricholome décoré			黄拟口蘑
-cantharellula_umbonata	The Humpback	Rötender Wachstrichterling	Fausse-chanterelle des bruyères		Hongo campanita	臍形假雞油菌
+cantharellula_umbonata	The Humpback	Rötender Wachstrichterling	Fausse-chanterelle des bruyères		Hongo campanita	脐形假鸡油菌
 spathularia_flavida	Yellow Fan	Dottergelber Spateling	Spathulaire jaune			地匙菌
 laccaria_proxima	Scurfy Deceiver	Braunroter Lacktrichterling	Laccaire de Moeller			条柄蜡蘑
 collybiopsis_quercophila	Oak-leaf Pinwheel		Collybie des feuilles de chêne			
-clavulinopsis_laeticolor	Handsome Club	Schöne Wiesenkeule	Clavaire joyeuse		Hongo coral naranja	悅色擬鎖瑚菌
+clavulinopsis_laeticolor	Handsome Club	Schöne Wiesenkeule	Clavaire joyeuse		Hongo coral naranja	悦色拟锁瑚菌
 psathyrella_longipes	Tall Psathyrella					长柄小脆柄菇
 crepidotus_crocophyllus	Saffron Crep	Safranblättriges Krüppelfüßchen	Crépidote à lames safranées			铬黄靴耳
 hydnellum_concrescens	Zoned Tooth		Hydne concrescent			环纹小齿菌
@@ -1039,10 +1039,10 @@ cuphophyllus_russocoriaceus	Cedarwood Waxcap	Juchten-Ellerling	Hygrophore à ode
 albatrellus_confluens		Semmel-Porling	Polypore confluent			地花菌
 laeticutis_cristata		Gelbgrüner Kamm-Porling	Polypore craquelé			毛地花孔菌
 agrocybe_rivulosa	Wrinkled fieldcap		Agrocybe rivuleux			
-marasmius_cohaerens	Bristled parachute	Hornstieliger Schwindling	Marasme à pied corné			聯柄小皮傘
+marasmius_cohaerens	Bristled parachute	Hornstieliger Schwindling	Marasme à pied corné			联柄小皮伞
 phaeomarasmius_erinaceus	Hedgehog scalycap		Naucorie hérisson			
 tricholoma_fracticum		Fastberingter Ritterling				
-russula_betularum	Birch Brittlegill	Birken-Spei-Täubling	Russule émétique des bouleaux			樺林紅菇
+russula_betularum	Birch Brittlegill	Birken-Spei-Täubling	Russule émétique des bouleaux			桦林红菇
 boletopsis_grisea	Grey falsebolete					灰黑拟牛肝孔菌
 collybia_cookei	Splitpea Shanklet	Gelbknolliger Sklerotienrübling	Collybie à sclérote jaune			
 postia_stiptica	Bitter Bracket	Bitterer Saftporling	Polypore amer			
@@ -1070,7 +1070,7 @@ colus_hirudinosus			Clathre à colonnes
 ossicaulis_lignatilis	Bonestem	Gemeiner Holztrichterling				腐木生硬柄菇
 inocutis_dryophila			Inonotus des chênes		Costra porosa	
 hygrophorus_pudorinus	Rosy woodwax	Orange-Schneckling	Hygrophore pudibond			粉红蜡伞
-mycena_olivaceomarginata	Brownedge Bonnet	Braunschneidiger  Helmling	Mycène à arête olive			橄緣小菇
+mycena_olivaceomarginata	Brownedge Bonnet	Braunschneidiger  Helmling	Mycène à arête olive			橄缘小菇
 phellodon_violascens	Spruce Tooth	Violetter Weißsporstacheling	Hydne cendré			
 leccinum_cyaneobasileucum	Greyshank bolete	Blaufüßiger Birkenpilz	Bolet rude à base bleue			
 meottomyces_dissimulans		Winter-Schüppling	Pholiote à pied renflé			

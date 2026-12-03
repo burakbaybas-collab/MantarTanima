@@ -337,7 +337,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                     Spacer(Modifier.width(8.dp))
                     Column {
                         Text(
-                            if (dangerous) "Zehirlilik" else t("Önemli not"),
+                            if (dangerous) t("Zehirlilik") else t("Önemli not"),
                             style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.Bold,
                             color = fg,
