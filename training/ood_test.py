@@ -35,9 +35,13 @@ def collect(a):
     names, _, _ = known_names()
     out, per = [], Counter()
     for g in GROUPS:
+        t = [x for x in api_get("/taxa", {"q": g, "rank": "class"}).get("results", []) if x["name"] == g]
+        if not t:
+            print("sınıf bulunamadı", g); continue
+        print(g, "taxon_id", t[0]["id"], flush=True)
         for page in range(1, a.pages + 1):
             try:
-                d = api_get("/observations", {"taxon_name": g, "place_id": EUROPE, "quality_grade": "research",
+                d = api_get("/observations", {"taxon_id": t[0]["id"], "place_id": EUROPE, "quality_grade": "research",
                                               "photos": "true", "rank": "species", "per_page": 200, "page": page,
                                               "order_by": "created_at", "order": "desc"})
             except Exception as e:  # noqa: BLE001
