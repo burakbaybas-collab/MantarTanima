@@ -13,7 +13,7 @@ SP_RE = re.compile(r"^([A-Z][a-z]+) species$")
 A = "app/src/main/assets"
 SP_COLS = ["description", "lookalikes", "season", "habitat", "spore_print", "note"]
 LIST_COLS = {"lookalikes"}  # ; ile ayrılmış listeler
-NLLB = {"tr": "tur_Latn", "en": "eng_Latn"}
+NLLB = {"tr": "tur_Latn", "en": "eng_Latn", "zh": "zho_Hans"}
 
 # Türkçe kaynakta terimleri sabitle (çeviri öncesi), İngilizce çıktıda düzelt
 EN_FIX = [(r"\b[Mm]ascaras?\b", "gills"), (r"\b[Ll]amell(a|ae|as)\b", "gills"), (r"\b[Bb]lades\b", "gills"),
@@ -76,10 +76,10 @@ def translate(a):
     import torch
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
     torch.set_num_threads(os.cpu_count() or 4)
-    if a.hedef == "en":
+    if a.hedef in ("en", "zh"):  # Çince: opus-mt-en-zh zayıf kaldı, NLLB kullanılır (İngilizce kaynaktan)
         name = "facebook/nllb-200-distilled-1.3B"
-        tok = AutoTokenizer.from_pretrained(name, src_lang=NLLB["tr"])
-        gen_kw = {"forced_bos_token_id": tok.convert_tokens_to_ids(NLLB["en"])}
+        tok = AutoTokenizer.from_pretrained(name, src_lang=NLLB["tr" if a.hedef == "en" else "en"])
+        gen_kw = {"forced_bos_token_id": tok.convert_tokens_to_ids(NLLB[a.hedef])}
     else:
         name = f"Helsinki-NLP/opus-mt-en-{a.hedef}"
         tok = AutoTokenizer.from_pretrained(name)
@@ -106,7 +106,7 @@ def translate(a):
     for i in range(0, len(segs), B):
         batch = segs[i:i + B]
         mk = [mask(s) for s in batch]
-        pre = ">>cmn_Hans<< " if a.hedef == "zh" else ""  # opus-mt-en-zh çok hedefli: basitleştirilmiş Çince
+        pre = ""
         enc = tok([pre + m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad():
             g = model.generate(**enc, num_beams=4, max_new_tokens=min(256, int(enc["input_ids"].shape[1] * 2.2) + 8),

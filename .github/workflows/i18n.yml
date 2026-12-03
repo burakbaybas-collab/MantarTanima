@@ -4,7 +4,8 @@ on:
     inputs:
       adlar: {description: "iNaturalist'ten yaygın adları çek", type: boolean, default: false}
       ceviri: {description: "Tür metinlerini çevir", type: boolean, default: true}
-      diller: {description: "Çevrilecek diller (JSON)", type: string, default: '["de","fr","it","es","zh"]'}
+      diller: {description: "opus-mt ile çevrilecek diller (JSON)", type: string, default: '["de","fr","it","es"]'}
+      zh: {description: "Çince (NLLB, 6 parça)", type: boolean, default: true}
       en_hazir: {description: "İngilizce elle hazır (yalnızca en -> de/fr/it/es)", type: boolean, default: true}
 permissions: {contents: write}
 jobs:
@@ -44,9 +45,35 @@ jobs:
       - run: cp ham/*.json . && python training/i18n_cevir.py --hedef en --birlestir
       - uses: actions/upload-artifact@v4
         with: {name: ceviri-en, path: app/src/main/assets/i18n/en}
+  zh:
+    if: ${{ inputs.ceviri && inputs.zh }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      matrix: {shard: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers sentencepiece sacremoses
+      - run: python training/i18n_cevir.py --hedef zh --shard ${{ matrix.shard }} --shards 6
+      - uses: actions/upload-artifact@v4
+        with: {name: "ham-zh-${{ matrix.shard }}", path: "ceviri_zh_${{ matrix.shard }}.json"}
+  zh_birlestir:
+    needs: zh
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "ham-zh-*", path: ham, merge-multiple: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: cp ham/*.json . && python training/i18n_cevir.py --hedef zh --birlestir
+      - uses: actions/upload-artifact@v4
+        with: {name: ceviri-zh, path: app/src/main/assets/i18n/zh}
   diger:
     needs: en_birlestir
-    if: ${{ always() && inputs.ceviri && needs.en_birlestir.result != 'failure' }}
+    if: ${{ always() && inputs.ceviri && inputs.diller != '[]' && needs.en_birlestir.result != 'failure' }}
     runs-on: ubuntu-latest
     strategy:
       matrix: {dil: "${{ fromJSON(inputs.diller) }}"}
@@ -64,7 +91,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: "ceviri-${{ matrix.dil }}", path: "app/src/main/assets/i18n/${{ matrix.dil }}"}
   kaydet:
-    needs: [adlar, en_birlestir, diger]
+    needs: [adlar, en_birlestir, diger, zh_birlestir]
     if: always()
     runs-on: ubuntu-latest
     steps:
