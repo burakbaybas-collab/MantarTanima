@@ -1,0 +1,17 @@
+name: Tür adayları v2 (GBIF)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  aday:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests
+      - run: python training/aday_v2.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add training/aday_v2.csv && git commit -qm "Tür adayları v2 (GBIF)" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
