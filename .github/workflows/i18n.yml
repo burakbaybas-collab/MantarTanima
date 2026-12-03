@@ -4,6 +4,7 @@ on:
     inputs:
       adlar: {description: "iNaturalist'ten yaygın adları çek", type: boolean, default: false}
       ceviri: {description: "Tür metinlerini çevir", type: boolean, default: true}
+      diller: {description: "Çevrilecek diller (JSON)", type: string, default: '["de","fr","it","es","zh"]'}
       en_hazir: {description: "İngilizce elle hazır (yalnızca en -> de/fr/it/es)", type: boolean, default: true}
 permissions: {contents: write}
 jobs:
@@ -48,7 +49,7 @@ jobs:
     if: ${{ always() && inputs.ceviri && needs.en_birlestir.result != 'failure' }}
     runs-on: ubuntu-latest
     strategy:
-      matrix: {dil: [de, fr, it, es]}
+      matrix: {dil: "${{ fromJSON(inputs.diller) }}"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4

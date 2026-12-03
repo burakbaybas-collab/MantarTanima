@@ -169,3 +169,42 @@ FIX = {
 }
 # "X species" -> dil kalıbı
 SPECIES = {"de": "{g}-Arten", "fr": "espèces de {g}", "it": "specie di {g}", "es": "especies de {g}"}
+
+# --- Çince (简体)
+ZH = {
+"All year": "全年", "All year (cultivated)": "全年（栽培）", "All year (cultivated); in the wild summer–autumn": "全年（栽培）；野生于夏–秋季",
+"All year (indoors)": "全年（室内）", "All year (not perennial; develops in summer)": "全年（非多年生；夏季发育）", "All year (perennial)": "全年（多年生）",
+"All year, especially autumn": "全年，尤其秋季", "All year, especially in damp winter months": "全年，尤其潮湿的冬季月份", "All year, especially in wet periods": "全年，尤其多雨时期",
+"All year, in damp periods": "全年，潮湿时期", "Autumn": "秋季", "Autumn (into winter)": "秋季（延至冬季）", "Autumn (sometimes spring)": "秋季（有时春季）",
+"Autumn–early winter": "秋季–初冬", "Autumn–spring": "秋季–春季", "Autumn–winter": "秋季–冬季", "Autumn–winter (wild); cultivated all year": "秋季–冬季（野生）；栽培全年",
+"Autumn–winter, even in frosty weather": "秋季–冬季，霜冻天气也可见", "Early spring": "早春", "Late spring–summer": "晚春–夏季", "Late summer–autumn": "夏末–秋季",
+"Late summer–autumn, after rain": "夏末–秋季，雨后", "Late winter–spring": "冬末–春季", "Spring": "春季", "Spring (April–May)": "春季（4–5 月）", "Spring (March–May)": "春季（3–5 月）",
+"Spring and autumn": "春季和秋季", "Spring–autumn": "春季–秋季", "Spring–autumn, after rain": "春季–秋季，雨后", "Spring–early summer": "春季–初夏", "Spring–summer": "春季–夏季",
+"Summer": "夏季", "Summer (cultivated)": "夏季（栽培）", "Summer–autumn": "夏季–秋季", "Warm season (cultivated)": "温暖季节（栽培）", "Winter": "冬季", "Winter–spring": "冬季–春季",
+"Black": "黑色", "Black-brown": "黑褐色", "Blackish": "近黑色", "Brown": "褐色", "Brown powder": "褐色粉末", "Brown powder when mature": "成熟时为褐色粉末", "Brown-black": "褐黑色",
+"Brownish": "带褐色", "Cream": "奶油色", "Cream-ochre": "奶油赭色", "Cream-pink": "奶油粉色", "Cream-pinkish": "奶油带粉色", "Cream-yellow": "奶油黄色", "Cream–pale yellow": "奶油色–淡黄色",
+"Cream–white": "奶油色–白色", "Dark brown": "深褐色", "Dark brown-black": "深褐黑色", "Dark chocolate brown": "深巧克力褐色", "Dark purple–black inside": "内部深紫–黑色",
+"Golden yellow": "金黄色", "Greenish": "带绿色", "Greenish brown, sticky": "绿褐色，黏稠", "Greenish brown, sticky and smelly": "绿褐色，黏稠且有臭味", "Light blue": "浅蓝色",
+"Light cream": "浅奶油色", "No spore print (sac fungus)": "无孢子印（子囊菌）", "Ochre": "赭色", "Ochre yellow": "赭黄色", "Olive": "橄榄色", "Olive brown": "橄榄褐色",
+"Olive green": "橄榄绿色", "Olive-brown": "橄榄褐色", "Olive-brown powder when mature": "成熟时为橄榄褐色粉末", "Pale cream": "淡奶油色", "Pale pink": "淡粉色", "Pale yellow": "淡黄色",
+"Pink": "粉色", "Pinkish": "带粉色", "Pinkish brown": "粉褐色", "Pinkish cream": "粉奶油色", "Purple-black": "紫黑色", "Purple-brown": "紫褐色", "Purple–black": "紫色–黑色",
+"Red-brown": "红褐色", "Rusty brown": "锈褐色", "Rusty orange": "锈橙色", "Spore packets": "孢子包（小包）", "Spore slime (olive-brown)": "孢子黏液（橄榄褐色）", "White": "白色",
+"White-cream": "白奶油色", "White-yellowish": "白中带黄", "White–cream": "白色–奶油色", "White–pale lilac": "白色–淡紫丁香色", "White–pale pink": "白色–淡粉色", "White–pinkish": "白色–带粉色",
+"Yellow": "黄色", "Yellow-brown": "黄褐色", "Yellow-orange": "黄橙色", "Yellowish": "带黄色", "Yellowish brown": "黄褐色", "—": "—",
+"Aniseed / almond": "茴香 / 杏仁", "Apricot": "杏子", "Bitter almond / fresh sawdust": "苦杏仁 / 新鲜锯末", "Bitterish raw; must be cooked well": "生时略苦；必须彻底煮熟",
+"Cap turns yellow with potassium hydroxide": "菌盖遇氢氧化钾变黄", "Cuts and wounds turn pink-red": "切口和伤处变粉红色", "Faint": "微弱", "Faint when young; sweetish, rotten-potato smell with age": "幼时微弱；老后有甜腻的烂土豆味",
+"Faint, indistinct": "微弱，不明显", "Faint, pleasant": "微弱，宜人", "Faint, unpleasant": "微弱，令人不快", "Flesh and wounds redden": "菌肉和伤处变红", "Fruity": "果香", "Fruity, pleasant": "果香，宜人",
+"Gills and flesh turn dark brown when touched": "菌褶和菌肉触碰后变深褐色", "Gills blacken and dissolve into ink": "菌褶变黑并自溶成墨汁", "Gills turn into black ink": "菌褶化为黑色墨汁",
+"Indistinct": "不明显", "Ink, phenol (stronger when heated)": "墨水、苯酚味（加热后更浓）", "Meal (fresh dough)": "面粉味（新鲜面团）", "Mealy": "面粉味", "Mealy smell": "面粉气味",
+"Mild": "温和", "Mild, slightly peppery afterwards": "温和，回味略辛辣", "Milk and wounds turn green": "乳汁和伤处变绿", "Milk turns from orange to red, wounds turn green": "乳汁由橙变红，伤处变绿",
+"Never taste it": "切勿品尝", "No change": "不变色", "No change (does not redden)": "不变色（不变红）", "No change (does not yellow with potassium hydroxide)": "不变色（遇氢氧化钾不变黄）",
+"No change or slightly pinkish": "不变色或略带粉色", "Not eaten raw": "不可生食", "Nutty": "坚果味", "Nutty, sweetish": "坚果味，略甜", "Pleasant": "宜人", "Pleasant, indistinct": "宜人，不明显",
+"Pleasant, mushroomy": "宜人，蘑菇味", "Pleasant, nutty": "宜人，坚果味", "Poisonous raw; must be cooked": "生食有毒；必须煮熟", "Slightly fruity": "略带果香", "Slightly sweet": "略甜",
+"Smell of radish": "萝卜味", "Sourish": "微酸", "Stem base turns chrome yellow": "菌柄基部变铬黄色", "Sweetish, slightly bitter": "略甜，微苦", "Very bitter (do not taste)": "极苦（勿品尝）",
+"Yellows slightly when touched (except the base)": "触碰后略变黄（基部除外）",
+}
+assert set(ZH) == set(D), set(D) ^ set(ZH)
+D = {k: v + (ZH[k],) for k, v in D.items()}
+LANGS = LANGS + ("zh",)
+FIX["zh"] = [(r"鳃", "菌褶"), (r"(?<!菌)帽子", "菌盖"), (r"(?<!菌)茎", "菌柄"), (r"(?<!菌)柄(?!基)", "菌柄"), (r"孢子打印|孢子印刷", "孢子印"), (r"沃尔瓦|伏尔瓦", "菌托")]
+SPECIES["zh"] = "{g}属物种"

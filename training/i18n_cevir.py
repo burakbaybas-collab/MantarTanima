@@ -3,7 +3,7 @@
 --parcala HEDEF --shard i --shards n : benzersiz metin parçalarını çevirir -> ceviri_HEDEF_i.json
 --birlestir HEDEF                    : parçaları birleştirip assets/i18n/HEDEF/species.tsv, details.tsv yazar
 Türkçe -> İngilizce: NLLB-200 (opus-mt-tr-en mantar terimlerinde zayıf kaldı: "lamel" -> "mascara").
-İngilizce -> de/fr/it/es: opus-mt-en-xx. Latince adlar maskelenir. Zehirlenme metinleri elle çevrilir (burada değil).
+İngilizce -> de/fr/it/es/zh: opus-mt-en-xx. Latince adlar maskelenir. Zehirlenme metinleri elle çevrilir (burada değil).
 """
 import argparse, csv, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -106,7 +106,8 @@ def translate(a):
     for i in range(0, len(segs), B):
         batch = segs[i:i + B]
         mk = [mask(s) for s in batch]
-        enc = tok([m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
+        pre = ">>cmn_Hans<< " if a.hedef == "zh" else ""  # opus-mt-en-zh çok hedefli: basitleştirilmiş Çince
+        enc = tok([pre + m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad():
             g = model.generate(**enc, num_beams=4, max_new_tokens=min(256, int(enc["input_ids"].shape[1] * 2.2) + 8),
                                no_repeat_ngram_size=3, repetition_penalty=1.15, **gen_kw)
