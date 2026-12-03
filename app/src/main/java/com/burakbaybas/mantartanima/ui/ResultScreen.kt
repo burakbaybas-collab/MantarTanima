@@ -297,7 +297,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             if (species != null && expanded) {
             if (rank > 0 || unknown) Spacer(Modifier.height(10.dp))
             // Diğer olasılıklarda kutucuk başlıkta zaten var; açılınca yalnızca açıklama kutusu
-            CoverageWarnings.forSpecies(species.id)?.let { msg ->
+            CoverageWarnings.forSpecies(LocalContext.current, species.id, species.latinName)?.let { msg ->
                 Row(
                     Modifier
                         .fillMaxWidth()
@@ -604,7 +604,8 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
             null, grey.first, grey.second, grey.third)
         low -> V(
             "EMİN DEĞİL – yemeyin",
-            "Model bu fotoğraflardan emin değil. Aşağıdaki sonuçları yalnızca fikir için kullanın.",
+            "Model bu fotoğraflardan emin değil. Mantar, uygulamanın tanıdığı türler arasında olmayabilir " +
+                "ya da fotoğraflar yetersiz olabilir. Aşağıdaki sonuçları yalnızca fikir için kullanın.",
             null, grey.first, grey.second, grey.third)
         e == Edibility.INEDIBLE || e == null -> V(
             "YENMEZ",
@@ -817,5 +818,26 @@ internal object CoverageWarnings {
         "tuber_aestivum" to TRUFFLES,
         "tuber_melanosporum" to TRUFFLES,
     )
-    fun forSpecies(id: String): String? = map[id]
+    /** assets/genus_coverage.tsv: cins, listede olmayan türlerin Avrupa gözlemlerindeki payı, toplam gözlem,
+     *  en yaygın eksik türler (training/ood_test.py --genus). */
+    private var genus: Map<String, Triple<Float, Int, String>>? = null
+
+    private fun genusTable(context: android.content.Context) = genus ?: runCatching {
+        context.assets.open("genus_coverage.tsv").bufferedReader().readLines().drop(1).mapNotNull { l ->
+            val c = l.split('\t')
+            if (c.size >= 4) c[0] to Triple(c[1].toFloat(), c[2].toInt(), c[3]) else null
+        }.toMap()
+    }.getOrDefault(emptyMap()).also { genus = it }
+
+    fun forSpecies(context: android.content.Context, id: String, latin: String): String? {
+        map[id]?.let { return it }
+        val g = latin.substringBefore(' ')
+        val (share, total, missing) = genusTable(context)[g] ?: return null
+        if (share < GENUS_WARN_SHARE || total < 50 || missing.isBlank()) return null
+        return "Avrupa'daki $g gözlemlerinin yaklaşık %${(share * 100).toInt()}'i uygulamanın henüz tanımadığı " +
+            "türlere ait (ör. $missing). Fotoğraftaki mantar bunlardan biri olabilir."
+    }
 }
+
+/** Bir cinste listede olmayan türlerin payı bundan fazlaysa sonuç kartında uyarı gösterilir. */
+private const val GENUS_WARN_SHARE = 0.25f

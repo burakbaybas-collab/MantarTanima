@@ -162,8 +162,10 @@ class TfliteClassifier(
         }
 }
 
-/** Bir fotoğrafın kendi cinsinden "emin" sayılması için gereken olasılık. */
-private const val SURE = 0.5f
+/** Bir fotoğrafın kendi ailesinden "emin" sayılması için gereken olasılık. 0,5'te kararsız fotoğraflar
+ *  (ör. bir foto %58 Amanitaceae, diğeri %57 Mycenaceae) "farklı mantar" sayılıyordu; artık
+ *  yalnızca iki fotoğraf da ayrı ayrı belirgin şekilde emin olduğunda uyarı verilir. */
+private const val SURE = 0.75f
 
 /** Fotoğrafların ortalamasında bir tür bu kadar öne çıkıyorsa çelişki uyarısı verilmez. */
 private const val OVERALL_SURE = 0.5f

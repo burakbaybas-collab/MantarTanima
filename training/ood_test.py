@@ -87,7 +87,8 @@ def genus(a):
         missing = []
         for r in d.get("results", []):
             n, c = r["taxon"]["name"], r["count"]
-            if r["taxon"].get("rank") != "species" or not n.startswith(g + " "):
+            if r["taxon"].get("rank") != "species" or not n.startswith(g + " ") or \
+                    r["taxon"].get("iconic_taxon_name") not in ("Fungi", "Protozoa"):  # ör. Gomphus yusufçuk cinsi de
                 continue
             tot += c
             if n.lower() not in names:
