@@ -107,10 +107,12 @@ def translate(a):
         batch = segs[i:i + B]
         mk = [mask(s) for s in batch]
         pre = ""
+        # Çincede nadir karakterler bayt parçalarından oluşur; tekrar cezası bu parçaları engelleyip karakter düşürüyor
+        rep_kw = {} if a.hedef == "zh" else {"no_repeat_ngram_size": 3, "repetition_penalty": 1.15}
         enc = tok([pre + m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad():
             g = model.generate(**enc, num_beams=4, max_new_tokens=min(256, int(enc["input_ids"].shape[1] * 2.2) + 8),
-                               no_repeat_ngram_size=3, repetition_penalty=1.15, **gen_kw)
+                               **rep_kw, **gen_kw)
         for s, (m, keep), y in zip(batch, mk, tok.batch_decode(g, skip_special_tokens=True)):
             ok = True
             for k, w in enumerate(keep, 1):
