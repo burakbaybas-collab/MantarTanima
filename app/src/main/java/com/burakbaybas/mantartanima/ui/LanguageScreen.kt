@@ -17,6 +17,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
@@ -124,12 +126,23 @@ fun LanguageSwitchOverlay() {
         Column(
             Modifier
                 .fillMaxSize()
-                .background(Color(0xFF17502A))
+                .background(Color(0xFF2E6B3A))
                 .clickable(enabled = false) {},
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text(lang?.third ?: "🌐", fontSize = 64.sp)
+            // Logo: yeşil zeminde seçilsin diye krem rengi yuvarlak içinde
+            androidx.compose.foundation.layout.Box(
+                Modifier
+                    .size(128.dp)
+                    .clip(CircleShape)
+                    .background(Color(0xFFF6F1E7)),
+                contentAlignment = Alignment.Center,
+            ) {
+                Image(painterResource(R.drawable.logo_mark), contentDescription = "FungiLens", modifier = Modifier.size(100.dp))
+            }
+            Spacer(Modifier.height(22.dp))
+            Text(lang?.third ?: "🌐", fontSize = 56.sp)
             Spacer(Modifier.height(14.dp))
             Text(lang?.second ?: "", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Color.White)
             Spacer(Modifier.height(6.dp))
