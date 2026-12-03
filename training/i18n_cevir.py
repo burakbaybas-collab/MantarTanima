@@ -1,29 +1,27 @@
 """Tür metinlerini (species.tsv, details.tsv) makine çevirisiyle diğer dillere çevirir.
 
-Adım 1 (--hedef en): Türkçe -> İngilizce (Helsinki-NLP/opus-mt-tr-en)
-Adım 2 (--hedef de|fr|it|es): İngilizce -> hedef dil (opus-mt-en-xx), adım 1'in çıktısından
-Çıktı: app/src/main/assets/i18n/<dil>/species.tsv ve details.tsv (aynı sütunlar; ad sütunu ayrı doldurulur)
-Latince tür/cins adları çeviriden önce maskelenir, sonra geri konur. Zehirlenme tabloları (syndromes) burada
-çevrilmez; elle çevrilir.
+--parcala HEDEF --shard i --shards n : benzersiz metin parçalarını çevirir -> ceviri_HEDEF_i.json
+--birlestir HEDEF                    : parçaları birleştirip assets/i18n/HEDEF/species.tsv, details.tsv yazar
+Türkçe -> İngilizce: NLLB-200 (opus-mt-tr-en mantar terimlerinde zayıf kaldı: "lamel" -> "mascara").
+İngilizce -> de/fr/it/es: opus-mt-en-xx. Latince adlar maskelenir. Zehirlenme metinleri elle çevrilir (burada değil).
 """
-import argparse, csv, os, re, sys
+import argparse, csv, glob, json, os, re
 
 A = "app/src/main/assets"
 SP_COLS = ["description", "lookalikes", "season", "habitat", "spore_print", "note"]
-GENERA = set()
-LATIN = re.compile(r"\b([A-Z][a-z]+(?: [a-z-]{3,})?)\b")
+LIST_COLS = {"lookalikes"}  # ; ile ayrılmış listeler
+NLLB = {"tr": "tur_Latn", "en": "eng_Latn"}
 
-# İngilizce çıktıda mantar terimlerini düzelt (opus-mt genel metin için eğitilmiş)
-EN_FIX = [(r"\bhats?\b", lambda m: "caps" if m.group(0).endswith("s") else "cap"),
-          (r"\b(stalk|handle|stick)s?\b", "stem"), (r"\blamellas?\b", "gills"), (r"\blamellae\b", "gills"),
-          (r"\bblades\b", "gills"), (r"\bbags?\b", "volva"), (r"\bsacs?\b", "volva"),
-          (r"\bspore print\b", "spore print"), (r"\bspore powder\b", "spore print"),
-          (r"\bpoisoning\b", "poisoning"), (r"\bpoisonous\b", "poisonous")]
+# Türkçe kaynakta terimleri sabitle (çeviri öncesi), İngilizce çıktıda düzelt
+EN_FIX = [(r"\b[Mm]ascaras?\b", "gills"), (r"\b[Ll]amell(a|ae|as)\b", "gills"), (r"\b[Bb]lades\b", "gills"),
+          (r"\b[Hh]ats?\b", "cap"), (r"\b[Ss]talks?\b", "stem"), (r"\b[Hh]andles?\b", "stem"), (r"\b[Ss]tems\b", "stem"),
+          (r"\b[Ss]pore powder\b", "spore print"), (r"\b[Ss]pore trace\b", "spore print"), (r"\b[Bb]ag\b", "volva"),
+          (r"\b[Ss]ac\b", "volva"), (r"\b[Bb]ulb\b", "bulb")]
 
 
 def read(path):
     with open(path, encoding="utf-8") as f:
-        rows = list(csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+        rows = [l.rstrip("\n").split("\t") for l in f if l.strip()]
     return rows[0], rows[1:]
 
 
@@ -34,92 +32,111 @@ def write(path, head, rows):
             f.write("\t".join(x.replace("\t", " ").replace("\n", " ") for x in r) + "\n")
 
 
-def pieces(text):
-    """Metni çevrilecek parçalara böler (§ ve | ayraçları ile ; korunur)."""
-    return [p for p in re.split(r"(§|\||; )", text)]
+def split(text, col):
+    sep = r"(§|\||;\s*)" if col in LIST_COLS or col.startswith("d") else r"(§|\|)"
+    return re.split(sep, text)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--hedef", required=True)
-    ap.add_argument("--limit", type=int, default=0)
-    a = ap.parse_args()
-    src_lang = "tr" if a.hedef == "en" else "en"
-    base = A if src_lang == "tr" else f"{A}/i18n/en"
+def source(hedef):
+    """Kaynak tablolar: Türkçe (hedef en) ya da İngilizce çeviri (diğerleri)."""
     sh, sp = read(f"{A}/species.tsv")
     dh, dt = read(f"{A}/details.tsv")
-    if src_lang == "en":  # İngilizce çeviriden başla; id sırası aynı
-        _, sp_en = read(f"{base}/species.tsv"); _, dt_en = read(f"{base}/details.tsv")
     idx = {c: i for i, c in enumerate(sh)}
-    global GENERA
-    GENERA = {r[idx["taxon"]].split()[0] for r in sp} | {"Amanita", "Agaricus", "Boletus", "Russula", "Lactarius"}
-    if a.limit:
-        sp, dt = sp[:a.limit], dt[:a.limit]
-
-    # Kaynak metinler
-    if src_lang == "tr":
+    genera = {r[idx["taxon"]].split()[0] for r in sp if len(r) > idx["taxon"]}
+    if hedef == "en":
         sp_src = [[r[0]] + [r[idx[c]] if idx[c] < len(r) else "" for c in SP_COLS] for r in sp]
         dt_src = [r + [""] * (len(dh) - len(r)) for r in dt]
     else:
-        sp_src, dt_src = sp_en, dt_en
+        _, sp_src = read(f"{A}/i18n/en/species.tsv")
+        _, dt_src = read(f"{A}/i18n/en/details.tsv")
+    return sp_src, dt_src, dh, genera
 
+
+def segments(sp_src, dt_src):
     segs = set()
     for r in sp_src:
-        for x in r[1:]:
-            segs |= {p.strip() for p in pieces(x)}
+        for c, x in zip(SP_COLS, r[1:]):
+            segs |= {p.strip() for p in split(x, c)}
     for r in dt_src:
-        for x in r[1:6]:
-            segs |= {p.strip() for p in pieces(x)}
-    segs = sorted(s for s in segs if s and s not in ("§", "|", ";") and re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]", s))
-    print(f"{len(segs)} benzersiz parça çevrilecek ({src_lang}->{a.hedef})", flush=True)
+        for k, x in enumerate(r[1:6]):
+            segs |= {p.strip() for p in split(x, "d%d" % k)}
+    return sorted(s for s in segs if s and not re.fullmatch(r"[§|;\s]*", s) and re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]", s))
 
-    from transformers import MarianMTModel, MarianTokenizer
+
+def translate(a):
+    sp_src, dt_src, _, genera = source(a.hedef)
+    segs = segments(sp_src, dt_src)[a.shard::a.shards]
+    print(f"{len(segs)} parça çevrilecek (-> {a.hedef}, parça {a.shard}/{a.shards})", flush=True)
     import torch
-    name = f"Helsinki-NLP/opus-mt-{src_lang}-{a.hedef}"
-    tok = MarianTokenizer.from_pretrained(name)
-    model = MarianMTModel.from_pretrained(name).eval()
+    from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
     torch.set_num_threads(os.cpu_count() or 4)
+    if a.hedef == "en":
+        name = "facebook/nllb-200-distilled-1.3B"
+        tok = AutoTokenizer.from_pretrained(name, src_lang=NLLB["tr"])
+        gen_kw = {"forced_bos_token_id": tok.convert_tokens_to_ids(NLLB["en"])}
+    else:
+        name = f"Helsinki-NLP/opus-mt-en-{a.hedef}"
+        tok = AutoTokenizer.from_pretrained(name)
+        gen_kw = {}
+    model = AutoModelForSeq2SeqLM.from_pretrained(name).eval()
+    latin = re.compile(r"\b([A-Z][a-z]+(?: [a-z-]{3,})?)\b")
 
     def mask(s):
         keep = []
         def rep(m):
             w = m.group(1)
-            # Yalnızca Latince görünen adlar (cins + tür ya da büyük harfle başlayan tek cins adı, sözlükte olmayan)
-            if w.split()[0] in GENERA:
-                keep.append(w); return f"X{len(keep) - 1}X"
+            if w.split()[0] in genera:
+                keep.append(w); return f"[{len(keep)}]"
             return w
-        s2 = LATIN.sub(rep, s) if src_lang == "tr" else s
-        return s2, keep
+        return latin.sub(rep, s), keep
 
-    out = {}
-    B = 24
+    out, B = {}, 16
     for i in range(0, len(segs), B):
         batch = segs[i:i + B]
-        masked = [mask(s) for s in batch]
-        enc = tok([m[0] for m in masked], return_tensors="pt", padding=True, truncation=True, max_length=400)
+        mk = [mask(s) for s in batch]
+        enc = tok([m for m, _ in mk], return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad():
-            gen = model.generate(**enc, num_beams=3, max_new_tokens=400)
-        for s, (m, keep), g in zip(batch, masked, tok.batch_decode(gen, skip_special_tokens=True)):
-            for k, w in enumerate(keep):
-                g = re.sub(rf"X\s*{k}\s*X", w, g)
+            g = model.generate(**enc, num_beams=3, max_new_tokens=256, **gen_kw)
+        for s, (m, keep), y in zip(batch, mk, tok.batch_decode(g, skip_special_tokens=True)):
+            ok = True
+            for k, w in enumerate(keep, 1):
+                if f"[{k}]" in y:
+                    y = y.replace(f"[{k}]", w)
+                else:
+                    ok = False
             if a.hedef == "en":
                 for pat, r in EN_FIX:
-                    g = re.sub(pat, r, g, flags=re.I) if not callable(r) else re.sub(pat, r, g, flags=re.I)
-            out[s] = g
-        if (i // B) % 20 == 0:
-            print(f"  {i + len(batch)}/{len(segs)}", flush=True)
+                    y = re.sub(pat, r, y)
+            out[s] = y if ok else y  # eksik maske: yine de çeviri tutulur, Latince ad kaybolmuş olabilir
+            if not ok:
+                out[s] = y + "  [" + ", ".join(keep) + "]"
+        if (i // B) % 25 == 0:
+            print(f"  {i + len(batch)}/{len(segs)}  örnek: {batch[0][:60]!r} -> {out[batch[0]][:80]!r}", flush=True)
+    json.dump(out, open(f"ceviri_{a.hedef}_{a.shard}.json", "w"), ensure_ascii=False)
 
-    def tr_text(x):
-        return "".join(out.get(p.strip(), p) if p not in ("§", "|", "; ") else p for p in pieces(x))
 
-    sp_out = [[r[0]] + [tr_text(x) for x in r[1:]] for r in sp_src]
-    dt_out = [[r[0]] + [tr_text(x) for x in r[1:6]] + r[6:] for r in dt_src]
+def assemble(a):
+    sp_src, dt_src, dh, _ = source(a.hedef)
+    out = {}
+    for p in glob.glob(f"ceviri_{a.hedef}_*.json") + glob.glob(f"**/ceviri_{a.hedef}_*.json", recursive=True):
+        out.update(json.load(open(p)))
+    print(len(out), "çeviri")
+
+    def tr(x, col):
+        return "".join(out.get(p.strip(), p) if p.strip() and not re.fullmatch(r"[§|;\s]*", p) else p for p in split(x, col))
+    sp_out = [[r[0]] + [tr(x, c) for c, x in zip(SP_COLS, r[1:])] for r in sp_src]
+    dt_out = [[r[0]] + [tr(x, "d%d" % k) for k, x in enumerate(r[1:6])] + r[6:] for r in dt_src]
     write(f"{A}/i18n/{a.hedef}/species.tsv", ["id"] + SP_COLS, sp_out)
     write(f"{A}/i18n/{a.hedef}/details.tsv", dh, dt_out)
-    print("örnekler:")
-    for r in sp_out[:5]:
-        print(" ", r[0], "|", r[1])
+    for r in sp_out[:6]:
+        print(" ", r[0], "|", r[1], "|", r[6][:120])
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hedef", required=True)
+    ap.add_argument("--birlestir", action="store_true")
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--shards", type=int, default=1)
+    a = ap.parse_args()
+    assemble(a) if a.birlestir else translate(a)
