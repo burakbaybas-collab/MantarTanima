@@ -1,0 +1,245 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	El gorro es verde oliva, verde amarillento o pálido; Es un delgado rayo de fibra.§Lameller es blanco, no depende del tallo (libre)§En la parte superior del tallo, la membrana blanca colgante es el anillo.§Un bulto como una cebolla en la base del tallo y una volva blanca que lo rodea.§Bajo los árboles que arrojan hojas como robles, nieves y castaños	Agaricus campestris|En Agaricus, las láminas son de color rosa, luego el café de chocolate.; No hay volva en la base del tallo.§Russula virescens|Russula no tiene anillos ni volva; El tallo se rompe como la tiza.§Cesarea de amanita (Fungo de huevo)|El hongo del huevo tiene labios y el tallo es amarillo.; Blanco en la cueva del pueblo	Cuando eres joven, es vago, cuando eres viejo, el olor de las patatas horneadas.	Nunca lo pruebes.	No cambia.	AMATOKSIN
+amanita_verna	El hongo es todo blanco (capka, lamel, savia)§Los Lamel son blancos y libres§Los dados blancos en la pestaña (en el viejo) anillo§Volva blanca en la base del tallo; Puede quedarse en el suelo, desenterrarlo.§Primavera y verano, bajo el roble	Agaricus campestris|En Agaricus, el rímel sale rosado-marrón, sin volva, en el prado.§Calocybe gambosa (Setas de mayo)|No hay anillos ni volva en los hongos de mayo.; branquias exprimir y crema; El olor de la harina distintiva§Leucoagaricus leucotitas|No Volva, el anillo se mueve en el tallo.; Mayormente en otoño en el prado	Ligero, vago	Nunca lo pruebes.	Inalterable (no amarillo con hidróxido de potasio)	AMATOKSIN
+amanita_virosa	Es todo blanco.; El gorro joven tiene forma de espino puntiagudo§La superficie del tallo es escamosa, fibrosa.§Anillo blanco irregular roto§Volva blanca en la base del tallo§Ladina, pino y bosques de suegros a base de ácido	Agaricus arvensis (hongo de caballo)|En el hongo del caballo, los memes son rosa-marrón, sin volva, con olor a anís.§Agaricus silvicola|Los lameles se vuelven blancos a marrones, sin volva, con olor a anís.	Ligero, desagradable	Nunca lo pruebes.	La tapa amarillos con hidróxido de potasio	AMATOKSIN
+amanita_muscaria	La tapa es roja o naranja, con sellos blancos (se puede lavar con lluvia)§Lámeles y tallo blanco§El anillo blanco es la marca.§Cinturones de lentejuelas blancas con una base de cebollas, con un anillo encima de ellos.	Cesarea de amanita (Fungo de huevo)|El hongo huevo tiene lamijas y el tallo es amarillo, la suela tiene toda la volva blanca, la tapa no tiene sellos.	Vaga	Nunca lo pruebes.	No cambia.	PANTERIN
+amanita_pantherina	El gorro es marrón, blanco sellos en él§Arañas en el sombrero§El anillo blanco en el ojo, sin rayas.§La base del tallo es la cebolla, con un collar distintivo en la parte superior.	Amanita rubescens (Novia Roja)|La novia ruborizada se vuelve carne y heridas rosadas y rojas; Anillo a rayas; Las escamas son grisáceas.§Macrolepiota procera (Fungo de queso)|El hongo Umbrella tiene un tallo de piel de serpiente, movimiento de anillo, sin volva en el fondo.	Olor a rábano	Nunca lo pruebes.	Inalterables (rojo)	PANTERIN
+amanita_caesarea	El gorro es rojo-naranja, escamoso, rayado.§Lámeles y amarillo vástago§Anillo amarillo manchado§Volva blanco grande en la base§Verano-verano; bajo roble y castañas	Amanita muscaria (Fungo Synex)|Sellos blancos en la tapa, lamel y vástago blanco; veneno§Amanita falloides (El aldeano)|Parece un huevo.; Es blanco y verdoso cuando lo cortas.; fatal	Bien.	Ligeramente dulce	No cambia.	
+amanita_rubescens	*Capa de café meñique, grisácea escamosa*§La carne y las heridas se vuelven rosadas y rojas§El anillo tiene rayas en su cara superior§La base del tallo es la cebolla, la volva es incierta.	Amanita pantherina (Fungo Panter)|No rojo, las escamas son blancas puras, no hay líneas de anillo; veneno	Luz	Es venenoso cuando masticas.; Tiene que ser cocinado.	Cortes y heridas rosadas y rojas	
+amanita_proxima						PROXIMA
+agaricus_campestris	El gorro es blanco, sedoso§Cuando los Lamel eran jóvenes, eran rosados, luego café de chocolate.§El anillo delgado en el ojo§No hay volva en la base.§En praderas y pastos	Amanita verna / virosa (Ak aldeana)|Los Lamel siempre son blancos.; Hay volva en el fondo.; fatal§Agaricus xanthodermus (hongo de la mancha amarilla)|Cuando el tallo corta a través de la base, se convierte en amarillo cromado, que es ink-fenol-scente.; veneno	Lindo, champiñones	Luz	No cambia, o se pone un poco rosado.	
+agaricus_arvensis	La gorra es blanca, es amarilla cuando la tocas.§branquias rosa grisáceo, luego café oscuro.§Dobles bucles como una sola rueda§El aroma de Anason	Agaricus xanthodermus (hongo de la mancha amarilla)|Cuando el tallo corta la base, es amarillo cromo, el olor a tinta.; veneno§Amanita virosa|Los lameles son blancos, volva en la parte inferior; fatal	Anason / almendra	Bien.	Es ligeramente amarillo cuando lo tocas (excepto por el grifo)	
+agaricus_xanthodermus	La gorra es blanca, se vuelve amarilla cuando la tocas.§Cuando el tallo atraviesa la base, se convierte en un amarillo cromo brillante.§El olor a tinta o fenol	Agaricus arvensis (hongo de caballo)|Perfumado con anason; El tallo no se vuelve amarillo cuando se corta la base.	Tinta, fenol.	Nunca lo pruebes.	La base del tallo se convierte en amarillo cromado.	GI
+macrolepiota_procera	Gorra grande (10 T30 cm), golpes oscuros en el medio, sellos de café§El tallo es largo, marrón con la piel de una serpiente.§Es grueso, es un anillo doble que se puede mover en el tallo.§No hay volva en la base.	Lepiota brunneoincarnata|Pequeño (21/2 cm), sin anillos; fatal§Molibditas de clorofilo|Ruta deportiva verde, viejos memellers juegan verde; veneno§Amanita pantherina (Fungo Panter)|Collar de cebolla en la suela, sellos blancos en la tapa, anillo fijo; veneno	Nueces	Nueces	No cambia.	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	La tapa pequeña está cubierta de sellos de color marrón rosado (2,5 cm).§Ningún anillo obvio en el ojo; Un cinturón escamoso en lugar del anillo§Los Lamel son blancos y libres§No hay volva en la base del tallo.§Hierba, parque, jardín y bordes del bosque	Macrolepiota procera (Fungo de queso)|El hongo paraguas es demasiado grande (10 (30 cm), anillo grueso en el tallo y el patrón de piel de serpiente§Marasmius oreades|No hay sello en el hongo del anillo, las lamidas son delgadas, el tallo es duro y flexible.	Afrutado, dulce	Nunca lo pruebes.	No cambia.	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	La tapa es marrón, como una corteza§Poros en lugar de lamel en la parte inferior; Blanco cuando eres joven, luego amarillo-verde.§Es grueso, tiene una red blanca encima.§Cuando cortas la carne, es blanca.	Tilopilus falleus (Setas safra)|Los poros se vuelven rosados, redes de café oscuras en el lugar; Es tan amargo.§Rubroboletus satanas (Setas del demonio)|Los poros son rojos, el tallo es rojo, cortado en azul.; veneno	Lindo, champiñones	Nueces, cariño	No cambia.	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	Color yema de huevo-naranja§Es grueso en lugar de lamel, está forkd, está curvado, está bajando por el tallo.§Carne blanca, fibrosa, dura§Aroma de albaricoque§En el suelo, bajo robles, albaricoques o pinos	Hygrophoropsis aurantiaca (Liecock)|Naranja; ♪ finos, apretados, memelolls reales ♪; Sin olor, la carne es suave§Omphalotus olearius (Fungo Zeytin)|Es un manojo de madera o raíces.; lameles afilados reales; veneno§Cortinarius orellanus|El verdadero rímel en óxido; fatal	Albaricoque	Ligero, luego ligeramente picante.	No cambia.	
+craterellus_tubaeformis	La tapa es marrón, delgada, de profundidad media.§No es una lámpara en el fondo, son las curvas gris-amarillo que son poco profundas y bifurcadas.§El tallo es amarillo, vacío.§Otoño; En el pin frondoso bosque entre el musgo	Cortinarius rubellus|Mortal; El verdadero óxido es el rímel naranja, el tallo está lleno, el olor al rábano.	Ligero, bonito	Luz	No cambia.	
+omphalotus_olearius	Color naranja brillante§Lámés real, agudo, a la fuerza§Árboles como las aceitunas y los robles son un manojo de raíces o madera.	Cantharellus cibarius (Fungo Horoz)|Las curvas gruesas en lugar de la lámpara; Uno por uno en el suelo; Albaricoque perfumado	Niza, vaga	Nunca lo pruebes.	No cambia.	GI_AGIR
+lactarius_deliciosus	El gorro es naranja, el anillo es oscuro con el anillo.§Cuando lo cortas, la zanahoria viene en leche de naranja.§Cortes y heridas crecen en verde con el tiempo§*Pequeños hoyos en el ojo*§Bajo el pino	Lactarius torminosus|Leche blanca; El lado de la tapa es largo con plumas; Dolor y veneno§Lactarius sanguifluus (Kangly)|La leche es de color rojo burdeos.; También se come.§Paxillus involutus|La leche no fluye.; Se pone marrón cuando tocas una lámpara.; Podría ser fatal.	Ligeramente afrutado	Dulce, ligeramente amargo	La leche y las heridas se vuelven verdes	
+lactarius_sanguifluus	La gorra es rosa naranja, está pálida.§Cuando se corta, el vino de la leche de la variedad roja fluye.§Las heridas se vuelven verdes con el tiempo§Bajo el pino, en suelo calcáreo	Lactarius deliciosus (Clink)|La leche es naranja zanahoria.; También se come.§Lactarius torminosus|Leche blanca, lado de la tapa emplumada; veneno	Ligeramente afrutado	Luz	Leche y heridas verdes	
+lactarius_torminosus						GI
+russula_virescens	La tapa es verde, su superficie se divide en pequeños parches (fractura)§Lamels blanco-crema, frágil§Sin anillos y sin volva.§El tallo es blanco, roto como la tiza.	Amanita falloides (El aldeano)|Hay un círculo, hay volva en el fondo.; El gorro es recto, sin grietas; fatal	Luz	Bien, loco.	No cambia.	
+russula_emetica						GI
+pleurotus_eryngii	El gorro es marrón, carnoso.§Los Lamel van por el desagüe.§Colisiona y el diablo es lo contrario en las raíces de las plantas, en la tierra.	Omphalotus olearius (Fungo Zeytin)|Es naranja, es un montón de madera.; veneno	Bien.	Bien.	No cambia.	
+armillaria_mellea	El gorro es amarillo miel, el medio es escamas oscuras§En haces grandes, sobre madera o raíces§El anillo blanco-amarillo en el ojo§Sendero deportivo blanco	Galerina marginata|Café oxidado de sendero deportivo, solo o pequeño grupo; fatal§Hipholoma fasciculare|Azufre amarillo, rímel verdoso, muy amargo; veneno	Luz	Es amargo cuando estás masticando.; Debe estar bien cocinado.	No cambia.	
+kuehneromyces_mutabilis	La tapa es de dos colores: el medio está abierto, el lado es oscuro (con humedad)§Bajo el anillo del tallo es oscuro y escamoso.§En enormes haces de hojas cayendo sobre los troncos de los árboles	Galerina marginata|Bajo el tallo, plata con fibras, sin escamas.; fatal	Bien.	Luz	No cambia.	
+galerina_marginata	Capuchón pequeño (1.5 cm), café con miel; Mientras se seca, se desvanece.§Perímetro indicativo de pequeño anillo de membrana (desapareciendo poco); El oro del anillo es sedoso.§Sendero deportivo óxido marrón§Sobre madera muerta, sobre todo en un árbol con una aguja en él.§En grupos individuales o pequeños	Kuehneromyces mutabilis|El fondo del tallo es oscuro y escamoso.; En enormes haces de hojas en el árbol§Armillaria mellea (Fungo báltico)|Sendero deportivo en hongos de miel blanco, tapa escamas oscuras, grandes paquetes	El olor de la harina	Nunca lo pruebes.	No cambia.	AMATOKSIN
+hypholoma_fasciculare	Capuchón amarillo azufre§Lamels verdoso-amarillo, luego morado-negro.§Grandes haces de madera	Armillaria mellea (Fungo báltico)|Sendero deportivo blanco, escamoso, lamelos blanquecino§Kuehneromyces mutabilis|Es escamoso, tiene dos colores, sabe a luz.	Luz	Es demasiado doloroso.	No cambia.	GI
+morchella_esculenta	La gorra es como un panal de miel con un bache.§Corte hasta el cuello, un solo agujero en la tapa y el tallo.§La tapa está al lado del tallo de la parte inferior.§Primavera	Gyromitra esculenta (Oreja roja)|La tapa está curvada como un cerebro.; Tiene una cámara.; fatal§Verpa bohemica|La tapa está atada sólo a la parte superior del tallo, libre como una falda; dentro del tallo hay algodón	Ligero, bonito	No puedes comer crudo.	No cambia.	
+morchella_elata	El capuchón es oscuro, con orificios verticales remados§Cortado a través del cuello, es un agujero en el interior.§Primavera; La zona de incendio, el bosque de hojas de alfiler	Gyromitra esculenta (Oreja roja)|La tapa está curvada como un cerebro.; Tiene una cámara.; fatal§Verpa bohemica|La tapa está atada sólo a la parte superior del tallo; dentro del tallo hay algodón	Ligero, bonito	No puedes comer crudo.	No cambia.	
+gyromitra_esculenta	El gorro está curvado como un cerebro, café rojo.§Corte en el cuello con una tapa y un tallo con una habitación, algodón§El tallo es corto, grueso, blanquecino§Primavera; Bajo el pino, en tierra arenosa	Morchella esculenta|Una gorra en el vientre de un cordero con agujeros como panales de miel.; La tapa y el tallo son un solo vacío cuando se corta el cuello	Luz	Nunca lo pruebes.	No cambia.	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	La tapa es larga cilíndrica, blanca y peluda.§Los lameles se vuelven blancos a rosados, luego tinta negra.§El tallo es hueco, con círculos delgados§Meadow, lado de la carretera	Coprinopsis atramentaria (Fungo de Murekkep)|Gorra gris sin estampillas; Venenos con alcohol	Luz	Luz	Las lamelas se vuelven negras y se funden en tinta.	
+coprinopsis_atramentaria	El gorro es de café gris, forma de espino, sin estampillas.§Lameles se convierte en negro y en tinta§Sobre un montón de madera enterrada	Coprinus comatus|Gorra escamosa blanca, larga y peluda; No es un problema con el alcohol.	Luz	Nunca lo pruebes.	Las lamelas se convierten en tinta negra	KOPRIN
+calocybe_gambosa	El gorro es blanco-crema, carnoso.§Los lameles son muy a menudo, blanco-crema§Sin anillos y sin volva.§El olor a harina clara.§Primavera; En un anillo en los bordes del prado y el bosque	Inosperma erubescens|La tapa es fibrosa, y cuando es vieja y duele, se pone roja.; Lameles se convierte en café; Podría ser fatal.§Entoloma sinuatum|las branquias se vuelven rosas, pista deportiva rosa.; Provoca una intoxicación grave.§Amanita verna (aldea)|Hay un anillo de línea y volva en el fondo.; fatal	Harina (masa fresca)	Unumsu	No cambia.	
+clitocybe_dealbata	Gorrito, relleno blanco.§Los lameles vienen apretados, bajos en el tallo.§En la hierba, en el ring	Marasmius oreades|Los lameles son delgados y gruesos; El tallo es duro y flexible	El olor de la harina	Nunca lo pruebes.	No cambia.	MUSKARIN
+tricholoma_equestre	El gorro es amarillo-verde, con sellos de café en el medio.§Lameles brillante azufre amarillo§Bosque de pinos arenosos	Tricholoma sulfureum|Todo es amarillo azufre, huele a gas de carbón.; veneno	El olor de la harina	Nunca lo pruebes.	No cambia.	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	El gorro es gris-crema, carnoso, grande§Los lameles son amarillos, luego rosados.§El sendero deportivo es de color rosa.§El olor de la harina	Calocybe gambosa (Setas de mayo)|Lamels permanecen blancos, pista deportiva blanca; Sale en primavera.	Harina (masa fresca)	Nunca lo pruebes.	No cambia.	GI_AGIR
+inosperma_erubescens	La tapa es cónica, de fibra de rayos, el borde se divide.§Cuando es viejo y está herido, se pone rojo.§Los lameles se vuelven marrones§Primavera-verano; Bajo el asado y el linóleo	Calocybe gambosa (Setas de mayo)|El gorro es recto, no se pone rojo, las lamidas son de krem blanco, el olor de la harina.	Frutas	Nunca lo pruebes.	La carne y las heridas se vuelven rojas	MUSKARIN
+cortinarius_orellanus	La tapa es de color naranja-pass, fieltro seco, delgado§Los lameles son gruesos, raros, naranja oxidada§Un parche como una telaraña de dados (cortina)§Sendero deportivo óxido marrón§Bajo el roble y los suegros	Cantharellus cibarius (Fungo Horoz)|No hay una verdadera lambel en el hongo gallo.; Hay curvas gruesas que bajan por el tallo, que huelen a albaricoques.	Olor a rábano	Nunca lo pruebes.	No cambia.	ORELLANIN
+cortinarius_rubellus	El café naranja de la gorra, golpe medio puntiagudo.§Lampeller pasa naranja§Cinturones amarillentos§En el bosque frondoso alfiler, los lugares húmedos musgosos	Craterellus tubaeformis (pierna de gallo)|Los pliegues en la pierna del pene son poco profundos en lugar de la lámpara.; El tallo es hueco, gris-amarillo	Olor a rábano	Nunca lo pruebes.	No cambia.	ORELLANIN
+paxillus_involutus	El borde de la tapa es curvo y peludo hacia el interior.§Los lampels bajan por el desagüe, se bajan fácilmente.§Se pone marrón cuando lo tocas.§La leche no fluye.; No hay anillos en el mapa	Lactarius deliciosus (Kangly)|Cuando lo cortas en sangre, la leche de naranja fluye y luego se enverdece.; No hay leche en Paxillus	Eje-y	Nunca lo pruebes.	Se vuelve marrón oscuro cuando tocas el rímel y la carne.	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	El gorro es pequeño, ligero café-crema, medio abultado.§Los lameles son delgados y gruesos§El tallo es delgado, duro y flexible.; No se rompe cuando se dobla.§Es un anillo en el césped.	Clitocybe dealbata|La tapa del sol blanco, las memelos frecuentes bajan ligeramente.; Muscarina contiene§Lepiota brunneoincarnata|La tapa es escamosa, el tallo es escamoso; fatal	Almendras calientes / aserrín fresco	Bien.	No cambia.	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	La tapa es café, borde delgado y ondulado§Los cien anaranjados de abajo son de color rosa, casi rectos o ligeramente curvos.§El tallo es amarillo-naranja brillante, vacío.§El húmedo, musgoso bosque de hojas de aguja	Cortinarius rubellus|Mortal; El verdadero óxido es el rímel naranja, el tallo está lleno, el olor al rábano.	Frutas	Luz	No cambia.	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	La tapa tiene forma de sillín, con doscientos tres lóbulos, marrón.§El tallo es hueco.§Otoño; La madera podrida y los bosques de hojas de aguja	Morchella|El vientre del cordero sale en primavera, su gorro es como un panal de miel con un agujero en él.	Luz	Nunca lo pruebes.	No cambia.	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	La tapa pequeña (2,4 cm), café meñique con escamas pequeñas§Sin anillos.; Savia escamosa§Lameles blancos, libres§El césped y el borde del bosque	Marasmius oreades|No hay sello en el hongo del anillo, las lamijas son delgadas y gruesas, el tallo es duramente flexible.	Frutas	Nunca lo pruebes.	No cambia.	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	La gorra es naranja, es zong.§La leche se vuelve naranja primero, vino tinto en unos minutos.§Las heridas se vuelven verdes.§Bajo el pino	Lactarius torminosus|Leche blanca, lado de la tapa emplumada; veneno	Luz	Luz	La leche pasa de naranja a rojo, las heridas se vuelven verdes	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Capuchón pequeño (1,4 cm), abandonado con café de castaña§La base del tallo es marrón, sin anillos.§Los lameles son blancos, amarillos cuando eres viejo.§Entre la camada de la hoja	Lepiota cristata|Es más tóxico que eso.; Su gorra es café rojo en el piso blanco, escamoso, ringy, pungente.	Ligeramente afrutado	Nunca lo pruebes.	No cambia.	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	El pequeño gorro blanco mancha el ringy-cosa mientras se seca.§Los lameles vienen apretados, bajos en el tallo.§En el césped, la mayoría de las veces con el hongo anillo.	Marasmius oreades|Los lameles son delgados y gruesos; El tallo es duro y flexible	El olor de la harina	Nunca lo pruebes.	No cambia.	MUSKARIN

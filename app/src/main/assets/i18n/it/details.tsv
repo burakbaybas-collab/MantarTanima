@@ -1,0 +1,245 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	Il cappello è verde oliva, verde giallastro o pallido; E' un raggio sottile di fibre.§Lameller è bianco, non dipende dal gambo (gratuito)§Nella parte superiore del gambo, la membrana bianca appeso è l'anello.§Un nodulo come una cipolla alla base del fusto e una volva bianca che lo circonda.§Sotto gli alberi che spargono foglie come quercia, neve e castagne	Agaricus campestris|Su Agaricus, gli smalti sono rosa, poi il caffè al cioccolato.; Non c'e' nessuna volva alla base del gambo.§Russula virescens|Russula non ha anelli e non ha volva; Il gambo si rompe come il gesso.§Amanita ceesarea (Egg fungo)|Il fungo d'uovo ha gli smalti ed il gambo è giallo.; Bianco nella grotta del villaggio	Quando sei giovane, è vago, quando sei vecchio, l'odore delle patate al forno.	Non l'ho mai assaggiato.	Non cambia.	AMATOKSIN
+amanita_verna	Il fungo è tutto bianco (capka, lamel, linfa)§I Lamel sono bianchi e liberi§I dadi bianchi nella linguetta (nel vecchio anello)§Volva bianca alla base dello stelo; Puo' rimanere sotto terra, scavare.§Primavera ed estate, sotto la quercia	Agaricus campestris|Su Agaricus, il mascara esce di colore rosa-marrone, senza volva, nel prato.§Calocybe gambosa (Maggio funghi)|Niente anelli o volva nei funghi di maggio.; branchie spremere e crema; L'odore della farina distintiva§Leucoagaricus leucotites|No Volva, l'anello si muove sul gambo.; Per lo più in autunno nel prato	Leggero, vago	Non l'ho mai assaggiato.	Immutabile (non giallo con idrossido di potassio)	AMATOKSIN
+amanita_virosa	E' tutto bianco.; Il cappello giovane è a forma di corno appuntito§La superficie del fusto è squamosa, fibrosa.§Anello bianco rotto, irregolare§Volva bianca alla base dello stelo§Foreste ladine, pigne e in-latte a base di acidi	Agaricus arvensis (fungo di cavallo)|Nel fungo del cavallo, i memi sono di colore rosa-marrone, senza volva, profumati di anice.§Agaricus silvicola|I lamel diventano bianchi al marrone, senza volva, profumati di anice.	Leggero, sgradevole	Non l'ho mai assaggiato.	Il cappuccio giallo con idrossido di potassio	AMATOKSIN
+amanita_muscaria	Il cappuccio è rosso o arancione, con i timbri bianchi sopra (può essere lavato dalla pioggia)§Lame e fusto bianco§L'anello bianco e' il segno.§Cinture di paillettes bianche con una base di cipolle, con un anello sopra di loro.	Amanita ceesarea (Egg fungo)|Il fungo d'uovo ha lamelle e il fusto è giallo, la suola ha tutta la volva bianca, il cappello non ha francobolli.	Vaga	Non l'ho mai assaggiato.	Non cambia.	PANTERIN
+amanita_pantherina	Il cappello è marrone, con i francobolli bianchi sopra§Hatside a righe§L'anello bianco nell'occhio, senza strisce.§La base del fusto è la cipolla, con un colletto distintivo sopra.	Amanita rubescens (Sposa rossa)|La sposa arrossita diventa carne e ferite rosa e rosso; anello a righe; Le squame sono grigiastre.§Macrolepiota procera (Fungus cinese)|Umbrella fungo ha un gambo di pelle di serpente, anello-movimento, senza volva sul fondo.	Odore di rafano	Non l'ho mai assaggiato.	Immutabile (rosso)	PANTERIN
+amanita_caesarea	Il cappuccio è rosso arancione, squamoso, a righe.§Lame e steli gialli§Anello giallo macchia§Grande volva bianca sulla base§Estate-estate; sotto rovere e castagne	Amanita muscaria (Synex fungo)|Francobolli bianchi sul cappuccio, sullo smalto e sul gambo bianco; veleno§Amanita Phalloides (Il Villaggiatore)|Sembra un uovo.; E' bianco e verdastro quando lo tagli.; fatale	Bene.	Leggermente dolce	Non cambia.	
+amanita_rubescens	♪ Cap mignolo caffe', grigio squamoso ♪§La carne e le ferite diventano rosa e rosso§L'anello ha strisce sulla sua faccia superiore§La base del fusto è la cipolla, la volva è incerta.	Amanita pantherina (Panter fungo)|Niente rosso, le squame sono bianco puro, nessuna linea d'anello; veleno	Luce	E' velenoso quando si mastica.; Deve essere cotto.	Tagli e ferite diventano rosa e rosso	
+amanita_proxima						PROXIMA
+agaricus_campestris	Il cappuccio è bianco, setoso§Quando i Lamel erano giovani, erano rosa, poi caffè al cioccolato.§L'anello sottile nell'occhio§Non c'e' nessuna volva nella base.§In prati e pascoli	Amanita verna / virosa (Ak villaggio)|I Lamel sono sempre bianchi.; C'e' la volva sul fondo.; fatale§Agaricus xanthodermus (fungo a macchia gialla)|Quando lo stelo taglia attraverso la base, si trasforma in giallo cromo, che è inchiostro-fenolo-odorato.; veleno	Bello, fungoso.	Luce	Non cambia, o diventa un po' rosa.	
+agaricus_arvensis	Il cappuccio è bianco, è giallo quando lo tocchi.§branchie rosa grigiastro, poi caffè scuro.§Doppio anello come una singola ruota§Il profumo di Anason	Agaricus xanthodermus (fungo a macchia gialla)|Quando lo stelo taglia la base, è giallo cromato, l'odore dell'inchiostro.; veleno§Amanita virosa|I lamelli sono bianchi, volva in basso; fatale	Anason / Mandorla	Bene.	E' leggermente giallo quando lo tocchi (ad eccezione del rubinetto)	
+agaricus_xanthodermus	Il cappuccio è bianco, diventa giallo quando lo tocchi.§Quando lo stelo taglia attraverso la base, si trasforma in un giallo cromo brillante.§L'odore dell'inchiostro o del fenolo	Agaricus arvensis (fungo di cavallo)|Profumata di anason; Il gambo non diventa giallo quando la base è tagliata.	Inchiostro, fenolo.	Non l'ho mai assaggiato.	La base del fusto si trasforma in giallo cromato.	GI
+macrolepiota_procera	Tappo grande (10 Τ30 cm), urti scuri al centro, francobolli per il caffè§Il gambo è lungo, marrone con la pelle di un serpente.§E' spessa, e' un doppio anello che puo' essere spostato sul gambo.§Non c'e' nessuna volva nella base.	Lepiota brunneoincarnata|Piccolo (21/2 cm), senza anelli; fatale§Molibditi di clorofillum|Sentiero sportivo verde, vecchi memeller giocare verde; veleno§Amanita pantherina (Panter fungo)|Collo di cipolla sulla suola, francobolli bianchi sul cappuccio, anello fisso; veleno	Frutta a guscio	Frutta a guscio	Non cambia.	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	Il cappellino è ricoperto di francobolli di colore bruno rosato (2,5 cm).§Nessun anello evidente nell'occhio; Una cintura squamosa al posto dell'anello§I Lamel sono bianchi e liberi§Non c'e' volva sulla base del gambo.§Erba, parco, giardino e bordi della foresta	Macrolepiota procera (Fungus cinese)|Ombrello fungo è troppo grande (10 (30 cm), anello di spessore sul gambo e motivo pelle di serpente§Oreadi di Marasmius|Non c'è alcun timbro sul fungo dell'anello, le lamelle sono sottili, il gambo è duro e flessibile.	Fruttato, dolce	Non l'ho mai assaggiato.	Non cambia.	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	Il cappuccio è marrone, come una crosta§Pori invece di lamel sul fondo; Bianco quando sei giovane, poi giallo-verde.§E' spessa, ha una rete bianca sopra.§Quando tagli la carne, e' bianca.	Tylopilus felleus (Frutteti di Safra)|I pori diventano rosa, reti di caffè scuro sul posto; E' cosi' amaro.§Rubroboletus satanas|I pori sono rossi, il gambo è rosso, tagliato in blu.; veleno	Bello, fungoso.	Frutta a guscio, miele	Non cambia.	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	Colore dell'uovo tuorlo-arancio§E' spessa invece di lamel, e' forchetta, e' curva, sta scendendo giu' per il gambo.§Carne bianca, fibrosa, dura§Profumo di albicocca§Nel terreno, sotto quercia, albicocche o pini	Igrophoropsis aurantiaca (Liecock)|Arancione; ♪ thin, tight, real memells ♪; Senza odore, la carne è morbida§Ophalotus olearius (Zeytin fungo)|E' un mucchio di legno o radici.; Veri e propri lamelle affilate; veleno§Cortinarius orellanus|Il vero mascara nella ruggine; fatale	Albicocca	Leggero, poi mite pepato.	Non cambia.	
+craterellus_tubaeformis	Il cappuccio è bruno, sottile, di media profondità.§Non è una lampada in basso, sono le curve grigio-giallo che sono poco profonde e forchetta.§Il gambo è giallo, vuoto.§Autunno; Nella foresta a foglia di spillo tra il muschio	Cortinarius rubellus|Letale; La vera ruggine è il mascara arancione, il gambo è pieno, l'odore di ravanello.	Leggero, bello.	Luce	Non cambia.	
+omphalotus_olearius	Colore arancione brillante§Lamés veri, taglienti e bassi alla forza§Alberi come olive e querce sono un mazzo di radici o legno.	Cantharellus cibario (Horoz fungo)|Le curve spesse al posto della lampada; Uno alla volta nel terreno; Albicocca profumata	Bello, vago.	Non l'ho mai assaggiato.	Non cambia.	GI_AGIR
+lactarius_deliciosus	Il cappuccio è arancione, l'anello è scuro con l'anello.§Quando lo tagli, la carota arriva nel latte d'arancia.§Tagli e ferite crescono verdi nel tempo§♪ Little boxs in the eye ♪§Sotto il pino	Lactarius torminoso|Latte bianco; Il lato del cappello è lungo con piume; Dolore e veleno§Lactarius sanguifluus (Kangly)|Il latte è rosso bordeaux.; E' mangiato anche lui.§Paxillus involutus|Il latte non scorre.; Diventa marrone quando tocchi una lampada.; Potrebbe essere fatale.	Leggermente fruttato	Dolce, leggermente amaro	Latte e ferite diventano verdi	
+lactarius_sanguifluus	Il cappello e' rosa arancione, e' pallido.§Quando lo tagli, scorre il latte dal seno rosso.§Le ferite diventano verdi con il tempo§Sotto il pino, in terra gessosa	Lactarius deliciosus (Clink)|Il latte è arancia carota.; E' mangiato anche lui.§Lactarius torminoso|Latte bianco, lato cappuccio con piume; veleno	Leggermente fruttato	Luce	Latte e ferite verdi	
+lactarius_torminosus						GI
+russula_virescens	Il cappuccio è verde, la sua superficie è divisa in piccole macchie (frattura)§Lamels bianco-crema, fragile§Niente anelli e niente volva.§Il gambo è bianco, rotto come gesso.	Amanita Phalloides (Il Villaggiatore)|C'e' un cerchio, c'e' la volva sul fondo.; Il tappo è dritto, senza crepe; fatale	Luce	Bella, pazza.	Non cambia.	
+russula_emetica						GI
+pleurotus_eryngii	Il cappello è marrone, carnoso.§I Lamel cadono nello scarico.§Si scontra e il diavolo è l'opposto sulle radici delle piante, sulla terra.	Ophalotus olearius (Zeytin fungo)|E' arancione, e' un mucchio di legno.; veleno	Bene.	Bene.	Non cambia.	
+armillaria_mellea	Il cappuccio è giallo miele, il mezzo è squame scure§in fasci grandi, su legno o radici§L'anello bianco-giallo nell'occhio§Sentiero sportivo bianco	Galerina marginata|Sports trail ruggine caffè, singolo o piccolo gruppo; fatale§Ipholoma fascicolare|Zolfo giallo, mascara verdastro, molto amaro; veleno	Luce	E' amaro quando si mastica.; Deve essere cotto bene.	Non cambia.	
+kuehneromyces_mutabilis	Il cappuccio è di due colori: il centro è aperto, il lato è scuro (con umidità)§Sotto l'anello del gambo è scuro e squamoso.§In enormi fasci di foglie che cadono sui ceppi dell'albero	Galerina marginata|Sotto lo stelo, argento con fibre, senza squame.; fatale	Bene.	Luce	Non cambia.	
+galerina_marginata	Cappello piccolo (1.5 cm), caffè al miele; Mentre si asciuga, svanisce.§Perimetro indicativo di piccolo anello di membrana (breve scomparsa); L'oro dell'anello è setoso.§Sentiero sportivo ruggine marrone§Su legno morto, per lo più in un albero con un ago dentro.§In gruppi singoli o piccoli	Kuehneromyces mutabilis|Il fondo del gambo è scuro e squamoso.; In enormi fasci di foglie nell'albero§Armillaria mellea (Bal fungo)|Sentiero sportivo in miele fungo bianco, calotta squame scure, grossi fasci	L'odore della farina	Non l'ho mai assaggiato.	Non cambia.	AMATOKSIN
+hypholoma_fasciculare	Cappuccio giallo di zolfo§Lamels giallo-verdastro, poi viola-nero.§Grandi fasci di legno	Armillaria mellea (Bal fungo)|Sports trail bianco, cap squamoso, lamels biancastro§Kuehneromyces mutabilis|E' squamoso, e' a due colori, ha un sapore leggero.	Luce	E' troppo doloroso.	Non cambia.	GI
+morchella_esculenta	Il cappello è come un nido d'ape con una buca.§Tagliare al collo, un solo foro nel cappuccio e nello stelo.§Il cappuccio è vicino al gambo dal fondo.§Primavera	Gyromitra esculenta (Orecchio rosso)|Il cappuccio è curvato come un cervello; C'e' una camera dentro.; fatale§Verpa bohemicaCity name (optional, probably does not need a translation)|Il cappuccio è legato solo alla parte superiore del gambo, libero come una gonna; all'interno del gambo è cotone	Leggero, bello.	Non puoi mangiare crudo.	Non cambia.	
+morchella_elata	Il tappo è scuro, fori a righe verticali§Tagliare il collo, e' un buco all'interno.§Primavera; L'area in fiamme, la foresta a foglie di spillo	Gyromitra esculenta (Orecchio rosso)|Il cappuccio è curvato come un cervello; C'e' una camera dentro.; fatale§Verpa bohemicaCity name (optional, probably does not need a translation)|Il cappuccio è legato solo alla parte superiore del gambo; all'interno del gambo è cotone	Leggero, bello.	Non puoi mangiare crudo.	Non cambia.	
+gyromitra_esculenta	Il tappo è curvato come un cervello, caffè rossastro.§Tagliata al collo con un cappuccio e un gambo con una stanza, cotone§Il fusto è corto, denso, biancastro§Primavera; Sotto il pino, in terra sabbiosa	Morchella esculenta|Un berretto sulla pancia di un agnello con buchi come nido d'ape.; Il cappuccio e lo stelo sono un unico vuoto quando si taglia il collo	Luce	Non l'ho mai assaggiato.	Non cambia.	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	Il cappuccio è lungo cilindrico, bianco e peloso.§I lamel diventano bianchi in rosa, poi inchiostro nero.§Il fusto è cavo, con cerchi sottili§Prato, lato della strada	Coprinopsis atramentaria (Murekkep fungo)|Berretto grigio senza timbro; Veleno con alcol	Luce	Luce	I lameli diventano neri e si sciolgono in inchiostro.	
+coprinopsis_atramentaria	Il cappello è grigio-caffè, a forma di coronopo, senza stampigliatura.§Lamele trasformano nero e inchiostro§Su un mucchio di legno sepolto	Coprinus comatusCity name (optional, probably does not need a translation)|Cappello bianco, lungo, peloso e squamoso; Non e' un problema con l'alcol.	Luce	Non l'ho mai assaggiato.	Le lamelle si trasformano in inchiostro nero	KOPRIN
+calocybe_gambosa	Il cappello è bianco-crema, carnoso.§I lamel sono molto spesso, bianco-crema§Niente anelli e niente volva.§L'odore della farina limpida.§Primavera; In un anello ai bordi del prato e della foresta	Inosperma erubescens|Il tappo è fibroso, e quando è vecchio e ferito, diventa rosso.; Le lamele si trasformano in caffè; Potrebbe essere fatale.§Entoloma sinuatum|Le branchie diventano rosa, le piste sportive rosa.; Provoca un grave avvelenamento.§Amanita verna (Ak villaggio)|C'e' un anello di linea e una volva sul fondo.; fatale	Farina (impasto fresco)	UnumsuCity name (optional, probably does not need a translation)	Non cambia.	
+clitocybe_dealbata	Piccolo cappello, imbottito di bianco.§I lamel sono stretti, bassi sul gambo.§Nell'erba, nel ring	Oreadi di Marasmius|I lamel sono sottili e spessi; Lo stelo è duro e flessibile	L'odore della farina	Non l'ho mai assaggiato.	Non cambia.	MUSKARIN
+tricholoma_equestre	Il cappello è giallo-verde, con francobolli al centro.§Lamele giallo zolfo brillante§pineta sabbiosa	Tricoloma sulfureum|E' tutto giallo zolfo, odore di gas di carbone.; veleno	L'odore della farina	Non l'ho mai assaggiato.	Non cambia.	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	Il cappello è grigio-crema, carnoso, grande§I lamelli sono gialli, poi rosa.§La pista sportiva è rosa.§L'odore della farina	Calocybe gambosa (Maggio funghi)|Lamels rimangono bianchi, sentiero sportivo bianco; Esce in primavera.	Farina (impasto fresco)	Non l'ho mai assaggiato.	Non cambia.	GI_AGIR
+inosperma_erubescens	Il tappo è conico, fibra di raggio, il bordo si spacca.§Quando e' vecchio ed e' ferito, diventa rosso.§I lamel si trasformano in marrone§Primavera estate; Sotto il cordone e il linoleum	Calocybe gambosa (Maggio funghi)|Il tappo è dritto, non diventa rosso, le lamelle sono bianco-krem, l'odore della farina.	Fruttato	Non l'ho mai assaggiato.	La carne e le ferite diventano rosse	MUSKARIN
+cortinarius_orellanus	Il cappuccio è di colore arancione-pass, secco, sottile feltro§I lamelli sono spessi, rari, arancio ruggine§Una toppa come una ragnatela di dadi (cortina)§Sentiero sportivo ruggine marrone§Sotto querce e suoceri	Cantharellus cibario (Horoz fungo)|Non c'e' nessun vero Lambel nel fungo del gallo.; Ci sono curve spesse che scendono lungo il gambo, che puzzano di albicocche.	Odore di rafano	Non l'ho mai assaggiato.	Non cambia.	ORELLANIN
+cortinarius_rubellus	Il cappello e' arancione-caffe', con un bernoccolo a punta centrale.§Lampeller Pass arancione§Cinture giallastre a tabb§Nella foresta a foglia di spillo, luoghi umidi muschiati	Craterellus tubaeformis (gambo di gallo)|Le pieghe sulla gamba del cazzo sono poco profonde invece della lampada.; Lo stelo è cavo, grigio-giallo	Odore di rafano	Non l'ho mai assaggiato.	Non cambia.	ORELLANIN
+paxillus_involutus	Il bordo del cappuccio è ricurvo e peloso verso l'interno.§I lampelli vanno giu' per lo scarico, si staccano facilmente.§Diventa marrone quando lo tocchi.§Il latte non scorre.; Nessun squillo sulla mappa	Lactarius deliciosus (Kangly)|Quando lo tagli nel sangue, il latte d'arancia sgorga e poi si invernicia.; Nessun latte su Paxillus	Asse-y	Non l'ho mai assaggiato.	Diventa marrone scuro quando tocchi il mascara e la carne.	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	Il tappo è piccolo, leggero caffè-crema, medio accidentato.§I lamel sono sottili e spessi§Il gambo è sottile, duro e flessibile.; Non si rompe quando si piega.§E' un anello sul prato.	Clitocybe dealbataCity name (optional, probably does not need a translation)|Il cappello bianco-sole, le memell frequenti scendono leggermente.; Muscarin contiene§Lepiota brunneoincarnata|Il cappuccio è squamoso, il gambo squamoso; fatale	Mandorle calde / segatura fresca	Bene.	Non cambia.	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	Il tappo è di caffè, bordo sottile e ondulato§Il fondo 100 arancio rosato, quasi dritto o leggermente ricurvo.§Il fusto è giallo arancio brillante, vuoto.§La foresta umida e muschiata di foglie d'ago	Cortinarius rubellus|Letale; La vera ruggine è il mascara arancione, il gambo è pieno, l'odore di ravanello.	Fruttato	Luce	Non cambia.	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	Il cappuccio è a forma di sella, con duecentotre lobi, marrone.§Il gambo è cavo.§Autunno; Il legno marcio e le foreste a foglia d'ago	MorchellaCity name (optional, probably does not need a translation)|La pancia dell'agnello esce in primavera, il suo cappello e' come un nido d'ape con un buco.	Luce	Non l'ho mai assaggiato.	Non cambia.	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	Il cappellino (2,4 cm), caffè rosato con piccole squame§Niente anelli.; Sap squaly§Lamels white, free§Il prato e il bordo della foresta	Oreadi di Marasmius|Non c'è alcun timbro sul fungo dell'anello, le lamelle sono sottili e spesse, il gambo è duro flessibile.	Fruttato	Non l'ho mai assaggiato.	Non cambia.	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	Il cappuccio è arancione, è zong§Il latte prima diventa arancione, vino rosso in pochi minuti.§Le ferite diventano verdi§Sotto il pino	Lactarius torminoso|Latte bianco, lato cappuccio con piume; veleno	Luce	Luce	Il latte si trasforma da arancione a rosso, le ferite diventano verdi	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Piccolo tappo (1,4 cm), sfumato con caffè castagno§La base del fusto è marrone, senza anelli.§I lamel sono bianchi, gialli quando sei vecchio§Tra la lettiera delle foglie	Lepiota cristata|E' piu' tossico di cosi'.; Il suo cappello e' di caffe' rosso sul pavimento bianco, squamoso, arrabbiato, pungente.	Leggermente fruttato	Non l'ho mai assaggiato.	Non cambia.	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	Il cappellino bianco macchia la roba ansimante mentre si asciuga.§I lamel sono stretti, bassi sul gambo.§Sul prato, la maggior parte del tempo con il fungo dell'anello.	Oreadi di Marasmius|I lamel sono sottili e spessi; Lo stelo è duro e flessibile	L'odore della farina	Non l'ho mai assaggiato.	Non cambia.	MUSKARIN
