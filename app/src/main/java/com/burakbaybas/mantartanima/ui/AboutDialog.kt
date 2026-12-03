@@ -196,17 +196,12 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                 LinkBox(Icons.Outlined.PhotoCamera, t("Instagram: {0}", INSTAGRAM_HANDLE)) { uriHandler.openUri(INSTAGRAM_URL) }
                 Spacer(Modifier.height(8.dp))
                 var showCredits by remember { mutableStateOf(false) }
-                var showLang by remember { mutableStateOf(false) }
                 LinkBox(Icons.Outlined.PhotoLibrary, t("Kaynaklar ve lisanslar")) { showCredits = true }
-                Spacer(Modifier.height(8.dp))
-                LinkBox(Icons.Outlined.Language, t("Dil") + " · " +
-                    (com.burakbaybas.mantartanima.data.I18n.LANGS.firstOrNull { it.first == com.burakbaybas.mantartanima.data.I18n.lang }?.second ?: "")) { showLang = true }
                 if (onOpenTutorial != null) {
                     Spacer(Modifier.height(8.dp))
                     LinkBox(Icons.Outlined.Info, t("Nasıl kullanılır?")) { onOpenTutorial() }
                 }
                 if (showCredits) PhotoCreditsDialog { showCredits = false }
-                if (showLang) LanguageDialog { showLang = false }
             }
         }
     }
