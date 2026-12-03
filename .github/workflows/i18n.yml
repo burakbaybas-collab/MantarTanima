@@ -5,7 +5,7 @@ on:
       adlar: {description: "iNaturalist'ten yaygın adları çek", type: boolean, default: false}
       ceviri: {description: "Tür metinlerini çevir", type: boolean, default: true}
       diller: {description: "opus-mt ile çevrilecek diller (JSON)", type: string, default: '["de","fr","it","es"]'}
-      zh: {description: "Çince (NLLB, 6 parça)", type: boolean, default: true}
+      zh: {description: "Çince makine çevirisi (DİKKAT: elle düzeltilen yaşam alanı ve ayrıntıların üzerine yazar)", type: boolean, default: false}
       en_hazir: {description: "İngilizce elle hazır (yalnızca en -> de/fr/it/es)", type: boolean, default: true}
 permissions: {contents: write}
 jobs:
