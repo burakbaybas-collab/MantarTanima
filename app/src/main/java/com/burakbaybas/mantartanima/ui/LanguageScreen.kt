@@ -99,22 +99,39 @@ fun LanguageDialog(onDismiss: () -> Unit) {
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 LanguageList(current = I18n.lang) { code ->
-                    if (code != I18n.lang) {
-                        I18n.set(context, code)
-                        restart(context)
-                    } else onDismiss()
+                    onDismiss()
+                    I18n.switchTo(code)
                 }
             }
         },
     )
 }
 
-private fun restart(context: Context) {
-    val activity = context as? Activity ?: return
-    val intent = context.packageManager.getLaunchIntentForPackage(context.packageName)?.apply {
-        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-    } ?: return
-    activity.startActivity(intent)
-    activity.finish()
-    Runtime.getRuntime().exit(0)
+/** Dil değişirken kısa süre görünen geçiş ekranı: yeşil zemin, seçilen dilin bayrağı ve adı. */
+@Composable
+fun LanguageSwitchOverlay() {
+    val target = I18n.switching
+    var shown by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf<String?>(null) }
+    if (target != null) shown = target
+    androidx.compose.animation.AnimatedVisibility(
+        visible = target != null,
+        enter = androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(220)),
+        exit = androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(380)),
+    ) {
+        val lang = I18n.LANGS.firstOrNull { it.first == shown }
+        Column(
+            Modifier
+                .fillMaxSize()
+                .background(Color(0xFF17502A))
+                .clickable(enabled = false) {},
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text(lang?.third ?: "🌐", fontSize = 64.sp)
+            Spacer(Modifier.height(14.dp))
+            Text(lang?.second ?: "", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Color.White)
+            Spacer(Modifier.height(6.dp))
+            Text("FungiLens", fontSize = 14.sp, color = Color.White.copy(alpha = 0.7f))
+        }
+    }
 }

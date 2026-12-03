@@ -48,6 +48,14 @@ object I18n {
     fun isChosen(context: Context) =
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).contains(KEY)
 
+    /** Dil geçişi sürüyorsa hedef dil kodu (geçiş ekranı bunu gösterir). */
+    var switching by mutableStateOf<String?>(null)
+
+    /** Uygulamayı yeniden başlatmadan, geçiş ekranıyla dili değiştirir (asıl değişim MainActivity'de). */
+    fun switchTo(code: String) {
+        if (code != lang) switching = code
+    }
+
     fun set(context: Context, code: String) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, code).apply()
         lang = code

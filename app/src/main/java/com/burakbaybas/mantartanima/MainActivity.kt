@@ -63,7 +63,19 @@ class MainActivity : ComponentActivity() {
         )
         setContent {
             MantarTanimaTheme {
-                val context = LocalContext.current
+              val context = LocalContext.current
+              // Dil geçişi: önce geçiş ekranı belirir, arkada dil değişip ekranlar yeni dille kurulur, sonra ekran kaybolur
+              val switching = com.burakbaybas.mantartanima.data.I18n.switching
+              LaunchedEffect(switching) {
+                  if (switching != null) {
+                      kotlinx.coroutines.delay(260)
+                      com.burakbaybas.mantartanima.data.I18n.set(context, switching)
+                      kotlinx.coroutines.delay(450)
+                      com.burakbaybas.mantartanima.data.I18n.switching = null
+                  }
+              }
+              Box(Modifier.fillMaxSize()) {
+              androidx.compose.runtime.key(com.burakbaybas.mantartanima.data.I18n.lang) {
                 var langChosen by remember {
                     com.burakbaybas.mantartanima.data.I18n.init(context)
                     com.burakbaybas.mantartanima.data.EmergencyNumbers.init(context)
@@ -88,6 +100,9 @@ class MainActivity : ComponentActivity() {
                         AppContent(onOpenTutorial = { showTutorial = true })
                     }
                 }
+              }
+              com.burakbaybas.mantartanima.ui.LanguageSwitchOverlay()
+              }
             }
         }
     }
