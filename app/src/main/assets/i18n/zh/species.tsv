@@ -1,170 +1,170 @@
 id	description	lookalikes	season	habitat	spore_print	note
-amanita_phalloides	橄绿色到黄色的菌盖,白色的,树菌柄上的环,底部的轮.	Agaricus属物种; Russula属物种	夏末–秋季	在树,栗子,树和其他宽叶树下 (菌根菌)	白色	含有毒素. 6~24小时后症状开始,随后明显恢复,然后肝脏和脏衰竭. 不会破坏毒素
+amanita_phalloides	橄绿色到黄色的菌盖,白色的,菌柄上的环,底部的,是致命中毒的主要原因.	Agaricus属物种; Russula属物种	夏末–秋季	在树,栗子,树和其他宽叶树下 (菌根菌)	白色	含有毒素. 624小时后症状开始,随后明显恢复,然后肝脏和脏衰竭. 不会破坏毒素.
 amanita_verna	完全是白色的,带着菌环和菌托,在春天出现.	Agaricus campestris; Agaricus arvensis	春季–初夏	宽叶木,特别是在树下	白色	含有毒素;与死亡菌盖 (Amanita phalloides) 一样危险.当与白色Agaricus物种混时会引起中毒.
 amanita_virosa	完全是白色的,形菌盖,状的菌柄,菌环和轮.	Agaricus属物种	夏季–秋季	酸性土壤上的树和宽叶木	白色	含有毒素,症状出现迟到,导致肝衰竭.
 amanita_muscaria	白色在红色的菌盖上,白色的和菌柄.	Amanita caesarea	夏末–秋季	在树,松树和松树下	白色	在30分钟到3小时内引起混乱,醉酒,幻觉和吐.
-amanita_pantherina	白色在棕色的菌盖上, 菌柄上有一个环,	Amanita rubescens	夏季–秋季	宽叶树木和树木	白色	含有与虫相同的毒素, 含量更高, 导致严重的神经系统中毒.
+amanita_pantherina	白色子在棕色菌盖上, 子上有一个菌环,	Amanita rubescens	夏季–秋季	宽叶树木和树木	白色	含有与虫相同的毒素, 含量更高, 导致严重的神经系统中毒.
 amanita_caesarea	色红色菌盖,黄色的和菌柄,白色的菌托.	Amanita muscaria	夏季–秋季	在温暖地区的树和栗子下	白色	一种珍贵的食用物种,但在期,它可能会与致命的Amanitas混.
 amanita_rubescens	红色棕色菌盖; 伤区域变红. 有毒的原料.	Amanita pantherina	夏季–秋季	在所有种类的森林中常见	白色	它含有破坏红细胞的物质,必须煮熟好,不建议因为可能与菌盖混.
-amanita_citrina	淡淡的黄色菌盖,生土豆的气味,边框上的菌托.	Amanita phalloides	夏末–秋季	酸性土壤上的森林	白色	没有毒,但味道不好,需要注意,因为它可能与死亡菌盖混.
-amanita_vaginata	灰色菌盖带有条纹边缘,没有菌环,带有菌托.	致命的 Amanita 种类	夏季–秋季	宽叶树木和混合树木	白色	由于与致命的Amanitas混的风险很高,
+amanita_citrina	淡淡的黄色菌盖,生土豆的气味,有边框的菌托.	Amanita phalloides	夏末–秋季	酸性土壤上的森林	白色	没有毒,但味道不好,需要注意,因为它可能与死亡菌盖混.
+amanita_vaginata	灰色菌盖带有条纹边缘,没有菌环,	致命的 Amanita 种类	夏季–秋季	宽叶树木和混合树木	白色	由于与致命的Amanitas混的风险很高,
 amanita_proxima	白色,色的菌托; 导致脏损伤.	Amanita ovoidea	秋季	在地中海气候下的树和松树下	白色	含有损伤脏的氨基酸;症状在8~14小时后开始.
-agaricus_bisporus	白色或棕色菌盖; 从粉红色变成深棕色,没有菌托.	Amanita phalloides (年轻); Agaricus xanthodermus	全年（栽培）；野生于夏–秋季	肥料土壤,堆肥;种植	深巧克力褐色	在野外收集的白中,始终检查菌柄底是否有菌托;如果有,它可能是致命的 Amanita.
+agaricus_bisporus	白色或棕色菌盖; 从粉红色变成深棕色,没有菌托.	Amanita phalloides (年轻); Agaricus xanthodermus	全年（栽培）；野生于夏–秋季	肥料土壤,堆肥;种植土壤	深巧克力褐色	在野外收集的白中,始终检查菌柄底是否有菌托;如果有,它可能是致命的 Amanita.
 agaricus_campestris	在草原上:白色菌盖,粉红色然后棕色,薄环.	Amanita verna; Agaricus xanthodermus	夏末–秋季，雨后	草地,牧场,草地	深巧克力褐色	如果在切割时菌柄基变黄或闻到,可能是有毒的黄色染料 (Agaricus xanthodermus).
 agaricus_arvensis	大白色菌盖,有香的气味,双环.	Agaricus xanthodermus; Amanita virosa	夏季–秋季	草原和森林边缘	深巧克力褐色	香的气味是典型的.如果菌柄根部在切割时迅速变得明亮黄色,这是有毒的黄色染料.
 agaricus_augustus	大菌盖有棕色的,香像杏仁.	Agaricus xanthodermus	夏季–秋季	森林边缘,公园,树下	深巧克力褐色	可能会积累重金属,不要沿着道路或污染地区收集.
 agaricus_sylvaticus	在树林中:菌盖有棕色的,皮肤变红.		夏末–秋季	树木	深巧克力褐色	在某些患者中会引起轻度胃不适;必须煮熟后食用.
 agaricus_bitorquis	厚厚的白色菌盖,菌柄上有双环,在压缩的土壤中.	Agaricus xanthodermus	春季–秋季	压缩土壤,路边,公园	深巧克力褐色	肉类和美味;从城市和路边的标本可能含有重金属.
 agaricus_xanthodermus	看起来就像种植的.; 在切割时,菌柄底会变得明亮黄色,闻起来像墨水/醇.	Agaricus bisporus; Agaricus campestris	夏季–秋季	公园,花园,森林边缘	深巧克力褐色	含有,引起吐,腹和腹部疼痛.切断菌柄底,检查黄化和墨水气味.
-macrolepiota_procera	大型状菌盖,高大的蛇皮模样菌柄和可移动的菌环.	小 Lepiota 种类 (致命); Chlorophyllum molybdites	夏末–秋季	开放森林,森林边缘,草原	白色	只有菌盖被吃掉;菌柄很坚硬.类似的种类的菌盖小于10厘米可能是致命的Lepiotas.
-chlorophyllum_rhacodes	类似于雨.; 切割时皮肤会变红色,有些人会很生气.	Chlorophyllum molybdites	夏季–秋季	宽叶树木,花园,堆肥	白色	引起一些人的胃肠道乱;第一次吃东西的人应该尝试少量.
+macrolepiota_procera	大型状菌盖,高大的蛇皮模样菌柄和可移动的菌环.	小 Lepiota 种类 (致命); Chlorophyllum molybdites	夏末–秋季	开放森林,森林边缘,草原	白色	只有菌盖被吃掉;菌柄是坚硬的.类似的种类的菌盖小于10厘米可能是致命的Lepiotas.
+chlorophyllum_rhacodes	类似于雨.; 切割时皮肤会变红色,这会让一些人生气.	Chlorophyllum molybdites	夏季–秋季	宽叶树木,花园,堆肥	白色	引起一些人的胃肠道乱;第一次吃东西的人应该尝试少量.
 chlorophyllum_molybdites	大白色状菌盖; 成熟的是绿色的.	Macrolepiota procera	夏季–秋季	草,公园	带绿色	引起严重的吐和腹.
 lepiota_brunneoincarnata	小菌盖有粉红色棕色的, 含有与死亡菌盖相同的毒素.	Macrolepiota procera (年轻)	夏季–秋季	公园,花园,森林边缘	白色	含有毒素,会导致肝脏衰竭.
 lepiota_cristata	小白色菌盖中部是棕色,气味.		夏季–秋季	园林,路边,森林内部	白色	引起胃肠道中毒;可能与致命的小Lepiota物种混.
-boletus_edulis	菌孔从白色变成黄色绿色,厚厚的胀菌柄.	Tylopilus felleus (苦)	夏季–秋季	在松树,杉树,树和树下 (菌根菌)	橄榄褐色	在压力时菌孔不会变成蓝色.可能与苦混 Tylopilus felleus.
+boletus_edulis	菌孔从白色变成黄色绿色,厚厚的胀菌柄.	Tylopilus felleus (苦)	夏季–秋季	在松树,松树,树和树下 (菌根菌)	橄榄褐色	在压力时菌孔不会变成蓝色.可能与苦混 Tylopilus felleus.
 boletus_aereus	黑色棕色到黑色的菌盖,树菌柄有网纹; 在树下.	Boletus edulis	夏季–秋季	在温暖地区的树和栗子下	橄榄褐色	一个最有价值的 Cep 亲戚.
 boletus_reticulatus	浅棕色的天菌盖,整个菌柄上有网纹.	Tylopilus felleus	晚春–夏季	在树和树下	橄榄褐色	在季节早期出现;容易发生虫.
 imleria_badia	在压力下变成蓝色的黄色菌孔.		秋季	松树和松树森林	橄榄褐色	菌孔的蓝化是正常的,很好吃.
-xerocomellus_chrysenteron	棕色菌盖有红色的裂,黄色的菌孔.		夏季–秋季	宽叶树木和树木	橄榄褐色	旧的标本会很快腐烂并发生;收集新鲜的.
-suillus_luteus	的棕色菌盖,树菌柄上有菌环; 在松树下,剥离菌盖的皮肤.	Suillus granulatus	秋季	在年轻的松树下	褐色	皮肤上的粘会引起腹,请去剥去.
+xerocomellus_chrysenteron	棕色菌盖有红色的裂,黄色的菌孔.		夏季–秋季	宽叶树木和树木	橄榄褐色	旧的标本会很快腐烂,
+suillus_luteus	脏的棕色菌盖,树菌柄上的菌环; 在松树下,剥离菌盖的皮肤.	Suillus granulatus	秋季	在年轻的松树下	褐色	皮肤上的粘会引起腹,请去.
 suillus_granulatus	没有菌环,菌孔上有乳液滴.	Suillus luteus	夏季–秋季	在松树下	褐色	皮皮肤;可能导致一些人敏感.
 suillus_bovinus	棕色粉红色菌盖,宽角孔; 在松树下.		秋季	沙地上的松树林	褐色	可食用,但味道平均.
-rubroboletus_satanas	白色的菌盖,红色的菌孔和胀的红色菌柄; 在切割时会变成蓝色.	Neoboletus erythropus	夏季	在树和树下,在石灰土壤上	橄榄褐色	导致严重的吐和腹. 避免切割后变成蓝色的红色孔状球体.
-neoboletus_erythropus	色的菌盖,红色的菌孔,切成后立即变得深蓝色.	Rubroboletus satanas	夏季–秋季	酸性土壤上的森林	橄榄褐色	有毒的原料,必须彻底煮熟.可能与魔鬼的bolete混.
-leccinum_scabrum	棕色菌盖,白色菌柄上的黑色; 在树下.		夏季–秋季	在树下	褐色	它们必须煮熟好,如果不够煮熟,可能会引起胃痛.
+rubroboletus_satanas	白色的菌盖,红色的菌孔和胀的红色菌柄; 在切割时会变成蓝色.	Neoboletus erythropus	夏季	在树和树下,在石灰土壤下	橄榄褐色	导致严重的吐和腹. 避免切割后变成蓝色的红色孔状球体.
+neoboletus_erythropus	色的菌盖,红色的菌孔,切成后立即变得深蓝色.	Rubroboletus satanas	夏季–秋季	酸性土壤上的森林	橄榄褐色	有毒的原料,必须彻底煮熟,可能会与魔鬼的bolete混.
+leccinum_scabrum	棕色菌盖,白色菌柄上的黑色; 在树下.		夏季–秋季	在树下	褐色	必须煮好,如果煮得不够,可能会引起胃痛.
 tylopilus_felleus	这看起来像是 Cep; 菌孔变得粉红色,而且味道非常苦.	Boletus edulis	夏季–秋季	酸性土壤上的树木	粉褐色	不是有毒的,但非常苦;一块就使整个菜不适合食用.
 caloboletus_calopus	灰色的菌盖,黄色的菌孔,红色的网纹菌柄; 这种情况是苦的.		夏季–秋季	酸性土壤上的森林	橄榄褐色	它是不可吃的,因为它很苦.
-cantharellus_cibarius	蛋黄黄色,在菌柄上有脊柱,而不是真正的.	Omphalotus olearius; Hygrophoropsis aurantiaca	夏季–秋季	树,树木,栗子和松树下 (菌根菌)	淡奶油色	它的菌柄上有脊柱,而不是真正的.有真正的色物种 (Jack-o'-lantern, Omphalotus) 是有毒的.
+cantharellus_cibarius	蛋黄黄色,菌柄上有,而不是真正的.	Omphalotus olearius; Hygrophoropsis aurantiaca	夏季–秋季	在树,树,栗树和松树下 (菌根菌)	淡奶油色	它的菌柄上有脊柱,而不是真正的.有真正的的色物种 (Jack-o'-lantern, Omphalotus) 是有毒的.
 craterellus_cornucopioides	黑色灰色到黑色,形和空洞.		夏末–秋季	在树和树下,在潮湿的地方	白色	非常适合干燥.
 craterellus_tubaeformis	棕色菌盖,黄色灰色,黄色空洞的菌柄.		秋季–初冬	茂密,潮湿的针叶树木	白色–奶油色	可以生长在与致命的相同的地方 Cortinarius rubellus;注意菌柄和结构.
 hydnum_repandum	色菌盖,下面有刺,而不是.		夏末–秋季	宽叶树木和树木	白色	没有有毒的相似物. 旧的变得苦.
 hygrophoropsis_aurantiaca	色,有细的真.	Cantharellus cibarius	秋季	在松树林里,在腐烂的木头和针头上	白色–奶油色	不是有毒的,但有些人报告有胃不适和幻觉,
-omphalotus_olearius	色,在橄树和树菌柄上的群落中; 有真正的.	Cantharellus cibarius	秋季	在橄,树和栗子的茎和根上,	奶油色	导致严重的吐和腹. 它与香不同,因为它的真和在木头上生长成群.
-lactarius_deliciosus	色菌盖,在破碎时会散发色牛奶; 在松树下.	Lactarius torminosus	秋季	松树林	奶油色–淡黄色	色牛奶和胡卜颜色的染色是典型的.它可以使尿液变红,这无害.
+omphalotus_olearius	色,在橄树和树上; 有真正的.	Cantharellus cibarius	秋季	在橄,树和栗子的茎和根上,	奶油色	导致严重的吐和腹. 它与香的真正和在木头上生长的群体不同.
+lactarius_deliciosus	色菌盖,在破碎时会释放色牛奶; 在松树下.	Lactarius torminosus	秋季	松树林	奶油色–淡黄色	色牛奶和胡卜颜色的染色是典型的.它可以使尿液变红,这无害.
 lactarius_sanguifluus	含有葡萄酒红色的牛奶; 在松树下.	Lactarius deliciosus	秋季	在松树下,土下	奶油色	在地中海国家中最受欢迎的牛奶.
 lactarius_deterrimus	色,绿色的斑点; 在松树下.		夏季–秋季	在松树下	奶油色	可能有点苦;必须煮熟好.
 lactarius_torminosus	粉红色菌盖边缘毛,酸白色的牛奶; 胃肠道中毒.	Lactarius deliciosus	夏末–秋季	在树下	奶油色	导致胃肠道中毒.
 russula_cyanoxantha	菌盖是紫色和绿色的混合颜色,有灵活的.		夏季–秋季	宽叶树木,树和树下	白色	它们的是灵活的,而不是脆弱的.
-russula_virescens	绿色菌盖表面有裂纹.	Amanita phalloides	夏季	在树和树下	奶油色–白色	它的绿色菌盖意味着它可以与死亡菌盖混为一谈;在菌柄底部不能有菌托,菌柄上也不能有菌环.
+russula_virescens	绿色菌盖表面有裂纹.	Amanita phalloides	夏季	在树和树下	奶油色–白色	它的绿色菌盖意味着它可以与死亡菌盖混为一谈;在菌柄底部不能有菌托,菌柄上不能有菌环.
 russula_vesca	粉红色棕色菌盖; 盖皮在边缘看起来被拉回来.		夏季–秋季	宽叶树木	白色	子的味道很好吃.
 russula_emetica	鲜红的菌盖,白色的和菌柄,非常酸.		夏季–秋季	酸性,潮湿的树木	白色	非常酸性,会引起吐和腹.
 russula_nigricans	大从脏的白色变成黑色.		夏季–秋季	宽叶树木和树木	白色	不食用.切割时从红色变成黑色;它的类似物 Russula subnigricans (亚洲) 是致命的.
-russula_foetens	蜂蜜棕色的粘菌盖,不愉快的气味.		夏季–秋季	宽叶树木和树木	奶油色	气味不好,酸,会引起胃痛.
+russula_foetens	蜂蜜棕色的脏菌盖,不愉快的气味.		夏季–秋季	宽叶树木和树木	奶油色	气味不好,酸,会引起胃痛.
 pleurotus_ostreatus	在树干上的群落中,; 风扇形菌盖,短的侧菌柄.	Omphalotus olearius	秋季–冬季（野生）；栽培全年	在大叶树木上,如树和树.	白色–淡紫丁香色	种植很容易,在种植室中密集的胞子会引起一些人的呼吸过敏.
-pleurotus_eryngii	在Eryngium的根上; 棕色菌盖,厚厚的白色菌柄.		春季和秋季	在Eryngium的根上,草地	白色	一种有价值的物种,其种植正在扩散.
+pleurotus_eryngii	在Eryngium的根上; 棕色菌盖,厚厚的白色菌柄.		春季和秋季	在Eryngium的根上 (田野Eryngo),草地	白色	一种有价值的物种,其种植正在扩散.
 pleurotus_pulmonarius	白; 在夏天.		夏季	在宽叶木上	白色–淡紫丁香色	爱热的的亲戚;种植.
 pleurotus_cornucopiae	奶油,道形状,子沿着菌柄运行.		春季–夏季	在大叶树的茎上,如树和树.	白色–淡紫丁香色	可食用;与菌不同的是其道形状和沿着菌柄的的网.
-pleurotus_citrinopileatus	色黄色的花束.		夏季（栽培）	宽叶木,来自东亚的种植品种	白色–淡粉色	在野生动物中也能找到从种植中逃脱的标本.
+pleurotus_citrinopileatus	色黄色的子.		夏季（栽培）	宽叶木,来自东亚的种植品种	白色–淡粉色	在野生动物中也能找到从种植中逃脱的标本.
 lentinula_edodes	色的菌盖,带有圈; 在木头上种植.		全年（栽培）	在树和其他硬木上种植	白色	在某些情况下,它会引起皮肤皮疹 (shiitake皮炎).
-flammulina_velutipes	在野生动物中:色粘的菌盖和深色天的菌柄; 培养的形式是薄,长和白色的.	Galerina marginata	秋季–冬季，霜冻天气也可见	枯的宽叶树茎	白色	不要生吃.可以生长在与致命的同样的菌柄上 Galerina marginata;子印记必须是白色的 (生的棕色在 Galerina).
+flammulina_velutipes	在野生动物中:色粘的菌盖和深色天的菌柄; 培养的形式是薄的,长的,白色的.	Galerina marginata	秋季–冬季，霜冻天气也可见	枯的宽叶树茎	白色	不要生吃.可以生长在与致命的同样的菌柄上 Galerina marginata;子印记必须是白色的 (生的棕色在 Galerina).
 hericium_erinaceus	白色的长棘球.		秋季	在古老或受伤的树和树的树干上	白色	种植;野生物种在许多国家受到保护.
 grifola_frondosa	树底部的灰棕色叶子.		秋季	在老树的底下	白色	种植;必须煮熟好.
-laetiporus_sulphureus	树上的书架必须煮熟好.; 树上的东西是有毒的.		春季–秋季	在树,柳树,桃树和其他树干上寄生	白色	只有年轻,柔软的边缘被吃掉,熟得很好,会引起一些人的过敏;生长在树上的人是有毒的.
-fistulina_hepatica	红棕色,类似肝脏的架子; 在切割时会发出红汁.		夏末–秋季	在树和栗子的树干上.	粉褐色	有酸味的味道;由于素,可以提前浸泡在水中.
+laetiporus_sulphureus	树上的书架必须煮熟好; 树上的东西是有毒的.		春季–秋季	在树,柳树,桃树和其他树干上寄生	白色	只有年轻,柔软的边缘被吃掉,熟得很好,会引起一些人的过敏;生长在树上的人是有毒的.
+fistulina_hepatica	红棕色,类似肝脏的架子; 在切割时会发出红汁.		夏末–秋季	在树和栗子树干上.	粉褐色	有酸味的味道;由于素,可以提前浸泡在水中.
 ganoderma_lucidum	闪亮,漆成的红棕色货架; 用于药物使用.		全年（非多年生；夏季发育）	宽叶茎和根	褐色	硬和木质;用作茶或提取物,而不是作为食物.
 trametes_versicolor	薄带有彩色区域.		全年	枯燥的宽叶木	白色	不可食用;传统上用作茶.
-fomes_fomentarius	坚硬的,形支架.		全年（多年生）	树和树树干	白色	不可食用.历史上被用作点燃火的火 ('amadou').
+fomes_fomentarius	坚硬的,形支架.		全年（多年生）	树和树树干	白色	不可食用.历史上,它被用作点燃火的火 ('amadou').
 schizophyllum_commune	小毛的白色风扇; 它们的裂.		全年	枯木,剪切的树枝	白色–带粉色	不可食用,很少导致免疫力较弱的人感染.
 auricularia_auricula_judae	棕色,像果,形状像耳朵.		全年，尤其潮湿的冬季月份	在树和其他宽叶树枝上,	白色	必须仔细煮熟. 服用稀释血剂的人可能需要谨慎.
-cyclocybe_aegerita	在树的菌柄上:棕色菌盖,树菌柄上有环,在群落中.		春季–秋季	在树和柳树的树上,	褐色	种植,吃,煮熟.
+cyclocybe_aegerita	在树菌柄上:棕色菌盖,树菌柄上有环,子.		春季–秋季	在树和柳树的树上,	褐色	种植,吃,煮熟.
 stropharia_rugosoannulata	葡萄酒红色到棕色的菌盖,菌柄上显着的环.		夏季–秋季	在木片,草和花园草上	紫色–黑色	在草或木片上很容易种植.
-volvariella_volvacea	灰棕色菌盖,在底部的菌托; 一种温暖气候中种植的物种.	Amanita phalloides	温暖季节（栽培）	在草和大米茎上;热带地区种植的物种	粉色	在卵阶段,它类似于致命的阿曼塔;不要在野外收集.
+volvariella_volvacea	灰棕色菌盖,在底部的菌托; 一种热气候种植物.	Amanita phalloides	温暖季节（栽培）	在草和大米茎上;热带地区种植的物种	粉色	在卵阶段,它类似于致命的阿曼塔;不要在野外收集.
 sparassis_crispa	奶油,类似花菜,由曲的叶片制成.		夏末–秋季	在松树根底下	奶油色	泥土和针头会卡在叶子之间,请仔细清理.
-armillaria_mellea	蜂蜜色的花束,树菌柄上环状; 毒素是生鲜的,必须煮熟好.	Galerina marginata	秋季	在活树和死树的根下聚集,是森林害虫	白色	造成胃肠中毒,生或未熟;煮至少15~20分钟.
-kuehneromyces_mutabilis	树菌柄上有两色 (水) 菌盖,成群.	Galerina marginata (致命)	春季–秋季	宽叶树茎	褐色	它生长在与致命植物几乎相同的地方,并且看起来几乎和致命植物一样Galerina marginata;非专家不应该收集它.
-galerina_marginata	树菌柄上的小棕色菌盖,菌柄上的菌环,与死亡菌盖相同的毒素.	Kuehneromyces mutabilis; Armillaria mellea	秋季（延至冬季）	腐烂的树和宽叶木	锈褐色	含有毒素,会导致肝脏衰竭,就像死亡菌盖一样.
-hypholoma_fasciculare	树上的密集群体,硫黄色的菌盖,绿色的; 这是一种苦味.	Armillaria mellea	全年，尤其秋季	树和枯木上密集的群落	紫褐色	导致严重的胃肠道中毒.可能与蜂蜜真菌混.
+armillaria_mellea	蜂蜜色的花束,树菌柄上有环; 毒素是生鲜的,必须煮熟好.	Galerina marginata	秋季	在活树和死树的根下聚集,是森林害虫	白色	造成胃肠中毒,生或未熟;煮至少15~20分钟.
+kuehneromyces_mutabilis	树菌柄上有两色 (水) 菌盖,在群体中.	Galerina marginata (致命)	春季–秋季	宽叶树茎	褐色	它生长在与致命植物几乎相同的地方,外观几乎与致命植物相同Galerina marginata;非专家不应该收集它.
+galerina_marginata	树菌柄上的小棕色菌盖,树菌柄上的菌环,与死亡菌盖相同的毒素.	Kuehneromyces mutabilis; Armillaria mellea	秋季（延至冬季）	腐烂的树和宽叶木	锈褐色	含有毒素,会导致肝脏衰竭,就像死亡菌盖一样.
+hypholoma_fasciculare	树木上的密集群体,硫黄色的菌盖,绿色的; 这是一种苦味.	Armillaria mellea	全年，尤其秋季	树和枯木上的密集群	紫褐色	导致严重的胃肠道中毒.可能与蜂蜜真菌混.
 pholiota_squarrosa	在黄色的顶部和菌柄上起的,在群体中.		秋季	在活树的根下,	褐色	引起某些人的胃不适,尤其是酒精;被认为是不可食用的.
-morchella_esculenta	像蜂巢一样的空洞菌盖,如果食用生或未煮熟,会引起中毒.	Gyromitra esculenta	春季（3–5 月）	果园,灰下,烧毁的土壤	无孢子印（子囊菌）	有毒的生和未熟;必须彻底煮熟.在一些人中,酒精会引起头.
-morchella_elata	黑色,垂直排列的坑.	Gyromitra esculenta; Verpa bohemica	春季	树林,燃烧的土地,花园	无孢子印（子囊菌）	必须始终煮熟.它必须从顶到底是空洞的;如果里面充满了棉质组织,它可能是假.
+morchella_esculenta	像蜂巢一样的空洞菌盖,如果食用生或未煮熟,会引起中毒.	Gyromitra esculenta	春季（3–5 月）	果园,灰和树下,燃烧的土壤	无孢子印（子囊菌）	有毒的生和未熟;必须彻底煮熟.在一些人中,酒精会引起头.
+morchella_elata	黑色,垂直排列的坑,必须始终煮熟.	Gyromitra esculenta; Verpa bohemica	春季	树林,燃烧的土地,花园	无孢子印（子囊菌）	必须始终煮熟.它必须从顶到底是空洞的;如果里面充满了棉质组织,它可能是假.
 gyromitra_esculenta	棕色到红色,大脑状菌盖,含有陀螺.	Morchella esculenta	春季	沙地上的松树林	无孢子印（子囊菌）	它含有陀螺素, 导致肝脏损伤和神经系统中毒.
 verpa_bohemica	类似摩尔的; 菌盖只固定在树菌柄的顶部.	Morchella属物种	早春	在树和柳树下,潮湿的地方	无孢子印（子囊菌）	混为,可能导致胃肠道乱和失调.
 helvella_crispa	白色,形的波形菌盖,纹的菌柄.		秋季	宽叶树林,路边	无孢子印（子囊菌）	有毒原料,可能含有类似陀螺素的物质;不建议食用.
-peziza_vesiculosa	色,形状是杯子.		春季–秋季	肥料,堆肥和富含草的土壤	无孢子印（子囊菌）	不适合食用;如果食用生,会引起胃不适.
+peziza_vesiculosa	色,形状是杯子.		春季–秋季	肥料,堆肥和富含草的土壤	无孢子印（子囊菌）	不适合食用;如果食用生,会引起胃痛.
 aleuria_aurantia	小明亮的色杯子.		秋季	道路旁,公开地带和裸露地带	无孢子印（子囊菌）	没有毒性,但没有食物价值.
-coprinus_comatus	长大的圆柱形白色状菌盖随着年龄的增长变成黑色液体.		秋季（有时春季）	草,路边,肥料的地方	黑色	采摘后几个小时内变成黑色;立即煮.普通的墨水盖是有毒的酒精;不要混它们.
+coprinus_comatus	长长的圆柱形白色状菌盖随着年龄的增长变成黑色液体.		秋季（有时春季）	草,路边,肥料的地方	黑色	采摘后几个小时内变成黑色;立即煮.普通的墨水盖是有毒的酒精;不要混它们.
 coprinopsis_atramentaria	灰色的钟形菌盖; 当与酒精一起食用时是有毒的.	Coprinus comatus	春季–秋季	埋葬在树,花园周围的木材	黑色	含有氨酸.如果在饭前或饭后2~3天内饮用酒精,会导致脸部发红,心跳和吐.
 coprinellus_micaceus	含有闪闪发光的颗粒的小蜂蜜色钟菌盖; 在树的根下.		春季–秋季	在树茎底部的群落中	黑色	它们很小,而且很快就会坏掉;请立即它们.
-calocybe_gambosa	春天:白到奶油,厚肉菌盖,面粉味.	Inosperma erubescens; Entoloma sinuatum	春季（4–5 月）	草地,森林边缘,; 形状环	白色	粉状气味是典型的.可以与同一个季节出现的有毒 Inosperma erubescens 和 Entoloma sinuatum 混.
+calocybe_gambosa	春季:白色到奶油,厚厚的菌盖,面粉味.	Inosperma erubescens; Entoloma sinuatum	春季（4–5 月）	草地,森林边缘,; 形状环	白色	粉状气味是典型的.可以与同一个季节出现的有毒 Inosperma erubescens 和 Entoloma sinuatum 混.
 lepista_nuda	紫色的菌盖和,水果气味.	Cortinarius属物种	秋季–初冬	叶子垃圾,堆肥,森林地板	淡粉色	可能与紫色Cortinarius物种混 (它们的子印记是生的棕色).
 lepista_saeva	奶油菌盖,紫色的菌柄; 在草原上.		秋季	草原和牧场; 形式环	淡粉色	必须煮熟,可能会引起某些人的过敏.
-clitocybe_nebularis	大灰色菌盖,奶油沿着菌柄运行; 可能会引起胃痛.	Entoloma sinuatum	秋季	宽叶树木和树木,叶片垃圾	奶油色	导致许多人胃肠道不适,不建议食用.
-clitocybe_dealbata	小白色草原; 含有胡素.	Marasmius oreades	夏季–秋季	草地,草	白色	含有肌肉素,在15~30分钟内会引起出汗,唾液,眼睛水和脉缓慢.
+clitocybe_nebularis	大灰色菌盖,奶油沿着菌柄运行; 可能会引起胃痛.	Entoloma sinuatum	秋季	宽叶树木和树木,叶片	奶油色	导致许多人胃肠道不适,不建议食用.
+clitocybe_dealbata	小白色草原; 含有胡素.	Marasmius oreades	夏季–秋季	草地,草	白色	含有胡素;在15~30分钟内会引起出汗,唾液,眼睛水和脉缓慢.
 infundibulicybe_geotropa	大奶油,道形菌盖,长菌柄.		秋季	开放森林和森林边缘; 形式环	白色	只有年轻的头才会被吃掉,菌柄很坚硬.
 tricholoma_terreum	灰色的毛衣,白色的; 在松树下.	Tricholoma pardinum	秋季–初冬	在松树下	白色	可以与灰混 Tricholoma pardinum.
 tricholoma_equestre	黄色绿色的菌盖和; 在大量食用时会导致肌肉崩.		秋季	沙地上的松树林	白色	如果连续吃几餐,它会导致肌肉崩 (瘤);在许多国家,其销售是禁止的.
-tricholoma_pardinum	大灰色状菌盖; 严重的胃肠道中毒.	Tricholoma terreum	夏末–秋季	在树和树下,在石灰土壤上	白色	导致严重的吐和持续数小时的腹.
+tricholoma_pardinum	大灰色状菌盖; 严重的胃肠道中毒.	Tricholoma terreum	夏末–秋季	在树和树下,在石灰土壤下	白色	导致严重的吐和持续数小时的腹.
 entoloma_sinuatum	它们的从黄色变成粉红色.	Calocybe gambosa; Clitocybe nebularis	夏季–秋季	宽叶树木,树和树下	粉色	导致严重的胃肠道中毒和肝脏损伤.
 inosperma_erubescens	白色,形的菌盖会变红; 含有胡素.	Calocybe gambosa	晚春–夏季	在石灰土壤上的宽叶树下,公园	褐色	含有高含量,会引起出汗,唾液和脉缓慢.
 cortinarius_orellanus	色棕色菌盖; 导致衰竭,症状出现几天后.		夏末–秋季	在树和树下	锈褐色	含有氨酸.症状在2~20天后开始,可能导致永久性衰竭.
 cortinarius_rubellus	色形菌盖,菌柄带有黄色条纹; 导致衰竭.	Craterellus tubaeformis	夏末–秋季	茂密,潮湿的针叶树木	锈褐色	含有奥雷拉宁;导致晚期起衰竭.可能与 Craterellus tubaeformis 混.
-paxillus_involutus	棕色的菌盖,着边缘,伤的,棕色; 经过多次摄入后出现严重的免疫反应.		夏季–秋季	在树下,在酸性土壤下	褐色	即使吃了几年没有问题,反复食用也会导致潜在致命的免疫反应 (破坏血液细胞).
+paxillus_involutus	棕色的菌盖,的边缘,,伤的棕色; 经过多次摄入后出现严重的免疫反应.		夏季–秋季	在树下,在酸性土壤下	褐色	即使吃了几年没有问题,反复食用也会导致潜在致命的免疫反应 (破坏血液细胞).
 hebeloma_crustuliniforme	奶油菌盖,卜的气味,带着滴滴.		秋季	宽叶树木和混合树木,公园	褐色	卜的气味是典型的,会导致胃肠中毒.
-mycena_pura	小的粉红色花菌盖,香如卜.	Lepista nuda	夏季–秋季	叶子和针头垃圾	白色	含有胡卜素,可能会导致出汗和唾液增加.
-marasmius_oreades	在草原上形成了圈子.; 浅棕色菌盖,坚固的柔性菌柄.	Clitocybe dealbata	春季–秋季，雨后	在草中形成圈子	白色	可以与同一个草上生长的有毒小白色Clitocybe物种混.
-laccaria_laccata	小的色粉红色菌盖,厚的遥远的.		夏季–秋季	所有种类的林地	白色	由于它们很小,所以必须收集很多.
+mycena_pura	小的粉红色色菌盖,香如卜.	Lepista nuda	夏季–秋季	叶子和针头垃圾	白色	含有胡卜素,可能会导致出汗和唾液增加.
+marasmius_oreades	在草原上形成了圈子; 浅棕色菌盖,坚固的柔性菌柄.	Clitocybe dealbata	春季–秋季，雨后	在草中形成圈子	白色	可以与同一个草上生长的有毒小白色Clitocybe物种混.
+laccaria_laccata	小的色粉红色菌盖,厚的遥远的.		夏季–秋季	所有种类的林地	白色	由于它们很小,所以必须收集很多;
 laccaria_amethystina	小的完全是紫色的.		夏季–秋季	在树和树下,在潮湿的地方	白色	可能会积累,不要在污染地区收集.
 pluteus_cervinus	布朗菌盖在木头上,免费的粉红色.		春季–秋季	腐烂的宽叶木	粉色	树上生长和自由的粉红色是独特的.
-volvopluteus_gloiocephalus	灰白色的粘性菌盖,底部的菌托,粉红色的.	Amanita phalloides	夏季–秋季	肥料的地方,田野,堆肥	粉色	由于它的菌孔,它类似于致命的白色阿曼尼塔斯;不要收集它,除非确认粉红色的子印记.
-calvatia_gigantea	巨大的白色球; 只有在内部完全白色的时候才可食用.	年轻人 Amanita (卵期)	夏末–秋季	草地,花园,森林边缘	成熟时为橄榄褐色粉末	只有在内部完全白色和均时才可食用.如果的轮在横截面上看到,它是年轻的 Amanita.
+volvopluteus_gloiocephalus	灰白色的粘菌盖,底部的沃尔沃,粉红色的.	Amanita phalloides	夏季–秋季	肥料的地方,田野,堆肥	粉色	由于它的菌孔,它类似于致命的白色阿曼尼塔斯;不要收集它,除非确认粉红色的子印记.
+calvatia_gigantea	巨大的白色球; 只有在内部完全白色的时候才可食用.	年轻人 Amanita (卵期)	夏末–秋季	草地,花园,森林边缘	成熟时为橄榄褐色粉末	只有在完全白色和均的内部才可食用.如果的轮在横截面上看到,它是年轻的 Amanita.
 lycoperdon_perlatum	白色,棘状,形状小的梨; 它们可以食用,但内部是白色的.	Scleroderma citrinum; 年轻人 Amanita	夏季–秋季	森林地板,路边	成熟时为橄榄褐色粉末	切成两半,并检查内部是否完全白色,没有的轮.
-scleroderma_citrinum	硬,黄色状的球; 黑夜早些时候就会在里面降临.	Lycoperdon perlatum	夏季–秋季	酸性土壤上的森林	内部深紫–黑色	导致胃肠道中毒.
+scleroderma_citrinum	硬,黄色状的球; 黑夜早些时候就会降临.	Lycoperdon perlatum	夏季–秋季	酸性土壤上的森林	内部深紫–黑色	导致胃肠道中毒.
 phallus_impudicus	白色菌柄,绿棕色臭头; 它们是从卵子中产生的.		夏季–秋季	宽叶树林和花园	绿褐色，黏稠且有臭味	它的气味吸引了,它们传播了子.
 clathrus_ruber	红色,格子状,闻起来很臭.		夏季–秋季	地中海气候中的花园和木片	绿褐色，黏稠且有臭味	它们是不可食用的,闻起来像腐烂的肉.
 amanita_gemmata	草黄色的菌盖带有白色的面残留,脆弱的环,菌柄有球状的底部.	Amanita pantherina; Amanita junquillea	春季–夏季	松树林,沙地	白色	可能含有伊博酸和肌肉醇,会导致神经系统中毒.
 amanita_fulva	有条纹边缘的色棕色菌盖; 没有菌环,有白色的沃尔沃.	致命的 Amanita 种类	夏季–秋季	在树和松树下,酸性土壤	白色	有毒的原料.作为一种 Amanita,不应被非专家收集.
-amanita_strobiliformis	大白色菌盖,大角状和的碎片悬挂在边缘.	Amanita virosa; Amanita echinocephala	夏季–秋季	在厚叶树下,在泥土上	白色	虽然据报道可食用,但由于与致命的白色Amanitas混的风险,不建议使用.
+amanita_strobiliformis	大白色菌盖,大角状,面碎片悬挂在边缘.	Amanita virosa; Amanita echinocephala	夏季–秋季	在厚叶树下,土下	白色	虽然据报道可食用,但由于与致命的白色Amanitas混的风险,不建议使用.
 agaricus_moelleri	菌盖上有灰色黑色的小; 在切割时,菌柄底会变黄色,闻起来像墨水.	Agaricus sylvaticus	夏季–秋季	宽叶树林,公园	深巧克力褐色	含有,会导致胃肠中毒.
-macrolepiota_mastoidea	比雨还小,菌盖上有一个突出的子和细; 一个可移动的菌环.	Lepiota属物种; Chlorophyllum molybdites	夏末–秋季	草原,开放的森林	白色	为了避免与小 Lepiota 种类混,不要收集小于 8 厘米的菌盖.
+macrolepiota_mastoidea	比雨还小,菌盖上有一个突出的子和细小的子; 一个可移动的菌环.	Lepiota属物种; Chlorophyllum molybdites	夏末–秋季	草原,开放的森林	白色	为了避免与小 Lepiota 种类混,不要收集小于 8 厘米的菌盖.
 leucoagaricus_leucothites	完全白色,菌盖光滑; 白色的,随着年龄的增长变得粉红色; 在树干上的菌环.	Amanita verna; Amanita virosa	秋季	草地,公园,路边	白色	与致命的白色Amanitas混的风险非常高,不建议食用.
 leucocoprinus_birnbaumii	鲜的黄色,钟形,薄而脆弱的.		全年（室内）	土,温室,室内温暖的地方	白色	它被认为是有毒的;它在花盆中出现不会伤害植物.
 echinoderma_asperum	棕色菌盖,尖的形子; 拥挤的白色; 这是一种尖的气味.	Macrolepiota procera	秋季	园林,公园,叶子垃圾	白色	导致中毒,特别是当与酒精一起食用时.
 boletus_pinophilus	菌孔从白色变成橄黄色,厚厚的菌柄.	Tylopilus felleus	夏季–秋季	在松树下	橄榄褐色	一种在松树林中生长的树的珍贵亲戚.
-butyriboletus_regius	粉红红色的菌盖,黄色的菌孔,黄色的菌柄; 在切割时有点蓝色.	Rubroboletus属物种	夏季	在树和树下,在石灰土壤上	橄榄褐色	稀有且在许多国家受到保护.
+butyriboletus_regius	粉红红色的菌盖,黄色的菌孔,黄色的菌柄; 在切割时有点蓝色.	Rubroboletus属物种	夏季	在树和树下,	橄榄褐色	稀有且在许多国家受到保护.
 hemileccinum_impolitum	脏的黄色棕色菌盖,黄色的菌孔; 树干底部有的气味.		夏季	在树,土下	橄榄褐色	干部底部的碳气味会随着而消失.
-suillellus_luridus	橄棕色菌盖,色红色菌孔,红色网状树菌柄; 切断后会变得很快变成蓝色.	Rubroboletus satanas	夏季–秋季	在厚叶树下,在泥土上	橄榄褐色	有毒的原料,可能会引起酒精的不适.
+suillellus_luridus	橄棕色菌盖,色红色菌孔,红色网状树菌柄; 切断后会变得很快变成蓝色.	Rubroboletus satanas	夏季–秋季	在厚叶树下,土下	橄榄褐色	有毒的原料,可能会引起酒精的不适.
 cyanoboletus_pulverulentus	棕色菌盖; 每个触摸到的点都会变成蓝色的墨水.		夏季–秋季	在树和栗子下	橄榄褐色	必须彻底煮熟.
 xerocomus_subtomentosus	色的橄棕色菌盖,大黄色的菌孔.	Xerocomellus chrysenteron	夏季–秋季	宽叶树木和树木	橄榄褐色	收集年轻的标本.
 hortiboletus_rubellus	小,明亮的红色菌盖; 黄色的菌孔.		夏季–秋季	公园,在宽叶树下	橄榄褐色	由于它们很小,所以必须收集很多.
-suillus_collinitus	脏的棕色菌盖,在菌柄底部的粉红色菌粒.	Suillus granulatus	秋季	在松树下,土下	褐色	剥离菌盖上的皮肤.
+suillus_collinitus	在菌柄底部有粉红色的菌根.	Suillus granulatus	秋季	在松树下,土下	褐色	剥离菌盖上的皮肤.
 suillus_bellinii	在菌柄上有棕色点.	Suillus granulatus	秋季–冬季	地中海松树林,沙地	褐色	剥离菌盖上的皮肤.
-leccinum_aurantiacum	色红色菌盖,白色菌柄上的斑变暗; 在切割时,肉会变灰色.		夏季–秋季	在树和树下	褐色	必须彻底煮熟;如果煮得不够,它会引起胃痛.
+leccinum_aurantiacum	色红色菌盖,白色菌柄上的子变暗; 在切割时,肉会变灰色.		夏季–秋季	在树和树下	褐色	必须彻底煮熟;如果煮得不够,它会引起胃痛.
 gyroporus_castaneus	白色的菌孔,空洞的脆弱菌柄.		夏季–秋季	在树和栗子下,在沙土上	淡黄色	可能会引起某些人的胃不适,必须煮熟好.
 chalciporus_piperatus	小的肉菌盖,生红色的菌孔; 胡味道.		夏季–秋季	在松树和树下	褐色	由于其的味道,不可食用;只用在小量作为香料.
 gomphidius_glutinosus	灰紫色,非常的菌盖; 厚厚的落在菌柄上; 菌柄底是黄色的.		秋季	在松树下	近黑色	剥离脏的皮肤.
 chroogomphus_rutilus	铜到葡萄酒色菌盖,尖顶; 黑色的落在菌柄上.		秋季	在松树下	近黑色	在时会变为紫色的葡萄酒颜色,这无害.
 craterellus_lutescens	色子盖,色粉红色几乎平滑的底部,黄色空洞的菌柄.	Craterellus tubaeformis	秋季	湿的树木	白色–奶油色	很适合干燥.
 gomphus_clavatus	厚厚的紫色道,下面有纹.		夏季–秋季	在树和松树下	赭黄色	稀有且在许多国家受到保护.
-hydnum_rufescens	小的色棕色菌盖下面有刺.	Hydnum repandum	夏季–秋季	宽叶树木和树木	白色	没有有毒的相似物;老人变得苦.
+hydnum_rufescens	小的色棕色菌盖下面有刺.	Hydnum repandum	夏季–秋季	宽叶树木和树木	白色	没有有毒的相似物;老的变得苦.
 sarcodon_imbricatus	棕色菌盖,大面起; 在下面有灰棕色的棘.		秋季	在松树和松树下	褐色	旧的是苦的;年轻的标本是干燥的,用作调味料.
-ramaria_botrytis	像花一样的珊瑚从厚厚的白色底部分支,色紫色的尖端.	Ramaria formosa	夏季–秋季	在树和树下	赭黄色	由于它可能与有毒Ramaria物种混,因此只应由专家收集.
-ramaria_formosa	鱼粉红色的枝子,尖端黄色; 在切割时会变暗.	Ramaria botrytis	秋季	宽叶树木	赭黄色	导致腹和腹部.
-clavulina_cristata	小小的白色珊瑚,尖端有.		夏季–秋季	所有种类的林地	白色	不是有毒,但没有味道;不要收集被寄生菌黑的标本.
-clavariadelphus_pistillaris	大型黄色色球形,没有分支的身体.		秋季	在树下,在石灰土壤下	白色–奶油色	苦,在许多国家受到保护.
-lactarius_zonarius	有同心带的红色菌盖; 酸的白色牛奶.	Lactarius deliciosus	夏季–秋季	在树和树下	奶油色	酸奶会引起胃肠道疾病.
+ramaria_botrytis	像花的珊瑚从厚厚的白色底部分支,色紫色的尖端.	Ramaria formosa	夏季–秋季	在树和树下	赭黄色	由于它可能与有毒Ramaria物种混,因此只应由专家收集.
+ramaria_formosa	鱼粉红色的枝子,尖黄色; 在切割时会变暗.	Ramaria botrytis	秋季	宽叶树木	赭黄色	导致腹和腹部.
+clavulina_cristata	小白色的珊瑚,尖端有,顶.		夏季–秋季	所有种类的林地	白色	没有毒,但没有味道;不要收集被寄生菌黑的标本.
+clavariadelphus_pistillaris	大型黄色色球形,没有分支的身体.		秋季	在树下,土下	白色–奶油色	苦,在许多国家受到保护.
+lactarius_zonarius	有同心带的色头; 酸的白色牛奶.	Lactarius deliciosus	夏季–秋季	在树和树下	奶油色	酸奶会引起胃肠道疾病.
 lactarius_quietus	红色棕色菌盖,白色的牛奶; 闻起来像杀虫剂.		秋季	在树下	奶油色	它们被认为是无味的.
 lactarius_chrysorrheus	鱼奶油菌盖; 白牛奶在空气中迅速变黄.		夏季–秋季	在树和栗子下	奶油色	导致胃肠道乱.
 lactarius_turpis	黑色橄棕色的粘性菌盖; 酸的白色牛奶.		夏季–秋季	在树和松树下	奶油色	据报道含有突变性物质,不可食用.
 lactifluus_vellereus	大白色麻色菌盖,遥远的,酸奶.	Russula delica	夏季–秋季	宽叶树木	白色	因为它很酸,不能吃.
 russula_delica	大白色的漏斗盖,被土壤污染; 没有发出牛奶.	Lactifluus vellereus	夏季–秋季	宽叶树木和树木	白色–奶油色	可食用但味道不佳,可丢弃酸味.
-russula_aurea	黄金红色的菌盖,黄金黄色的枝边缘和菌柄.	Russula emetica	夏季	宽叶树木	黄色	它的味道一定是温和的,苦的俄罗斯菜是有毒的.
+russula_aurea	黄金红色的菌盖,黄金黄色的枝边缘和菌柄.	Russula emetica	夏季	宽叶树木	黄色	它的味道一定是温和的,
 russula_integra	色到葡萄酒色的菌盖,奶油黄色的.		夏季–秋季	树木	赭黄色	它的味道一定是温和的.
 russula_xerampelina	葡萄酒红色到紫色; 随着年龄的增长,鱼的气味; 肉色是棕色的.		夏季–秋季	在松树和松树下	赭黄色	鱼臭随着而消失.
 russula_heterophylla	菌盖有绿色橄色调,满满的白色.	Amanita phalloides	夏季–秋季	宽叶树木	白色	对于绿色,请确保没有菌托和菌环.
-russula_sanguinea	血红色的菌盖,奶油在菌柄上,粉红色.	Russula emetica	秋季	在松树下	奶油色	酸可以引起胃痛.
+russula_sanguinea	血红色的菌盖,奶油在菌柄上,粉红色的菌柄.	Russula emetica	秋季	在松树下	奶油色	酸可以引起胃痛.
 russula_ochroleuca	色黄色的菌盖,白色的和菌柄.		夏季–秋季	所有种类的林地	白色	稍微酸,被认为没有价值.
 russula_fellea	草黄色到色,和菌柄; 非常苦,闻起来像果.		秋季	在树下	白色–奶油色	非常酸性,会引起胃痛.
 tricholoma_portentosum	黑色纤维的灰色菌盖; 在上有黄色的色彩.	Tricholoma pardinum	秋季–初冬	在松树下	白色	可以与有毒的灰色Tricholoma物种混.
-tricholoma_columbetta	色,闪闪发光的白色菌盖,白色的和菌柄.	Inosperma erubescens; Amanita属物种	夏季–秋季	酸性土壤上的宽叶树木	白色	有可能与白色有毒物种混.
+tricholoma_columbetta	色,闪闪发光的白色菌盖,白色的和菌柄.	Inosperma erubescens; Amanita属物种	夏季–秋季	酸性土壤上的宽叶木	白色	有可能与白色有毒物种混.
 tricholoma_scalpturatum	灰棕色状菌盖; 叶随着年龄的增长而变黄.	Tricholoma pardinum	秋季	公园,树和松树下	白色	一些灰色三瘤是有毒的,需要专家检查.
-tricholoma_saponaceum	颜色可变的菌盖; 肥的气味; 菌柄底变得粉红色.		秋季	所有种类的林地	白色	由于它的肥味道和气味,不可食用.
+tricholoma_saponaceum	颜色可变的菌盖; 肥的气味; 菌柄底变得粉红色.		秋季	所有种类的林地	白色	由于它的肥味道和味道,不可食用.
 tricholoma_sulphureum	硫黄色菌盖,和菌柄; 煤气的气味.	Tricholoma equestre	秋季	宽叶树木和树木	白色	导致胃肠道中毒.
 tricholoma_ustale	栗色棕色的粘性菌盖; 是棕色的.		秋季	在树下	白色	导致胃肠道中毒.
 leucopaxillus_giganteus	非常大的奶油白色漏斗盖; 它们在树菌柄上有繁忙的.	Clitocybe nebularis	夏末–秋季	草地,森林边缘; 形状环	白色	可能会引起某些人的胃不适,必须煮熟好.
-lyophyllum_decastes	在底部合在一起的灰棕色菌盖.	Entoloma属物种	夏季–秋季	园区,路边,周围埋葬的木材	白色	为了避免与有毒的聚类物种混,子印记必须是白色的.
+lyophyllum_decastes	在底部合在一起的灰色棕色菌盖.	Entoloma属物种	夏季–秋季	园区,路边,周围埋葬的木材	白色	为了避免与有毒的聚类物种混,子印记必须是白色的.
 clitocybe_odora	蓝绿色菌盖; 强烈的香气味.		秋季	宽叶树木和树木	粉奶油色	它的气味很强,用量很小,就像香料一样.
-lepista_sordida	小的紫色菌盖和.	Lepista nuda; Cortinarius属物种	夏季–秋季	肥料,花园,肥场所	淡粉色	必须煮熟;不要与紫色 Cortinarius 种类混.
-clitopilus_prunulus	白灰色的毛衣; 在菌柄上流动,变得粉红色.; 这里的味道很有味道.	Clitocybe dealbata	夏季–秋季	森林,草原	粉色	可能与有毒的白色物种 Clitocybe 混;需要专家检查.
+lepista_sordida	小的紫色菌盖和.	Lepista nuda; Cortinarius属物种	夏季–秋季	肥料,花园,肥料场所	淡粉色	必须煮熟;不要与紫色 Cortinarius 种类混.
+clitopilus_prunulus	白灰色的毛衣; 在菌柄上流动,变得粉红色; 这里的味道很有味道.	Clitocybe dealbata	夏季–秋季	森林,草原	粉色	可能与有毒的白色物种 Clitocybe 混;需要专家检查.
 calocybe_carnea	小粉红红色菌盖; 白色的.		夏季–秋季	草地,草	白色	它们很小,毫无价值.
 hygrophorus_russula	白粉红色菌盖有斑点葡萄酒红色; 远处的.		秋季	在树下	白色	老年人可能会变得苦.
 hygrocybe_conica	色红色形菌盖; 随着年龄的增长,它会变黑.		夏季–秋季	草地,牧场	白色	据报道可能有毒,不可食用.
@@ -172,10 +172,10 @@ hygrocybe_punicea	大明亮的红色,粘的菌盖; 黄色的.		秋季	旧的未�
 cortinarius_violaceus	完全是深紫色,色的菌盖和菌柄.	Lepista nuda	秋季	酸性土壤上的森林	锈褐色	罕见,不能食用,因为属 Cortinarius includes 致命的物种.
 cortinarius_caperatus	色棕色纹菌盖; 在菌柄上有一条膜状的环.	致命的 Cortinarius 种类	秋季	在酸性土壤下的松树和松树下	锈褐色	由于 Cortinarius includes 是致命的物种,只应由专家收集.
 cortinarius_traganus	紫色银色菌盖; 香黄色的肉; 桃的气味.		秋季	树木	锈褐色	不要吃.
-inocybe_geophylla	小小的白色形菌盖; 它们闻起来像土气.	Marasmius oreades	夏季–秋季	在森林的路边	褐色	含有肌肉素,会引起出汗,唾液流出和心跳缓慢.
+inocybe_geophylla	小小的白色形菌盖; 它们闻起来像土气.	Marasmius oreades	夏季–秋季	在森林的路边	褐色	含有肌肉素,会导致出汗,唾液流出,心跳缓慢.
 pseudosperma_rimosum	草黄色的形菌盖有射线裂.		夏季–秋季	宽叶树林,公园	褐色	含有胡素.
-gymnopilus_junonius	大黄色的群落; 树菌柄上的菌环; 这是一种苦味.	Armillaria mellea; Pholiota属物种	秋季	树茎和树底	锈橙色	苦;有些标本可能含有影响神经系统的物质.
-hypholoma_lateritium	红色菌盖带有黄色边缘; 在树上的子.	Hypholoma fasciculare	秋季–冬季	宽叶树茎	紫褐色	因为它与有毒的硫杂草混在一起.
+gymnopilus_junonius	大黄色子; 树菌柄上的菌环; 这是一种苦味.	Armillaria mellea; Pholiota属物种	秋季	树茎和树底	锈橙色	苦;有些标本可能含有影响神经系统的物质.
+hypholoma_lateritium	红色菌盖带有黄色边缘; 在树上的子.	Hypholoma fasciculare	秋季–冬季	宽叶树茎	紫褐色	因为它与有毒的硫杂混在一起.
 stropharia_aeruginosa	蓝绿色,的菌盖; 在树干上的菌环.		夏季–秋季	树林中的叶片垃圾和木材碎片	紫褐色	据报道可能有毒,不可食用.
 agrocybe_praecox	奶油棕色菌盖,树菌柄上的环; 在春天出现.		春季–初夏	草地,花园,木片	褐色	抛弃那些苦的东西.
 psathyrella_candolleana	奶油,薄,脆弱的菌盖; 在边缘有白色的面碎片.		春季–秋季	在树和埋葬的木头周围	紫褐色	非常脆弱,毫无价值.
@@ -186,69 +186,69 @@ volvariella_bombycina	大,丝色的白黄色毛; 大维尔沃; 在树干上.	Ama
 pleurotus_dryinus	白灰色的天菌盖; 菌柄上的膜环; 在树的树干上.		秋季	树和其他宽叶树的树干	白色	年轻的标本是可以吃的;老的是坚硬的.
 lentinus_tigrinus	有黑色的奶油菌盖; 有尖边缘的.		春季–夏季	柳树和树木,水边	白色	年轻的标本是可食用的.
 neolentinus_lepideus	带有棕色的奶油菌盖; 状的; 树脂气味.		夏季	松树干和加工的木材	白色	强硬,没有价值,除非年轻.
-mucidula_mucida	透明,非常的白色菌盖; 在树干上.		秋季	树树干	白色	液通过洗去除.
+mucidula_mucida	透明,非常的白色菌盖; 在树上.		秋季	树树干	白色	液通过洗去除.
 hymenopellis_radicata	纹的棕色菌盖; 长长的根状菌柄伸入土壤.		夏季–秋季	在树和树根上	白色	只有菌盖才会被吃掉.
-megacollybia_platyphylla	灰棕色的纤维菌盖,非常宽的远处; 白色的根线.		春季–秋季	腐烂的宽叶木	白色	据报道会引起胃痛.
+megacollybia_platyphylla	灰棕色的纤维菌盖,非常宽的遥远; 白色的根线.		春季–秋季	腐烂的宽叶木	白色	据报道会引起胃痛.
 gymnopus_dryophilus	小棕色菌盖,薄菌柄; 这种情况很常见.	Clitocybe dealbata	春季–秋季	树和松树下的叶子垃圾	白色	导致某些人的胃不适.
 rhodocollybia_butyracea	棕色,看起来很油的菌盖; 有厚底的菌柄.		秋季	树和宽叶树木	粉奶油色	没有味道.
 mycena_galericulata	灰棕色钟菌盖; 变得粉红色; 在木头上的子.		全年	宽叶树茎	白色	它们很小,毫无价值.
 mycena_haematopus	小粉红棕色菌盖; 当它被打破时,它会产生血红色的果汁.		夏季–秋季	腐烂的宽叶木	白色	它们是不可吃的.
 coprinellus_disseminatus	这里有几百个小的灰白色钟顶.		春季–秋季	树茎的底部	黑色	它们非常小,毫无价值.
-coprinopsis_picacea	白色斑点在黑色的背景上,形菌盖.		秋季	在树下,在石灰土壤下	黑色	导致胃肠道中毒.
+coprinopsis_picacea	白色斑点在黑色的背景上,形菌盖.		秋季	在树下,土下	黑色	导致胃肠道中毒.
 parasola_plicatilis	非常薄,灰色的小菌盖像雨一样折叠.		夏季–秋季	草地	黑色	在几个小时内就会消失.
 psathyrella_piluliformis	棕色菌盖,湿时是黑色的; 在树上的子.	Kuehneromyces mutabilis	秋季	宽叶树茎	紫褐色	没有价值;可能与致命的混 Galerina.
 crepidotus_mollis	小小的,像果,风扇形状; 没有菌柄.		夏季–秋季	腐烂的宽叶木	褐色	它们是不可吃的.
 tapinella_atrotomentosa	棕色菌盖; 厚厚的黑色天菌柄; 在树的根下.		夏季–秋季	松树	黄褐色	痛苦和艰难.
-cerioporus_squamosus	大面风扇带棕色的子; 在下面的菌孔.		春季–夏季	树,树和核桃树干	白色	只有非常年轻,柔软的边缘才会被吃,必须熟好.
+cerioporus_squamosus	大面风扇带棕色的; 在下面的菌孔.		春季–夏季	树,树和核桃树干	白色	只有非常年轻,柔软的边缘才会被吃,必须熟好.
 meripilus_giganteus	树根上的大棕色层状叶子; 触摸时会变黑.	Grifola frondosa	夏季–秋季	树和树的根领	白色	只有年轻的边缘才会被吃掉,在一些人身上会引起胃痛.
 fomitopsis_pinicola	硬,形; 边缘带有红色的带.		全年（多年生）	已死亡的树和宽叶树干	白色	它们是不可吃的.
 fomitopsis_betulina	白灰色,形; 在树的树干上.		全年	枯燥的树树干	白色	不能食用;历史上被用作伤口.
 daedalea_quercina	子色的硬支架,有迷宫状的菌孔.		全年	树	白色	它们是不可吃的.
 daedaleopsis_confragosa	薄带式支架; 下面是红色的.		全年	柳树和树的枝子	白色	它们是不可吃的.
-inonotus_hispidus	大型生棕色,毛的,类似海绵的支架.		夏季–秋季	树,核桃和灰的树干	褐色	不可食用,会导致树上的腐烂.
+inonotus_hispidus	大型生棕色,毛,类似海绵的支架.		夏季–秋季	树,核桃和灰的树干	褐色	不可食用,会导致树上的腐烂.
 phellinus_igniarius	非常坚硬,灰色黑色,子破裂.		全年（多年生）	柳树和树树干	白色	它们是不可吃的.
 ganoderma_applanatum	非常大的平顶棕色支架; 白色的底部在被划伤时会变棕色.	Ganoderma lucidum	全年（多年生）	树和其他宽叶树的树干	褐色	它们是不可吃的.
 trametes_gibbosa	厚的白灰色支架; 长长的菌孔.		全年	树	白色	它们是不可吃的.
-bjerkandera_adusta	薄的灰色子; 烟灰色的底部.		全年	宽叶树茎	白色	它们是不可吃的.
+bjerkandera_adusta	薄薄的灰色子; 烟灰色的底部.		全年	宽叶树茎	白色	它们是不可吃的.
 stereum_hirsutum	薄,毛的,黄色色的状支架.		全年	枯燥的宽叶树枝	白色	它们是不可吃的.
 hapalopilus_rutilans	柔软的肉色子; 气会变紫色.		夏季–秋季	枯燥的宽叶树枝	白色	报告有影响脏和神经系统的中毒.
 tremella_mesenterica	亮黄色,像果一样,像大脑一样的折叠.		全年，潮湿时期	枯燥的宽叶树枝	白色	不是有毒,但没有味道.
 exidia_glandulosa	黑色,像果一样的.		全年	树的树枝	白色	它们是不可吃的.
 calocera_viscosa	色黄色,粘的,类似角的树枝.	Ramaria属物种	秋季	腐烂的树木	带黄色	它们是不可吃的.
-apioperdon_pyriforme	在树上小小的梨形泡球.	Scleroderma citrinum	夏季–秋季	在腐烂的木头上	成熟时为橄榄褐色粉末	只有在内部完全白色的时候才可食用.
+apioperdon_pyriforme	在树上小小的梨形球.	Scleroderma citrinum	夏季–秋季	在腐烂的木头上	成熟时为橄榄褐色粉末	只有在内部完全白色的时候才可食用.
 bovista_plumbea	小白色球; 随着年龄的增长,它会变得灰色.	Scleroderma citrinum	夏季–秋季	草地,牧场	成熟时为褐色粉末	只有在内部完全白色的时候才可食用.
-geastrum_triplex	一个坐在外皮上的球体,像一颗恒星一样打开.		秋季	在宽叶树下,叶子散落	褐色粉末	它们是不可吃的.
+geastrum_triplex	一个坐在外皮上的球体,像星星一样打开.		秋季	在宽叶树下,叶子散落	褐色粉末	它们是不可吃的.
 astraeus_hygrometricus	球体有裂纹的星状臂,在潮湿时打开,在干燥时关闭.	Geastrum属物种	全年	沙地,松树下	褐色粉末	它们是不可吃的.
 mutinus_caninus	薄的色菌柄,尖端有臭的黑色子.	Phallus impudicus	夏季–秋季	宽叶树木	绿褐色，黏稠	它们是不可吃的.
-clathrus_archeri	红色的手臂像章鱼触角从蛋中浮出.	Clathrus ruber	夏季–秋季	草地,森林边缘	绿褐色，黏稠	它们是不可食用的,闻起来像腐烂的肉.
+clathrus_archeri	红色的手臂像章鱼的触角从蛋中浮出.	Clathrus ruber	夏季–秋季	草地,森林边缘	绿褐色，黏稠	它们是不可食用的,闻起来像腐烂的肉.
 cyathus_striatus	小杯子里面有条纹,含有蛋状的子包.		夏季–秋季	木材碎片,树枝	孢子包（小包）	它们是不可吃的.
 sarcoscypha_coccinea	明亮的红色杯子; 在外面是白色的.		冬季–春季	湿的树林中烂的树枝	无孢子印（子囊菌）	它们被认为是不可食用的.
 otidea_onotica	色黄色的杯子形状像子的耳朵.		秋季	宽叶树木	无孢子印（子囊菌）	它们是不可吃的.
 disciotis_venosa	大棕色的静脉杯子; 气的气味.	Peziza属物种	春季	湿的宽叶树木	无孢子印（子囊菌）	有毒的原料,必须彻底煮熟.
 helvella_lacunosa	灰色黑色,形的波形菌盖; 有纹的空洞菌柄.	Helvella crispa	秋季	森林边缘,烧毁的土地	无孢子印（子囊菌）	有毒原料,不建议食用.
 gyromitra_infula	红色棕色,马形菌盖.	Morchella属物种	秋季	腐烂的树木	无孢子印（子囊菌）	可能含有陀螺; 致死中毒的风险.
-tuber_aestivum	地下黑色菌柄有金字塔形状的子; 在里面是大理石.	Scleroderma属物种	夏季–秋季	树,子和松树根在石灰土壤上	无孢子印（子囊菌）	在地下形成; 发现与狗.
-daldinia_concentrica	黑色,硬半球,切割时有菌环.		全年	灰树和树木	无孢子印（子囊菌）	不可食用;历史上用于点燃火.
+tuber_aestivum	地下黑,状子; 在里面是大理石.	Scleroderma属物种	夏季–秋季	树,子和松树根在石灰土壤上	无孢子印（子囊菌）	在地下形成; 发现与狗.
+daldinia_concentrica	黑色,硬半球,切割时有环.		全年	灰树和树木	无孢子印（子囊菌）	不可食用;历史上用于点燃火.
 xylaria_hypoxylon	黑色,角形,白色粉状的尖端.		全年	腐烂的宽叶茎	无孢子印（子囊菌）	它们是不可吃的.
 leotia_lubrica	橄黄色,像果般的按盖; 黄色的菌柄.		夏季–秋季	湿的森林	无孢子印（子囊菌）	它们是不可吃的.
 chlorociboria_aeruginascens	蓝绿色的小杯子; 树上的污点是绿色的.		全年	腐烂的木和木	无孢子印（子囊菌）	不可食用;绿色染色的木材用于装饰木工.
-cordyceps_militaris	色,圆圈形; 它从埋在土壤中的昆虫幼虫中生长.		秋季	林地土壤;种植	无孢子印（子囊菌）	种植的产品被用作补充剂,在野生动物中很少见.
+cordyceps_militaris	色,圆圈形; 它从埋在土壤中的昆虫幼虫中生长.		秋季	林地土壤; 种植	无孢子印（子囊菌）	种植的产品被用作补充剂,在野生动物中很少见.
 mycena_seynii	小粉红色形菌盖; 苗条的菌柄.		秋季–冬季	在松上 (尤其是土耳其红松)	白色	非常小,没有食物价值.
-russula_parazurea	蓝灰色,黑色,色的菌盖; 白色奶油; 味道是温和的.	Russula ionochlora; Russula cyanoxantha	夏季–秋季	宽叶树林和公园,树和石灰树下	奶油色	在俄羅斯菜中, 避免有酸味的菜.
-geopora_sumneriana	厚厚的杯子在地下发展,并像一颗恒星一样分裂,当它打开时; 里面是奶油,外面是棕色和毛.	Sarcosphaera coronaria	冬末–春季	在香柏树下的土壤里	白色	
+russula_parazurea	蓝灰色,黑色,色; 白色奶油; 味道是温和的.	Russula ionochlora; Russula cyanoxantha	夏季–秋季	宽叶树林和公园,树和石灰树下	奶油色	在俄羅斯菜中, 避免有酸味的菜.
+geopora_sumneriana	厚厚的杯子在地下发展,并在它打开时像星星一样分裂.; 里面是奶油,外面是棕色和毛.	Sarcosphaera coronaria	冬末–春季	在香柏树下的土壤里	白色	
 russula_recondita	浅黄色色菌盖,菌柄底部有棕色斑点; 酸味的味道.	Russula ochroleuca	夏季–秋季	宽叶树木	奶油色	由于其酸味,不可食用.
-hebeloma_mesophaeum	中部棕色,边缘较白色的菌盖,幼的面膜类似蜘蛛网; 这里有卜的气味.	Agrocybe属物种	秋季	树和混合树木,通常在松树下	褐色	导致胃肠道中毒.
-crucibulum_laeve	小小的杯子形状的"鸟巢",含有白色的卵状子包.	Cyathus olla	夏季–秋季	在腐烂的树枝和木材碎片上	—	它们只有几毫米大.
+hebeloma_mesophaeum	中部棕色,边缘较白色的菌盖,年幼的标本有蜘蛛网状的面; 这里有卜的气味.	Agrocybe属物种	秋季	树和混合树木,通常在松树下	褐色	导致胃肠道中毒.
+crucibulum_laeve	小小的杯子形状的"鸟巢",包含白色的卵状子包.	Cyathus olla	夏季–秋季	在腐烂的树枝和木材碎片上	—	它们只有几毫米大.
 dissingia_leucomelaena	杯子外面是白的,内面是深灰色到黑色的; 它的短菌柄被埋在土壤中.	Helvella acetabulum	春季	在沙地上的松树下	白色	
-paralepista_flaccida	色棕色道形菌盖,中心缩; 满满的奶油.	Infundibulicybe gibba; Paralepista gilva	秋季–冬季	在树和宽叶子上,在圆圈中	奶油色	虽然据报道是可食用的,但质量很差,可能会引起胃痛.
-phellinus_pomaceus	多年生长的灰棕色,坚硬的,状的真菌被压在皮肤上.	Phellinus igniarius	全年	在普鲁努斯树上,如梅子,果和桃.	白色	导致水果树上的木材腐烂.
+paralepista_flaccida	色棕色道形菌盖,中心缩; 满满的奶油.	Infundibulicybe gibba; Paralepista gilva	秋季–冬季	在树和宽叶中,在圈子中	奶油色	虽然据报道是可食用的,但质量很差,可能会引起胃痛.
+phellinus_pomaceus	多年生长的灰棕色,坚硬的,状的真菌被压在皮肤上.	Phellinus igniarius	全年	在普鲁努斯树上,如梅子,果和桃.	白色	导致水果树上的树木腐烂.
 cyathus_olla	棕色的杯子,外面毛; 灰色的镜头形状的胞子包在里面.	Crucibulum laeve; Cyathus striatus	夏季–秋季	田野中的植物废物,木材废物	—	
 ganoderma_resinaceum	闪闪发光,类似树脂的红棕色漆表面,奶油边缘; 一个大架子.	Ganoderma lucidum; Ganoderma adspersum	夏季–秋季	在树和其他宽叶树的树干底部	褐色	坚硬和木质,不可食用.
 hygrophorus_eburneus	完全是象牙白色的,非常粘,菌盖和菌柄很.	Clitocybe dealbata; Cuphophyllus virgineus	秋季	树木	白色	可以与有毒的白色Clitocybe物种混.
 russula_risigallina	小黄色色菌盖,有时有粉红色的色调; 黄色的; 味道是温和的.	Russula lutea	夏季–秋季	宽叶树木和混合树木	黄色	他们很小,很瘦.
-mycena_rosea	粉红色的钟形菌盖,香如卜; 树菌柄是白粉红色的.	Mycena pura; Laccaria laccata	夏季–秋季	在宽叶树林的叶子上	白色	含有肌肉素,引起出汗,唾液和胃肠道症状.
+mycena_rosea	粉红色的钟形菌盖,香; 树菌柄是白粉红色的.	Mycena pura; Laccaria laccata	夏季–秋季	在宽叶树林的叶子上	白色	含有肌肉素,引起出汗,唾液和胃肠道症状.
 humaria_hemisphaerica	小半球杯子; 内部是白灰色,外面是棕色和毛的.		夏季–秋季	在湿的土壤中,	白色	
-lactarius_salmonicolor	鱼子的菌盖和; 子牛奶; 损坏时几乎没有绿色斑点.	Lactarius deliciosus; Lactarius sanguifluus	秋季	松树林	浅奶油色	在树下生长的 safran milk cap 群体中的成员.
+lactarius_salmonicolor	鱼子和; 子牛奶; 损坏时几乎没有绿色斑点.	Lactarius deliciosus; Lactarius sanguifluus	秋季	松树林	浅奶油色	在树下生长的 safran milk cap 群体中的成员.
 mycena_renati	粉红色棕色菌盖,黄色的菌柄; 漂白剂的气味; 在群集中.	Mycena inclinata	春季–夏季	树和其他宽叶树木的腐烂木材	白色	
 lentinus_arcularius	小棕色菌盖,中心; 在下面有角形的蜂状菌孔.	Polyporus brumalis	春季	在枯枝和木头上	白色	这是很难的.
 agrocybe_pediades	小黄色头,薄菌柄; 在草地上.	Panaeolus属物种; Conocybe属物种	春季–秋季	草地,牧场,草	褐色	可能与有毒的小棕色子物种混.
@@ -256,25 +256,25 @@ mycena_leptocephala	小灰棕色的钟形菌盖; 漂白剂 () 的气味.	Mycena 
 cyanosporus_caesius	软,白色,蓝色的支架; 触摸时会变成蓝色.	Postia属物种	夏季–秋季	已死亡的树木	浅蓝色	
 inocybe_petiginosa	非常小,丝状纤维色的棕色菌盖,中心黑色; 苗条的菌柄.	Inocybe属物种	秋季	在树和树下	褐色	大多数 Inocybe 种类含有素.
 craterellus_undulatus	有波纹边缘的小灰棕色道; 灰色底部是光滑或有点纹的.	Craterellus cornucopioides	夏季–秋季	宽叶木,特别是在树下	白奶油色	
-chondrostereum_purpureum	皮层在皮肤上蔓延,边缘像架子一样高,下面紫色.	Stereum hirsutum	全年	在水果树上,在宽叶树上.	白色	在水果树上引起"银叶病".
+chondrostereum_purpureum	皮层在皮肤上蔓延,边缘像架子一样高,下面紫色.	Stereum hirsutum	全年	在水果树上,和其他宽叶树上,	白色	在水果树上引起"银叶病".
 tricholomopsis_rutilans	带着紫红色在黄色背景上的菌盖; 黄色的.	Tricholomopsis decora	夏季–秋季	树的树茎	白色	据报道是苦的,并引起轻微的胃不适.
-baeospora_myosura	小小的浅棕色菌盖,非常拥挤的; 薄薄的菌柄.	Strobilurus属物种	秋季–冬季	在被埋葬的松树和松树子上	白色	
+baeospora_myosura	小的浅棕色菌盖,非常拥挤的; 薄薄的菌柄.	Strobilurus属物种	秋季–冬季	在被埋葬的松树和松树子上	白色	
 caloscypha_fulgens	明亮的黄色杯子; 在外面有蓝绿色的斑点.	Aleuria aurantia	春季	在融雪后的树林中	白色	
 ganoderma_adspersum	非常厚,棕色,大支架,上面表面色; 白色的菌孔表面.	Ganoderma applanatum; Ganoderma resinaceum	全年	在树,树和其他宽叶树上	褐色	树木导致树根和树干腐烂.
-sarcosphaera_coronaria	大杯子在地下发展,当它打开时就像一个冠冕一样分裂.; 在里面是紫色的.	Geopora sumneriana; Peziza属物种	春季–初夏	树木在石灰土壤上	白色	有毒的原料,可以从土壤中积累.不建议食用.
+sarcosphaera_coronaria	大杯子在地下发展,当它打开时,就像一个冠冕一样分裂.; 在里面是紫色的.	Geopora sumneriana; Peziza属物种	春季–初夏	树木在石灰土壤上	白色	有毒的原料,可以从土壤中积累.不建议食用.
 pseudoclitocybe_cyathiformis	黑灰棕色,深道形菌盖; 纤维干.	Clitocybe属物种	秋季–冬季	在腐烂的木材,叶子和草中	白色	由于同样有毒的 Clitocybe 种类,不建议食用它.
 parasola_conopilea	高的形红色棕色菌盖在干燥时变得越来越亮; 长薄的白色菌柄.	Psathyrella属物种	夏季–秋季	木材碎片和公园	黑色	
 desarmillaria_tabescens	像蜂蜜真菌一样,但没有树菌柄上的环.	Armillaria mellea; Galerina marginata; Omphalotus olearius	夏季–秋季	在树和其他宽叶树底部的群落中	白色	有毒的生或未熟;必须熟好.
 bolbitius_titubans	明亮的黄色,粘的,短暂的薄菌盖; 随着时间的推移而消失.	Conocybe属物种	春季–秋季	放肥草地,牧场	锈褐色	
 battarrea_phalloides	灰色棕色的子头在一个高,状,木质的菌柄上.	Tulostoma属物种	春季–秋季	干燥的沙土壤	锈褐色	一种值得保护的罕见物种.
-lacrymaria_lacrymabunda	棕色,纤维状的菌盖; 黑色的边缘 (一个"哭泣"的).	Psathyrella属物种	夏季–秋季	道路边缘,草,受干扰的地面	黑褐色	
+lacrymaria_lacrymabunda	棕色,纤维状的菌盖; 在黑色的的边缘 (一个"哭泣"的).	Psathyrella属物种	夏季–秋季	道路边缘,草,受干扰的地面	黑褐色	
 leccinellum_pseudoscabrum	灰棕色纹菌盖; 树菌柄上有黑色的; 在切割时,肉会变黑.	Leccinum scabrum	夏季–秋季	在角梁下面	褐色	必须煮得很好.
-fuscoporia_torulosa	厚厚的生棕色支架,其上部表面可能会变得.	Phellinus属物种	全年	在橄,树和其他宽叶树的树干底部	白色	
-amanita_franchetii	黄色棕色菌盖带着黄色的面残留物,带有黄色边缘的环.	Amanita rubescens; Amanita pantherina	夏季–秋季	宽叶树木,树下	白色	由于与有毒物种 Amanita 混的风险,不能食用.
+fuscoporia_torulosa	厚厚的生的棕色支架,其上层可能会变得.	Phellinus属物种	全年	在橄,树和其他宽叶树的树干底部	白色	
+amanita_franchetii	黄色棕色菌盖带有黄色的面残留物,带有黄色边缘的环.	Amanita rubescens; Amanita pantherina	夏季–秋季	宽叶树木,树下	白色	由于与有毒物种 Amanita 混的风险,不能食用.
 terana_coerulea	色的深蓝色皮层在木材上蔓延.		全年	大叶树的枯枝	白色	它们的颜色很容易识别.
 ramaria_stricta	垂直,密集分支的黄色棕色珊瑚真菌; 触摸时会变黑.	Ramaria属物种	夏季–秋季	在腐烂的木头上	赭色	它的味道很苦.
 exidia_nigricans	黑色的果状皮肤,有类似大脑的折叠.	Exidia glandulosa	全年	大叶树的枯枝	白色	
-chlorophyllum_brunneum	厚菌盖带有棕色的; 菌柄底带有尖边的灯泡; 肉在切割时会变红色.	Chlorophyllum molybdites; Macrolepiota procera	夏季–秋季	园林,堆肥,肥场所	白色	导致许多人胃肠道不适;可能与有毒的绿色子雨混.
+chlorophyllum_brunneum	厚厚的菌盖,有棕色的; 菌柄底带有尖边的灯泡; 肉在切割时会变红色.	Chlorophyllum molybdites; Macrolepiota procera	夏季–秋季	园林,堆肥,肥场所	白色	引起许多人的胃肠道乱;可能与有毒的绿色子雨混.
 hygrophorus_chrysodon	白色顶边缘和菌柄上的金黄色颗粒; 粘性很强.	Hygrophorus eburneus	秋季	宽叶树木和树木	白色	
 mycena_epipterygia	黄色绿色粘的和菌柄; 一个滑动的菌柄.	Mycena属物种	秋季	树木,在中	白色	
 tulostoma_brumale	一个小的奶油球,顶部有一个洞,在一个薄的菌柄上.	Battarrea phalloides	秋季–春季	沙,石灰土壤,古老的墙壁	褐色	
@@ -284,85 +284,85 @@ gymnopus_brassicolens	棕色菌盖,黑色的菌柄; 腐烂的白菜的气味.	Gy
 tapinella_panuoides	无菌柄,风扇形的棕色菌盖; 色黄色的,容易分离.	Paxillus属物种	夏季–秋季	枯燥的树木,木材	黄褐色	它们被认为是有毒的.
 strobilomyces_strobilaceus	菌盖和菌柄覆盖着大灰色黑色的羊毛; 一个"老人"的样子.		夏季–秋季	宽叶树木和混合树木	黑褐色	年轻时可食用,质量不佳.
 mycena_sanguinolenta	小红色棕色菌盖; 红色的果汁会在菌柄破碎时流出.	Mycena haematopus	夏季–秋季	在树林中的垃圾和中	白色	
-auricularia_mesenterica	上面像货架,灰色毛状,带状,下面是紫棕色的凝般的折叠.	Auricularia auricula-judae	全年	宽叶树干,如树和树	白色	它们可以吃,但很坚硬.
+auricularia_mesenterica	上面像货架,灰色毛状,带状,下面是紫色棕色的凝般的折叠.	Auricularia auricula-judae	全年	宽叶树干,如树和树	白色	它们可以吃,但很坚硬.
 tubaria_furfuracea	小的肉棕色菌盖边缘有白色的面残留物.	Galerina marginata	秋季–冬季	在木头碎片和树枝上	褐色	可以与致命的 Galerina 种类混.
 conocybe_apala	牛奶白色,形,非常脆弱的菌盖在高薄的菌柄上.	Conocybe属物种; Bolbitius titubans	夏季–秋季	草,公园	锈褐色	一些 Conocybe 种类有致命的毒性;不要吃.
-mycena_pseudocorticola	在树皮上的中,小小的蓝色灰色菌盖.	Mycena meliigena	秋季–冬季	活树的茂密树皮	白色	
-phaeolus_schweinitzii	黄色边缘和生棕色中心的大麻色花; 黄色绿色的菌孔.		夏季–秋季	在松树和其他树的根下	白色	它们被认为是有毒的,导致树的根腐烂.
+mycena_pseudocorticola	在树皮上的中,小小的蓝色灰色菌盖.	Mycena meliigena	秋季–冬季	活树的茂茂的树皮	白色	
+phaeolus_schweinitzii	黄色边缘和生棕色中心的大麻色子; 黄色绿色的菌孔.		夏季–秋季	在松树和其他树的根下	白色	它们被认为是有毒的,导致树的根腐烂.
 auriscalpium_vulgare	小棕色菌盖,菌柄偏离中心; 在下面有棘.		全年	落下的松	白色	
 trametes_hirsuta	子是灰色的,头发硬,上面有条纹.; 白色的菌孔.	Trametes versicolor	全年	枯燥的宽叶木	白色	
 clavulina_rugosa	微小的分支,纹的白色奶油珊瑚真菌.	Clavulina cristata; Ramaria属物种	夏季–秋季	林地土壤	白色	
-rickenella_fibula	色的小菌盖,中心偏低; 非常薄的菌柄.		夏季–秋季	在中	白色	
-gymnopus_androsaceus	一个小的棕色菌盖在一个类似头发的黑色菌柄上.	Marasmius rotula	夏季–秋季	针和草的垃圾	白色	
+rickenella_fibula	小的色菌盖,中心; 非常薄的菌柄.		夏季–秋季	在中	白色	
+gymnopus_androsaceus	一个小小的棕色菌盖在一个类似头发的黑色菌柄上.	Marasmius rotula	夏季–秋季	针和草	白色	
 panellus_stipticus	小小的浅棕色风扇形菌盖在树上聚集在一起.		全年	树和其他宽叶树木的枯木	白色	它的味道是苦的.
 lactarius_fulvissimus	色棕色菌盖; 白色的,不变的牛奶.	Lactifluus volemus	夏季–秋季	宽叶树木	奶油色	
-clitocybe_fragrans	小的,薄的,色的菌盖; 强烈的香气味.	Clitocybe odora	秋季	宽叶植物和树	白色	疑似含有胡卜素,不要食用.
+clitocybe_fragrans	小的,薄的,色的菌盖; 强烈的香气味.	Clitocybe odora	秋季	宽叶和树	白色	疑似含有胡卜素,不要食用.
 amanita_ceciliae	带有条纹边缘的棕色菌盖; 在顶部和菌柄底部的灰色碎的面残留物; 没有菌环.	Amanita vaginata; Amanita pantherina	夏季–秋季	宽叶树木	白色	不要食用,因为可能引起 Amanita 种类的混.
 hygrophorus_marzuolus	大型,肉的灰色黑色菌盖在雪融化时出现.		冬末–春季	山地树林	白色	一个早春的.
 scleroderma_areolatum	小黄色棕色球; 表面由微小的子和黑色的环分成; 当它们成熟时,它们的内部是黑色的.	Lycoperdon属物种; Tuber属物种	夏季–秋季	湿森林边缘	褐黑色	导致胃肠道中毒.
 macrocystidia_cucumis	黑色棕色菌盖,边缘较白; 子或鱼的气味.		秋季	森林边缘,木材碎片	带粉色	
 helvella_acetabulum	棕色杯子; 白色有静脉的肋骨从树菌柄上升到杯子底部.	Dissingia leucomelaena	春季	宽叶树木,石灰土壤	白色	Helvella 种类是有毒的生;不要吃.
-panaeolus_papilionaceus	灰棕色的钟形菌盖,边缘有白色牙状的面残留物; 斑的黑色.	Panaeolus semiovatus	春季–秋季	在肥料上,牧场上	黑色	它们被认为是有毒的.
+panaeolus_papilionaceus	灰棕色的钟形菌盖,边缘有白色的牙形面残留物; 斑的黑色.	Panaeolus semiovatus	春季–秋季	在肥料上,牧场上	黑色	它们被认为是有毒的.
 russula_nobilis	明亮的红色菌盖,白色的和菌柄; 味道非常苦.	Russula emetica	夏季–秋季	树木	白色	吐的情况.
-lactifluus_volemus	色棕色天菌盖; 丰富的白色牛奶; 这里有鱼的气味.	Lactarius fulvissimus	夏季–秋季	宽叶树木和树木	白色	丰富的白色牛奶和鱼味是典型的,而不是酸味的.
-phallus_hadriani	一个"恶臭角"从一个蛋中出现,色的头和的棕色绿色头.	Phallus impudicus	夏季–秋季	沙丘和沙地	—	这闻起来很糟糕.
+lactifluus_volemus	色棕色天菌盖; 丰富的白色牛奶; 这里有鱼的气味.	Lactarius fulvissimus	夏季–秋季	宽叶树木和树木	白色	丰富的白色牛奶和有鱼味的味道是典型的,而不是酸味的.
+phallus_hadriani	一个"臭角"从一个蛋中出现,色的毛和的棕色绿色头.	Phallus impudicus	夏季–秋季	沙丘和沙地	—	这闻起来很糟糕.
 dacrymyces_stillatus	在木头上有色的小斑点.	Calocera属物种	全年	湿死树木	白中带黄	
 delicatula_integrella	非常小,薄,白色,半透明的菌盖.		夏季–秋季	湿地腐烂的树枝碎片	白色	
 strobilurus_tenacellus	小棕色菌盖从埋葬的松中浮出水面; 长长的根菌柄.	Baeospora myosura; Strobilurus esculentus	春季	埋葬的松	白色	非常小.
-coprinopsis_lagopus	长长的白色菌柄上覆盖着白色毛发的短寿命菌盖; 溶解并变黑.	Coprinopsis nivea	夏季–秋季	木材碎片,叶子垃圾	黑色	
+coprinopsis_lagopus	长长的白色菌柄上覆盖着白色毛发的短寿命菌盖; 溶解并变黑.	Coprinopsis nivea	夏季–秋季	木材碎片,叶片垃圾	黑色	
 hypomyces_chrysospermus	寄生菌覆盖 Boletus 种类,首先是白色,然后是金黄色粉末.		夏季–秋季	关于 Boletus 种类	金黄色	它生长的不能吃.
 infundibulicybe_gibba	粉红色色,薄薄的道形菌盖; 白色流动的.	Clitocybe dealbata; Paralepista flaccida	夏季–秋季	宽叶树木和树木	白色	可以与有毒的白色Clitocybe物种混.
-marasmius_hudsonii	红色的头发覆盖着小菌盖,		秋季–冬季	叶 (Ilex) 的叶子	白色	
+marasmius_hudsonii	红色的头发覆盖着小菌盖,		秋季–冬季	树叶	白色	
 hygrophorus_hypothejus	橄棕色的粘性菌盖; 黄色色的下流.		秋季–冬季	松树林	白色	一个秋季晚期的.
 gymnopus_fusipes	红色棕色菌盖; 长长的,螺旋状的,有根的,纹的菌柄; 在群集中.		夏季–秋季	在树根上	白色	可能会引起胃肠道乱.
-mycena_meliigena	树皮上有着微小的紫色菌盖.	Mycena pseudocorticola	秋季–冬季	活着的宽叶树的皮	白色	
+mycena_meliigena	树皮上有着微小的紫色花菌盖.	Mycena pseudocorticola	秋季–冬季	活着的宽叶树的皮	白色	
 russula_solaris	明亮的黄色,粘的菌盖; 酸味的味道.	Russula ochroleuca	夏季–秋季	树木	奶油色	酸性和轻度有毒.
-psathyrella_bipellis	色棕色的菌盖随着干燥而色,边缘有薄白色的面残留物.	Psathyrella属物种	春季–秋季	木材碎片,公园	深褐色	
-agrocybe_molesta	在干燥的天气中会破裂的白色菌盖; 在树干上的菌环.	Agaricus属物种	春季–夏季	草地,花园	褐色	
+psathyrella_bipellis	色棕色菌盖随着干燥而色,边缘有薄的白色面残留物.	Psathyrella属物种	春季–秋季	木材碎片,公园	深褐色	
+agrocybe_molesta	在干燥的天气中裂开的白色菌盖; 在树干上的菌环.	Agaricus属物种	春季–夏季	草地,花园	褐色	
 russula_graveolens	棕色菌盖; 肉和随着年龄变棕色; 这里有鱼的气味.	Russula xerampelina	夏季–秋季	树林	奶油黄色	
 inocybe_cincinnata	小黑色棕色状菌盖; 紫色的菌柄顶部.	Inocybe属物种	秋季	树木	褐色	可能含有胡素.
 hygrophorus_glutinifer	棕色菌盖; 在菌柄上有一块粘性,环状的面区域.	Hygrophorus属物种	秋季	宽叶树木,树下	白色	
-tephrocybe_rancida	灰色的丝菌盖; 长根的黑色菌柄; 腐烂的面粉气味.		秋季–冬季	宽叶植物和树	白色	
+tephrocybe_rancida	灰色的丝菌盖; 长根的黑色菌柄; 腐烂的面粉气味.		秋季–冬季	宽叶和树	白色	
 geastrum_michelianum	一颗开放时有星状臂的地球星,中间有一个棕色的子球.	Geastrum triplex	秋季	森林垃圾	褐色	
 mycena_amicta	小灰色菌盖在的菌柄上,蓝绿色色调.		秋季	树木	白色	
-cerrena_unicolor	灰绿色 (色),有毛带的支架; 在下面有迷宫状的菌孔.	Trametes属物种	全年	枯燥的宽叶木	白色	
+cerrena_unicolor	灰绿色 (色),有毛带的子; 在下面有迷宫状的菌孔.	Trametes属物种	全年	枯燥的宽叶木	白色	
 russula_rosea	粉红红色抹黑菌盖; 坚固的肉; 树菌柄有着粉红色的色彩.	Russula emetica	夏季–秋季	树和树森林	奶油色	味道苦,对一些人造成不适.
 xylobolus_frustulatus	皮在枯木上碎成小,角形,硬的灰色碎片.		全年	腐烂的木	白色	
 russula_atropurpurea	黑色紫色色菌盖,中心黑色; 白色的.	Russula emetica	夏季–秋季	树和树林	白色	这里有.
 pluteus_romellii	棕色菌盖,明亮的黄色菌柄; 粉红色的.	Pluteus leoninus	夏季–秋季	枯燥的宽叶木	粉色	
 pisolithus_arhizus	一个形的"球"里面充满了类似石的室,破碎后会释放出有色粉末.	Scleroderma属物种	夏季–秋季	沙地,松树下的贫困土壤	褐色	
 collybiopsis_ramealis	在树枝上有小小的粉红色菌盖.		夏季–秋季	枯的树枝和树茎	白色	
-tubaria_conspersa	一个小的肉棕色菌盖,有细.	Galerina属物种	秋季–冬季	木材碎片,路边	褐色	
+tubaria_conspersa	小小的肉棕色菌盖,有细.	Galerina属物种	秋季–冬季	木材碎片,路边	褐色	
 mycena_aetites	小灰棕色的钟形菌盖; 在草地上.		秋季	牧场,草	白色	
-cuphophyllus_virgineus	完全是白色的,状的,有厚的下流.	Clitocybe dealbata; Hygrophorus eburneus	秋季	牧场和草原	白色	可以与有毒的白色Clitocybe物种混.
+cuphophyllus_virgineus	完全是白色的,状的,厚的.	Clitocybe dealbata; Hygrophorus eburneus	秋季	牧场和草原	白色	可以与有毒的白色Clitocybe物种混.
 scleroderma_verrucosum	黄色棕色的状球; 在下面的短根菌柄; 在里面是黑暗的.	Lycoperdon属物种	夏季–秋季	沙地森林土壤	褐黑色	导致胃肠道中毒.
 suillellus_queletii	色棕色菌盖,色红色菌孔; 甜菜红色菌柄底部; 在切割时会变成蓝色.	Rubroboletus satanas; Neoboletus erythropus	夏季–秋季	宽叶树木,石灰土壤	橄榄褐色	必须煮熟;可能与有毒的红色孔状物种 Boletus 混.
 lactifluus_piperatus	大白色道; 非常拥挤的; 丰富,非常酸的白色牛奶.	Lactifluus vellereus	夏季–秋季	宽叶树木	白色	非常酸;虽然在某些地区经过加工后食用,但不推.
 gymnopilus_penetrans	色黄色的菌盖,黄色的带有生的斑点.	Galerina属物种	秋季	松树林中的木材碎片	锈褐色	这是苦的.
-coprinellus_domesticus	色颗粒的菌盖; 在底部有一个色毛片 (臭氧).	Coprinellus micaceus	春季–秋季	腐烂的木材,潮湿的建筑物	黑色	
+coprinellus_domesticus	色颗粒的菌盖; 在底部有一个色毛片 (臭氧).	Coprinellus micaceus	春季–秋季	腐烂的木材,潮湿的建筑	黑色	
 lactarius_blennius	灰绿色,粘的菌盖,有斑点的菌环; 白色酸奶.		夏季–秋季	树木	奶油色	这里有.
 protostropharia_semiglobata	半球黄色的粘性菌盖; 长长的菌柄.	Bolbitius titubans	夏季–秋季	在肥料上,牧场上	紫黑色	
-helvella_elastica	长薄的菌柄上的灰棕色马形菌盖.	Helvella crispa	夏季–秋季	湿的林地土壤	白色	Helvella 种类是有毒的生;不要吃.
+helvella_elastica	长长细的菌柄上的灰棕色形菌盖.	Helvella crispa	夏季–秋季	湿的林地土壤	白色	Helvella 种类是有毒的生;不要吃.
 porodaedalea_pini	坚硬,生的棕色,松树干上的多年子.	Phellinus属物种	全年	古老的松树干	褐色	导致心脏在松树上腐烂.
 mycetinis_alliaceus	棕色菌盖; 长,黑色,色的菌柄; 强烈的大气味.	Mycetinis scorodonius	夏季–秋季	在树树枝和叶子上	白色	作为调味料使用;小.
 crinipellis_scabella	小菌盖带着红棕色的毛状菌环.		夏季–秋季	草的茎和茎	白色	
-pseudohydnum_gelatinosum	透明的灰色,状,舌头形的菌盖; 在下面有柔软的脊柱.		秋季	腐烂的树木	白色	
+pseudohydnum_gelatinosum	透明的灰色,状,舌头状的菌盖; 在下面有柔软的脊柱.		秋季	腐烂的树木	白色	
 lactarius_controversus	有粉红色斑点的大白色菌盖; 粉红色的; 酸的白色牛奶.	Lactifluus piperatus	夏季–秋季	在树和柳树下	带粉色	这里有.
 morchella_importuna	黑色的形菌盖,有正规的坑; 它们是空洞的.	Gyromitra esculenta; Verpa属物种	春季	花园,用木片和草覆盖的区域	奶油色	子是有毒的,必须煮熟好.不要与假子混.
 coriolopsis_gallica	棕色的头发,坚硬的支架; 大型灰棕色菌孔.		全年	枯燥的宽叶木	白色	
-scleroderma_bovista	滑滑的黄色棕色球; 短的根菌柄; 在里面是黑紫色的.	Lycoperdon属物种	夏季–秋季	沙地,森林边缘	褐黑色	导致胃肠道中毒.
+scleroderma_bovista	滑滑的黄色棕色球; 短根菌柄; 在里面是黑紫色的.	Lycoperdon属物种	夏季–秋季	沙地,森林边缘	褐黑色	导致胃肠道中毒.
 lactarius_subdulcis	肉棕色菌盖; 白色的牛奶慢慢变得有点苦.	Lactarius属物种	夏季–秋季	树木	奶油色	
 cystodermella_cinnabarina	红色,粉状的菌盖和菌柄.	Cystoderma amianthinum	秋季	树木	白色	
-naematelia_aurantia	明亮的色,类似大脑的果; 在 Stereum 上寄生.	Tremella mesenterica	全年	覆盖的枯枝树枝 Stereum hirsutum	白色	
+naematelia_aurantia	明亮的色,类似大脑的果; 在 Stereum 上寄生.	Tremella mesenterica	全年	覆盖的死枝 Stereum hirsutum	白色	
 entoloma_sericeum	黑棕色的丝色菌盖随着干燥而色; 粉味的气味; 粉红色的.		秋季	草原和牧场	粉色	大多数 Entoloma 种是有毒的.
 russula_densifolia	脏的白棕色菌盖; 肉首先会变红,然后在切割时变黑.; 它们的叶挤满了.	Russula nigricans	夏季–秋季	宽叶树木和树木	白色	
-verpa_conica	滑滑的棕色菌盖坐在长长的白色菌柄上像一个手指针; 它们是空洞的.	Verpa bohemica; Morchella属物种	春季	宽叶树林,河	奶油色	建议不食用,因为有类似物种的中毒病例.
+verpa_conica	滑滑的棕色菌盖坐在长长的白色菌柄上的手指针; 它们是空洞的.	Verpa bohemica; Morchella属物种	春季	宽叶树林,河	奶油色	建议不食用,因为有类似物种的中毒病例.
 tricholoma_album	白色,坚固的菌盖; 有着尖的不愉快气味和苦的味道.	Tricholoma stiparophyllum	秋季	宽叶树木	白色	这里有.
-hypoxylon_fragiforme	树枝上有红色半球状斑点.		全年	枯燥的树枝	黑色	
+hypoxylon_fragiforme	树枝上有红色半球状斑点.		全年	枯的树枝	黑色	
 lycoperdon_pratense	具有隔离体质的膜的平坦白色球体; 当它们成熟时,它们会在顶部开放.	Amanita egg; Scleroderma属物种	夏季–秋季	草地,牧场	褐色	只有完全白色,内部没有结构的幼是可以吃的;切成两半来检查.
 leucocortinarius_bulbiger	奶油棕色的菌盖,状的菌柄,带有类似蜘蛛网的面; 白色的.	Cortinarius属物种	秋季	树木	白色	
 mycena_vitilis	小灰棕色条纹菌盖; 长,坚硬,薄的菌柄.		秋季	在叶子和枝子上	白色	
-mycena_crocata	灰棕色菌盖; 菌柄在破碎时会释放汁.	Mycena sanguinolenta	秋季	树的枝子和叶子	白色	
+mycena_crocata	灰棕色菌盖; 菌柄在破碎时会释放汁.	Mycena sanguinolenta	秋季	树的树枝和叶子	白色	
 pluteus_leoninus	明亮的黄色菌盖; 白色的菌柄; 粉红色的.	Pluteus romellii	夏季–秋季	枯燥的宽叶木	粉色	
 hygrocybe_acutoconica	黄色色,形,粘的菌盖.	Hygrocybe conica	夏季–秋季	草地	白色	
 cortinarius_trivialis	棕色的皮菌盖; 在菌柄上有粘性面.	Cortinarius属物种	秋季	在树和柳树下	锈褐色	属 Cortinarius includes 致命的物种;不要吃.
@@ -373,29 +373,29 @@ asterophora_lycoperdoides	小白色菌盖,上面有棕色粉末,	Asterophora par
 crepidotus_variabilis	没有菌柄的小白色形菌盖在树枝上.		秋季–冬季	死亡的枝子	粉褐色	
 hebeloma_sinapizans	大型棕色奶油菌盖; 强烈的卜气味; 有一个空洞的菌柄.	Hebeloma crustuliniforme	秋季	宽叶树木	褐色	导致胃肠道中毒.
 hericium_cirrhatum	白色的真菌, 货架堆叠在彼此之上, 下面有长长的棘.	Hericium coralloides	夏季–秋季	树和其他宽叶树木的枯木	白色	一种罕见的物种,在收集时要小心保护它.
-lepiota_clypeolaria	菌盖中部是棕色,子破碎; 羊毛,棉花的菌柄.	Lepiota属物种; Macrolepiota属物种	夏季–秋季	森林垃圾	白色	一些小物种Lepiota是致命的,不应食用.
+lepiota_clypeolaria	菌盖中部是棕色的,子是破碎的; 羊毛,棉花的菌柄.	Lepiota属物种; Macrolepiota属物种	夏季–秋季	森林垃圾	白色	一些小物种Lepiota是致命的,不应食用.
 sphaerobolus_stellatus	这颗色的小恒星射出中心的子球几米.		夏季–秋季	腐烂的木材,便	—	
 pluteus_atromarginatus	深棕色到黑色的菌盖; 粉红色的带有黑色边缘.	Pluteus cervinus	夏季–秋季	已死亡的树木	粉色	
 clavulina_cinerea	灰色,有很多分支的珊瑚真菌.	Clavulina coralloides	秋季	林地土壤	白色	
-russula_puellaris	小,脆弱的紫棕色菌盖,中心黑色; 随着年龄的增长,它们会变黄.		夏季–秋季	混合木材	奶油色	
+russula_puellaris	小,脆弱的紫棕色菌盖,中心黑色; 随着年龄的增长,		夏季–秋季	混合木材	奶油色	
 kretzschmaria_deusta	在树底部的灰白,然后是黑色,类似木炭的地.		全年	在树,树和其他宽叶树的根下	黑色	导致树木的危险根腐烂.
 mycena_tenerrima	非常小,白色的菌盖闪闪发光,像冰晶.		秋季–冬季	大叶树的枯枝	白色	
-marasmius_rotula	小白色的降落形菌盖; 粘在树菌柄周围的项链上.	Gymnopus androsaceus	夏季–秋季	枯的树枝和根	白色	
+marasmius_rotula	小白色的降落形菌盖; 粘在树菌柄周围的项链上.	Gymnopus androsaceus	夏季–秋季	枯枝和根	白色	
 coprinopsis_nivea	雪白色,粉状的菌盖; 很快就会溶解,变成黑色的.	Coprinopsis lagopus	夏季–秋季	马和牛	黑色	
 trichaptum_biforme	薄薄的括号,灰白色的毛,上面有条纹,紫色边缘和菌孔.	Trichaptum abietinum	全年	枯燥的宽叶木	白色	
 pluteus_salicinus	有灰蓝色色调的菌盖; 菌柄底变成蓝色; 粉红色的.	Pluteus cervinus	夏季–秋季	柳树和其他宽叶树木的枯木	粉色	可能含有草.
 clavaria_fragilis	白色,脆弱,没有分支的像虫一样的花束.	Clavulinopsis属物种	秋季	草地,牧场	白色	
 geastrum_rufescens	地球星与粉红色棕色的手臂分散在地面上.	Geastrum fimbriatum	秋季	森林垃圾	褐色	
 coprinopsis_romagnesiana	灰棕色的钟形菌盖,色色的子; 在群集中.	Coprinopsis atramentaria	春季–秋季	在埋葬的木头周围	黑色	类似的 Coprinopsis 种类会导致酒精中毒;不建议食用.
-byssomerulius_corium	白色奶油,纹的皮肤在树枝上蔓延.		全年	大叶树的枯枝	白色	
+byssomerulius_corium	白色奶油,纹的皮层蔓延到树枝上.		全年	大叶树的枯枝	白色	
 trichaptum_fuscoviolaceum	灰白色的子在松木上; 紫色,类似牙的菌孔.	Trichaptum abietinum	全年	松树木	白色	
 mycena_purpureofusca	紫棕色形菌盖; 的边缘是紫色的.		秋季	松和木材	白色	
-ascocoryne_sarcoides	小小的紫粉红色,像凝般的杯子.	Ascocoryne cylichnium	秋季–冬季	枯燥的宽叶木	白色	
+ascocoryne_sarcoides	小小的紫粉红色,像凝一样的杯子.	Ascocoryne cylichnium	秋季–冬季	枯燥的宽叶木	白色	
 russula_chloroides	脏的白色道; 它们的叶甲满,颜色蓝绿色.	Russula delica	夏季–秋季	宽叶树木和树木	白奶油色	
 cantharellus_pallens	淡黄色的菌盖,白色的花朵; 带和静脉沿着下面的菌柄运行.	Hygrophoropsis aurantiaca; Omphalotus olearius	夏季–秋季	宽叶树木,树和树下	白奶油色	它有静脉而不是真正的;不要与有毒的灯混.  [Omphalotus]
 bulgaria_inquinans	黑色,色,杯状; 触摸时会出现黑色的斑点.	Exidia glandulosa	秋季–冬季	新切割的木和木	黑色	
 russula_caerulea	有尖顶的深紫色菌盖; 黄色的.	Russula属物种	秋季	松树林	黄色	盖皮肤可能是苦的.
-hydnellum_peckii	红色"血"滴在白色粉红色的菌盖上; 在下面有棘.		夏季–秋季	树木	褐色	非常苦.
+hydnellum_peckii	红色的"血"滴在白色粉红色的菌盖上; 在下面有棘.		夏季–秋季	树木	褐色	非常苦.
 lepiota_magnispora	小菌盖,中心黄色棕色; 菌柄上有黄色的羊毛纤维.	Lepiota clypeolaria	秋季	森林垃圾	白色	一些小物种Lepiota是致命的,不应食用.
 stropharia_caerulea	蓝绿色,的菌盖有白色的; 在树干上的菌环.	Stropharia aeruginosa	夏季–秋季	草地,公园和花园,草	紫褐色	
 armillaria_ostoyae	棕色菌盖有黑色的; 树菌柄上的白色环; 在群集中.	Armillaria mellea; Galerina marginata	秋季	在树的底部	白色	有毒的生或未熟;必须煮熟好. 森林害虫.
@@ -406,18 +406,18 @@ mycetinis_scorodonius	小粉红色棕色菌盖; 闪闪发光的黑色菌柄; 的
 amanita_ovoidea	非常大的白色菌盖,边缘色; 树菌柄上有一条奶油状的菌环,	Amanita proxima; Amanita verna; Amanita virosa	秋季	地中海地区,树和松树在石灰土壤下	白色	可以与有毒的 Amanita proxima 和致命的白色 Amanita 种类混;不要吃.
 amanita_crocea	有条纹边缘的蓝色菌盖; 色的曲带的菌柄; 白色的沃尔沃; 没有菌环.	Amanita fulva; Amanita muscaria	夏季–秋季	在树和其他宽叶树下	白色	有毒的原料;不能食用,因为可能引起 Amanita 种类的混.
 amanita_excelsa	灰棕色菌盖,灰色的面残留; 条纹环; 球体菌柄底部.	Amanita pantherina	夏季–秋季	宽叶树木和树木	白色	容易与有毒的菌盖混;不要吃.
-geastrum_striatum	地球星,在短菌柄上有一个形,条纹口状的子球.	Geastrum pectinatum	秋季	树子	褐色	
+geastrum_striatum	地球星,在短菌柄上有一个形,条纹口状的子球.	Geastrum pectinatum	秋季	树	褐色	
 psilocybe_coronilla	淡黄色奶油菌盖; 树菌柄上的菌环; 紫棕色的.	Stropharia属物种	夏季–秋季	草地,牧场	紫褐色	
-arrhenia_rickenii	微小的灰棕色漏斗在中.		秋季–冬季	茂密土壤	白色	
+arrhenia_rickenii	微小的灰棕色沟在中.		秋季–冬季	茂密土壤	白色	
 armillaria_gallica	棕色菌盖,棉色脆弱的菌环; 菌柄底部胀; 一个人或小组.	Armillaria mellea; Galerina marginata	秋季	在宽叶树的根下,	白色	有毒的生或未熟;必须熟好.
-gliophorus_psittacinus	一开始是绿色的,然后变成黄色色.	Hygrocybe属物种	秋季	草地	白色	
-scleroderma_polyrhizum	大型厚皮球在土壤中形成并像星星一样分裂.	Geastrum属物种	夏季–秋季	干燥的粘土,路边	褐黑色	导致胃肠道中毒.
+gliophorus_psittacinus	一开始是绿色的,然后变成黄色色的.	Hygrocybe属物种	秋季	草地	白色	
+scleroderma_polyrhizum	大型厚皮球在土壤中形成并像星星一样分裂.	Geastrum属物种	夏季–秋季	干燥,粘土土壤,路边	褐黑色	导致胃肠道中毒.
 hericium_coralloides	白色,像珊瑚一样,有很多分支的真菌覆盖着悬挂在树枝上的棘.	Hericium cirrhatum; Hericium erinaceus	夏季–秋季	树和其他宽叶树木的枯木	白色	一种罕见的物种,在收集时要小心保护它.
 tricholoma_sejunctum	黑色纤维在黄色绿色背景上的菌盖; 白黄色的.	Tricholoma equestre	秋季	宽叶树木和树木	白色	它们被认为是有毒的.
 leccinellum_crocipodium	黄色棕色破裂菌盖; 黄色菌柄上的黑色; 在切割时,肉会变黑.	Leccinum属物种	夏季–秋季	在树下	褐色	必须煮得很好.
 hydropodia_subalpina	薄白色奶油菌盖; 在菌柄底部的白色棉花区域.		春季	在树林的木头上	白色	
 crepidotus_calolepis	没有菌柄的小形菌盖,有棕色的,在木头上.	Crepidotus mollis	夏季–秋季	枯燥的宽叶木	褐色	
-rubroboletus_rhodoxanthus	粉红灰色菌盖; 红色菌孔; 带有红色网的菌柄; 在切割时,菌柄内部会保持黄色.	Rubroboletus satanas; Suillellus queletii	夏季–秋季	在树和树下,土	橄榄褐色	导致胃肠道中毒.
+rubroboletus_rhodoxanthus	粉红色灰色菌盖; 红色菌孔; 带有红色网的菌柄; 在切割时,菌柄内部会保持黄色.	Rubroboletus satanas; Suillellus queletii	夏季–秋季	在树和树下,土	橄榄褐色	导致胃肠道中毒.
 trichaptum_abietinum	树木上堆叠的小括号,灰色和毛,紫色的菌孔.	Trichaptum fuscoviolaceum	全年	松树和松树的木材	白色	
 phlebia_tremellosa	上面是白色和毛的,下面是色和纹的.		秋季–冬季	腐烂的宽叶木	白色	
 psathyrella_ammophila	一个小的棕色奶油菌盖从沙子中浮出水面.		夏季–秋季	沙丘	深褐色	
@@ -429,20 +429,20 @@ cortinarius_torvus	紫棕色菌盖; 白色的状环在菌柄上; 紫色的.	Cort
 lactarius_rufus	红棕色菌盖,中间有一个小的乳头; 白牛奶非常酸.	Lactarius属物种	夏季–秋季	松树林,酸性土壤	奶油色	如果食用生或未加工,会引起胃痛.
 russula_fragilis	小,紫粉红色,脆弱的菌盖; 牙边缘; 这种情况是非常激烈的.	Russula emetica	夏季–秋季	宽叶树木和树木	白色	吐的情况.
 phellinus_tremulae	坚硬,灰棕色,形支架在树干上.	Phellinus igniarius	全年	亚斯	白色	
-armillaria_borealis	棕色菌盖有细的黑色,树菌柄上有棉花环; 在群集中.	Armillaria mellea; Galerina marginata	秋季	在树下和树上.	白色	有毒的生或未熟;必须熟好.
+armillaria_borealis	棕色菌盖有细的黑色,树菌柄上有棉色的环; 在群集中.	Armillaria mellea; Galerina marginata	秋季	在树下和树上.	白色	有毒的生或未熟;必须熟好.
 pholiota_aurivella	黄金黄色,粘的菌盖带有棕色的; 在活树的树干上.	Pholiota squarrosa; Pholiota adiposa	秋季	活着的大叶树的树干	锈褐色	
 jackrogersella_cohaerens	小棕黑色球形在木上.	Hypoxylon fragiforme	全年	枯燥的树木	黑色	
 helvella_macropus	灰棕色的毛; 长薄的菌柄.	Helvella属物种	夏季–秋季	林地土壤	白色	Helvella 种类是有毒的生;不要吃.
 clavaria_falcata	小白色,没有分支的俱乐部,尖端稍微尖.	Clavaria fragilis	秋季	草地	白色	
 peniophora_incarnata	在树枝上有色色的皮.		全年	大叶树的枯枝	带粉色	
-stereum_subtomentosum	薄,灵活的支架,色棕色的毛,上面有条纹,下面是黄色的; 在擦上时会变黄色.	Stereum hirsutum; Trametes versicolor	全年	树和树木	白色	
+stereum_subtomentosum	薄,灵活的支架,色棕色的毛,上面有条纹,下面是黄色的; 在擦上时会变黄色.	Stereum hirsutum; Trametes versicolor	全年	树木和树木	白色	
 lenzites_betulinus	灰色支架,毛,上面有条纹; 在下面有状的板块.	Trametes versicolor	全年	树和其他宽叶树木的木材	白色	
 lactarius_pallidus	淡粉红色奶油色,的菌盖; 白色,有点酸的牛奶.		夏季–秋季	树木	奶油色	
 neofavolus_alveolaris	小的色棕色状菌盖; 在下面有六边形的蜂孔.	Polyporus属物种	春季	死亡的枝子	白色	
 marasmius_wynneae	带有纹边缘的奶油色菌盖; 黑色的菌柄.		秋季	宽叶	白色	
 phaeotremella_frondosa	大型棕色果真菌,有叶状层.	Tremella foliacea	秋季–冬季	枯燥的宽叶木	白色	
 calocera_furcata	小的色果角,尖端有分叉.	Calocera cornea; Calocera viscosa	秋季	已死亡的树木	白色	
-geastrum_fimbriatum	小地球星,色棕色的手臂和纹的嘴.	Geastrum rufescens	秋季	树子	褐色	
+geastrum_fimbriatum	小地球星,色棕色的手臂和纹的嘴.	Geastrum rufescens	秋季	树	褐色	
 pholiota_lenta	色到色,粘的菌盖边缘有白色的.	Pholiota属物种	秋季–冬季	叶片垃圾和埋葬的木材	褐色	
 hypomyces_rosellus	一种覆盖粉红色菌层的寄生虫.		秋季	其他真菌	粉色	
 xerocomellus_pruinatus	黑色棕色,开花的菌盖; 黄色的菌孔; 在切割时会变成蓝色.	Xerocomellus chrysenteron	秋季	在树和树下	橄榄褐色	必须煮得很好.
@@ -450,7 +450,7 @@ strobilurus_esculentus	从松树子中出现的小棕色菌盖; 长长的根菌�
 calocera_cornea	小小的黄色色,没有分支的果角从木头上出现.	Calocera furcata; Dacrymyces属物种	全年	枯燥的宽叶木	白色	
 tricholoma_vaccinum	红棕色,毛状的菌盖,边缘有毛.	Tricholoma imbricatum	秋季	在松树和松树下	白色	这是苦的.
 cystoderma_amianthinum	黄色色,粉状,纹的菌盖; 在菌柄上有粉状的外套.	Cystodermella cinnabarina	秋季	树木,在中	白色	
-steccherinum_ochraceum	色的刺皮肤和枝子上的小支架.		全年	大叶树的枯枝	白色	
+steccherinum_ochraceum	色棘和小子在树枝上.		全年	大叶树的枯枝	白色	
 mycena_filopes	小灰棕色的钟形菌盖; 在干燥时闻到.	Mycena属物种	秋季	叶子垃圾	白色	
 leratiomyces_ceres	明亮的色红色菌盖; 在菌柄上留下黄色白色的面.		秋季	覆盖木片和草的面积	紫褐色	
 panaeolus_semiovatus	奶油,高菌柄上的蛋形菌盖; 在树干上的菌环.	Panaeolus papilionaceus	春季–秋季	马和牛	黑色	
@@ -462,27 +462,27 @@ pluteus_petasatus	白色奶油菌盖,中间有棕色的; 粉红色的.	Pluteus c
 pholiota_adiposa	黄色,非常粘的菌盖,有棕色的; 在群集中.	Pholiota aurivella	秋季	树和其他宽叶树的树干	锈褐色	
 russula_aeruginea	草绿色的菌盖,中心更深; 奶油; 味道是温和的.	Amanita phalloides	夏季–秋季	在树下	奶油色	可以与绿色菌盖致命的死亡菌盖混;在菌柄底部不应该有菌托.
 marasmius_bulliardii	小小的白色降落菌盖,中间是棕色的; 一个像头发一样的菌柄.	Marasmius rotula	秋季	叶子垃圾	白色	
-daedalea_xantha	在木材上蔓延着明亮黄色的皮.		全年	树木	白色	
+daedalea_xantha	明亮黄色的状皮层在木材上蔓延.		全年	树木	白色	
 bovistella_utriformis	大,白色,纹状的球; 当它们成熟时,顶部就会脱落.	Calvatia属物种; Scleroderma属物种	夏季–秋季	牧场和牧场	褐色	只有内心完全白的幼是可以吃的.
-artomyces_pyxidatus	色的珊瑚真菌, 枝头开得像皇冠.	Ramaria属物种	夏季–秋季	树和柳树等树木的腐烂木材	白色	
+artomyces_pyxidatus	色的珊瑚真菌,	Ramaria属物种	夏季–秋季	树和柳树等树木的腐烂木材	白色	
 schizophyllum_amplum	小灰白色的杯子或舌头形菌盖挂在枝子上.		全年	树的枝子	白色	
-fomitiporia_robusta	非常坚硬,厚厚的灰棕色支架在树干上.	Phellinus igniarius	全年	树	白色	
+fomitiporia_robusta	非常坚硬,厚厚的灰棕色支架在树树干上.	Phellinus igniarius	全年	树	白色	
 stereum_sanguinolentum	树木上的薄灰棕色支架; 在被伤时会变红.	Stereum hirsutum	全年	已死亡的树木	白色	
 gyroporus_cyanescens	草黄色的,类似丝的菌盖; 切割后会立即变得深蓝.	Gyroporus castaneus	夏季–秋季	沙,酸性土壤	带黄色	
-tubaria_dispersa	在棘下面有小的色黄色菌盖.	Galerina属物种	秋季	在树下	褐色	
+tubaria_dispersa	在棘下面有小小的色黄色菌盖.	Galerina属物种	秋季	在树下	褐色	
 hygrocybe_coccinea	红色,状,钟形的菌盖; 红色的.	Hygrocybe punicea	秋季	草地	白色	
 arrhenia_spathulata	微小的灰色形菌盖在中.		秋季–冬季	茂密的土壤和岩石	白色	
-asterophora_parasitica	在腐烂的俄罗斯人身上有小白灰色的丝形菌盖.	Asterophora lycoperdoides	秋季	在腐烂时 Russula and Lactarius mushrooms	白色	
-psilocybe_semilanceata	小的,尖的,棕色橄色,湿的菌盖; 微薄的波形菌柄.	Panaeolus属物种; Inocybe属物种	秋季	放肥草地和牧场	紫褐色	含有幻觉药物草;受法律限制.
+asterophora_parasitica	在腐烂的俄罗斯人身上有灰白色的小丝菌盖.	Asterophora lycoperdoides	秋季	在腐烂时 Russula and Lactarius mushrooms	白色	
+psilocybe_semilanceata	小的,尖的,棕色橄色,湿的菌盖; 微薄的波形菌柄.	Panaeolus属物种; Inocybe属物种	秋季	放肥草地和牧场	紫褐色	含有幻觉药物草; 受到法律限制.
 hydnellum_caeruleum	硬菌盖带蓝白色边缘和棕色中心; 在下面有棘.	Hydnellum属物种	夏季–秋季	树木	褐色	
 xylaria_longipes	小小的黑色,指形俱乐部从木头中浮出水面.	Xylaria polymorpha	全年	树和其他宽叶树木的枯木	黑色	
 thelephora_terrestris	巧克力棕色,纤维状,风扇形的群落堆叠在彼此之上.		夏季–秋季	松树下的沙地	褐色	
 hortiboletus_engelii	棕色的天菌盖; 黄色的菌孔; 在菌柄底部有红色点.	Hortiboletus rubellus	夏季–秋季	在树下	橄榄褐色	必须煮得很好.
 clavulinopsis_helvola	小黄色色,没有分支的俱乐部.	Clavulinopsis fusiformis	秋季	草地	白色	
 lactarius_aurantiacus	小色菌盖; 白色,有点酸的牛奶.	Lactarius属物种	秋季	树木	奶油色	
-lycoperdon_echinatum	小小的棕色球被长长曲的脊柱覆盖.	Lycoperdon perlatum	夏季–秋季	树木	褐色	
+lycoperdon_echinatum	小棕色球被长的棘覆盖.	Lycoperdon perlatum	夏季–秋季	树木	褐色	
 cuphophyllus_pratensis	鱼肉; 厚厚的,遥远的,流动的.	Hygrophoropsis aurantiaca	秋季	草地和牧场	白色	
-agaricus_sylvicola	白色菌盖触摸时会变黄色; 香的气味; 树菌柄上的菌环; 胀的菌柄底.	Amanita phalloides; Amanita virosa; Agaricus xanthodermus	夏季–秋季	树和宽叶树木	深褐色	可以与致命的白色 Amanita 种类混;在菌柄底部不应有菌托,必须是粉红棕色的.
+agaricus_sylvicola	白色菌盖触摸时会变黄色; 香的气味; 树菌柄上的菌环; 菌柄底部胀.	Amanita phalloides; Amanita virosa; Agaricus xanthodermus	夏季–秋季	树和宽叶树木	深褐色	可以与致命的白色 Amanita 种类混;在菌柄底部不应有菌托,必须是粉红棕色的.
 neoboletus_xanthopus	黑色棕色的天菌盖; 红色菌孔; 黄色的菌柄; 切断后会变得很快变成蓝色.	Neoboletus erythropus; Rubroboletus satanas	夏季–秋季	树和宽叶树木	橄榄褐色	有毒的原料,必须煮熟好.
 tricholoma_populinum	红棕色的粘性菌盖; 白色斑棕色; 粉味的气味; 在群集中.	Tricholoma pardinum; Tricholoma ustale	秋季	在树下	白色	可以与有毒Tricholoma物种混.
 lasiosphaeria_ovina	在腐烂的木头上聚集着小白色的毛球.		全年	腐烂的木材	黑色	
@@ -491,52 +491,52 @@ cortinarius_semisanguineus	橄棕色菌盖; 血红色的.	Cortinarius sanguineus
 heterobasidion_annosum	坚硬的括号,上面是棕色的,在根领上是白色的边缘.	Fomitopsis pinicola	全年	树的根领	白色	导致树的严重根腐烂.
 lactarius_pyrogalus	灰棕色菌盖; 遥远的黄色; 非常酸的白色牛奶.	Lactarius属物种	夏季–秋季	在子下	奶油色	非常尖.
 collybiopsis_peronata	棕色,皮菌盖; 菌柄底部有黄色的毛发; 烧伤的味道.	Gymnopus dryophilus	夏季–秋季	叶子垃圾	白色	它的味道是灼热的.
-amanita_submembranacea	橄灰色,有条纹的菌盖; 灰色的菌托; 没有菌环.	Amanita vaginata	夏季–秋季	树和混合木材	白色	不要食用,因为可能引起 Amanita 种类的混.
+amanita_submembranacea	橄灰色,条纹菌盖; 灰色的菌托; 没有菌环.	Amanita vaginata	夏季–秋季	树和混合木材	白色	不要食用,因为可能引起 Amanita 种类的混.
 gloeophyllum_sepiarium	薄色生棕色,毛,色黄色边缘; 在下面有迷宫般的棕色.	Gloeophyllum odoratum; 草植物	全年	枯燥的树木,木材和围	白色	导致木材的棕色腐烂.
 trametes_ochracea	小,厚的支架,带有色和棕色区域; 白色的菌孔表面.	Trametes versicolor; Trametes hirsuta	全年	大叶树的枯枝和树干	白色	很难吃,不能吃.
-lentinus_brumalis	棕色的菌盖,中心缩,中间菌柄缩; 在下面有小圆形的白色菌孔.	Lentinus arcularius; Picipes melanopus	冬末–春季	大叶树的枯枝	白色	一种小的菌,也可能在冬季出现.
+lentinus_brumalis	棕色的菌盖,中心缩,中间菌柄缩; 在下面有小圆形的白色菌孔.	Lentinus arcularius; Picipes melanopus	冬末–春季	大叶树的枯枝	白色	一种小小的菌,也可能在冬季出现.
 plicaturopsis_crispa	小风扇形,带有色棕色区域; 在下面有纹的白色静脉.	Stereum属物种; Schizophyllum commune	秋季–春季	树木的枯枝,如树和树,聚集在一起	白色	
-cerioporus_varius	黄色-棕色菌盖,中心缩; 黑色的菌柄底部; 在下面有非常小的菌孔.	Picipes melanopus; Cerioporus squamosus	夏季–秋季	宽叶树木,如柳树,树和树的木材	白色	很难吃,不能吃.
+cerioporus_varius	黄色-棕色菌盖,中心缩; 黑色的菌柄底; 在下面有非常小的菌孔.	Picipes melanopus; Cerioporus squamosus	夏季–秋季	宽叶树木,如柳树,树和树的木材	白色	很难吃,不能吃.
 schizopora_paradoxa	白色的皮在木头上蔓延,有牙,类似迷宫的菌孔.	Irpex lacteus	全年	大叶树的枯枝	白色	
-gloeophyllum_odoratum	厚的,色棕色,状的支架; 有着鲜明的香气味.	Fomitopsis pinicola	全年	松树和其他树的树茎	白色	很容易通过其强烈的香气味来识别.
-phellodon_tomentosus	薄薄的道形菌盖,带有棕色和奶油色区域; 在下面有灰色的棘.	Hydnellum属物种; Phellodon niger	秋季	在树林中的中	白色	在干燥时闻起来像烤菜.
+gloeophyllum_odoratum	厚厚的色棕色,状的支架; 有着鲜明的香气味.	Fomitopsis pinicola	全年	松树和其他树的树茎	白色	很容易通过其强烈的香气味来识别.
+phellodon_tomentosus	薄薄的道形菌盖,带有棕色和奶油色区域; 在下面有灰色的棘.	Hydnellum属物种; Phellodon niger	秋季	在树树林中的中	白色	在干燥时闻起来像烤菜.
 phellodon_niger	硬菌盖,中心黑色,边缘灰蓝色; 在下面有灰色的棘.	Hydnellum属物种	秋季	树木	白色	很难吃,不能吃.
 phellodon_confluens	坚硬的白灰色菌盖合并在一起; 在下面有灰色的棘.	Phellodon niger	秋季	宽叶树木和混合树木	白色	
-thelephora_penicillata	从棕色的底部上升,分支成白色子状的尖端.	Thelephora terrestris	夏季–秋季	森林地板,树木和混合木材	褐色	
-vanderbylia_fraxinea	厚厚的,坚硬的,色的多年生植物; 在下面的菌孔有奶油.	Ganoderma属物种	全年	在树木的树干底下,如灰,树和树.	白色	导致老树的根和树干腐烂.
-pleurocybella_porrigens	纯白色,薄薄的耳形菌盖; 没有菌柄子的,成群.	Pleurotus ostreatus; Pleurotus pulmonarius	秋季	腐烂的树茎	白色	在日本发生了致命脑病例, 不要认为它是菌.
-picipes_melanopus	色的菌盖,中间压缩; 色的黑色菌柄; 小白色的菌孔.	Cerioporus varius	夏季–秋季	在埋葬的木头和土壤中的根上	白色	
+thelephora_penicillata	从棕色的底部上升,分支成白色的子状尖端.	Thelephora terrestris	夏季–秋季	森林地板,树木和混合木材	褐色	
+vanderbylia_fraxinea	厚厚的,坚硬的,奶油棕色的多年生植物; 在下面的菌孔有奶油.	Ganoderma属物种	全年	在树木的树干底下,如灰树,树和树.	白色	导致老树的根和树干腐烂.
+pleurocybella_porrigens	纯白色,薄薄的耳形菌盖; 没有菌柄子的,成群的.	Pleurotus ostreatus; Pleurotus pulmonarius	秋季	腐烂的树茎	白色	在日本发生了致命脑病例, 不要认为它是菌.
+picipes_melanopus	咖啡色的菌盖,中间压缩; 色的黑色菌柄; 小白色的菌孔.	Cerioporus varius	夏季–秋季	在埋葬的木头和土壤中的根上	白色	
 climacocystis_borealis	白色奶油,柔软,厚厚,毛,有水的肉.	Postia属物种	夏季–秋季	松树和树的树茎	白色	
-irpex_lacteus	白色的树皮和木头上的小括号; 牙在下面的菌孔是分裂的.	精神分裂症的悖论	全年	大叶树的枯枝	白色	
+irpex_lacteus	白色的树皮和木头上的小括号; 牙在下面的菌孔是开的.	精神分裂症的悖论	全年	大叶树的枯枝	白色	
 leptoporus_mollis	在触摸时会变棕色.	Postia属物种	秋季	松树和松树的树茎	白色	
-ganoderma_carnosum	在深红棕色和黑色之间涂上; 奶油边缘.	Ganoderma lucidum; Ganoderma resinaceum	夏季–秋季	松树和其他树的根和茎	褐色	非常类似于白;它生长在树上,更深色.
+ganoderma_carnosum	在深红棕色和黑色之间涂上; 奶油边缘.	Ganoderma lucidum; Ganoderma resinaceum	夏季–秋季	树和其他树的根和茎	褐色	非常类似于白;它生长在树上,更深色.
 spongiporus_floriformis	小小的,白色的,柔软的,重叠的花; 这是一种苦味.	Postia属物种	秋季	树的树茎	白色	
-osteina_undosa	白色奶油支架带有波纹边缘,干燥时变得骨硬.	Postia属物种	秋季	已死亡的树木	白色	
+osteina_undosa	白色的带带有波纹边缘,在干燥时变得骨硬.	Postia属物种	秋季	已死亡的树木	白色	
 boletopsis_leucomelaena	厚厚的黑色灰色菌盖; 表面白色,触摸时变暗.	Sarcodon属物种	秋季	在松树和松树下,在泥土上	白色	可能是苦的;一种罕见的物种,最好不要收集它.
 discina_ancilis	大咖啡色,纹的波形杯子; 短的白色菌柄.	Gyromitra esculenta; Peziza属物种	春季	在树林中腐烂的木材上,在雪融下	白色	不要吃,因为它可能含有陀螺.
 helvella_atra	小黑色的马形菌盖; 黑色灰色的菌柄.	Helvella lacunosa	夏季–秋季	湿的森林地板	无孢子印（子囊菌）	
 otidea_alutacea	色,皮肤色,耳形杯子一侧分开.	Otidea leporina; Otidea onotica	秋季	宽叶树木和树木	无孢子印（子囊菌）	
-otidea_leporina	色咖啡色杯子形状像一只长的子耳朵,一侧分开.	Otidea alutacea; Otidea onotica	秋季	树木	无孢子印（子囊菌）	
+otidea_leporina	色咖啡色杯子形状像一只长子的耳朵,一侧分开.	Otidea alutacea; Otidea onotica	秋季	树木	无孢子印（子囊菌）	
 peziza_arvernensis	浅棕色,宽宽的杯子,边缘有波纹; 在外面是白的.	Peziza属物种; Discina ancilis	春季–夏季	大叶树木中的腐烂木材和土壤	无孢子印（子囊菌）	可能是有毒的;不可食用.
 legaliana_badia	黑色橄棕色杯子,内面是黑色的; 在外面更加白.	Peziza属物种	夏季–秋季	沿着森林小径的沙土壤	无孢子印（子囊菌）	有毒的原料,不可食用.
-lycoperdon_umbrinum	棕色,细微的棘,梨形球; 在年轻时内心是白色的.	Lycoperdon perlatum; Scleroderma属物种	夏季–秋季	树木	—	只有纯白色和内部均的年轻标本;不要与 Scleroderma 混.
+lycoperdon_umbrinum	棕色,细细的刺形球; 在年轻时内心是白色的.	Lycoperdon perlatum; Scleroderma属物种	夏季–秋季	树木	—	只有纯白色和内部均的年轻标本;不要与 Scleroderma 混.
 lycoperdon_molle	奶油棕色,柔软的球,有细微的粉状棘.	Lycoperdon perlatum; Scleroderma属物种	夏季–秋季	宽叶树木和树木	—	只有内部纯白的年轻标本;切割并检查内部.
 geastrum_quadrifidum	星星分成四个手臂,站在地上.; 一个小的灰色球在上面.	Geastrum fimbriatum; Geastrum rufescens	秋季	树林垃圾	—	
 geastrum_nanum	一颗非常小的恒星开双臂; 灰色球,中间有条纹的嘴.	Geastrum属物种	秋季	沙地,干旱的草原	—	
 rhizopogon_luteolus	黄色棕色,半埋在土壤中的菌柄; 看起来像一个土豆.	Scleroderma属物种	秋季	松树下的沙地	—	
 cantharellus_amethysteus	黄色背景上带有紫色色的菌盖; 厚厚的黄色脊柱.	Hygrophoropsis aurantiaca; Cantharellus cibarius	夏季–秋季	树和树森林	奶油色	紫色状的亲戚.
-cantharellus_cinereus	灰色黑色,沟形状; 在下面有厚的灰色脊柱.; 果实味的气味.	Craterellus cornucopioides	秋季	宽叶树木	白色	
+cantharellus_cinereus	灰色黑色,沟形状; 在下面有厚的灰色山脊; 果实味的气味.	Craterellus cornucopioides	秋季	宽叶树木	白色	
 cantharellus_friesii	小,色的鱼; 在下面有淡粉红色的脊柱.	Hygrophoropsis aurantiaca	夏季–秋季	树和树下的酸性土壤	粉奶油色	一种小而罕见的物种.
 cantharellus_melanoxeros	黄色色菌盖; 在下面有粉红色色的脊柱; 触摸时会变黑.	Cantharellus cibarius	夏季–秋季	宽叶树木	奶油色	切伤或伤时的黑色是典型的.
 cantharellus_ferruginascens	淡黄色奶油菌盖; 触摸到的区域变得生.	Cantharellus pallens; Cantharellus cibarius	夏季–秋季	宽叶木在石灰土壤上	奶油色	
 gyrodon_lividus	黄色棕色菌盖; 在触摸时会出现蓝色的黄色菌孔.	Suillus属物种	夏季–秋季	只有在树下	橄榄褐色	
 chalciporus_piperatoides	色棕色菌盖; 有色的菌孔,触摸时会变得蓝色.; 非常热.	Chalciporus piperatus	夏季–秋季	树和树林	褐色	由于其味,不可食用.
-suillus_lakei	红棕色纤维状的菌盖,黄色的菌孔; 在树菌柄上留下了菌环残留物.	Suillus luteus; Suillus cavipes	秋季	在道格拉斯松下 (种植园)	褐色	剥去皮肤,然后做饭.
+suillus_lakei	红-棕色纤维状菌盖,黄色的菌孔; 在树菌柄上留下了菌环残留物.	Suillus luteus; Suillus cavipes	秋季	在道格拉斯松下 (种植园)	褐色	剥去皮肤,然后做饭.
 suillus_mediterraneensis	黄色色的菌盖; 黄色的菌孔; 在菌柄上有棕色点.	Suillus granulatus; Suillus collinitus	秋季–冬季	地中海松林 (土耳其红松,石松)	褐色	剥去皮肤并煮熟;在敏感人群中会引起腹.
 chroogomphus_mediterraneus	色到葡萄酒红色的粘性菌盖; 它们有厚厚的,远处的紫棕色.	Chroogomphus rutilus; Gomphidius属物种	秋季–冬季	地中海松林	近黑色	在时会变成紫色.
 paxillus_cuprinus	铜棕色的菌盖,带有卷入边缘; 在触摸时变暗的黄色棕色.	Paxillus involutus; Lactarius属物种	夏季–秋季	在树下	褐色	Paxillus syndrome:重复摄入可能导致潜在致命的免疫反应.
 paxillus_ammoniavirescens	色的菌盖,带有圈; 在一滴氨气下变成绿色.	Paxillus involutus	夏季–秋季	公园,树和其他宽叶树下	褐色	Paxillus syndrome:重复摄入可能导致潜在致命的免疫反应.
-rhizocybe_vermicularis	棕色灰色菌盖,中心缩; 在菌柄底部有白色的根状线.	Clitocybe属物种	春季	树木	白色	
+rhizocybe_vermicularis	色灰色菌盖,中心缩; 在菌柄底部有白色的根状线.	Clitocybe属物种	春季	树木	白色	
 lactarius_tabidus	小色棕色菌盖,中间有乳头; 在纸巾上有白色的牛奶黄色.	Lactarius subdulcis; Lactarius quietus	夏季–秋季	湿的宽叶树木,树下	奶油色	
 lactarius_quieticolor	色棕色菌盖带有深色区域; 在触摸时有色的牛奶和绿色的斑点.	Lactarius deliciosus; Lactarius semisanguifluus	秋季	松树林	奶油色	属于沙弗兰牛奶组.
 lactarius_circellatus	灰棕色菌盖有明显的菌环; 酸的白色牛奶.	Lactarius blennius	夏季–秋季	只有在角梁下面	奶油色	由于其酸奶,不适合食用.
@@ -548,8 +548,8 @@ lactarius_uvidus	灰色的粘性菌盖; 白色的牛奶斑,损伤的区域紫色
 lactarius_pterosporus	色棕色菌盖; 白色的牛奶染上了粉红色的肉.	Lactarius fuliginosus; Lactarius azonites	夏季–秋季	在树和树下	奶油色	由于其酸味,不可食用.
 lactarius_azonites	色棕色灰色菌盖; 白色的牛奶染上了粉红色的肉.	Lactarius pterosporus	夏季–秋季	在树下	奶油赭色	
 lactarius_acris	灰棕色的粘性菌盖; 白色的牛奶很快就会变成粉红色的; 这种情况是非常激烈的.	Lactarius pterosporus	秋季	树木,石灰土壤	奶油色	由于其酸味,不可食用.
-lactarius_evosmus	淡色色的菌盖; 有水果味道的气味; 酸的白色牛奶.	Lactarius zonarius	夏季–秋季	在树和树下,石灰土壤	奶油色	可能导致胃肠道中毒.
-lactarius_albocarneus	白色的紫色奶油粘性菌盖; 白色的牛奶黄色; 现在我们要做些什么?	Lactarius uvidus	秋季	树和松树森林	奶油色	
+lactarius_evosmus	淡淡的色菌盖; 有水果味道的气味; 酸的白色牛奶.	Lactarius zonarius	夏季–秋季	在树和树下,土	奶油色	可能导致胃肠道中毒.
+lactarius_albocarneus	白色紫色色的粘性菌盖; 白色的牛奶黄色; 现在我们要做些什么?	Lactarius uvidus	秋季	树和松树森林	奶油色	
 russula_queletii	葡萄酒红色到紫色; 粉红紫色菌柄; 果的气味; 这种情况是非常激烈的.	Russula sardonia; Russula emetica	秋季	松树和松树林	奶油色	酸会导致胃肠道中毒.
 russula_decolorans	色红色菌盖; 肉在切割时会变灰色和黑色; 味道是温和的.	Russula paludosa	夏季–秋季	在松树和松树下,在湿的地方.	奶油赭色	
 russula_nauseosa	小,脆弱,葡萄酒棕色的菌盖; 黄色的; 味道是温和的.	Russula属物种	夏季–秋季	树木	黄色	
@@ -557,33 +557,33 @@ russula_luteotacta	红色菌盖,白色; 损坏时是黄色的; 酸味的味道.	
 cortinarius_anomalus	灰棕色的丝菌盖; 年轻的,紫色的; 树菌柄上有黄色的条纹.	Cortinarius属物种	秋季	宽叶树木和树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
 cortinarius_anserinus	色棕色的粘性菌盖; 在菌柄底部的边框灯泡; 这里有杏仁的气味.	Cortinarius属物种	秋季	树木,石灰土壤	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
 cortinarius_brunneus	黑色棕色菌盖在干燥时变亮; 远处的棕色; 在菌柄上有白色的带.	Cortinarius属物种	秋季	树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cortinarius_cinnabarinus	小菌盖,和菌柄完全是明亮的红.	Cortinarius sanguineus; Hygrocybe属物种	秋季	树木	锈褐色	被认为是有毒的.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
-cortinarius_cinnamomeus	肉棕色菌盖; 明亮的黄色色; 黄色的菌柄.	Cortinarius croceus; Cortinarius semisanguineus	夏季–秋季	树林和树下	锈褐色	被认为是有毒的.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
+cortinarius_cinnabarinus	小菌盖,和菌柄完全明亮的红色.	Cortinarius sanguineus; Hygrocybe属物种	秋季	树木	锈褐色	被认为是有毒的.一些Cortinarius种类含有,破坏脏;不应食用这种类的.
+cortinarius_cinnamomeus	肉棕色菌盖; 明亮的黄色色; 黄色的菌柄.	Cortinarius croceus; Cortinarius semisanguineus	夏季–秋季	树林和树下	锈褐色	被认为是有毒的.一些Cortinarius种类含有,破坏脏;不应食用这种类的.
 cortinarius_collinitus	色棕色,非常的菌盖; 在菌柄上有蓝色紫色的环带.	Cortinarius mucosus	秋季	松树和松树森林	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cortinarius_cotoneus	橄棕色,皮状的菌盖; 橄树; 这里有卜的气味.	Cortinarius venetus	秋季	树木,石灰土壤	锈褐色	被认为是有毒的.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
-cortinarius_croceus	橄棕色菌盖; 沙黄色的; 黄色的菌柄.	Cortinarius cinnamomeus	夏季–秋季	树林,树下	锈褐色	被认为是有毒的.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
+cortinarius_cotoneus	橄棕色,皮状的菌盖; 橄树; 这里有卜的气味.	Cortinarius venetus	秋季	树木,石灰土壤	锈褐色	被认为是有毒的.一些Cortinarius种类含有,破坏脏;不应食用这种类的.
+cortinarius_croceus	橄棕色菌盖; 沙黄色的; 黄色的菌柄.	Cortinarius cinnamomeus	夏季–秋季	树林,树下	锈褐色	被认为是有毒的.一些Cortinarius种类含有,破坏脏;不应食用这种类的.
 cortinarius_evernius	色紫色菌盖在干燥时会变亮; 在长长的菌柄上有白色的条纹.	Cortinarius属物种	秋季	茂密,潮湿的针叶树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cortinarius_glaucopus	有纤维边缘的色棕色菌盖; 年轻的和蓝色紫色的菌柄; 体菌柄.	Cortinarius属物种	秋季	树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cortinarius_hinnuleus	色棕色菌盖,中间有乳头; 地味的气味; 在树菌柄上有白色的环.	Cortinarius属物种	秋季	宽叶树木	锈褐色	被认为是有毒的.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
+cortinarius_glaucopus	有纤维边缘的色棕色菌盖; 年轻的和蓝色紫色的菌柄; 菌柄.	Cortinarius属物种	秋季	树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
+cortinarius_hinnuleus	色棕色菌盖,中间有乳头; 地味的气味; 在树菌柄上有白色的环.	Cortinarius属物种	秋季	宽叶树木	锈褐色	被认为是有毒的.一些Cortinarius种类含有,破坏脏;不应食用这种类的.
 cortinarius_humicola	色黄色菌盖,有明显的尖; 状的菌柄.	Pholiota squarrosa	秋季	树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cortinarius_infractus	橄棕色菌盖; 橄棕色的; 非常苦.	Cortinarius属物种	秋季	宽叶树木和树木	锈褐色	由于其苦味,不可食用.一些 Cortinarius 种类含有甲氨酸,破坏脏;不应食用这种类的.
+cortinarius_infractus	橄棕色菌盖; 橄棕色的; 非常苦.	Cortinarius属物种	秋季	宽叶树木和树木	锈褐色	由于其苦味,不可食用.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
 cortinarius_olivaceofuscus	小的橄棕色菌盖; 黄橄树; 在菌柄上有红色的纤维.	Cortinarius croceus	秋季	树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cortinarius_praestans	非常大的紫棕色菌盖,边缘有白色的面斑点; 厚厚的球体菌柄.	Cortinarius属物种	秋季	树和树木,石灰土壤	锈褐色	在欧洲被食用,但可能与含有破坏脏的氨酸的 Cortinarius 种类混;专家确认是必不可少的.
+cortinarius_praestans	非常大的紫棕色菌盖,边缘有白色的面斑点; 厚厚的球体菌柄.	Cortinarius属物种	秋季	树和树木,土	锈褐色	在欧洲被食用,但可能与含有破坏脏的氨酸的 Cortinarius 种类混;专家确认是必不可少的.
 cortinarius_renidens	闪亮的色棕色菌盖; 远处的.	Cortinarius属物种	秋季	宽叶树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-calonarius_elegantior	大色色黄色的粘性菌盖; 在树菌柄底部有一个带的灯泡.	Cortinarius属物种	秋季	松树和树林,石灰土壤	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-calonarius_rufo_olivaceus	粘性菌盖混合葡萄酒红色,紫色和橄; 有一个带的灯泡.	Cortinarius属物种	秋季	树和树树木,土壤	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
+calonarius_elegantior	大色色黄色的粘性菌盖; 在树菌柄底部有一个带的灯泡.	Cortinarius属物种	秋季	松树和树林,土	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
+calonarius_rufo_olivaceus	粘性菌盖混合葡萄酒红色,紫色和橄; 有一个带的灯泡.	Cortinarius属物种	秋季	树木和树木,石灰土壤	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
 thaxterogaster_barbatus	黄色棕色的粘性菌盖; 纤维边缘; 有一个带的灯泡.	Cortinarius属物种	秋季	宽叶树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
-cystinarius_rubicundulus	白色色菌盖; 肉和菌柄在触摸时变得红.	Cortinarius属物种	秋季	宽叶树木	锈褐色	被认为是有毒的.一些Cortinarius种类含有破坏脏的奥雷拉宁;不应食用这种类的.
+cystinarius_rubicundulus	白色色菌盖; 肉和菌柄在触摸时变得红.	Cortinarius属物种	秋季	宽叶树木	锈褐色	被认为是有毒的.一些Cortinarius种类含有,破坏脏;不应食用这种类的.
 phlegmacium_olidum	黄色色的粘性菌盖; 一种尖,不愉快的气味.	Cortinarius属物种	秋季	宽叶树木	锈褐色	一些 Cortinarius 种类含有破坏脏的奥雷拉宁;不应食用该属的.
 inocybe_asterospora	棕色,纤维化,分离菌盖; 在树菌柄底部有一个带的灯泡.	Inocybe属物种	夏季–秋季	宽叶树木	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 inocybe_corydalina	绿色蓝色中心的奶油菌盖; 强烈的鲜花气味.	Inocybe属物种	秋季	宽叶树木	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 inocybe_curvipes	小棕色纤维状的菌盖; 曲的菌柄.	Inocybe属物种	秋季	在柳树和树下,沙的地方	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 inocybe_dulcamara	黄色棕色的毛; 在菌柄上留下面的残骸.	Inocybe属物种	夏季–秋季	沙地,路边	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 inocybe_mixtilis	黄色棕色,状的菌盖,中心尖; 在树菌柄底部有一个带的灯泡.	Inocybe属物种	秋季	树和混合木材	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
-inocybe_napipes	黑色棕色菌盖有着明显的乌姆博; 卜状的球体菌柄底部.	Inocybe属物种	秋季	湿的树林,树下	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
+inocybe_napipes	黑色棕色菌盖有着明显的乌姆博; 卜状的菌柄底部.	Inocybe属物种	秋季	湿的树林,树下	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 inocybe_nitidiuscula	棕色,丝状纤维菌盖; 在菌柄底部没有框的灯泡.	Inocybe属物种	秋季	宽叶树木和树木	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 inocybe_whitei	触摸时会变得粉红红色.	Inocybe geophylla; Inosperma erubescens	秋季	宽叶树木	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
-inosperma_bongardii	棕色的状菌盖; 在切割时,肉变成粉红色.; 桃的气味.	Inocybe属物种	夏季–秋季	宽叶木在石灰土壤上	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
+inosperma_bongardii	棕色的状菌盖; 切割时肉变成粉红色; 桃的气味.	Inocybe属物种	夏季–秋季	宽叶木在石灰土壤上	褐色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 hebeloma_cavipes	棕色菌盖,中间黑色; 有一个空洞的菌柄.	Hebeloma属物种	秋季	树木	褐色	导致胃肠道中毒.
 hebeloma_laterinum	色的大菌盖; 香的气味.	Hebeloma属物种	秋季	宽叶树木,石灰土壤	褐色	导致胃肠道中毒.
 hebeloma_limbatum	白色边缘的棕色菌盖; 在菌柄上有毛带.	Hebeloma属物种	秋季	宽叶树木和混合树木	褐色	导致胃肠道中毒.
@@ -591,7 +591,7 @@ hebeloma_radicosum	奶油棕色的状菌盖; 树菌柄像根一样深深地延�
 hebeloma_sacchariolens	白色色菌盖; 非常甜蜜,含糖的香水气味.	Hebeloma属物种	秋季	湿的宽叶树木,在柳树下	褐色	导致胃肠道中毒.
 hebeloma_theobrominum	棕色菌盖; 有着鲜明的可可巧克力气味.	Hebeloma属物种	秋季	树木	褐色	导致胃肠道中毒.
 hebeloma_velutipes	奶油棕色的粘性菌盖; 红的气味; 有粉状的菌柄.	Hebeloma crustuliniforme	秋季	宽叶树木和混合树木,公园	褐色	导致胃肠道中毒.
-entoloma_asprellum	灰棕色小菌盖,中心偏低; 树菌柄有蓝色的色调.	Entoloma属物种	夏季–秋季	草地	粉色	
+entoloma_asprellum	小灰棕色菌盖,中心; 树菌柄有蓝色的色调.	Entoloma属物种	夏季–秋季	草地	粉色	
 entoloma_chalybeum	小的海蓝色天菌盖和蓝色的菌柄.	Entoloma属物种	夏季–秋季	石灰草原	粉色	
 entoloma_conferendum	棕色菌盖,湿时有条纹; 在菌柄上有银色的纤维.	Entoloma属物种	春季–秋季	草原和森林边缘	粉色	大多数 Entoloma 种是有毒的.
 entoloma_euchroum	小紫色菌盖,和菌柄.	Entoloma属物种	夏季–秋季	腐烂的宽叶木	粉色	
@@ -607,7 +607,7 @@ clitopilus_cystidiatus	小白色奶油菌盖,中间压缩; 粉红色的.	Clitopi
 clitopilus_scyphoides	非常小的,白色的,有道形状的菌盖; 粉红色的.	Clitopilus prunulus	夏季–秋季	草地,植物残留物	粉色	
 clitocella_mundula	灰白色的压缩菌盖; 苦,有粉味的气味; 它们的变暗.	Clitopilus prunulus	秋季	宽叶树木和树木	粉色	
 pluteus_ephebeus	灰棕色菌盖,细; 免费的粉红色.	Pluteus cervinus	夏季–秋季	宽叶木	粉色	
-lepiota_castanea	小菌盖带有棕色的子; 在菌柄上有棕色的.	Lepiota cristata; Lepiota subincarnata	秋季	宽叶树木和树木	白色	据报道含有毒素.不应食用小 Lepiota 种.
+lepiota_castanea	小菌盖,色色的子; 在菌柄上有棕色的.	Lepiota cristata; Lepiota subincarnata	秋季	宽叶树木和树木	白色	据报道含有毒素.不应食用小 Lepiota 种.
 lepiota_boudieri	一个小的黄色棕色毛菌盖.	Lepiota属物种	秋季	宽叶树木	白色	一些小物种Lepiota含有致命的毒素,不应食用.
 lepiota_erminea	纯白色,丝状的菌盖,中间有点色; 苗条的菌柄.	红虫 (Leucoagaricus leucothites); Agaricus属物种	秋季	草原,沙地	白色	一些小物种Lepiota含有致命的毒素,不应食用.
 lepiota_grangei	小菌盖有绿色蓝色的.	Lepiota属物种	秋季	宽叶树木	白色	一些小物种Lepiota含有致命的毒素,不应食用.
@@ -624,30 +624,30 @@ pholiota_carbonaria	色棕色的粘性菌盖; 在菌柄上有棕色的纤维.	Ph
 pholiota_spumosa	黄色绿色,粘的菌盖中部是色; 在群集中.	Hypholoma fasciculare	秋季	树的树茎	褐色	
 pholiota_terrestris	棕色的状菌盖; 状的菌柄; 在土壤上的群体.	Pholiota squarrosa	夏季–秋季	公园,路边,土壤上	褐色	
 flammula_alnicola	黄色菌盖有绿色色和棕色纤维; 这是一种苦味.	Hypholoma fasciculare; Gymnopilus属物种	秋季	树和柳树木	锈褐色	由于其苦味,不可食用.
-hypholoma_capnoides	色黄色菌盖; 年轻的灰色,后来变成紫棕色; 在群集中.	Hypholoma fasciculare; Galerina marginata	秋季–春季	树的树茎	紫褐色	可以与有毒的硫和致命的混 Galerina;需要专家确认.
+hypholoma_capnoides	色黄色菌盖; 年轻的是灰色的,后来是紫棕色的; 在群集中.	Hypholoma fasciculare; Galerina marginata	秋季–春季	树的树茎	紫褐色	可以与有毒的硫和致命的混 Galerina;需要专家确认.
 psathyrella_spadiceogrisea	色的条纹菌盖随着干燥而白; 一个脆弱的白色菌柄.	Psathyrella属物种	春季	宽叶树木	紫褐色	
 deconica_inquilina	小棕色,粘的,条纹的菌盖.	Psathyrella属物种	夏季–秋季	草和草碎片	紫褐色	
 crepidotus_caspari	小白色无菌柄的形菌盖; 棕色的.	Crepidotus mollis	夏季–秋季	树枝和木材碎片	褐色	
 amanita_battarrae	黄色棕色菌盖带有条纹边缘和较深的中心; 没有菌环的菌柄; 白色的沃尔沃.	Amanita vaginata; Amanita fulva	夏季–秋季	树木	白色	有毒的原料.高风险与致命的Amanitas混;不推.
-amanita_eliae	带有条纹边缘和白色斑点的粉红色奶油菌盖; 体菌柄.	Amanita属物种	夏季–秋季	树和栗树林	白色	不要吃,因为一些 Amanita 种类是致命的.
+amanita_eliae	带有条纹边缘和白色斑点的粉红色奶油色菌盖; 菌柄.	Amanita属物种	夏季–秋季	树和栗树林	白色	不要吃,因为一些 Amanita 种类是致命的.
 agaricus_brunneolus	白色背景上的紫棕色纤维; 菌柄底可能会变成黄色.	Agaricus xanthodermus; Agaricus sylvaticus	秋季	宽叶树木	深褐色	切断菌柄底,检查是否有黄色和油墨气味.
 agaricus_butyreburneus	大色色菌盖; 杏仁的气味; 球体菌柄底部.	Agaricus xanthodermus	秋季	树木	深褐色	切断菌柄底,检查是否有黄色和油墨气味.
 clitocybe_agrestis	小白色奶油菌盖,中间压缩; 流动的.	Clitocybe dealbata; Clitopilus prunulus	夏季–秋季	草原和牧场	白色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 clitocybe_diatreta	薄薄的粉红色棕色菌盖,中心偏低.	Clitocybe属物种	秋季–冬季	树林,沙地	粉奶油色	它们被认为是有毒的.
 clitocybe_metachroa	灰棕色菌盖的中心是压缩的,当它干燥时会.	Clitocybe属物种	秋季–冬季	树和宽叶树木	白色	不要食用,因为它含有类似的胡素 Clitocybe 种类.
-clitocybe_phyllophila	白色,银色色的丝菌盖; 粉红色的.	Clitocybe nebularis; Clitopilus prunulus	秋季	宽叶树林中的叶片垃圾	粉奶油色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
+clitocybe_phyllophila	白色,银色色的丝菌盖; 粉红色色的.	Clitocybe nebularis; Clitopilus prunulus	秋季	宽叶树林中的叶片垃圾	粉奶油色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
 clitocybe_vibecina	灰棕色菌盖的中心是压缩的,随着干燥而变得越来越亮; 这里的味道很有味道.	Clitocybe属物种	秋季–冬季	树木	白色	不要食用,因为它含有类似的胡素 Clitocybe 种类.
-leucocybe_candicans	纯白色,丝状,薄菌盖; 这种情况是非常危险的.	Clitocybe dealbata	秋季	宽叶树林中的叶片垃圾	白色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
-leucocybe_connata	纯白色,在密集的群体中; 它们的菌柄合在一起.	Lyophyllum decastes	秋季	道路边,森林清理	白色	它们被认为是有毒的,不要吃.
-atractosporocybe_inornata	灰棕色菌盖,带有卷入边缘; 鱼和面粉的气味.	Clitocybe属物种	秋季	宽叶树木和树木	奶油色	
+leucocybe_candicans	纯白色,丝状,薄薄的菌盖; 这种情况是非常危险的.	Clitocybe dealbata	秋季	宽叶树林中的叶片垃圾	白色	含有肌肉素,会引起出汗,唾液,眼和胃肠道症状.
+leucocybe_connata	纯白色,在密集的集群中; 它们的菌柄合在一起.	Lyophyllum decastes	秋季	道路边,森林清理	白色	它们被认为是有毒的,不要吃.
+atractosporocybe_inornata	灰棕色菌盖,带有圈; 鱼和面粉的气味.	Clitocybe属物种	秋季	宽叶树木和树木	奶油色	
 bonomyces_sinopicus	红色棕色菌盖,中心缩; 奶油; 这里的味道很有味道.	Infundibulicybe gibba	春季	燃烧的土壤,树木	白色	可以与含有胡素Clitocybe的物种混.
 aphroditeola_olida	小粉红色鱼菌盖; 的粉红色; 这是一种甜蜜的气味.	Hygrophoropsis aurantiaca	秋季	树木	白色	
-pseudoclitocybe_expallens	灰棕色,薄薄,深深的道形菌盖.	Pseudoclitocybe cyathiformis	秋季–冬季	草原和森林边缘	白色	
-paralepista_gilva	黄色奶油菌盖,中心偏低,有水的斑点; 它们的叶挤满了.	Paralepista flaccida; Infundibulicybe gibba	秋季	树木	奶油色	据报道会引起胃痛.
+pseudoclitocybe_expallens	灰棕色,薄薄的,深深的道形状的菌盖.	Pseudoclitocybe cyathiformis	秋季–冬季	草原和森林边缘	白色	
+paralepista_gilva	黄色奶油菌盖,中心偏低,有水斑; 它们的叶挤满了.	Paralepista flaccida; Infundibulicybe gibba	秋季	树木	奶油色	据报道会引起胃痛.
 lepista_glaucocana	淡灰色菌盖和; 香水的气味.	Lepista nuda; Cortinarius属物种	秋季–冬季	树和宽叶树木	粉奶油色	必须熟好;不要与紫色 Cortinarius 种类混.
 lepista_luscina	灰棕色菌盖,有滴状的斑点; 在菌环中.	Lepista panaeolus; Clitocybe属物种	秋季	草原和牧场	粉奶油色	必须煮得很好.
 lepista_tarda	薄薄的紫色棕色菌盖; 有色的.	Lepista sordida; Lepista nuda	秋季	肥料场所,花园	粉奶油色	必须煮得很好.
-tricholoma_atrosquamosum	灰色背景上的密集的黑色; 胡的气味.	Tricholoma pardinum; Tricholoma terreum	秋季	宽叶树木和树木,石灰土壤	白色	可以与有毒物混 Tricholoma pardinum.
+tricholoma_atrosquamosum	灰色背景上的密集的黑色; 胡的气味.	Tricholoma pardinum; Tricholoma terreum	秋季	宽叶树木和树木,土壤	白色	可以与有毒物混 Tricholoma pardinum.
 tricholoma_basirubens	灰色状菌盖; 在菌柄底部有红色斑点.	Tricholoma terreum	秋季	在树和松树下	白色	
 tricholoma_batschii	栗色棕色的粘性菌盖; 树菌柄上有着尖的边缘带; 这种情况是苦的.	Tricholoma ustale	秋季	松树林	白色	苦,可能会引起胃肠道疾病.
 tricholoma_lascivum	白色色菌盖; 有甜蜜的化学气味; 这种情况是苦的.	Tricholoma sulphureum	秋季	树和树森林	白色	
@@ -661,12 +661,12 @@ melanoleuca_exscissa	薄灰色菌盖; 白色的.	Melanoleuca属物种	春季–�
 melanoleuca_strictipes	白色的菌盖,白色的; 长直立的菌柄.	Melanoleuca属物种; Calocybe gambosa	春季–夏季	山地草原	白色	
 calocybe_ionides	小紫色菌盖; 白色的; 这里的味道很有味道.	Lepista nuda	秋季	宽叶树木	白色	
 lyophyllum_shimeji	灰棕色菌盖,厚的短菌柄; 在密集的群体中.	Lyophyllum decastes	秋季	松树下的沙地	白色	一种珍贵的食用物种.
-laccaria_macrocystidiata	色棕色菌盖,细; 它们有厚的粉红色.	Laccaria laccata	夏季–秋季	松树和树林	白色	
+laccaria_macrocystidiata	色棕色菌盖,细; 它们有厚厚的粉红色.	Laccaria laccata	夏季–秋季	松树和树林	白色	
 porpolomopsis_calyptriformis	粉红色,尖的形菌盖,边缘分开; 白色的菌柄.	Hygrocybe属物种	秋季	旧的,未受肥的草地	白色	一种值得保护的罕见物种.
 hygrophorus_olivaceoalbus	黑色橄棕色的粘性菌盖; 树菌柄上有橄带.	Hygrophorus属物种	秋季	松树和松树林	白色	
 hygrophorus_agathosmus	灰色的粘性菌盖; 白色的; 有一种明确的杏仁气味.	Hygrophorus属物种	秋季	树木	白色	
 hygrophorus_agathosmoides	灰白色的粘性菌盖; 它们有着遥远的白色.	Hygrophorus agathosmus	秋季	树木	白色	
-hygrophorus_penarius	干白色奶油菌盖; 厚厚的,坚固的肉.	Hygrophorus属物种; Clitocybe属物种	秋季	树和树树木,土壤	白色	不要与有毒的白色 Clitocybe 种类混.
+hygrophorus_penarius	干白色奶油菌盖; 厚厚的,坚固的肉.	Hygrophorus属物种; Clitocybe属物种	秋季	树木和树木,石灰土壤	白色	不要与有毒的白色 Clitocybe 种类混.
 hygrophorus_unicolor	色棕色的粘性菌盖; 奶油.	Hygrophorus属物种	秋季	树木	白色	
 hygrophorus_discoideus	小棕色粘的菌盖,中心更深.	Hygrophorus属物种	秋季	树木	白色	
 hygrophorus_pinophilus	棕色色的粘性菌盖; 在松树下.	Hygrophorus属物种	秋季	松树林	白色	
@@ -680,11 +680,11 @@ mycena_zephirus	奶油棕色菌盖; 随着时间的推移,会出现生斑点.	My
 mycena_rosella	非常小的粉红色形菌盖; 有深粉红色的门边缘.	Mycena rosea	秋季	树林中的针	白色	
 mycena_aurantiomarginata	橄棕色菌盖; 亮色的枝边缘.	Mycena属物种	秋季	树木	白色	
 mycena_abramsii	小灰棕色的钟形菌盖; 微弱的气味.	Mycena属物种	夏季	宽叶木	白色	
-hemimycena_lactea	非常小,乳白色的菌盖; 薄的白色菌柄.	Mycena属物种	秋季	树林中的针	白色	
+hemimycena_lactea	非常小的白色菌盖; 薄的白色菌柄.	Mycena属物种	秋季	树林中的针	白色	
 roridomyces_roridus	非常小的奶油菌盖; 菌柄被厚厚的凝状外套覆盖.	Mycena属物种	秋季	腐烂的植物残留物	白色	
 xeromphalina_campanella	非常小,色的菌盖,中心偏低; 在群集中.	Mycena属物种	春季–秋季	树的树茎	白色	
-myxomphalia_maura	黑灰棕色,的菌盖,中心偏低.	Omphalina属物种	秋季	燃烧的土壤	白色	
-chrysomphalina_chrysophylla	小的色棕色菌盖,中心偏低; 黄金黄色的.	Xeromphalina campanella	夏季–秋季	腐烂的树木	黄色	
+myxomphalia_maura	黑灰-棕色,粘的菌盖,中心偏低.	Omphalina属物种	秋季	燃烧的土壤	白色	
+chrysomphalina_chrysophylla	小的色棕色菌盖,中心有低压; 黄金黄色的.	Xeromphalina campanella	夏季–秋季	腐烂的树木	黄色	
 lichenomphalia_umbellifera	带有条纹边缘的黄色小菌盖; 在绿色藻类层上.	Omphalina属物种	夏季–秋季	腐烂的木材和泥土	白色	一种形成的真菌.
 gymnopus_aquosus	白色色菌盖; 在菌柄底部有粉红色的线索.	Gymnopus dryophilus	春季	宽叶树林中的叶片垃圾	白色	
 gymnopus_erythropus	棕色奶油菌盖; 红棕色的菌柄.	Gymnopus dryophilus	秋季	宽叶木和叶片垃圾	白色	
@@ -698,26 +698,26 @@ lentinellus_cochleatus	棕色粉红色,道形到耳朵形的菌盖; 牙; 有香�
 armillaria_cepistipes	黄色棕色菌盖,细细的棕色; 薄,容易撕裂的菌环.	Armillaria mellea; Galerina marginata	秋季	宽叶树和针叶树,在群落中	白色	有毒的生或未熟;必须熟好.
 clavariadelphus_truncatus	黄色色,形状像俱乐部,顶部是平坦的.	Clavariadelphus pistillaris	秋季	树木	赭色	它的味道很甜.
 morchella_tridentina	色黄色,尖的形菌盖; 的边缘是白的,不能生吃.		春季	山区的树林	奶油色	
-morchella_semilibera	小菌盖像子一样悬挂在菌柄中间; 长长的状菌柄,不宜食用生.		春季	灰树,树和溪流	奶油色	
-morchella_vulgaris	灰棕色圆顶,有不规则的孔子; 只有一个空洞,不能生吃.		春季	树,花园和公园	奶油色	
+morchella_semilibera	小菌盖像子一样悬挂在菌柄中间; 长长的状菌柄,不能生吃.		春季	灰树,树和溪流	奶油色	
+morchella_vulgaris	灰棕色圆顶,有不规则的坑; 只有一个空洞,不能生吃.		春季	树,花园和公园	奶油色	
 morchella_rufobrunnea	年轻时的菌盖是灰白色的,年龄上有色的棕色斑点.		冬末–春季	园林,草和料	奶油色	
 morchella_steppicola	短菌柄,白的圆形菌盖,满满不规则的坑.		春季	草原,公开草原	奶油色	
 morchella_deliciosa	黄色灰色,长长的菌盖; 垂直排列的坑,不能生吃.		春季	叶木和混合木材	奶油色	
-gyromitra_gigas	大,黄色棕色,类似大脑的折叠菌盖; 厚厚的白色菌柄.		春季	在融雪后的山岳树林中	奶油色	
+gyromitra_gigas	大,黄色棕色,类似大脑的折叠菌盖; 厚厚的白色菌柄.		春季	在融雪后的山林树林中	奶油色	
 montagnea_arenaria	在沙丘上生长:长长的木状菌柄,圆盘状菌盖,黑色的.		春季–秋季	沙丘和干燥的沙地	黑色	
 phylloscypha_phyllogena	杯子有棕色紫色色调,边缘有波纹.		春季	在落叶树下的土壤中	白色	
 cortinarius_bolaris	菌盖和菌柄上有白色背景上的铜红色.		秋季	树和树下的酸性土壤	锈褐色	
-pseudoplectania_nigrella	小杯子内面黑色闪闪发光; 在外面是天色的.		春季	在树林中的中	白色	
+pseudoplectania_nigrella	小杯子内面黑色闪闪发光; 在外面是天色的.		春季	在树树林中的中	白色	
 sarcoscypha_austriaca	明亮的红色内部表面,白色的毛外表面; 短的杯子.		冬末–春季	在潮湿的树林中腐烂的枝子	白色	
 phlebia_radiata	色粉红色地,表面线性纹.		秋季–冬季	在枯木上	白色	
-leucocoprinus_cepistipes	薄薄的白色奶油菌盖,有粉状的; 胀的菌柄底.		夏季–秋季	肥料,料,温室	白色	
+leucocoprinus_cepistipes	薄薄的白色奶油菌盖,有粉状的; 菌柄底部胀.		夏季–秋季	肥料,料,温室	白色	
 helvella_monachella	黑棕色的马形菌盖,光滑的白色菌柄.		春季	树和柳树下的沙地	白色	
 discina_brunnea	棕色圆盘,边缘曲; 短厚的菌柄.		春季	腐烂的木材,树木	白色	
 sarcomyxa_serotina	绿色橄,形,表面粘; 色的.		秋季–冬季	叶树干	淡黄色	
 urnula_craterium	深色,深棕色到黑色的杯子,边缘撕裂.		春季	埋葬的树枝,木	白色	
 entoloma_vernum	灰棕色形菌盖,粉红色的.		春季	草原和森林边缘	粉色	
 pholiota_populnea	大菌盖和白色的棉花; 在切割树上.		秋季	树的树茎和树干	褐色	
-panaeolus_antillarum	白色奶油,光滑的菌盖; 斑的黑色.		夏季–秋季	肥料	黑色	
+panaeolus_antillarum	白色奶油,滑滑的菌盖; 斑的黑色.		夏季–秋季	肥料	黑色	
 nectria_cinnabarina	在枯枝上有粉红红色的小.		全年	死亡的细枝子	白色	
 tricholoma_pessundatum	红棕色,长得像油的菌盖,有滴状的斑点; 这里的味道很有味道.		秋季	在松树下	白色	
 amanita_vittadinii	白色菌盖,直立的尖; 树菌柄上的菌环; 在开放区域.		春季–秋季	草原和田野的边缘	白色	
@@ -725,7 +725,7 @@ russula_brevipes	大型白色道形菌盖; 短的菌柄.		夏季–秋季	树木
 guepiniopsis_alpina	小明亮的黄色色,杯子形的果真菌.		春季	山区的树木	白色	
 tricholoma_fulvum	棕色粘的菌盖,黄色的; 这里的味道很有味道.		秋季	在树下	白色	
 tricholoma_albobrunneum	棕色的纤维菌盖,白色的.		秋季	松树林	白色	
-galerina_hypnorum	非常小的,蜜黄色的菌盖; 在中.		秋季	树	锈褐色	
+galerina_hypnorum	非常小的,蜜黄色的菌盖; 在中.		秋季		锈褐色	
 cyclocybe_cylindracea	奶油棕色菌盖,树菌柄上的环; 在树和柳树上的花束中.		春季–秋季	树和柳树的茎	褐色	
 hygrocybe_chlorophana	黄色,粘性强,状闪亮的菌盖.		秋季	没有肥料的草地	白色	
 tricholoma_caligatum	棕色的状菌盖; 在树菌柄上有类似靴子的状外套.		秋季	地中海松林	白色	
@@ -735,15 +735,15 @@ marasmius_siccus	小的色粉红色,条纹的雨菌盖,像头发的菌柄.		夏�
 psathyrella_uliginicola	棕色的脆弱菌盖; 在溪水旁的花束中.		春季	湿林地板	紫褐色	
 jackrogersella_multiformis	红棕色,后来在木头上出现黑色块.		全年	枯的白树和树	褐色	
 conocybe_tenera	色薄形菌盖,长而脆弱的菌柄.		夏季–秋季	草地	锈褐色	
-claviceps_purpurea	谷物耳朵上的黑色角形硬化.非常有毒 (Ergotism).		夏季	麦和小麦	—	
-galerina_vittiformis	小的色棕色菌盖,薄的菌柄; 在中.		秋季	树	锈褐色	
+claviceps_purpurea	谷物耳朵上的黑色角形硬化.非常有毒.		夏季	麦和小麦	—	
+galerina_vittiformis	小的色棕色菌盖,薄的菌柄; 在中.		秋季		锈褐色	
 pholiota_flammans	亮黄色的菌盖和菌柄带有卷曲的.		秋季	树的树茎	褐色	
-arrhenia_chlorocyanea	一个非常小的蓝绿色漏斗盖.		春季	茂密的开放区域	白色	
+arrhenia_chlorocyanea	一个非常小的蓝绿色道菌盖.		春季	茂密的开放区域	白色	
 suillus_grevillei	明亮的黄色色,的菌盖; 在树干上的菌环.		夏季–秋季	在 (Larix) 下	褐色	
 pseudosperma_sororium	带有射线纤维的黄色棕色形菌盖.		夏季–秋季	叶林	褐色	
 pholiota_squarrosoides	在奶油菌盖上起棕色的; 粘的背景.		秋季	叶树干	褐色	
 cortinarius_obtusus	小小的,水色的棕色菌盖; 的气味.		秋季	树林	锈褐色	
-panus_neostrigosus	紫色棕色,毛,皮质的漏斗菌盖.		夏季–秋季	叶木	白色	
+panus_neostrigosus	紫棕色,毛,皮革色的道菌盖.		夏季–秋季	叶木	白色	
 dumontinia_tuberosa	小咖啡色的杯子; 它生长在海的菌柄上.		春季	有木的地方	白色	
 byssonectria_fusispora	小色圆盘; 在有动物尿液标记的地方.		春季	融雪后的森林地板	白色	
 sarcosoma_globosum	黑色,形,充满了果.		春季	旧松树林中的	白色	
@@ -752,7 +752,7 @@ cortinarius_subtortus	橄黄色的粘性菌盖; 香料的气味.		秋季	松树�
 pycnoporellus_fulgens	明亮的色,柔软的支架.		秋季	松树	白色	
 entoloma_undatum	小灰色棕色菌盖,中心偏低,环状.		夏季–秋季	草原和森林边缘	粉色	
 neoantrodia_serialis	排列成一排的小白色子.		全年	树木	白色	
-calvatia_cyathiformis	大球; 在成熟的时候,里面是紫棕色的,只能在里面纯白的时候食用.		夏季–秋季	草原和牧场	紫褐色	
+calvatia_cyathiformis	大球; 在成熟的时候,里面是紫棕色的,只能在里面是纯白色的时候食用.		夏季–秋季	草原和牧场	紫褐色	
 byssonectria_terrestris	小的色黄色盘子.		春季	树林地板	白色	
 chlorophyllum_olivieri	大菌盖和橄棕色的; 切断后会变红色,会让一些人生气.		秋季	森林和公园	白色	
 trametes_cinnabarina	亮色红色,坚硬的支架.		全年	枯叶木	白色	
@@ -761,7 +761,7 @@ caloboletus_radicans	淡灰色菌盖,黄色的菌孔; 蓝色,非常苦.		夏季�
 tricholoma_argyraceum	灰色菌盖,细; 这里的味道很有味道.		秋季	叶和混合林地	白色	
 hypoxylon_fuscum	在死枝上有小的紫棕色块.		全年	和树的枝子	褐色	
 thaxterogaster_purpurascens	棕色菌盖,紫色的和菌柄; 伤口是紫色的.		秋季	混合林地	锈褐色	
-craterellus_calicornucopioides	灰色黑色,管状的漏斗; 它的下面是光滑的灰色.		夏季–秋季	树和树森林	白色	
+craterellus_calicornucopioides	灰色黑色,管状的漏斗; 滑滑的灰色底部.		夏季–秋季	树和树森林	白色	
 tricholoma_focale	色棕色菌盖,树菌柄上带有红色带的环.		秋季	松树林	白色	
 panus_conchatus	皮肤状,形菌盖,色彩为紫色.		夏季–秋季	叶木	白色	
 entoloma_clandestinum	小的,灰棕色,薄的菌盖.		秋季	茂密的森林	粉色	
@@ -815,14 +815,14 @@ armillaria_sinapina	黄色棕色状菌盖; 在花束中.		秋季	混合林地	�
 marasmius_epiphyllus	非常小的白色菌盖; 在腐烂的叶子上.		秋季	叶子垃圾	白色	
 panellus_mitis	小白色,像果般的风扇.		秋季	树的枝子	白色	
 russula_cerolens	有条纹边缘的棕黄色菌盖; 它们有恶臭.		夏季–秋季	叶林	奶油色	
-lepiota_ignivolvata	在树菌柄底部有色的环线.		秋季	林地	白色	
+lepiota_ignivolvata	在菌柄底部有色的环线.		秋季	林地	白色	
 ganoderma_australe	大,坚硬的棕色支架; 表面覆盖着可可粉状的子.		全年	叶树干	褐色	
 leccinum_versipelle	色菌盖,菌柄上有黑色的; 切割后会变成紫色,然后变成黑色.		夏季–秋季	在树下	褐色	
-microstoma_protractum	红色的杯子,开口像星星一样.; 白色的毛.		春季	埋葬的树枝	白色	
+microstoma_protractum	红色的杯子有着星星般的开口; 白色的毛.		春季	埋葬的树枝	白色	
 entoloma_mougeotii	灰蓝色菌盖有细小的.		夏季–秋季	草地	粉色	
 conocybe_deliquescens	棕色,薄薄的菌盖会迅速溶解.		夏季	草地	锈褐色	
 agaricus_impudicus	带有棕色的菌盖; 有一种不愉快的气味.		秋季	树林	褐色	
-picipes_badius	闪亮的栗色菌盖,黑色的菌柄底.		夏季–秋季	叶木	白色	
+picipes_badius	闪闪发光的栗色菌盖,黑色的菌柄底.		夏季–秋季	叶木	白色	
 hydnellum_aurantiacum	色棕色,状硬,下面有刺.		秋季	树林	褐色	
 cortinarius_vernus	小棕色的水; 在春天.		春季	叶林	锈褐色	
 inosperma_maculatum	棕色的纤维形菌盖,中间有白色的面.		夏季–秋季	叶林	褐色	
@@ -832,7 +832,7 @@ phlegmacium_triumphans	大黄色色粘的菌盖; 在树干上带有带.		秋季	
 deconica_coprophila	小的,粘的,棕色菌盖.		夏季–秋季	肥料	紫褐色	
 hohenbuehelia_petaloides	棕色灰色,形,被跟踪.		秋季	埋葬的木材,料	白色	
 trametopsis_cervina	色的支架,菌孔撕裂.		夏季–秋季	树木	白色	
-pleurotus_calyptratus	年幼时被膜覆盖的灰棕色.		春季	树的树干	白色	
+pleurotus_calyptratus	年幼时被膜覆盖的灰棕色.		春季	树树干	白色	
 russula_grisea	菌盖混合灰色,紫色和绿色; 奶油.		夏季–秋季	树和树	奶油色	
 scleroderma_cepa	有光滑皮肤的棕色球; 在里面是黑紫色的.		夏季–秋季	森林边缘,沙地	褐色	
 tricholoma_inamoenum	白色奶油菌盖; 煤气的气味.		秋季	松树林	白色	
@@ -849,13 +849,13 @@ entoloma_rhodocylix	小棕色的漏斗菌盖.		秋季	腐烂的木材	粉色
 plectania_melastoma	黑色杯子边缘有色颗粒.		春季	腐烂的枝子	白色	
 cortinarius_sanguineus	小的完全是血红色的.		秋季	树林	锈褐色	
 inocybe_insinuata	棕色的纤维菌盖.		秋季	叶林	褐色	
-inosperma_lanatodiscum	色的菌盖,中间是毛色的.		夏季–秋季	森林边缘	褐色	
+inosperma_lanatodiscum	色的菌盖有毛色的中心.		夏季–秋季	森林边缘	褐色	
 cortinarius_lividoochraceus	黄色-棕色粘的菌盖,紫色-白色的菌柄.		秋季	树和树	锈褐色	
 lactarius_pubescens	淡粉红色菌盖,边缘有毛; 酸的白色牛奶.		夏季–秋季	在树下	奶油色	
 coprinellus_flocculosus	小灰棕色菌盖有白色的棉花.		夏季–秋季	肥料	黑色	
 mycena_metata	一个小的粉红色棕色钟菌盖.		秋季	树林	白色	
 inocybe_fuscidula	灰棕色的纤维菌盖.		夏季–秋季	林地	褐色	
-hygrocybe_cantharellus	小的色红色道,有远处流出的.		夏季–秋季	茂密的草原	白色	
+hygrocybe_cantharellus	小的色红色道,有遥远的下流.		夏季–秋季	茂密的草原	白色	
 inocybe_lacera	小棕色有状纤维的菌盖.		夏季–秋季	沙地	褐色	
 mycena_plumipes	小灰棕色钟; 在松上.		春季	子	白色	
 pseudoinonotus_dryadeus	厚厚的奶油棕色支架; 表面上的水滴.		夏季–秋季	旧树的基础	褐色	
@@ -875,13 +875,13 @@ inocybe_grammata	奶油纤维菌盖,树菌柄有粉红色的色调.		夏季–�
 agrocybe_acericola	棕色菌盖,树菌柄上的菌环; 在木材碎片上.		夏季	叶木	褐色	
 rhizocybe_pruinosa	灰棕色,粉状的道菌盖.		春季	树林	白色	
 crepidotus_cesatii	小白色的毛耳朵.		秋季	死亡的枝子	褐色	
-rubroboletus_lupinus	粉红色菌盖,红色的菌孔; 它变成了蓝色.		夏季–秋季	温树林	橄榄褐色	
+rubroboletus_lupinus	粉红色的菌盖,红色的菌孔; 它变成了蓝色.		夏季–秋季	温树林	橄榄褐色	
 suillus_cavipes	棕色丝菌盖; 有一个空洞的菌柄.		夏季–秋季	在子下	橄榄色	
 calvatia_booniana	大白色球,多边形图案,只能在内部白色时食用.		夏季	干燥的草原	褐色	
 cerioporus_leptocephalus	色的菌盖,黑色的菌柄底.		夏季–秋季	死亡的枝子	白色	
 pluteus_hongoi	灰棕色纤维菌盖,粉红色的.		夏季–秋季	腐烂的木材	粉色	
 cortinarius_mucosus	色棕色,非常的菌盖和白色的菌柄.		秋季	松树林	锈褐色	
-entoloma_serrulatum	蓝黑色的小菌盖,深色的角边缘.		夏季–秋季	草地	粉色	
+entoloma_serrulatum	蓝黑色的小菌盖,黑色的边.		夏季–秋季	草地	粉色	
 russula_sardonia	紫红色菌盖,黄色的; 这种情况是非常激烈的.		秋季	在松树下	奶油色	
 fomitopsis_officinalis	白色,形,长寿的木; 这种情况是苦的.		全年	古老的树树干	白色	
 parasola_auricoma	棕色,条纹,薄薄的雨菌盖.		夏季–秋季	草,花园	黑色	
@@ -890,7 +890,7 @@ russula_maculata	有生斑点的色红色菌盖; 现在我们要做些什么?		�
 hebeloma_hiemale	奶油棕色菌盖; 这里有卜的气味.		秋季–冬季	森林和公园	褐色	
 russula_acrifolia	棕色黑色菌盖; 肉会变红,然后变黑.; 它们有酸的.		夏季–秋季	林地	白色	
 amanita_echinocephala	白色菌盖有尖; 有绿色的.		夏季–秋季	石灰土壤上的叶林	白色	
-inocutis_rheades	色棕色的毛.		全年	树的树干	褐色	
+inocutis_rheades	色棕色的毛.		全年	树树干	褐色	
 hypholoma_dispersum	小薄的色棕色菌盖; 这种情况是苦的.		秋季	树木	紫褐色	
 inocybe_griseolilacina	灰棕色菌盖,树菌柄有紫色色调.		秋季	叶林	褐色	
 coprinopsis_cinerea	灰色的毛菌盖; 它很快就会溶解.		夏季–秋季	肥料,堆肥	黑色	
@@ -901,26 +901,26 @@ hypholoma_radicosum	黄色棕色菌盖,菌柄像根一样延伸.		秋季	埋葬�
 cortinarius_hemitrichus	灰棕色菌盖覆盖着白色的毛发.		秋季	在树下	锈褐色	
 inocybe_nemorosa	棕色的纤维形菌盖.		秋季	树林	褐色	
 leucoagaricus_badhamii	奶油状菌盖; 触摸时会变红,然后变成黑色.		夏季–秋季	丰富肥料的森林地板	白色	
-coltricia_perennis	薄,有道形状,具有同心的棕色生区域.		夏季–秋季	沙土壤,燃烧的土壤	褐色	
+coltricia_perennis	微薄,有道形状,有同心的棕色生区域.		夏季–秋季	沙土壤,燃烧的土壤	褐色	
 russula_romellii	紫绿色菌盖,黄色的; 这种情况是轻微的.		夏季–秋季	在树下	黄色	
 tricholoma_matsutake	棕色的纤维菌盖,厚厚的菌柄; 非常强烈,有味的气味.		秋季	松树林,沙地	白色	
 cortinarius_malicorius	橄棕色菌盖,色菌柄; 绿色的肉类.		秋季	树林	锈褐色	
 entoloma_cetratum	小的棕色,有条纹的菌盖.		夏季–秋季	树林	粉色	
-climacodon_septentrionalis	大型白色层式支架; 在下面的牙.		夏季–秋季	古老的树和树	白色	
+climacodon_septentrionalis	大型白色色分层支架; 在下面的牙.		夏季–秋季	古老的树和树	白色	
 agaricus_crocodilinus	非常大的白色菌盖表面像鱼皮肤一样裂.		夏季–秋季	沿海草原和牧场	褐色	
-leccinum_leucopodium	色菌盖,菌柄上有白色的; 在切割时会变暗,必须熟好.		夏季–秋季	在树下	褐色	
+leccinum_leucopodium	色菌盖,菌柄上有白色的; 在切割时会变暗.		夏季–秋季	在树下	褐色	
 agaricus_langei	带有棕色的菌盖; 肉在切割时会变红.		夏季–秋季	树林	褐色	
 lactarius_helvus	棕色粉红色丝菌盖; 有水的牛奶,闻到干燥的菜.		夏季–秋季	湿的树林	奶油色	
 clavulinopsis_fusiformis	亮黄色的,螺旋状的手指.		夏季–秋季	草地	白色	
-anthracobia_melaloma	一个小的色圆盘,边缘有棕色的毛.		春季–秋季	燃烧的土壤	白色	
+anthracobia_melaloma	小的色圆盘带有棕色的毛边缘.		春季–秋季	燃烧的土壤	白色	
 cortinarius_delibutus	黄色的粘性菌盖,带着蓝色色调.		秋季	树和树	锈褐色	
 entoloma_bloxamii	蓝紫色,有肉的菌盖.		秋季	没有肥料的草地	粉色	
 coprinopsis_strossmayeri	灰色菌盖有白色的; 它很快就会溶解.		夏季–秋季	肥料	黑色	
 cortinarius_flexipes	小棕色菌盖,气味像草.		秋季	湿的森林	锈褐色	
-cystodermella_granulosa	红色的颗粒盖和菌柄.		秋季	树林	白色	
+cystodermella_granulosa	红色的颗粒和菌柄.		秋季	树林	白色	
 entoloma_neglectum	小灰棕色菌盖.		秋季	草地	粉色	
-russula_paludosa	鲜红的菌盖,菌柄有粉红色色调.		夏季–秋季	松树和松树,潮湿的地方	奶油色	
-entoloma_sericellum	一个小白色的丝菌盖.		夏季–秋季	草地	粉色	
+russula_paludosa	鲜红的菌盖,菌柄有粉红色的色调.		夏季–秋季	松树和松树,潮湿的地方	奶油色	
+entoloma_sericellum	小白色的丝色菌盖.		夏季–秋季	草地	粉色	
 russula_odorata	紫棕色菌盖; 果实味的气味.		夏季–秋季	叶林	黄色	
 leratiomyces_percevalii	黄色棕色菌盖,树菌柄上有菌环.		秋季	料和料	紫褐色	
 hypomyces_microspermus	寄生菌覆盖着白黄色的球体.		夏季–秋季	在小上	—	
@@ -948,13 +948,13 @@ tricholoma_aestuans	黄色棕色菌盖,黄色的; 非常苦.		秋季	树林	白�
 cortinarius_uliginosus	小的铜红色菌盖,黄色的.		夏季–秋季	柳树下的沼泽	锈褐色	
 simocybe_centunculus	小的橄棕色天菌盖.		夏季–秋季	腐烂的木材	褐色	
 gymnopilus_picreus	小的色棕色菌盖,有着深色的菌柄; 这种情况是苦的.		秋季	树木	锈橙色	
-cortinarius_pholideus	棕色状菌盖,紫色的.		秋季	在树下	锈褐色	
-cortinarius_stillatitius	蜂蜜棕色的粘性菌盖,紫色的性菌柄.		秋季	树林	锈褐色	
+cortinarius_pholideus	棕色的状菌盖,紫色的.		秋季	在树下	锈褐色	
+cortinarius_stillatitius	蜂蜜棕色的粘性菌盖,紫色的粘性菌柄.		秋季	树林	锈褐色	
 geopora_arenicola	小杯子埋在沙子里,内部表面有奶油.		春季–秋季	沙地	白色	
 pyronema_omphalodes	小粉红色圆盘覆盖地面.		夏季	燃烧的土壤	白色	
 geastrum_elegans	皮肤像星星一样开,嘴巴有条纹.		秋季	沙地	褐色	
 phlebia_rufa	粉红色纹的皮肤.		秋季–冬季	树木	白色	
-mycena_capillaripes	灰粉红色的菌盖,粉色的 gill边缘.		秋季	松树林	白色	
+mycena_capillaripes	灰粉红色的菌盖,粉红色的角边缘.		秋季	松树林	白色	
 agaricus_litoralis	奶油棕色的肉色菌盖; 短厚的菌柄.		秋季	沿海和沙草原	褐色	
 bolbitius_reticulatus	紫色灰色粘的菌盖,有像网状的静脉.		夏季–秋季	腐烂的木材	锈褐色	
 pluteus_nanus	一个小的棕色天菌盖.		夏季–秋季	腐烂的木材	粉色	
@@ -981,80 +981,80 @@ xerocomus_ferrugineus	棕色的天菌盖,黄色的菌孔.		夏季–秋季	树�
 macrolepiota_excoriata	皮肤在边缘看起来脱皮的奶油菌盖; 一个普通的菌柄.		夏季–秋季	草原和田野	白色	
 tricholoma_psammopus	棕色菌盖,菌柄上有棕色点; 这种情况是苦的.		秋季	在子下	白色	
 hygrophorus_cossus	白色的粘性菌盖; 它们闻到羊幼虫的气味.		秋季	在树下	白色	
-gloeophyllum_trabeum	薄的棕色支架有迷宫状的菌孔.		全年	经过加工的木材,梁	白色	
+gloeophyllum_trabeum	薄薄的棕色支架,有迷宫状的菌孔.		全年	经过加工的木材,梁	白色	
 conocybe_rugosa	小的生棕色菌盖,树菌柄上有菌环,含有毒素.		夏季–秋季	,花园,森林边缘	锈褐色	
 tuber_melanosporum	有多角的黑色皮肤; 里面是深紫黑色的,有白色的静脉.		冬季	树和树根,土	—	
 lactarius_vinosus	葡萄酒红色到紫色的牛奶; 色粉红色区域菌盖.		秋季	地中海松林	奶油色	
-amanita_ponderosa	大白色粉红色菌盖; 在土壤中生长,在菌柄上生长.可能与致命的白色阿曼塔斯混为一谈.		春季	地中海树和树	白色	
+amanita_ponderosa	大白色粉红色菌盖; 在土壤中生长,在菌柄上生长,可能与致命的白色阿曼塔斯混.		春季	地中海树和树	白色	
 amanita_mairei	有条纹边缘的灰色菌盖; 没有菌环的菌柄,有白色的菌托.		秋季	地中海树和松树林	白色	
 hygrophorus_latitabundus	大棕色橄,非常的菌盖; 有着粘性带的菌柄.		秋季–冬季	地中海松林	白色	
 choiromyces_meandriformis	大型脏的白色底菌柄; 静脉内,不要食用生鲜.; 可能会引起胃痛.	Tuber magnatum, Tuber borchii	夏季–秋季	湿树林	—	
-phellorinia_herculeana	长状的菌柄,上面有粉状的头部; 沙漠球.		春季–秋季	干燥的沙草原	褐色	
-butyriboletus_appendiculatus	棕色菌盖,黄色的菌孔,带黄色的网; 在切割时有点蓝色.		夏季–秋季	树和树,石灰土壤	橄榄褐色	
-rubroboletus_legaliae	粉红红色菌盖,红色的菌孔; 在切割时会变成蓝色.		夏季–秋季	温的树和树林	橄榄褐色	
+phellorinia_herculeana	长状的菌柄,上面有粉状的头; 沙漠球.		春季–秋季	干燥的沙草原	褐色	
+butyriboletus_appendiculatus	棕色菌盖,黄色的菌孔,带黄色的网; 在切割时有点蓝色.		夏季–秋季	树和树,土壤	橄榄褐色	
+rubroboletus_legaliae	粉红红色的菌盖,红色的菌孔; 在切割时会变成蓝色.		夏季–秋季	温的树和树林	橄榄褐色	
 imperator_rhodopurpureus	紫粉红色斑点菌盖,红色的菌孔; 在切割时会变得深蓝色.		夏季–秋季	树和树	橄榄褐色	
 porphyrellus_porphyrosporus	黑色棕色天菌盖,棕色菌孔; 在切割时会变红,然后变成蓝色.		夏季–秋季	树和混合森林	紫褐色	
 aureoboletus_gentilis	小粉红色棕色粘的菌盖; 有明亮的黄色菌孔.		夏季–秋季	在树和栗子下	橄榄褐色	
 podaxis_pistillaris	白色状的头,坚固的长菌柄; 黑色粉末在里面.		夏季	干旱和沙漠地区	黑色	
-flammulina_elastica	蜜色的粘性菌盖,色深色菌柄; 非常类似于天刀.		秋季–春季	柳树和树	白色	
-xerocomellus_porosporus	灰棕色的裂纹菌盖; 皮肤的菌孔是黄色的,切割时是蓝色的.		夏季–秋季	叶林,公园	橄榄褐色	
+flammulina_elastica	蜂蜜色的粘性菌盖,色的深色菌柄; 非常类似于天刀.		秋季–春季	柳树和树	白色	
+xerocomellus_porosporus	灰棕色的裂纹菌盖; 皮肤上有黄色的菌孔,切割时是蓝色的.		夏季–秋季	叶林,公园	橄榄褐色	
 hydnellum_ferrugineum	色棕色,状硬菌盖; 年轻时会出现红色的水滴; 在下面有棘.		夏季–秋季	树林	褐色	
 dacrymyces_chrysospermus	小的色黄色,像果,类似大脑的群体; 白色的底部.		全年，尤其多雨时期	腐烂的树茎和树枝	带黄色	
 stereum_rugosum	坚硬,色的皮肤层在皮肤上蔓延; 当被伤时会出现红色的斑点.		全年	大叶树木的枯树干和树枝,尤其是树和树	白色	
-tyromyces_chioneus	白色,柔软,水状的形菌,随着年龄的增长变黄; 这是一种甜蜜的气味.		夏季–秋季	死去的宽叶树,尤其是白树	白色	
-ampulloclitocybe_clavipes	灰棕色菌盖,流动的奶油,菌柄有胀的俱乐部形底部.		秋季	树和宽叶木中的落叶垃圾	白色	如果与酒精一起食用,它可能会引起类似氨酸的中毒 (脸部发红,心跳,恶心).
+tyromyces_chioneus	白色,柔软,水的形菌,随着年龄的增长变黄; 这是一种甜蜜的气味.		夏季–秋季	死去的宽叶树,尤其是白树	白色	
+ampulloclitocybe_clavipes	灰色棕色菌盖,流动的奶油,菌柄有胀的俱乐部形底部.		秋季	树和宽叶树木中的落叶垃圾	白色	如果与酒精一起食用,它可能会引起类似氨酸的中毒 (脸部发红,心跳,恶心).
 mycena_inclinata	棕色的钟头菌盖,边缘状; 色棕色菌柄底部; 在群集中.		秋季	树茎和根	白色	
 scutellinia_scutellata	圆盘直径为0.51.5厘米,边缘有黑色的毛状毛发.		夏季–秋季	湿的腐烂木材和潮湿的土壤	白色	
-exidia_recisa	小的珀色棕色,凝状,叶子或道形体.		秋季–春季	死亡的柳枝	白色	
+exidia_recisa	小的珀色棕色,状,叶子或道形状的身体.		秋季–春季	枯枯的柳枝	白色	
 rhodocollybia_asema	灰棕色菌盖在潮湿时看起来很油; 胀,有毛的菌柄底.		秋季	树和宽叶树木	奶油带粉色	非常类似于黄油盖 (Rhodocollybia butyracea).
 macrotyphula_juncea	非常薄的,类似线程的,淡黄色-棕色的直立棒; 大约310厘米高.		秋季	叶子垃圾和腐烂的枝子	白色	
-ischnoderma_benzoinum	深棕色到黑色,带有区域,天色的支架; 在年轻时,树脂滴在边缘.		秋季	死亡的松树和松树茎	白色	类似的 Ischnoderma resinosum 在宽叶树上生长.
+ischnoderma_benzoinum	深棕色到黑色,带有区域,色的支架; 在年轻时,树脂滴在边缘.		秋季	死亡的松树和松树茎	白色	类似的 Ischnoderma resinosum 在宽叶树上生长.
 phaeolepiota_aurea	大金黄色到色的菌盖,粉状颗粒; 在菌柄上有一个宽的膜环.		秋季	床和富含的土壤,森林边缘	黄褐色	可能含有化; 已报告胃肠中毒.
-lentinellus_ursinus	带着棕色毛发的书架或风扇形菌盖; 牙; 烧伤的味道.		夏季–秋季	已死亡的宽叶树	白色	
-peziza_ammophila	色的杯子在沙子中形成, 当它打开时就像一颗恒星一样分裂.		秋季–冬季	沿海沙丘,在沙丘草中	白色	
+lentinellus_ursinus	带着棕色毛发的架子或风扇形菌盖; 牙; 烧伤的味道.		夏季–秋季	已死亡的宽叶树	白色	
+peziza_ammophila	色的杯子在沙子中形成, 当它打开时就会像星星一样分裂.		秋季–冬季	沿海沙丘,在沙丘草中	白色	
 rhodotus_palmatus	粉红色桃色,状的菌盖,表面有静脉网; 离中心的菌柄.		秋季	树和其他宽叶树木的死树干	粉色	一种罕见的物种.
 tricholomopsis_decora	在金黄色菌盖上有细微的棕色黑色; 黄色的.		秋季	腐烂的树木	白色	
 cantharellula_umbonata	灰色的漏斗盖,中央凸; 白色分叉; 触摸时会变红.		秋季	在酸性土壤上的中	白色	
-spathularia_flavida	黄色,平坦的子或形头; 白色的菌柄.		夏季–秋季	在树林中的垃圾中	白色	
+spathularia_flavida	黄色,平的子或的头; 白色的菌柄.		夏季–秋季	在树树林中的垃圾中	白色	
 laccaria_proxima	色棕色,粗的菌盖; 遥远的粉红色; 长长的纤维干.		夏季–秋季	酸性,潮湿的树木和草原	白色	
-collybiopsis_quercophila	非常小的白色头,薄的黑色菌柄; 在落的树叶上.		秋季	掉落的树叶子	白色	
-clavulinopsis_laeticolor	小明亮的色黄色的棍子单独站着.		秋季	在草原和森林边缘的草地上	白色	
+collybiopsis_quercophila	非常小的白色头,薄的黑色菌柄; 在落的树叶上.		秋季	落落的树叶子	白色	
+clavulinopsis_laeticolor	小明亮的色黄色的俱乐部单独站着.		秋季	在草原和森林边缘的草地上	白色	
 psathyrella_longipes	棕色形菌盖,非常长的白色脆弱的菌柄.		夏季–秋季	湿的宽叶树木	深褐黑色	
-crepidotus_crocophyllus	小,无菌柄,耳形菌盖; 色黄色的.		夏季–秋季	枯燥的宽叶树枝	褐色	
-hydnellum_concrescens	道盖带有棕色区域和白色边缘; 在下面有刺; 合的尸体.		夏季–秋季	树和宽叶树木	褐色	
+crepidotus_crocophyllus	小小的,无菌柄的,耳形菌盖; 色黄色的.		夏季–秋季	枯燥的宽叶树枝	褐色	
+hydnellum_concrescens	道盖带有棕色区域和浅色边缘; 在下面有刺; 合的尸体.		夏季–秋季	树和宽叶树木	褐色	
 leucopaxillus_albissimus	白色奶油,厚肉菌盖,边缘卷入; 拥挤的白色; 这种情况是苦的.		秋季	树木	白色	
 laccaria_bicolor	粉红棕色菌盖,紫色的; 树菌柄底部有紫色的毛发.		夏季–秋季	树和宽叶树木	白色	
-albatrellus_ovinus	白色奶油色,厚肉着的菌盖; 随着年龄的增长,它们会变黄和裂.		夏季–秋季	树 (松树) 树木	白色	
-clavariadelphus_ligula	黄色色,舌头状,圆顶; 在群体中.		秋季	树子	白色	
+albatrellus_ovinus	白色奶油,厚厚的肉菌盖; 随着年龄的增长,它们会变黄和裂.		夏季–秋季	树 (松树) 树木	白色	
+clavariadelphus_ligula	黄色色,舌头形的子,尖端圆; 在群体中.		秋季	树	白色	
 phloeomana_speirea	非常小的灰棕色菌盖; 薄菌柄; 一个人的成长.		秋季	枯枝和灌木	白色	
-trichoglossum_hirsutum	黑色,色的头发,平坦的舌头形状.		秋季	茂密的草原	褐色	
+trichoglossum_hirsutum	黑色,色的头发,平的舌头.		秋季	茂密的草原	褐色	
 mycena_polygramma	灰棕色钟菌盖; 银色,长条纹的坚硬菌柄.		夏季–秋季	在宽叶树周围	白色	
 mycena_corticola	非常小的灰色色菌盖; 在树皮上的中.		秋季–冬季	旧大叶树的树皮	白色	
 russula_amoenolens	带条纹边缘的棕色橄菌盖; 不愉快的奶酪气味; 现在我们要做些什么?		夏季–秋季	宽叶木,特别是树	奶油色	
 lactarius_glyciosmus	色灰色菌盖,中间有个; 子的气味; 白色的牛奶.		秋季	在树下	奶油色	
-cudonia_circinans	粉红色的菌盖,边缘卷曲; 色的菌柄.		夏季–秋季	树子	白色	据怀疑含有类似陀螺素的物质.
+cudonia_circinans	粉红色的菌盖,边缘曲; 色的菌柄.		夏季–秋季	树	白色	据怀疑含有类似陀螺素的物质.
 pluteus_aurantiorugosus	明亮的色红色菌盖; 免费的粉红色.		夏季–秋季	腐烂的宽叶木	粉色	
-neolentinus_cyathiformis	棕色的杯子形菌盖; 有边的; 坚固的菌柄.		春季–秋季	已死亡的宽叶树	白色	
+neolentinus_cyathiformis	棕色的杯子形菌盖; 尖的; 坚固的菌柄.		春季–秋季	已死亡的宽叶树	白色	
 cuphophyllus_russocoriaceus	小白色奶油菌盖; 远流的; 俄罗斯皮革的气味.		秋季	没有肥料的草地	白色	
 albatrellus_confluens	粉红色色的形菌盖在合并的集群中.		夏季–秋季	树木	白色	一些人可能很生气.
 laeticutis_cristata	黄色绿色的菌盖,表面有,裂; 在下面的菌孔.		夏季–秋季	宽叶树木	白色	
 agrocybe_rivulosa	浅棕色有纹的菌盖; 树菌柄上的菌环; 在料和木上.		夏季–秋季	木片,料	褐色	
 marasmius_cohaerens	棕色菌盖; 闪闪发光,类似角的硬棕色菌柄; 在群集中.		秋季	宽叶树林中的叶片垃圾	白色	
-phaeomarasmius_erinaceus	非常小的棕色菌盖覆盖着尖的.		秋季–春季	死亡的柳枝	褐色	
+phaeomarasmius_erinaceus	非常小的棕色菌盖覆盖着尖的.		秋季–春季	枯枯的柳枝	褐色	
 tricholoma_fracticum	栗色菌盖; 菌柄上的白棕色边界线; 这种情况是苦的.		秋季	松树林,特别是在地中海	白色	
 russula_betularum	淡粉红白色,脆弱的菌盖; 白色的; 这种情况是非常激烈的.		夏季–秋季	在树下,潮湿的地方	白色	造成吐和腹,如果食用生或未煮熟.
 boletopsis_grisea	灰棕色,厚肉菌盖; 白灰色的菌孔; 这种感觉是苦的.		秋季	松树林,沙地	带褐色	
 collybia_cookei	非常小的白色菌盖; 菌柄底部的黄菌柄 (结核细胞).		秋季	在腐烂的残骸上	白色	
-postia_stiptica	白色,含水,子形; 它的味道非常苦.		夏季–秋季	树的树茎	白色	
+postia_stiptica	白色,水,子形; 它的味道非常苦.		夏季–秋季	树的树茎	白色	
 exidia_pithya	黑色,闪闪发光,像果般的身体.		秋季–春季	松树和松树的枯枝	白色	
 ramariopsis_pulchella	小的紫色,细细分支的珊瑚形状.		秋季	草原和森林边缘	白色	
-hypsizygus_tessulatus	色菌盖,有大理石图案; 在集群中; 种植的名称是"西梅吉".		秋季	死亡的树和其他宽叶树	白色	
+hypsizygus_tessulatus	色菌盖,色图案; 在集群中; 种植的名称是"西梅吉".		秋季	枯的树和其他宽叶树	白色	
 britzelmayria_multipedata	许多细菌柄在底部聚集在一起; 小小的棕色菌盖.		秋季	草地和路边	深褐色	
-geastrum_fornicatum	有四个手臂的弧形地球星,在"腿"上升.		秋季	宽叶树木,沙土壤	褐色	
+geastrum_fornicatum	有四个手臂的弧形地球星,		秋季	宽叶树木,沙土壤	褐色	
 gloeophyllum_abietinum	薄棕色区域支架; 在下面有迷宫状的.		全年	经过加工和死亡的树木	白色	
-elaphomyces_granulatus	地下黄色棕色菌柄直径24厘米,表面有.		全年	地下松树林	黑色	
-coprinellus_radians	小纹的菌盖; 在底部有色的状菌根.		春季–秋季	已死亡的宽叶树	黑色	
-mycena_vulgaris	小灰棕色菌盖; 一个的,粘的菌柄.		秋季	树子	白色	
+elaphomyces_granulatus	地下黄色棕色菌柄直径24厘米,表面有.		全年	在松树林和松树林的地下	黑色	
+coprinellus_radians	小纹的菌盖; 在底部有色的毛菌.		春季–秋季	已死亡的宽叶树	黑色	
+mycena_vulgaris	小灰棕色菌盖; 一个的,粘的菌柄.		秋季	树	白色	
 pyrrhulomyces_astragalinus	亮色的菌盖在触摸时变暗; 在集群中; 这种情况是苦的.		秋季	松树	褐色	
 lepista_irina	奶油粉红色,厚厚的菌盖; 红虹花的气味.		秋季	草原和森林边缘	带粉色	可能会引起某些人的胃不适,必须煮熟好.
 paragalactinia_succosa	棕色的杯子; 产生的白色牛奶在破碎时会变黄色.		夏季–秋季	宽叶树林中的光土	白色	
@@ -1067,7 +1067,7 @@ zhuliangomyces_illinitus	白色,非常的菌盖和菌柄.		秋季	树和宽叶�
 mycena_stipata	小小的灰棕色菌盖; 气的气味.		秋季	树的树茎	白色	
 cortinarius_varius	色棕色的粘性菌盖; 年轻时的紫色; 白色的菌柄.		秋季	树木在石灰土壤上	锈褐色	不要收集,因为属 Cortinarius includes 致命的物种.
 colus_hirudinosus	红色的子由几个手臂组成; 在底部的白; 这是一种恶臭的气味.		秋季	地中海灌木和花园	橄榄绿色	
-ossicaulis_lignatilis	白色的头,树菌柄偏离中心,在群落中; 这里的味道很有味道.		秋季	大叶树的腐烂空洞	白色	
+ossicaulis_lignatilis	白色的头,树菌柄偏离中心,在子中; 这里的味道很有味道.		秋季	大叶树的腐烂空洞	白色	
 inocutis_dryophila	色棕色,厚厚的,坚硬的支架; 导致树树干腐烂.		夏季–秋季	古老的树树干	黄褐色	
 hygrophorus_pudorinus	粉红-色的粘性菌盖; 白色粉红色的; 这里有香的气味.		秋季	松树林	白色	一些人可能很生气.
 mycena_olivaceomarginata	棕色橄菌盖; 的边缘是橄棕色的.		夏季–秋季	草地	白色	
@@ -1076,7 +1076,7 @@ leccinum_cyaneobasileucum	奶油棕色菌盖; 在切割时,菌柄底蓝色; 在�
 meottomyces_dissimulans	小棕色菌盖; 树菌柄上的薄纤维环区域.		秋季	草原和森林边缘	褐色	
 russula_mustelina	棕色,厚肉菌盖; 坚固的白色肉; 味道是温和的.		夏季–秋季	山地树林	奶油色	
 butyriboletus_subappendiculatus	棕色菌盖,黄色的菌孔; 在切割时有点蓝色.		夏季–秋季	山地树林	橄榄褐色	
-ramaria_flava	色黄色,密集分支的珊瑚; 白色的底部.		夏季–秋季	宽叶树木和树木	带黄色	类似的黄色Ramaria物种可能会引起腹;很难区分这些物种.
+ramaria_flava	色黄色,密集分支的珊瑚; 白色的底部.		夏季–秋季	宽叶树木和树木	带黄色	类似的黄色Ramaria物种可能会引起腹;很难区分物种.
 bolbitius_coprophilus	粉红色棕色,粘的钟顶; 这是一个非常短暂的过程.		夏季–秋季	肥料和肥料土壤	锈褐色	
 hypocreopsis_rhododendri	棕色色,坚硬的身体像手指一样蔓延.; 非常罕见.		全年	大西洋海岸的子和红树枝	白色	
 scutiger_pes_caprae	厚厚的菌盖,有棕色的; 白色的菌孔.		夏季–秋季	树木	白色	
@@ -1090,12 +1090,12 @@ paxillus_rubicundulus	黄色棕色菌盖,带有卷入边缘; 流动的; 在树�
 paragalactinia_michelii	棕色的杯子; 破碎后会产生白色的牛奶,内部表面变成紫色.		夏季–秋季	宽叶树木	白色	
 lactarius_serifluus	棕色色菌盖; 含水,半透明的牛奶; 有点不愉快的气味.		夏季–秋季	宽叶树木,树下	奶油色	
 coprinopsis_melanthina	灰白色菌盖上的黑色; 在成熟时会溶解.		夏季–秋季	宽叶林中的木材和土壤	黑色	
-clitocybe_rivulosa	小小的草原,白色到淡粉红棕色的菌盖; 头顶上有白色,粉状,环状的斑点.	Marasmius oreades, Clitopilus prunulus, Collybia dealbata	夏季–秋季	草地,草,公园;通常在同一个地方 Marasmius oreades	白色	含有胡素;在1530分钟内会导致出汗,唾液,眼睛水和脉缓慢.已报告死亡.与可食用的仙女菌环香混 (Marasmius oreades).
-mutinus_ravenelii	粉红-红色,薄的角形身体; 尖端覆盖着恶臭的橄棕色子粘液,从一个白色的"蛋"中浮出.	Mutinus caninus, Phallus impudicus	夏季–秋季	木片,草花园,公园和森林边缘	孢子黏液（橄榄褐色）	它原产于北美,在欧洲和土耳其蔓延.
-stereum_ostrea	薄,皮质,风扇形的支架; 上面有色,带有棕灰色的条纹; 滑滑无孔的色下面.	Trametes versicolor, Stereum hirsutum	全年	大叶树的死树干和树枝	白色	它与火尾 (Trametes versicolor) 不同,在下面没有菌孔.
-mycosarcoma_maydis	玉米耳朵,菌柄和叶子上的灰白胀胆汁; 当它们成熟时,它们的内部会变成黑色粉状的体质量.	—	夏季	玉米植物 (耳朵,茎,叶子)	黑褐色	一种植物病原体.在墨西哥,年轻的胆汁被吃为"huitlacoche";成熟的粉状胆汁不被吃.
-hemitrichia_decipiens	粘菌 (myxomycete):在腐烂的木材上长13毫米的闪闪发光的橄黄色色,短菌柄,梨形菌群.	特里奇亚种,阿克里亚种	秋季–冬季	湿,腐烂的木材	黄橙色	这不是真正的真菌,而是粘菌 (Myxomycetes).
-lanmaoa_fragrans	黑色棕色栗子菌盖; 黄色的菌孔触摸时稍微蓝色; 黄色的菌柄,下面是红色的,向根部收缩; 果实味的气味.	Boletus 一种, Suillellus 一种	夏季–秋季	地中海树林,温暖的石灰土壤	橄榄褐色	一些蓝色子是有毒的,不要在没有专家证实的情况下食用.
+clitocybe_rivulosa	小小的草原,白色到淡粉红棕色的菌盖; 头顶上有白色,粉状,环状的斑点.	Marasmius oreades, Clitopilus prunulus, Collybia dealbata	夏季–秋季	草地,草,公园;通常在同一个地方 Marasmius oreades	白色	含有胡素;在1530分钟内会导致出汗,唾液,眼睛水和脉缓慢. 已报告死亡. 与可食用仙女菌环香混Marasmius oreades
+mutinus_ravenelii	粉红红色,薄的角形身体; 尖端覆盖着臭臭的橄棕色子粘液,从一个白色的"蛋"中出来.	Mutinus caninus, Phallus impudicus	夏季–秋季	木片,草花园,公园和森林边缘	孢子黏液（橄榄褐色）	它原产于北美,在欧洲和土耳其蔓延.
+stereum_ostrea	薄,皮质,风扇形的支架; 上面有色,带有色-棕色-灰色的条纹; 滑滑无孔的色下面.	Trametes versicolor, Stereum hirsutum	全年	大叶树的枯树干和树枝	白色	它与火尾 (Trametes versicolor) 不同,在下面没有菌孔.
+mycosarcoma_maydis	玉米耳朵,菌柄和叶子上的灰白胀胆汁; 当它们成熟时,它们的内部会变成黑色粉状的体质.	—	夏季	玉米植物 (耳朵,茎,叶子)	黑褐色	一种植物病原体.在墨西哥,年轻的胆汁被食用为"huitlacoche";成熟的粉状胆汁不被食用.
+hemitrichia_decipiens	粘菌 (myxomycete):在腐烂的木材上长13毫米的闪闪发光的橄黄色色,短菌柄,梨形菌群.	特里奇亚种类,阿克里亚种类	秋季–冬季	湿,腐烂的木材	黄橙色	这不是真正的真菌,而是粘菌 (Myxomycetes).
+lanmaoa_fragrans	黑色棕色栗子菌盖; 黄色的菌孔触摸时稍微蓝色; 黄色的菌柄,下面是红色的,向根部收缩; 果实味的气味.	Boletus 种类, Suillellus 种类	夏季–秋季	地中海树林,温暖的石灰土壤	橄榄褐色	一些蓝色子是有毒的,不要在没有专家证实的情况下食用.
 lachnum_virgineum	非常小的 (12毫米) 白色杯子,外面毛; 内部是白色的; 短子.	Lachnum属物种	春季–夏季	落落的枝子,子和死亡的植物残骸	白色	
-russula_adusta	硬菌盖,白色到灰棕色,随着年龄的增长变暗; 繁华的白色; 在切割时肉变得稍微粉红,然后变黑; 葡萄酒桶的气味.	Russula nigricans, Russula densifolia	夏季–秋季	松树林	白色	
+russula_adusta	硬菌盖,白色到灰棕色,随着年龄的增长变暗; 满满的白色; 在切割时肉变得稍微粉红,然后变黑; 葡萄酒桶的气味.	Russula nigricans, Russula densifolia	夏季–秋季	松树林	白色	
 metatrichia_floriformis	粘菌:在腐烂的木材上,小小的深红棕色菌柄状菌群; 当它们打开时,红色毛细节看起来像一朵花.	Metatrichia vesparia 类	秋季–冬季	湿,腐烂的木材	红褐色	这不是真正的真菌,而是粘菌 (Myxomycetes).

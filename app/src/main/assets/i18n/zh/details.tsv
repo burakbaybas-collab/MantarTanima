@@ -1,59 +1,59 @@
 id	features	compare	smell	taste	color_change	syndrome
 amanita_phalloides	菌盖是橄绿色,黄色绿色或淡绿色; 细细的半径纤维§白色的,不连接到菌柄上 (免费)§悬挂在上叶上的白色膜环§在白色的菌托包裹的像灯泡的底部§在叶树下,如树,树和栗子.	Agaricus campestris|在 Agaricus the 是粉红色,然后是巧克力棕色; 在菌柄底没有菌托§Russula virescens|Russula has没有菌环和没有菌托; 菌柄像一样破裂.§Amanita caesarea|在凯撒中,和菌柄是黄色的; 在死亡菌盖里,它们是白色的.	年轻时昏倒; 随着年龄的增长,甜蜜,腐烂的土豆气味	切勿品尝	不变色	AMATOKSIN
-amanita_verna	整个是白色的 (菌盖,,菌柄)§白色和自由的§菌柄上的白色膜环 (在旧标本中可能脱落)§白色菌托在菌柄底部; 它可能会留在土壤中,所以挖出来.§春季和夏季初,在树下	Agaricus campestris|Agaricus has 粉红棕色的,没有菌托,在草原上生长§Calocybe gambosa|圣乔治没有菌环,也没有轮.; 满满的和奶油; 强烈的粉味气味§红虫 (Leucoagaricus leucothites)|没有沃尔沃; 环沿着菌柄移动; 主要在秋季的草原上	微弱，不明显	切勿品尝	不变色（遇氢氧化钾不变黄）	AMATOKSIN
+amanita_verna	整个是白色的 (菌盖,,菌柄)§白色和自由的§菌柄上的白色膜环 (在旧标本中可能脱落)§白色菌托在菌柄底部; 它可能会留在土壤中,所以挖出来.§春季和夏季初,在树下	Agaricus campestris|Agaricus has 粉红棕色的,没有菌托,在草原上生长§Calocybe gambosa|圣乔治的没有菌环,也没有轮.; 满满的和奶油; 强烈的粉味气味§红虫 (Leucoagaricus leucothites)|没有沃尔沃; 环沿着菌柄移动; 主要在秋季的草地	微弱，不明显	切勿品尝	不变色（遇氢氧化钾不变黄）	AMATOKSIN
 amanita_virosa	完全是白色的; 年轻的菌盖尖,钟形§菌柄表面状,纤维化§撕裂,不规则的白色环§白色菌托在菌柄底部§在酸性土壤上的松树,松树和树	Agaricus arvensis|马有粉红棕色的,没有菌托,闻起来像菜.§Agaricus silvicola|从白色变成棕色,没有,闻起来像菜	微弱，令人不快	切勿品尝	菌盖遇氢氧化钾变黄	AMATOKSIN
-amanita_muscaria	菌盖红色或色,有白色 (雨可以洗掉它们)§和菌柄白色§树菌柄上的白色环§形菌柄底部,带有白色子的环	Amanita caesarea|凯撒有黄色的和菌柄,底部是整个白色的,顶部没有	不明显	切勿品尝	不变色	PANTERIN
+amanita_muscaria	菌盖红色或色,有白色 (雨可以洗掉它们)§和菌柄白色§树菌柄上的白色环§形菌柄底部,带有白色子的环	Amanita caesarea|凯撒有黄色的和菌柄,底部是整个白色的,顶上没有	不明显	切勿品尝	不变色	PANTERIN
 amanita_pantherina	菌盖是棕色的,有白色.§顶部边缘条纹§菌柄上的白色环,没有条纹§形菌柄底部,顶部有明显的边缘领	Amanita rubescens|在红色中,肉和伤口变得粉红红.; 菌环是条纹的; 是灰色的§Macrolepiota procera|雨有一个蛇皮模样的菌柄,一个可移动的菌环和没有菌托在底部	萝卜味	切勿品尝	不变色（不变红）	PANTERIN
 amanita_caesarea	菌盖色-红色,没有,条纹边缘§和菌柄黄色§树菌柄上的黄色环§在底部有一个大白色的菌托车§夏季–秋季; 在树和栗子下	Amanita muscaria|白色在头顶,白色和菌柄上; 有毒的§Amanita phalloides|在卵子阶段类似; 当切割时,内部是白色和绿色的; 致命的	宜人	略甜	不变色	
 amanita_rubescens	菌盖是粉红色棕色,有灰色子§肉和伤口变得粉红红§环条纹的上侧§圆柱状的菌柄底部,模糊的菌托	Amanita pantherina|没有红色,白色,菌环没有条纹; 有毒的	微弱	有毒的原料; 必须煮熟	切口和伤处变粉红色	
 amanita_proxima						PROXIMA
 agaricus_campestris	菌盖是白色的,丝色的§年轻时的是粉红色的,后来是巧克力棕色的§树菌柄上的薄环§没有沃尔沃在基础上§在草原和牧场上	Amanita verna / 病毒|总是保持白色.; 在底部的 volva; 致命的§Agaricus xanthodermus|干部底部在切割时变得黄色,闻起来像墨水/醇; 有毒的	宜人，蘑菇味	温和	不变色或略带粉色	
-agaricus_arvensis	菌盖是白色的,触摸时是黄色的§灰粉红色,后来变得深棕色§双,轮状的菌环在菌柄上§香的气味	Agaricus xanthodermus|干部底部在切割时变得黄色,油墨气味; 有毒的§Amanita virosa|白色的,在底部的菌托; 致命的	茴香 / 杏仁	宜人	触碰后略变黄（基部除外）	
+agaricus_arvensis	菌盖是白色的,触摸时是黄色的§灰粉红色,后来变得深棕色§双,轮状的菌环在菌柄上§香的气味	Agaricus xanthodermus|干部底部在切割时变得黄色,油墨气味; 有毒的§Amanita virosa|白色的,在底部; 致命的	茴香 / 杏仁	宜人	触碰后略变黄（基部除外）	
 agaricus_xanthodermus	菌盖白色,触摸时立即变黄§当切割时,菌柄底会变得明亮的黄色§油墨或醇的气味	Agaricus arvensis|香的气味; 在切割时,菌柄底不会变黄	墨水、苯酚味（加热后更浓）	切勿品尝	菌柄基部变铬黄色	GI
-macrolepiota_procera	大菌盖 (1030厘米) 中部黑色和棕色§长长的菌柄带有棕色的蛇皮图案§厚厚的双环可以沿着菌柄移动§没有沃尔沃在基础上	Lepiota brunneoincarnata|小 (25厘米),没有菌环; 致命的§Chlorophyllum molybdites|绿色的子印记,老的变得绿色; 有毒的§Amanita pantherina|底部有形边缘领,菌盖上有白色,固定菌环; 有毒的	坚果味	坚果味	不变色	
+macrolepiota_procera	大菌盖 (1030厘米) 中部有黑色的和棕色的§长长的菌柄带有棕色的蛇皮图案§厚厚的双环可以沿着菌柄移动§没有沃尔沃在基础上	Lepiota brunneoincarnata|小 (25厘米),没有菌环; 致命的§Chlorophyllum molybdites|绿色的子印记,老的变得绿色; 有毒的§Amanita pantherina|底部有形边缘领,菌盖上有白色,固定菌环; 有毒的	坚果味	坚果味	不变色	
 chlorophyllum_molybdites						GI_AGIR
-lepiota_brunneoincarnata	小菌盖 (25厘米) 覆盖着粉红色棕色的§在菌柄上没有明显的环.; 而不是一个状的带§白色和自由的§没有菌托在菌柄底部§草,公园,花园和森林边缘	Macrolepiota procera|雨非常大 (1030厘米),在菌柄上有一个厚的可移动菌环和蛇皮图案§Marasmius oreades|仙女菌环香没有,有远处的和坚固的,灵活的菌柄.	果香，宜人	切勿品尝	不变色	AMATOKSIN
+lepiota_brunneoincarnata	小菌盖 (25厘米) 覆盖着粉红色棕色的§在菌柄上没有明显的环.; 而不是一个状的带§白色和自由的§没有菌托在菌柄底部§草,公园,花园和森林边缘	Macrolepiota procera|雨非常大 (1030厘米),在菌柄上有一个厚的可移动菌环和蛇皮图案§Marasmius oreades|仙女菌环香没有,有远的,坚固的,灵活的菌柄.	果香，宜人	切勿品尝	不变色	AMATOKSIN
 lepiota_cristata						AMATOKSIN_SUPHE
-boletus_edulis	菌盖棕色,像面包.§菌孔,而不是下面的.; 年轻时是白色的,后来是黄色绿色的§厚厚的菌柄,上面有白色的网格图案§肉在切割时会保持白色.	Tylopilus felleus|菌孔变得粉红色,树菌柄上有深棕色的网; 非常苦§Rubroboletus satanas|红色的菌孔,菌柄上的红色网,切割时变成蓝色; 有毒的	宜人，蘑菇味	坚果味，略甜	不变色	
+boletus_edulis	菌盖棕色,像面包.§菌孔,而不是下面的.; 年轻时是白色的,后来是黄色绿色的§厚厚的菌柄,上面有白色的网格图案§肉在切割时会保持白色	Tylopilus felleus|菌孔变得粉红色,树菌柄上有深棕色的网; 非常苦§Rubroboletus satanas|红色的菌孔,菌柄上有红色的网,切割时会变成蓝色; 有毒的	宜人，蘑菇味	坚果味，略甜	不变色	
 rubroboletus_satanas						GI_AGIR
-cantharellus_cibarius	蛋黄黄色到色§厚厚的,分叉的山脊沿着菌柄而不是§肉色白色,纤维化,坚固§桃的气味§在土壤上,在树,树或松树下	Hygrophoropsis aurantiaca|更多的色; 薄,拥挤的真; 没有气味,软的肉§Omphalotus olearius|在木头或根上的群落中; 真正的尖的; 有毒的§Cortinarius orellanus|有生色的真; 致命的	杏子	温和，回味略辛辣	不变色	
-craterellus_tubaeformis	菌盖是棕色的,薄的,中心是压缩的§在下面没有,但浅,分叉的灰黄色的山脊§菌柄是黄色的,空洞的§秋季; 在树林中的茂木中	Cortinarius rubellus|致命的; 真正生的色,坚固的菌柄,香如卜	微弱，宜人	温和	不变色	
+cantharellus_cibarius	蛋黄黄色到色§厚厚的,分叉的山脊沿着菌柄而不是§肉色白色,纤维化,坚固§桃的气味§在土壤上,树,树或松树下	Hygrophoropsis aurantiaca|更多的色; 薄,拥挤的真; 没有气味,软的肉§Omphalotus olearius|在木头或根上的群落中; 真正的尖的; 有毒的§Cortinarius orellanus|有生色的真; 致命的	杏子	温和，回味略辛辣	不变色	
+craterellus_tubaeformis	菌盖是棕色的,薄的,中心是压缩的§在下面没有,但浅,分叉的灰黄色的山脊§菌柄是黄色的,空洞的§秋季; 在树林中的树中	Cortinarius rubellus|致命的; 真正的生的色,坚固的菌柄,香如卜	微弱，宜人	温和	不变色	
 omphalotus_olearius	亮色§确实,尖的在树菌柄上运行§在树根或木材上,例如橄树和树	Cantharellus cibarius|粗的脊柱,而不是.; 在土壤上单独生长; 桃的气味	宜人，不明显	切勿品尝	不变色	GI_AGIR
-lactarius_deliciosus	色,带有深色的同心区域§在切割时,胡卜-子奶流出§伤口和伤口随着时间的推移变得绿色.§树菌柄上有小小的坑§在松树下	Lactarius torminosus|白色牛奶; 长毛的菌盖边缘; 酸性和有毒性§Lactarius sanguifluus|葡萄酒红牛奶; 也可以食用§Paxillus involutus|没有牛奶.; 当触摸它们时,它们的变得棕色.; 可能是致命的.	略带果香	略甜，微苦	乳汁和伤处变绿	
+lactarius_deliciosus	色,带有深色的同心区域§在切割时,胡卜子牛奶流出§伤口和伤口随着时间的推移变得绿色.§树菌柄上有小小的坑§在松树下	Lactarius torminosus|白色牛奶; 长毛的菌盖边缘; 酸性和有毒性§Lactarius sanguifluus|葡萄酒红牛奶; 也可以食用§Paxillus involutus|没有牛奶; 当触摸它们时,它们的变得棕色.; 可能是致命的	略带果香	略甜，微苦	乳汁和伤处变绿	
 lactarius_sanguifluus	菌盖是色粉红色,带有微弱的区域§在切割时会流出葡萄酒红色到勃第色的牛奶§随着时间的推移,伤口变得绿色.§在松树下,在泥土上	Lactarius deliciosus|胡卜子牛奶; 也可以食用§Lactarius torminosus|白色的牛奶,毛边缘; 有毒的	略带果香	温和	乳汁和伤处变绿	
 lactarius_torminosus						GI
-russula_virescens	菌盖绿色,表面破碎成小块 (裂)§是白色的,脆的§没有菌环和没有沃尔沃§树菌柄是白色的,像水泥一样.	Amanita phalloides|树菌柄上的菌环和底部的轮; 菌盖是光滑的,没有裂纹; 致命的	微弱	宜人，坚果味	不变色	
+russula_virescens	菌盖绿色,表面破碎成小块 (裂)§是白色的,脆脆的§没有菌环和没有沃尔沃§树菌柄是白色的,像白一样.	Amanita phalloides|树菌柄上的菌环和底部的轮; 菌盖是光滑的,没有裂纹; 致命的	微弱	宜人，坚果味	不变色	
 russula_emetica						GI
 pleurotus_eryngii	菌盖棕色,有肉§在菌柄上流动§在地面上,在Eryngium等植物的根上.	Omphalotus olearius|色,在木头上; 有毒的	宜人	宜人	不变色	
 armillaria_mellea	菌盖是蜂蜜黄色的,中间有黑色的.§在木头或根上的大群§树菌柄上的白黄色环§白色的子印记	Galerina marginata|色子印花,单独或小组; 致命的§Hypholoma fasciculare|硫黄色,绿色的,非常苦; 有毒的	微弱	苦的原料; 必须煮得很好.	不变色	
-kuehneromyces_mutabilis	双色菌盖:白色的中心,黑暗的边缘 (在潮湿的情况下)§树菌柄在环下面是黑色和状的§在叶树的树菌柄上,	Galerina marginata|菌柄在环下面有银色的纤维,没有状; 致命的	宜人	温和	不变色	
-galerina_marginata	小菌盖 (15厘米),蜜色棕色; 随着它干燥而色.§菌柄上的薄膜环 (很快就消失了); 圆圈下面的银色纤维§腐烂棕色的子印记§在枯木上,主要是树§单独或小组	Kuehneromyces mutabilis|菌柄下部是黑色和状的; 在叶子的树上,§Armillaria mellea|蜂蜜真菌有白色的子印记,黑色状的菌盖,并成长成大群	面粉气味	切勿品尝	不变色	AMATOKSIN
-hypholoma_fasciculare	硫黄色菌盖§是绿色的黄色,后来是紫色的黑色§在木头上的大群	Armillaria mellea|白色的子印记,状的菌盖,白的§Kuehneromyces mutabilis|状的菌柄,双色菌盖,味道温和	微弱	极苦（勿品尝）	不变色	GI
-morchella_esculenta	菌盖是的,像一个蜂巢.§切成长线时,菌盖和菌柄形成一个空洞§菌盖连接到菌柄在它的下边缘§春季	Gyromitra esculenta|菌盖像一个大脑一样折叠; 室内; 致命的§Verpa bohemica|菌盖只挂在菌柄顶部,像子一样悬挂; 用棉质织物填充的菌柄	微弱，宜人	不可生食	不变色	
+kuehneromyces_mutabilis	两色菌盖:白色中心,暗色边缘 (潮湿时)§树菌柄在环下面是黑色和状的§在叶树的树菌柄上,	Galerina marginata|菌柄在环下面有银色的纤维,没有状; 致命的	宜人	温和	不变色	
+galerina_marginata	小菌盖 (15厘米),蜜色棕色; 随着它干燥而色.§菌柄上的薄膜环 (很快就消失了); 圆圈下面的银色纤维§色的子印记§在枯木上,主要是树§单独或小组	Kuehneromyces mutabilis|菌柄下部是黑色和状的; 在叶树上,§Armillaria mellea|蜂蜜真菌有白色的子印记,黑色状的菌盖,并成长成大群	面粉气味	切勿品尝	不变色	AMATOKSIN
+hypholoma_fasciculare	硫黄色菌盖§是绿色的黄色,后来是紫色的黑色§在木头上的大群	Armillaria mellea|白色的子印记,状的菌盖,白色的§Kuehneromyces mutabilis|状的菌柄,双色菌盖,淡淡的味道	微弱	极苦（勿品尝）	不变色	GI
+morchella_esculenta	菌盖有穴位,像网,像蜂巢.§切成长线时,菌盖和菌柄形成一个空洞§菌盖连接到菌柄在它的下边缘§春季	Gyromitra esculenta|菌盖像一个大脑一样折叠; 室内; 致命的§Verpa bohemica|菌盖只挂在菌柄顶部,像子一样悬挂; 用棉质织物填充的菌柄	微弱，宜人	不可生食	不变色	
 morchella_elata	菌盖是黑色的,垂直排列的坑§在长向切割时,内部只有一个空洞§春季; 燃烧的土壤,树木	Gyromitra esculenta|菌盖像一个大脑一样折叠; 室内; 致命的§Verpa bohemica|菌盖只固定在菌柄顶部; 用棉质织物填充的菌柄	微弱，宜人	不可生食	不变色	
-gyromitra_esculenta	菌盖像大脑一样折叠,红色棕色§当切成长边时,菌盖和菌柄是室的,内部是棉质的§菌柄短,厚,白色§春季; 在松树下,在沙土上	Morchella esculenta|在子里,菌盖像蜂巢一样.; 长向切割,菌盖和菌柄形成一个空洞	微弱	切勿品尝	不变色	GIROMITRIN
+gyromitra_esculenta	菌盖像大脑一样折叠,红色棕色§当切成长边时,菌盖和菌柄内有室,内面是棉花§菌柄短,厚,白色§春季; 在松树下,在沙土下	Morchella esculenta|在子里,菌盖像蜂巢一样.; 长向切割,菌盖和菌柄形成一个空洞	微弱	切勿品尝	不变色	GIROMITRIN
 verpa_bohemica						CIG_ZEHIRLI
 helvella_crispa						CIG_ZEHIRLI
-coprinus_comatus	菌盖很高,圆柱形,白色,状的§从白色变成粉红色,然后溶解成黑色墨水§菌柄是空洞的,有一个薄的环.§草地,路边	Coprinopsis atramentaria|没有的灰色菌盖; 含有酒精的毒性	微弱	温和	菌褶变黑并自溶成墨汁	
-coprinopsis_atramentaria	菌盖灰棕色,蛋形到钟形,没有§菌褶变黑并自溶成墨汁§在堆积的木头上,	Coprinus comatus|白色,高高的菌盖,有毛的; 没有酒精问题.	微弱	切勿品尝	菌褶化为黑色墨汁	KOPRIN
-calocybe_gambosa	头盖白色色,有肉§非常拥挤,白色的奶油§没有菌环和没有沃尔沃§粉末 (新鲜面团) 的明显气味§春季; 在草原和森林边缘的环形中	Inosperma erubescens|随着年龄的增长和损坏而变红的纤维菌盖; 变得棕色; 可能是致命的.§Entoloma sinuatum|变得粉红,粉红色的子印记; 导致严重中毒§Amanita verna|树菌柄上的菌环和底部的轮; 致命的	面粉味（新鲜面团）	面粉味	不变色	
-clitocybe_dealbata	白色粉状涂层的小菌盖§叶挤满,稍微沿着菌柄流下来§在草里,在圈子里	Marasmius oreades|遥远,厚厚的; 坚固,灵活的菌柄	面粉气味	切勿品尝	不变色	MUSKARIN
+coprinus_comatus	菌盖很高,圆柱形,白色,状的§从白色变成粉红色,然后溶解成黑色墨水§菌柄是空洞的,有一个薄的环§草地,路边	Coprinopsis atramentaria|没有的灰色菌盖; 含有酒精的毒性	微弱	温和	菌褶变黑并自溶成墨汁	
+coprinopsis_atramentaria	菌盖灰棕色,蛋形到钟形,没有§菌褶变黑并自溶成墨汁§在堆积的木头上,	Coprinus comatus|白色,高高的菌盖,有毛的; 没有酒精问题	微弱	切勿品尝	菌褶化为黑色墨汁	KOPRIN
+calocybe_gambosa	头盖白色色,有肉§非常拥挤,白色色§没有菌环和没有沃尔沃§粉末 (新鲜面团) 的明显气味§春季; 在草原和森林边缘的环形中	Inosperma erubescens|随着年龄的增长和损坏而变红的纤维菌盖; 变得棕色; 可能是致命的§Entoloma sinuatum|变得粉红色,粉红色的子印记; 导致严重中毒§Amanita verna|树菌柄上的菌环和底部的轮; 致命的	面粉味（新鲜面团）	面粉味	不变色	
+clitocybe_dealbata	白色粉状涂层的小菌盖§叶挤满,稍微沿着菌柄流下来§在草里,在圈子里	Marasmius oreades|遥远,厚厚的; 坚固的,灵活的菌柄	面粉气味	切勿品尝	不变色	MUSKARIN
 tricholoma_equestre	菌盖是黄色绿色的,中间有棕色的.§是明亮的硫黄色§沙松树林	Tricholoma sulphureum|完全是硫黄色的,闻起来像煤气.; 有毒的	面粉气味	切勿品尝	不变色	RABDOMIYOLIZ
 tricholoma_pardinum						GI_AGIR
 entoloma_sinuatum	菌盖灰色色,有肉,大§首先是黄色的,然后是粉红色的§粉红色的子印记§面粉气味	Calocybe gambosa|保持白色,白色的子印记; 在春天出现	面粉味（新鲜面团）	切勿品尝	不变色	GI_AGIR
 inosperma_erubescens	顶形,半径纤维,边缘分裂§随着年龄的增长和损坏而变红§变得棕色§春季–夏季; 在树和石灰树下	Calocybe gambosa|菌盖光滑,没有红色,白色,奶油味道	果香	切勿品尝	菌肉和伤处变红	MUSKARIN
-cortinarius_orellanus	色到生色,干燥,细毛状§厚的,远的,生的色§树菌柄上有蜘蛛网状的面 (cortina) 的痕迹§腐烂棕色的子印记§在树和树下	Cantharellus cibarius|香没有真正的.; 它的菌柄上有厚的脊柱,闻起来像子.	萝卜味	切勿品尝	不变色	ORELLANIN
-cortinarius_rubellus	菌盖色-棕色,中间有尖的§是生的色§菌柄上有黄色的条纹§在树林,湿的地方	Craterellus tubaeformis|冬季鱼有浅,分叉的脊柱而不是; 的灰黄色菌柄	萝卜味	切勿品尝	不变色	ORELLANIN
-paxillus_involutus	和毛的上限保证金§在菌柄上运行,很容易脱落§当被触摸时,它们的变得棕色§没有牛奶.; 树菌柄上没有菌环	Lactarius deliciosus|在切割时,沙牛奶菌盖会发出色的牛奶,后来变成绿色的; Paxillus has 没有牛奶	微酸	切勿品尝	菌褶和菌肉触碰后变深褐色	PAXILLUS
+cortinarius_orellanus	色到生色,干燥,细毛状§厚的,远的,生的色§树菌柄上有蜘蛛网状的面 (cortina) 的痕迹§色的子印记§在树和树下	Cantharellus cibarius|香没有真正的.; 它的菌柄上有厚的脊柱,闻起来像子.	萝卜味	切勿品尝	不变色	ORELLANIN
+cortinarius_rubellus	菌盖色-棕色,中间有尖的§是生的色§菌柄上有黄色的条纹§在树林,湿的地方	Craterellus tubaeformis|冬季鱼有浅,分叉的脊柱,而不是; 的灰黄色菌柄	萝卜味	切勿品尝	不变色	ORELLANIN
+paxillus_involutus	和毛的上限保证金§在菌柄上运行,很容易脱落§当被触摸时,它们的变得棕色§没有牛奶; 树菌柄上没有菌环	Lactarius deliciosus|在切割时,生牛奶出色的牛奶,后来变成绿色的牛奶; Paxillus has 没有牛奶	微酸	切勿品尝	菌褶和菌肉触碰后变深褐色	PAXILLUS
 hebeloma_crustuliniforme						GI
 mycena_pura						MUSKARIN
-marasmius_oreades	小菌盖,浅棕色到奶油色,中间凸§距离较远,厚厚的§菌柄薄,坚硬,灵活; 在扭曲时不会破裂.§在圈子里,在草里	Clitocybe dealbata|白色,粉状的菌盖; 拥挤的,轻轻地沿着菌柄运行; 含有马斯卡林§Lepiota brunneoincarnata|状菌盖,菌柄上有状带; 致命的	苦杏仁 / 新鲜锯末	宜人	不变色	
+marasmius_oreades	小菌盖,浅棕色到奶油色,中间有一个§距离较远,厚厚的§菌柄薄,坚硬,灵活; 在扭曲时不会破裂.§在圈子里,在草里	Clitocybe dealbata|白色,粉状的菌盖; 拥挤的,轻轻地沿着菌柄运行; 含有马斯卡林§Lepiota brunneoincarnata|状菌盖,树菌柄有状带; 致命的	苦杏仁 / 新鲜锯末	宜人	不变色	
 scleroderma_citrinum						GI
 amanita_gemmata						PANTERIN
 agaricus_moelleri						GI
 leucocoprinus_birnbaumii						GI
 echinoderma_asperum						GI
-craterellus_lutescens	菌盖是棕色的,薄的,有波纹边缘§下面色粉红色,几乎光滑或略有纹§树菌柄是明亮的色黄色,空洞的§湿的树木	Cortinarius rubellus|致命的; 真正生的色,坚固的菌柄,香如卜	果香	温和	不变色	
+craterellus_lutescens	菌盖是棕色的,薄的,有波纹边缘§下面色粉红色,几乎光滑或略有纹§树菌柄是明亮的色黄色,空洞的§湿的树木	Cortinarius rubellus|致命的; 真正的生的色,坚固的菌柄,香如卜	果香	温和	不变色	
 ramaria_formosa						GI
 lactarius_zonarius						GI
 lactarius_chrysorrheus						GI
@@ -90,7 +90,7 @@ hebeloma_sinapizans						GI
 lepiota_clypeolaria						AMATOKSIN_SUPHE
 pluteus_salicinus						PSIKOAKTIF
 lepiota_magnispora						AMATOKSIN_SUPHE
-lepiota_subincarnata	小菌盖 (24厘米) 有小粉红色棕色的§没有菌环.; 状的菌柄§白色的,自由§草地和森林边缘	Marasmius oreades|仙女菌环香没有,远处厚厚的和坚固的,灵活的菌柄	果香	切勿品尝	不变色	AMATOKSIN
+lepiota_subincarnata	小菌盖 (24厘米) 有小粉红色棕色的§没有菌环; 状的菌柄§白色的,自由§草地和森林边缘	Marasmius oreades|仙女环香没有,远处厚厚的和坚固的,灵活的菌柄	果香	切勿品尝	不变色	AMATOKSIN
 scleroderma_polyrhizum						GI
 tricholoma_sejunctum						GI
 rubroboletus_rhodoxanthus						GI
@@ -132,7 +132,7 @@ entoloma_conferendum						GI
 entoloma_hirtipes						GI
 entoloma_lividoalbum						GI
 entoloma_sepium						GI
-lepiota_castanea	小菌盖 (14厘米) 带有栗色棕色的§干部底部有棕色的,没有菌环§白色,随着年龄的增长变黄§在叶子中	Lepiota cristata|它甚至更有毒.; 白色菌盖上的红色棕色,带着一个环和尖的气味	略带果香	切勿品尝	不变色	AMATOKSIN
+lepiota_castanea	小菌盖 (14厘米) 带有棕色的子§干部底部有棕色的,没有菌环§白色,随着年龄的增长变黄§在叶子中	Lepiota cristata|它甚至更有毒.; 白色菌盖上的红色棕色,带着一个环和尖的气味	略带果香	切勿品尝	不变色	AMATOKSIN
 lepiota_boudieri						AMATOKSIN_SUPHE
 lepiota_erminea						AMATOKSIN_SUPHE
 lepiota_grangei						AMATOKSIN_SUPHE
@@ -242,4 +242,4 @@ phaeolepiota_aurea						GI
 cudonia_circinans						GI
 russula_betularum						GI
 paxillus_rubicundulus						PAXILLUS
-clitocybe_rivulosa	当它干燥时,小白色的菌盖带有环状的粉状斑点§叶挤满,稍微沿着菌柄流下来§在草上,通常与仙女菌环香一起	Marasmius oreades|遥远,厚厚的; 坚固,灵活的菌柄	面粉气味	切勿品尝	不变色	MUSKARIN
+clitocybe_rivulosa	当它干燥时,小白色的菌盖带有环状的粉状斑点§叶挤满,稍微沿着菌柄流下来§在草上,通常与仙女菌环香一起	Marasmius oreades|遥远,厚厚的; 坚固的,灵活的菌柄	面粉气味	切勿品尝	不变色	MUSKARIN
