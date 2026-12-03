@@ -123,30 +123,38 @@ fun LanguageSwitchOverlay() {
         exit = androidx.compose.animation.fadeOut(androidx.compose.animation.core.tween(380)),
     ) {
         val lang = I18n.LANGS.firstOrNull { it.first == shown }
-        Column(
-            Modifier
-                .fillMaxSize()
-                .background(Color(0xFF2E6B3A))
-                .clickable(enabled = false) {},
-            verticalArrangement = Arrangement.Center,
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            // Logo: yeşil zeminde seçilsin diye krem rengi yuvarlak içinde
+        // Ana sayfayla aynı zemin: orman fotoğrafı + açık krem perde
+        androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().clickable(enabled = false) {}) {
+            Image(
+                painterResource(R.drawable.bg_forest), contentDescription = null,
+                contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize(),
+            )
             androidx.compose.foundation.layout.Box(
-                Modifier
-                    .size(128.dp)
-                    .clip(CircleShape)
-                    .background(Color(0xFFF6F1E7)),
-                contentAlignment = Alignment.Center,
+                Modifier.fillMaxSize().background(
+                    androidx.compose.ui.graphics.Brush.verticalGradient(
+                        0f to Color(0xF2FBF8F2), 0.55f to Color(0xCCFBF8F2), 1f to Color(0x66FBF8F2),
+                    )
+                )
+            )
+            Column(
+                Modifier.fillMaxSize(),
+                verticalArrangement = Arrangement.Center,
+                horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Image(painterResource(R.drawable.logo_mark), contentDescription = "FungiLens", modifier = Modifier.size(100.dp))
+                // Logo: çerçevesiz, zeminsiz; altında iki renkli FungiLens yazısı (ana sayfadaki gibi)
+                Image(painterResource(R.drawable.logo_mark), contentDescription = "FungiLens", modifier = Modifier.size(130.dp))
+                Text(
+                    androidx.compose.ui.text.buildAnnotatedString {
+                        pushStyle(androidx.compose.ui.text.SpanStyle(color = Color(0xFF17502A))); append("Fungi"); pop()
+                        pushStyle(androidx.compose.ui.text.SpanStyle(color = Color(0xFF4E9A2F))); append("Lens"); pop()
+                    },
+                    fontSize = 44.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 48.sp,
+                )
+                Spacer(Modifier.height(36.dp))
+                Text(lang?.third ?: "🌐", fontSize = 56.sp)
+                Spacer(Modifier.height(10.dp))
+                Text(lang?.second ?: "", fontSize = 22.sp, fontWeight = FontWeight.Bold, color = Color(0xFF17502A))
             }
-            Spacer(Modifier.height(22.dp))
-            Text(lang?.third ?: "🌐", fontSize = 56.sp)
-            Spacer(Modifier.height(14.dp))
-            Text(lang?.second ?: "", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Color.White)
-            Spacer(Modifier.height(6.dp))
-            Text("FungiLens", fontSize = 14.sp, color = Color.White.copy(alpha = 0.7f))
         }
     }
 }
