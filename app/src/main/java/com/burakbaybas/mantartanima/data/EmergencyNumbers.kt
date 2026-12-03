@@ -72,7 +72,7 @@ object EmergencyNumbers {
     var current by mutableStateOf(Numbers("", "112", null))
         private set
 
-    private fun numbersFor(iso: String): Numbers {
+    internal fun numbersFor(iso: String): Numbers {
         val c = iso.uppercase(Locale.ROOT)
         return Numbers(c, EMERGENCY[c] ?: "112", POISON[c])
     }

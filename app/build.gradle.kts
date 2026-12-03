@@ -36,6 +36,10 @@ android {
     buildFeatures {
         compose = true
     }
+    testOptions {
+        // Birim testlerde Android sınıflarının boş gövdeleri hata vermesin (testler Android'e dokunmaz)
+        unitTests.isReturnDefaultValues = true
+    }
     androidResources {
         // TFLite modeli sıkıştırılmamalı, yoksa belleğe eşlenemez
         noCompress += "tflite"
@@ -56,4 +60,5 @@ dependencies {
     implementation(libs.coil.compose)
     implementation(libs.tensorflow.lite)
     debugImplementation(libs.androidx.ui.tooling)
+    testImplementation("junit:junit:4.13.2")
 }
