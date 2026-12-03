@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Context
 import android.graphics.BitmapFactory
 import androidx.compose.foundation.BorderStroke
@@ -99,16 +100,16 @@ fun ExamplePhotos(speciesId: String) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Outlined.PhotoLibrary, null, tint = Color(0xFF2E7D32), modifier = Modifier.size(22.dp))
                 Spacer(Modifier.width(8.dp))
-                Text("Bu türün örnek fotoğrafları", fontWeight = FontWeight.Bold, color = Color(0xFF1F2A22), fontSize = 17.sp)
+                Text(t("Bu türün örnek fotoğrafları"), fontWeight = FontWeight.Bold, color = Color(0xFF1F2A22), fontSize = 17.sp)
             }
             Spacer(Modifier.height(2.dp))
-            Text("Kendi mantarınızla karşılaştırmak için dokunup büyütün.", fontSize = 13.sp, color = Color(0xFF5F6660))
+            Text(t("Kendi mantarınızla karşılaştırmak için dokunup büyütün."), fontSize = 13.sp, color = Color(0xFF5F6660))
             Spacer(Modifier.height(10.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 images.forEachIndexed { i, img ->
                     if (img != null) {
                         Image(
-                            img, contentDescription = "Örnek fotoğraf ${i + 1}", contentScale = ContentScale.Crop,
+                            img, contentDescription = t("Örnek fotoğraf {0}", i + 1), contentScale = ContentScale.Crop,
                             modifier = Modifier.weight(1f).aspectRatio(1f).clip(RoundedCornerShape(10.dp))
                                 .clickable { open = i },
                         )
@@ -188,7 +189,7 @@ fun SpeciesPhotosDialog(species: Species, onDismiss: () -> Unit) {
             EdibilityBadge(species.edibility)
             Spacer(Modifier.height(12.dp))
             if (images.none { it != null }) {
-                Text("Bu tür için örnek fotoğraf yok.", fontSize = 14.sp, color = Color(0xFF5F6660))
+                Text(t("Bu tür için örnek fotoğraf yok."), fontSize = 14.sp, color = Color(0xFF5F6660))
             } else {
                 images.getOrNull(sel)?.let { img ->
                     Image(img, null, contentScale = ContentScale.Crop,
@@ -201,7 +202,7 @@ fun SpeciesPhotosDialog(species: Species, onDismiss: () -> Unit) {
                     images.forEachIndexed { i, img ->
                         if (img != null) {
                             Image(
-                                img, "Örnek fotoğraf ${i + 1}", contentScale = ContentScale.Crop,
+                                img, t("Örnek fotoğraf {0}", i + 1), contentScale = ContentScale.Crop,
                                 modifier = Modifier.weight(1f).aspectRatio(1f).clip(RoundedCornerShape(8.dp))
                                     .border(if (i == sel) 3.dp else 0.dp, Color(0xFF2E7D32), RoundedCornerShape(8.dp))
                                     .clickable { sel = i },
@@ -214,7 +215,7 @@ fun SpeciesPhotosDialog(species: Species, onDismiss: () -> Unit) {
             SpeciesInfo(species)
             Spacer(Modifier.height(10.dp))
             TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) {
-                Text("Kapat", color = Color(0xFF17502A), fontWeight = FontWeight.Bold)
+                Text(t("Kapat"), color = Color(0xFF17502A), fontWeight = FontWeight.Bold)
             }
         }
     }
@@ -231,22 +232,18 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
     }
     Dialog(onDismissRequest = onDismiss) {
         Column(Modifier.clip(RoundedCornerShape(18.dp)).background(Color.White).padding(16.dp)) {
-            Text("Kaynaklar ve lisanslar", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
+            Text(t("Kaynaklar ve lisanslar"), fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
             Spacer(Modifier.height(8.dp))
             Text(
-                "Mantarların Türkçe isimlendirmesinde mantarliyasam.com adresinden yararlanılmıştır.",
+                t("Mantarların Türkçe isimlendirmesinde mantarliyasam.com adresinden yararlanılmıştır."),
                 fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF17502A), lineHeight = 18.sp,
                 modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp),
             )
             Spacer(Modifier.height(10.dp))
-            Text("Fotoğraflar", fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF17502A))
+            Text(t("Fotoğraflar"), fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF17502A))
             Spacer(Modifier.height(4.dp))
             Text(
-                "Türlerin örnek fotoğrafları iNaturalist kullanıcılarına aittir ve Creative Commons lisanslarıyla " +
-                    "kullanılmaktadır: CC0 (kamu malı), CC BY 4.0 (atıf) ve CC BY-NC 4.0 (atıf, ticari olmayan kullanım). " +
-                    "Fotoğraflar uygulamaya sığması için mantarın çevresinden kırpılmış, küçültülmüş ve sıkıştırılmıştır; başka bir değişiklik yapılmamıştır. " +
-                    "Lisans metinleri: creativecommons.org/licenses/by/4.0, creativecommons.org/licenses/by-nc/4.0, " +
-                    "creativecommons.org/publicdomain/zero/1.0. Kaynak: inaturalist.org",
+                t("Türlerin örnek fotoğrafları iNaturalist kullanıcılarına aittir ve Creative Commons lisanslarıyla kullanılmaktadır: CC0 (kamu malı), CC BY 4.0 (atıf) ve CC BY-NC 4.0 (atıf, ticari olmayan kullanım). Fotoğraflar uygulamaya sığması için mantarın çevresinden kırpılmış, küçültülmüş ve sıkıştırılmıştır; başka bir değişiklik yapılmamıştır. Lisans metinleri: creativecommons.org/licenses/by/4.0, creativecommons.org/licenses/by-nc/4.0, creativecommons.org/publicdomain/zero/1.0. Kaynak: inaturalist.org"),
                 fontSize = 13.sp, color = Color(0xFF33373D), lineHeight = 18.sp,
             )
             Spacer(Modifier.height(10.dp))
@@ -260,7 +257,7 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
                 }
             }
             TextButton(onClick = onDismiss, modifier = Modifier.align(Alignment.End)) {
-                Text("Kapat", color = Color(0xFF17502A), fontWeight = FontWeight.Bold)
+                Text(t("Kapat"), color = Color(0xFF17502A), fontWeight = FontWeight.Bold)
             }
         }
     }
@@ -283,8 +280,8 @@ private fun SpeciesInfo(species: Species) {
         Spacer(Modifier.height(8.dp))
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFFBE9E7)).padding(10.dp)) {
             Text(syn.title, fontWeight = FontWeight.Bold, color = Color(0xFF8C1D18), fontSize = 14.sp)
-            if (syn.toxin.isNotBlank()) Text("Zehir: ${syn.toxin}", fontSize = 13.sp, color = text)
-            if (syn.onset.isNotBlank()) Text("Belirtiler başlar: ${syn.onset}", fontSize = 13.sp, color = text)
+            if (syn.toxin.isNotBlank()) Text(t("Zehir: {0}", syn.toxin), fontSize = 13.sp, color = text)
+            if (syn.onset.isNotBlank()) Text(t("Belirtiler başlar: {0}", syn.onset), fontSize = 13.sp, color = text)
         }
     }
     if (species.note.isNotBlank()) {
@@ -294,21 +291,21 @@ private fun SpeciesInfo(species: Species) {
     }
     d?.features?.takeIf { it.isNotEmpty() }?.let { feats ->
         Spacer(Modifier.height(10.dp))
-        Text("Ayırt edici özellikler", fontWeight = FontWeight.Bold, color = green, fontSize = 15.sp)
+        Text(t("Ayırt edici özellikler"), fontWeight = FontWeight.Bold, color = green, fontSize = 15.sp)
         feats.forEach { Text("• $it", fontSize = 13.sp, color = text, lineHeight = 18.sp) }
     }
     val rows = buildList {
-        tax?.let { t -> if (t.family.isNotBlank()) add("Aile" to t.family) }
-        if (species.season.isNotBlank()) add("Sezon" to species.season)
-        if (species.habitat.isNotBlank()) add("Habitat" to species.habitat)
-        if (species.sporePrint.isNotBlank()) add("Spor izi" to species.sporePrint)
-        d?.smell?.takeIf { it.isNotBlank() }?.let { add("Koku" to it) }
-        d?.taste?.takeIf { it.isNotBlank() }?.let { add("Tat" to it) }
-        d?.colorChange?.takeIf { it.isNotBlank() }?.let { add("Renk değişimi" to it) }
+        tax?.let { tx -> if (tx.family.isNotBlank()) add(t("Aile") to tx.family) }
+        if (species.season.isNotBlank()) add(t("Sezon") to species.season)
+        if (species.habitat.isNotBlank()) add(t("Habitat") to species.habitat)
+        if (species.sporePrint.isNotBlank()) add(t("Spor izi") to species.sporePrint)
+        d?.smell?.takeIf { it.isNotBlank() }?.let { add(t("Koku") to it) }
+        d?.taste?.takeIf { it.isNotBlank() }?.let { add(t("Tat") to it) }
+        d?.colorChange?.takeIf { it.isNotBlank() }?.let { add(t("Renk değişimi") to it) }
     }
     if (rows.isNotEmpty()) {
         Spacer(Modifier.height(10.dp))
-        Text("Temel Bilgiler", fontWeight = FontWeight.Bold, color = green, fontSize = 15.sp)
+        Text(t("Temel Bilgiler"), fontWeight = FontWeight.Bold, color = green, fontSize = 15.sp)
         Spacer(Modifier.height(4.dp))
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).border(1.dp, Color(0xFFDDE5D8), RoundedCornerShape(10.dp))) {
             rows.forEachIndexed { i, (k, v) ->

@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.material.icons.filled.Call
@@ -114,10 +115,10 @@ fun ResultScreen(
         containerColor = Color.Transparent,
         topBar = {
             TopAppBar(
-                title = { Text("Sonuç", fontWeight = FontWeight.Bold) },
+                title = { Text(t("Sonuç"), fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Geri")
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = t("Geri"))
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
@@ -165,9 +166,8 @@ fun ResultScreen(
                 mismatch != null -> item { MismatchCard(mismatch) }
                 noMushroom != null -> item {
                     InfoCard(
-                        "Fotoğraflarda mantar algılanamadı " +
-                            "(${noMushroom.totalPhotos} fotoğraftan ${noMushroom.mushroomPhotos} tanesinde mantar görüldü). " +
-                            "Mantarı yakından, kadrajı dolduracak şekilde ve iyi ışıkta yeniden çekin."
+                        t("Fotoğraflarda mantar algılanamadı ({0} fotoğraftan {1} tanesinde mantar görüldü). ", noMushroom.totalPhotos, noMushroom.mushroomPhotos) +
+                            t("Mantarı yakından, kadrajı dolduracak şekilde ve iyi ışıkta yeniden çekin.")
                     )
                 }
                 predictions == null -> item {
@@ -177,11 +177,10 @@ fun ResultScreen(
                 }
                 isDemo -> item {
                     InfoCard(
-                        "Tanıma modeli henüz eklenmedi. Üç fotoğraf alındı; " +
-                            "model eklendiğinde veri tabanıyla karşılaştırma sonuçları burada görünecek."
+                        t("Tanıma modeli henüz eklenmedi. Üç fotoğraf alındı; model eklendiğinde veri tabanıyla karşılaştırma sonuçları burada görünecek.")
                     )
                 }
-                predictions.isEmpty() -> item { InfoCard("Bu fotoğraflar için tahmin üretilemedi.") }
+                predictions.isEmpty() -> item { InfoCard(t("Bu fotoğraflar için tahmin üretilemedi.")) }
                 else -> {
                     val shown = predictions.filterIndexed { i, p -> i == 0 || p.confidence >= MIN_SHOWN }
                     // Hüküm kutusu yalnızca kartta yazmayan önemli bir bilgi varsa gösterilir:
@@ -195,7 +194,7 @@ fun ResultScreen(
                     if (unknown) {
                         item {
                             Text(
-                                "Düşük olasılıklı tahminler (yalnızca fikir için)",
+                                t("Düşük olasılıklı tahminler (yalnızca fikir için)"),
                                 style = MaterialTheme.typography.titleSmall, color = Color(0xFF6B7280),
                             )
                         }
@@ -214,11 +213,11 @@ fun ResultScreen(
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     if (!fromHistory) {
                         OutlinedButton(onClick = onBack, modifier = Modifier.weight(1f)) {
-                            Text("Fotoğrafları değiştir")
+                            Text(t("Fotoğrafları değiştir"))
                         }
                     }
                     OutlinedButton(onClick = onStartOver, modifier = Modifier.weight(1f)) {
-                        Text("Yeni tanıma")
+                        Text(t("Yeni tanıma"))
                     }
                 }
             }
@@ -247,7 +246,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             ) {
                 Column(Modifier.weight(1f)) {
                     Text(
-                        (if (unknown) "${rank + 1}. " else if (rank == 0) "En olası: " else "${rank + 1}. olasılık: ") +
+                        (if (unknown) "${rank + 1}. " else if (rank == 0) t("En olası: ") else t("{0}. olasılık: ", rank + 1)) +
                             (species?.latinName ?: prediction.label),
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
@@ -269,7 +268,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                 if (species != null) {
                     Icon(
                         if (expanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
-                        contentDescription = if (expanded) "Daralt" else "Ayrıntılar",
+                        contentDescription = if (expanded) "Daralt" else t("Ayrıntılar"),
                     )
                 }
             }
@@ -287,7 +286,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             if (species != null && !expanded) {
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    "Ayrıntılar için dokunun",
+                    t("Ayrıntılar için dokunun"),
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.clickable { expanded = true },
@@ -308,7 +307,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                     Icon(Icons.Filled.Warning, contentDescription = null, tint = Color(0xFF9A5B00), modifier = Modifier.size(20.dp))
                     Spacer(Modifier.width(8.dp))
                     Column {
-                        Text("Tanınmayan benzer türler", style = MaterialTheme.typography.labelLarge,
+                        Text(t("Tanınmayan benzer türler"), style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.Bold, color = Color(0xFF7A4600))
                         Text(msg, style = MaterialTheme.typography.bodySmall, color = Color(0xFF7A4600))
                     }
@@ -338,7 +337,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                     Spacer(Modifier.width(8.dp))
                     Column {
                         Text(
-                            if (dangerous) "Zehirlilik" else "Önemli not",
+                            if (dangerous) "Zehirlilik" else t("Önemli not"),
                             style = MaterialTheme.typography.labelLarge,
                             fontWeight = FontWeight.Bold,
                             color = fg,
@@ -357,26 +356,26 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Outlined.Info, null, tint = Color(0xFF1B5E2E), modifier = Modifier.size(20.dp))
                 Spacer(Modifier.width(8.dp))
-                Text("Temel Bilgiler", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                Text(t("Temel Bilgiler"), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.height(6.dp))
             val taxonomy = TaxonomyCatalog.forSpecies(LocalContext.current, species.id)
             val rows = buildList {
-                taxonomy?.let { t ->
-                    add("Alem" to (if (t.kingdom == "Fungi") "Mantarlar – Fungi" else t.kingdom))
-                    add("Bölüm" to t.phylum)
-                    add("Sınıf" to t.klass)
-                    add("Takım" to t.order)
-                    add("Aile" to t.family)
+                taxonomy?.let { tx ->
+                    add(t("Alem") to (if (tx.kingdom == "Fungi") t("Mantarlar – Fungi") else tx.kingdom))
+                    add(t("Bölüm") to tx.phylum)
+                    add(t("Sınıf") to tx.klass)
+                    add(t("Takım") to tx.order)
+                    add(t("Aile") to tx.family)
                 }
-                add("Cins" to species.latinName.substringBefore(' '))
-                add("Sezon" to species.season)
-                add("Habitat" to species.habitat)
-                add("Spor izi" to species.sporePrint)
+                add(t("Cins") to species.latinName.substringBefore(' '))
+                add(t("Sezon") to species.season)
+                add(t("Habitat") to species.habitat)
+                add(t("Spor izi") to species.sporePrint)
                 species.details?.let { d ->
-                    add("Koku" to d.smell)
-                    add("Tat" to d.taste)
-                    add("Renk değişimi" to d.colorChange)
+                    add(t("Koku") to d.smell)
+                    add(t("Tat") to d.taste)
+                    add(t("Renk değişimi") to d.colorChange)
                 }
             }.filter { it.second.isNotBlank() }
             Column(
@@ -394,7 +393,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                             .padding(horizontal = 12.dp, vertical = 8.dp),
                         verticalAlignment = Alignment.Top,
                     ) {
-                        Text("Benzer türler", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold,
+                        Text(t("Benzer türler"), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold,
                             modifier = Modifier.width(104.dp))
                         Column(Modifier.weight(1f)) {
                             species.lookalikes.forEach { SpeciesLink(it) }
@@ -426,20 +425,20 @@ private fun PoisoningBox(sy: Syndrome) {
             Text(sy.title, color = red, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleSmall)
         }
         Spacer(Modifier.height(6.dp))
-        PoisonLine("Zehir", sy.toxin)
-        PoisonLine("Belirtiler başlar", sy.onset)
-        PoisonLine("Belirtiler", sy.symptoms)
-        PoisonLine("İlk yardım", "Belirtileri beklemeden 112'yi arayın; Ulusal Zehir Danışma Merkezi 114. " +
-            "Kalan mantarı ve yemek artığını saklayın, aynı yemeği yiyen herkes başvursun. Kendiliğinizden kusturmaya çalışmayın.")
+        PoisonLine(t("Zehir"), sy.toxin)
+        PoisonLine(t("Belirtiler başlar"), sy.onset)
+        PoisonLine(t("Belirtiler"), sy.symptoms)
+        PoisonLine(t("İlk yardım"), t("Belirtileri beklemeden 112'yi arayın; Ulusal Zehir Danışma Merkezi 114. Kalan mantarı ve yemek artığını saklayın, aynı yemeği yiyen herkes başvursun. Kendiliğinizden kusturmaya çalışmayın."))
         Spacer(Modifier.height(6.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            listOf("112", "114").forEach { n ->
+            // 114 yalnızca Türkiye'deki Ulusal Zehir Danışma Merkezi; diğer dillerde yalnızca 112 gösterilir
+            (if (com.burakbaybas.mantartanima.data.I18n.lang == "tr") listOf("112", "114") else listOf("112")).forEach { n ->
                 OutlinedButton(onClick = {
                     runCatching { context.startActivity(Intent(Intent.ACTION_DIAL, Uri.parse("tel:$n"))) }
                 }) {
                     Icon(Icons.Filled.Call, null, Modifier.size(18.dp), tint = red)
                     Spacer(Modifier.width(6.dp))
-                    Text(if (n == "112") "112'yi ara" else "114'ü ara", color = red)
+                    Text(if (n == "112") t("112'yi ara") else t("114'ü ara"), color = red)
                 }
             }
         }
@@ -462,7 +461,7 @@ private fun FeatureChecklist(id: String, features: List<String>) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Icon(Icons.Outlined.Checklist, null, tint = Color(0xFF1B5E2E), modifier = Modifier.size(20.dp))
         Spacer(Modifier.width(8.dp))
-        Text("Ayırt edici özellikler", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+        Text(t("Ayırt edici özellikler"), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
     }
     Spacer(Modifier.height(4.dp))
     features.forEach { f ->
@@ -481,7 +480,7 @@ private fun CompareSection(items: List<Pair<String, String>>) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Icon(Icons.AutoMirrored.Outlined.CompareArrows, null, tint = Color(0xFF1B5E2E), modifier = Modifier.size(20.dp))
         Spacer(Modifier.width(8.dp))
-        Text("Karıştırılabilecek türler", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+        Text(t("Karıştırılabilecek türler"), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
     }
     Spacer(Modifier.height(6.dp))
     Column(
@@ -515,7 +514,7 @@ private fun SpeciesLink(text: String) {
             color = Color(0xFF1B5E2E), textDecoration = TextDecoration.Underline, modifier = Modifier.weight(1f, fill = false),
         )
         Spacer(Modifier.width(6.dp))
-        Icon(Icons.Outlined.PhotoLibrary, "Fotoğrafları göster", tint = Color(0xFF1B5E2E), modifier = Modifier.size(16.dp))
+        Icon(Icons.Outlined.PhotoLibrary, t("Fotoğrafları göster"), tint = Color(0xFF1B5E2E), modifier = Modifier.size(16.dp))
     }
     if (open) SpeciesPhotosDialog(target) { open = false }
 }
@@ -583,41 +582,37 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
     }
     return when {
         e == Edibility.DEADLY -> V(
-            "ÖLÜMCÜL ZEHİRLİ – kesinlikle yemeyin",
-            if (low) "Model tam emin değil, ancak bu mantarı kesinlikle tüketmeyin."
-            else "Bu mantarı kesinlikle tüketmeyin. Zehirlenme şüphesinde 112'yi arayın.",
+            t("ÖLÜMCÜL ZEHİRLİ – kesinlikle yemeyin"),
+            if (low) t("Model tam emin değil, ancak bu mantarı kesinlikle tüketmeyin.")
+            else t("Bu mantarı kesinlikle tüketmeyin. Zehirlenme şüphesinde 112'yi arayın."),
             Edibility.DEADLY, st(Edibility.DEADLY).color, st(Edibility.DEADLY).background, st(Edibility.DEADLY).border)
         e == Edibility.POISONOUS -> V(
-            "ZEHİRLİ – yemeyin",
-            if (low) "Model tam emin değil, ancak bu mantarı tüketmeyin."
-            else "Tüketilmemelidir; sağlık açısından zararlı etkiler oluşturabilir.",
+            t("ZEHİRLİ – yemeyin"),
+            if (low) t("Model tam emin değil, ancak bu mantarı tüketmeyin.")
+            else t("Tüketilmemelidir; sağlık açısından zararlı etkiler oluşturabilir."),
             Edibility.POISONOUS, st(Edibility.POISONOUS).color, st(Edibility.POISONOUS).background, st(Edibility.POISONOUS).border)
         deadlyOthers.isNotEmpty() -> V(
-            "ÖLÜMCÜL TÜRLERLE KARIŞABİLİR – yemeyin",
-            "Olası sonuçlar arasında ölümcül zehirli " + deadlyOthers.joinToString(", ") { it.displayName } +
-                " de var. Bir uzmana gösterin.",
+            t("ÖLÜMCÜL TÜRLERLE KARIŞABİLİR – yemeyin"),
+            t("Olası sonuçlar arasında ölümcül zehirli {0} de var. Bir uzmana gösterin.", deadlyOthers.joinToString(", ") { it.displayName }),
             Edibility.DEADLY, st(Edibility.DEADLY).color, st(Edibility.DEADLY).background, st(Edibility.DEADLY).border)
         veryLow -> V(
-            "TANINAMADI – yemeyin",
-            "Bu mantar veri tabanında olmayabilir ya da fotoğraflar yeterince net değil. " +
-                "Yakından ve iyi ışıkta yeniden çekin.",
+            t("TANINAMADI – yemeyin"),
+            t("Bu mantar veri tabanında olmayabilir ya da fotoğraflar yeterince net değil. Yakından ve iyi ışıkta yeniden çekin."),
             null, grey.first, grey.second, grey.third)
         low -> V(
-            "EMİN DEĞİL – yemeyin",
-            "Model bu fotoğraflardan emin değil. Mantar, uygulamanın tanıdığı türler arasında olmayabilir " +
-                "ya da fotoğraflar yetersiz olabilir. Aşağıdaki sonuçları yalnızca fikir için kullanın.",
+            t("EMİN DEĞİL – yemeyin"),
+            t("Model bu fotoğraflardan emin değil. Mantar, uygulamanın tanıdığı türler arasında olmayabilir ya da fotoğraflar yetersiz olabilir. Aşağıdaki sonuçları yalnızca fikir için kullanın."),
             null, grey.first, grey.second, grey.third)
         e == Edibility.INEDIBLE || e == null -> V(
-            "YENMEZ",
-            "Zehirli olmayabilir, ancak yenen bir mantar değildir.",
+            t("YENMEZ"),
+            t("Zehirli olmayabilir, ancak yenen bir mantar değildir."),
             Edibility.INEDIBLE, st(Edibility.INEDIBLE).color, st(Edibility.INEDIBLE).background, st(Edibility.INEDIBLE).border)
         else -> {
             val x = if (poisonOthers.isNotEmpty()) Edibility.EDIBLE_WITH_CAUTION else (e ?: Edibility.INEDIBLE)
             V(
-                if (e == Edibility.EDIBLE) "YENİR" else "DİKKATLE YENİR",
-                (if (poisonOthers.isNotEmpty()) "Zehirli " + poisonOthers.joinToString(", ") { it.displayName } +
-                    " ile karışabilir. " else "") +
-                    "Yemeden önce mutlaka bir uzmana doğrulatın.",
+                if (e == Edibility.EDIBLE) t("YENİR") else t("DİKKATLE YENİR"),
+                (if (poisonOthers.isNotEmpty()) t("Zehirli {0} ile karışabilir. ", poisonOthers.joinToString(", ") { it.displayName }) else "") +
+                    t("Yemeden önce mutlaka bir uzmana doğrulatın."),
                 x, st(x).color, st(x).background, st(x).border)
         }
     }
@@ -638,12 +633,11 @@ private fun VerdictHeader(v: Verdict) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Outlined.Info, null, tint = Color(0xFF4B5563), modifier = Modifier.size(30.dp))
                 Spacer(Modifier.width(10.dp))
-                Text("Tanınamadı", fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, color = Color(0xFF1F2A1F))
+                Text(t("Tanınamadı"), fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, color = Color(0xFF1F2A1F))
             }
             Spacer(Modifier.height(8.dp))
             Text(
-                "Fotoğraftaki mantar veri tabanında olmayabilir ya da bu bir mantar olmayabilir. " +
-                    "Mantarı yakından, iyi ışıkta ve kadrajı dolduracak şekilde yeniden çekin. Tanınmayan mantarı yemeyin.",
+                t("Fotoğraftaki mantar veri tabanında olmayabilir ya da bu bir mantar olmayabilir. Mantarı yakından, iyi ışıkta ve kadrajı dolduracak şekilde yeniden çekin. Tanınmayan mantarı yemeyin."),
                 fontSize = 14.sp, lineHeight = 19.sp, color = Color(0xFF4B5563),
             )
             return@Column
@@ -657,14 +651,14 @@ private fun VerdictHeader(v: Verdict) {
                     Text(v.latin, fontWeight = FontWeight.SemiBold, fontSize = 18.sp, color = Color(0xFF374151), lineHeight = 22.sp)
                 }
                 if (v.currentName != null) {
-                    Text("Güncel adı: ${v.currentName}", fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280),
+                    Text(t("Güncel adı: {0}", v.currentName), fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280),
                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 if (v.oldName != null) {
                     Text(v.oldName, fontSize = 13.sp, fontStyle = FontStyle.Italic, color = Color(0xFF6B7280), lineHeight = 17.sp)
                 }
                 if (v.otherNames != null) {
-                    Text("Diğer yöresel adları: ${v.otherNames}", fontSize = 13.sp, color = Color(0xFF6B7280), lineHeight = 17.sp)
+                    Text(t("Diğer yöresel adları: {0}", v.otherNames), fontSize = 13.sp, color = Color(0xFF6B7280), lineHeight = 17.sp)
                 }
             }
             Spacer(Modifier.width(8.dp))
@@ -680,7 +674,7 @@ private fun VerdictHeader(v: Verdict) {
         if (v.confidence < LOW_CONFIDENCE) {
             Spacer(Modifier.height(8.dp))
             Text(
-                "Model bu fotoğraflardan emin değil; sonuçları yalnızca fikir için kullanın.",
+                t("Model bu fotoğraflardan emin değil; sonuçları yalnızca fikir için kullanın."),
                 fontSize = 14.sp, lineHeight = 18.sp, color = Color(0xFF4B5563),
             )
         }
@@ -725,15 +719,14 @@ private fun MismatchCard(guesses: List<Prediction>) {
                 Icon(Icons.Filled.Warning, contentDescription = null, tint = Color(0xFFC77700))
                 Spacer(Modifier.width(10.dp))
                 Text(
-                    "Fotoğraflar farklı mantarlara ait görünüyor",
+                    t("Fotoğraflar farklı mantarlara ait görünüyor"),
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF8A5300),
                 )
             }
             Text(
-                "Doğru sonuç için üç fotoğrafın da aynı mantarın üstten, yandan ve alttan " +
-                    "görünüşü olması gerekir. Her fotoğraf ayrı ayrı değerlendirildiğinde:",
+                t("Doğru sonuç için üç fotoğrafın da aynı mantarın üstten, yandan ve alttan görünüşü olması gerekir. Her fotoğraf ayrı ayrı değerlendirildiğinde:"),
                 style = MaterialTheme.typography.bodyMedium,
             )
             PhotoAngle.entries.zip(guesses).forEach { (angle, g) ->
@@ -745,7 +738,7 @@ private fun MismatchCard(guesses: List<Prediction>) {
                 )
             }
             Text(
-                "Aynı mantarın fotoğraflarıyla yeniden deneyin.",
+                t("Aynı mantarın fotoğraflarıyla yeniden deneyin."),
                 style = MaterialTheme.typography.bodyMedium,
             )
         }
@@ -777,8 +770,7 @@ fun SafetyNotice() {
             )
             Spacer(Modifier.width(12.dp))
             Text(
-                "Bu uygulama yalnızca bilgi amaçlıdır. Bir mantarın yenilebilir olduğuna " +
-                    "asla yalnızca bu uygulamaya bakarak karar vermeyin; mutlaka uzmana danışın.",
+                t("Bu uygulama yalnızca bilgi amaçlıdır. Bir mantarın yenilebilir olduğuna asla yalnızca bu uygulamaya bakarak karar vermeyin; mutlaka uzmana danışın."),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onErrorContainer,
             )
@@ -794,11 +786,11 @@ fun ErrorScreen(message: String, onBack: () -> Unit) {
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text("Bir sorun oluştu", style = MaterialTheme.typography.titleLarge)
+            Text(t("Bir sorun oluştu"), style = MaterialTheme.typography.titleLarge)
             Spacer(Modifier.height(8.dp))
             Text(message, style = MaterialTheme.typography.bodyMedium)
             Spacer(Modifier.height(24.dp))
-            OutlinedButton(onClick = onBack) { Text("Geri dön") }
+            OutlinedButton(onClick = onBack) { Text(t("Geri dön")) }
         }
     }
 }
@@ -809,12 +801,10 @@ fun ErrorScreen(message: String, onBack: () -> Unit) {
  */
 internal object CoverageWarnings {
     private const val TRUFFLES = "Uygulama şu an yalnızca 2 trüf türünü (Tuber aestivum, T. melanosporum) tanıyor. " +
-        "Beyaz trüf (Tuber magnatum), T. borchii, T. brumale, T. macrosporum ve çöl trüfleri (Terfezia) henüz tanınmıyor; " +
-        "fotoğraf bunlardan birine ait olabilir. Kesin teşhis için uzmana danışın."
+        "Beyaz trüf (Tuber magnatum), T. borchii, T. brumale, T. macrosporum ve çöl trüfleri (Terfezia) henüz tanınmıyor; fotoğraf bunlardan birine ait olabilir. Kesin teşhis için uzmana danışın."
+    private const val CHOIRO = "Uygulama beyaz trüfleri (Tuber magnatum, T. borchii) henüz tanımıyor. Bu fotoğraf değerli ve yenen bir beyaz trüfe ait olabilir; yüksek yüzde bunu dışlamaz. Kesin teşhis için uzmana danışın."
     private val map = mapOf(
-        "choiromyces_meandriformis" to "Uygulama beyaz trüfleri (Tuber magnatum, T. borchii) henüz tanımıyor. " +
-            "Bu fotoğraf değerli ve yenen bir beyaz trüfe ait olabilir; yüksek yüzde bunu dışlamaz. " +
-            "Kesin teşhis için uzmana danışın.",
+        "choiromyces_meandriformis" to CHOIRO,
         "tuber_aestivum" to TRUFFLES,
         "tuber_melanosporum" to TRUFFLES,
     )
@@ -830,12 +820,11 @@ internal object CoverageWarnings {
     }.getOrDefault(emptyMap()).also { genus = it }
 
     fun forSpecies(context: android.content.Context, id: String, latin: String): String? {
-        map[id]?.let { return it }
+        map[id]?.let { return t(it) }
         val g = latin.substringBefore(' ')
         val (share, total, missing) = genusTable(context)[g] ?: return null
         if (share < GENUS_WARN_SHARE || total < 50 || missing.isBlank()) return null
-        return "Avrupa'daki $g gözlemlerinin yaklaşık %${(share * 100).toInt()}'i uygulamanın henüz tanımadığı " +
-            "türlere ait (ör. $missing). Fotoğraftaki mantar bunlardan biri olabilir."
+        return t("Avrupa'daki {0} gözlemlerinin yaklaşık %{1}'i uygulamanın henüz tanımadığı türlere ait (ör. {2}). Fotoğraftaki mantar bunlardan biri olabilir.", g, (share * 100).toInt(), missing)
     }
 }
 

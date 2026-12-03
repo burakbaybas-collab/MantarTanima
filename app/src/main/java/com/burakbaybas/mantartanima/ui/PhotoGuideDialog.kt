@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
@@ -65,18 +66,18 @@ private data class GuideStep(
     val points: List<String>,
 )
 
-private val steps = listOf(
+private val steps get() = listOf(
     GuideStep(
-        1, "Üstten", R.drawable.example_top,
-        listOf("Şapkanın tamamı", "Renk ve pullar net"),
+        1, t("Üstten"), R.drawable.example_top,
+        listOf(t("Şapkanın tamamı"), t("Renk ve pullar net")),
     ),
     GuideStep(
-        2, "Yandan", R.drawable.example_side,
-        listOf("Şapka, sap, taban", "Halka ve torba"),
+        2, t("Yandan"), R.drawable.example_side,
+        listOf(t("Şapka, sap, taban"), t("Halka ve torba")),
     ),
     GuideStep(
-        3, "Alttan", R.drawable.example_bottom,
-        listOf("Lamel / gözenek", "Sap bağlantısı"),
+        3, t("Alttan"), R.drawable.example_bottom,
+        listOf(t("Lamel / gözenek"), t("Sap bağlantısı")),
     ),
 )
 
@@ -98,11 +99,11 @@ fun PhotoGuideDialog(onDismiss: () -> Unit) {
                     ) { Icon(Icons.Outlined.PhotoCamera, null, tint = GuideGreen) }
                     Spacer(Modifier.width(10.dp))
                     Column(Modifier.weight(1f)) {
-                        Text("Fotoğraf Rehberi", fontWeight = FontWeight.Bold, fontSize = 19.sp, color = GuideGreen)
-                        Text("Aynı mantarı üç açıdan çekin", style = MaterialTheme.typography.bodySmall,
+                        Text(t("Fotoğraf Rehberi"), fontWeight = FontWeight.Bold, fontSize = 19.sp, color = GuideGreen)
+                        Text(t("Aynı mantarı üç açıdan çekin"), style = MaterialTheme.typography.bodySmall,
                             color = Color(0xFF5B6B5E))
                     }
-                    IconButton(onClick = onDismiss) { Icon(Icons.Filled.Close, "Kapat") }
+                    IconButton(onClick = onDismiss) { Icon(Icons.Filled.Close, t("Kapat")) }
                 }
 
                 Spacer(Modifier.height(8.dp))
@@ -111,14 +112,14 @@ fun PhotoGuideDialog(onDismiss: () -> Unit) {
                 }
 
                 Spacer(Modifier.height(12.dp))
-                Text("Doğru ve yanlış çekim", fontWeight = FontWeight.Bold, color = GuideGreen,
+                Text(t("Doğru ve yanlış çekim"), fontWeight = FontWeight.Bold, color = GuideGreen,
                     style = MaterialTheme.typography.titleSmall)
                 Spacer(Modifier.height(6.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    ExampleTile("Doğru", "Yakın, net", good = true, Modifier.weight(1f)) {
+                    ExampleTile(t("Doğru"), t("Yakın, net"), good = true, Modifier.weight(1f)) {
                         GuideImage(R.drawable.example_side)
                     }
-                    ExampleTile("Uzak", "Mantar küçük", good = false, Modifier.weight(1f)) {
+                    ExampleTile(t("Uzak"), t("Mantar küçük"), good = false, Modifier.weight(1f)) {
                         Box(Modifier.fillMaxSize().background(Color(0xFF6E7B5B)), contentAlignment = Alignment.Center) {
                             Image(
                                 painterResource(R.drawable.example_side), null,
@@ -127,10 +128,10 @@ fun PhotoGuideDialog(onDismiss: () -> Unit) {
                             )
                         }
                     }
-                    ExampleTile("Bulanık", "Titrek çekim", good = false, Modifier.weight(1f)) {
+                    ExampleTile(t("Bulanık"), t("Titrek çekim"), good = false, Modifier.weight(1f)) {
                         GuideImage(R.drawable.example_side, Modifier.blur(6.dp))
                     }
-                    ExampleTile("Karanlık", "Az ışık", good = false, Modifier.weight(1f)) {
+                    ExampleTile(t("Karanlık"), t("Az ışık"), good = false, Modifier.weight(1f)) {
                         GuideImage(
                             R.drawable.example_side,
                             colorFilter = ColorFilter.colorMatrix(ColorMatrix().apply { setToScale(0.3f, 0.3f, 0.3f, 1f) }),
@@ -139,8 +140,8 @@ fun PhotoGuideDialog(onDismiss: () -> Unit) {
                 }
 
                 Spacer(Modifier.height(8.dp))
-                TipRow(Icons.Filled.CheckCircle, GoodGreen, "Üç fotoğraf da aynı mantarın olsun; tek mantar kadrajı doldursun.")
-                TipRow(Icons.Filled.CheckCircle, GoodGreen, "Gün ışığında, flaşsız çekin.")
+                TipRow(Icons.Filled.CheckCircle, GoodGreen, t("Üç fotoğraf da aynı mantarın olsun; tek mantar kadrajı doldursun."))
+                TipRow(Icons.Filled.CheckCircle, GoodGreen, t("Gün ışığında, flaşsız çekin."))
 
                 Spacer(Modifier.height(6.dp))
                 Row(
@@ -154,7 +155,7 @@ fun PhotoGuideDialog(onDismiss: () -> Unit) {
                     Icon(Icons.Filled.Warning, null, tint = Color(0xFFD97706), modifier = Modifier.size(20.dp))
                     Spacer(Modifier.width(10.dp))
                     Text(
-                        "Sap tabanını koparmayın: ölümcül Amanita'ların torbası (volva) toprağın içindedir.",
+                        t("Sap tabanını koparmayın: ölümcül Amanita'ların torbası (volva) toprağın içindedir."),
                         style = MaterialTheme.typography.bodySmall,
                         color = Color(0xFF7A3E00),
                     )
@@ -166,7 +167,7 @@ fun PhotoGuideDialog(onDismiss: () -> Unit) {
                     modifier = Modifier.fillMaxWidth().height(44.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = GuideGreen),
                     shape = RoundedCornerShape(14.dp),
-                ) { Text("Anladım", fontWeight = FontWeight.SemiBold) }
+                ) { Text(t("Anladım"), fontWeight = FontWeight.SemiBold) }
             }
         }
     }

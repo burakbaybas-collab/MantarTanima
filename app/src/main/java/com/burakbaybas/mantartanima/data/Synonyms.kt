@@ -97,5 +97,5 @@ object Synonyms {
     fun currentOf(id: String?): String? = null
     /** Gösterim: ("Eski adı" | "Diğer adı", ad) */
     fun label(id: String?): Pair<String, String>? =
-        of(id)?.let { "Eski adı" to it } ?: id?.let { alt[it] }?.let { "Diğer adı" to it }
+        of(id)?.let { t("Eski adı") to it } ?: id?.let { alt[it] }?.let { t("Diğer adı") to it }
 }

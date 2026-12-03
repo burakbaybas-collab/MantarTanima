@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.net.Uri
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
@@ -85,10 +86,10 @@ internal object ModelSpecies {
 }
 
 private fun stepTexts(n: Int) = listOf(
-    "Fotoğraflar inceleniyor…",
-    "Şapka, sap ve lameller karşılaştırılıyor…",
-    "$n türle karşılaştırılıyor…",
-    "En olası türler sıralanıyor…",
+    t("Fotoğraflar inceleniyor…"),
+    t("Şapka, sap ve lameller karşılaştırılıyor…"),
+    t("{0} türle karşılaştırılıyor…", n),
+    t("En olası türler sıralanıyor…"),
 )
 
 /** "Tanımla"ya basınca gösterilen tarama ekranı: fotoğraflar sırayla taranır. */
@@ -162,9 +163,9 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
         if (scanStream != 0) pool.setRate(scanStream, 0.9f + 0.35f * progress)
     }
     val inf = rememberInfiniteTransition(label = "tarama")
-    val line by inf.animateFloat(0f, 1f, infiniteRepeatable(tween(1100, easing = LinearEasing), RepeatMode.Reverse), label = "çizgi")
+    val line by inf.animateFloat(0f, 1f, infiniteRepeatable(tween(1100, easing = LinearEasing), RepeatMode.Reverse), label = t("çizgi"))
     val spin by inf.animateFloat(0f, 360f, infiniteRepeatable(tween(1400, easing = LinearEasing)), label = "halka")
-    val pulse by inf.animateFloat(0.9f, 1.1f, infiniteRepeatable(tween(600), RepeatMode.Reverse), label = "nabız")
+    val pulse by inf.animateFloat(0.9f, 1.1f, infiniteRepeatable(tween(600), RepeatMode.Reverse), label = t("nabız"))
 
     Box(Modifier.fillMaxSize()) {
         // Ana sayfadaki orman arka planı ve açık perde
@@ -180,18 +181,18 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
             verticalArrangement = Arrangement.Center,
         ) {
             Image(
-                painterResource(R.drawable.logo_mark), "FungiLens logosu",
+                painterResource(R.drawable.logo_mark), t("FungiLens logosu"),
                 modifier = Modifier.size(84.dp).scale(pulse),
             )
             Text(
                 buildAnnotatedString {
-                    withStyle(SpanStyle(color = Deep)) { append("Fungi") }
-                    withStyle(SpanStyle(color = Fresh)) { append("Lens") }
+                    withStyle(SpanStyle(color = Deep)) { append(t("Fungi")) }
+                    withStyle(SpanStyle(color = Fresh)) { append(t("Lens")) }
                 },
                 fontSize = 30.sp, fontWeight = FontWeight.ExtraBold,
             )
             Spacer(Modifier.height(4.dp))
-            Text("Tanımlanıyor", color = Deep, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+            Text(t("Tanımlanıyor"), color = Deep, fontWeight = FontWeight.Bold, fontSize = 20.sp)
             Spacer(Modifier.height(16.dp))
 
             // Yuvarlak mercek: foto daire içinde akar, çevresinde dönen yeşil halka (logodaki büyüteç gibi)
@@ -239,7 +240,7 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
             )
             Spacer(Modifier.height(12.dp))
             Text(
-                "Taranan tür: ${if (found != null) nSp else (progress / 0.97f * nSp).toInt().coerceIn(0, nSp)} / $nSp",
+                t("Taranan tür: {0} / {1}", if (found != null) nSp else (progress / 0.97f * nSp).toInt().coerceIn(0, nSp), nSp),
                 color = Deep.copy(alpha = 0.8f), fontSize = 14.sp, fontWeight = FontWeight.Medium,
             )
             Spacer(Modifier.height(20.dp))
@@ -247,7 +248,7 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
             if (found != null) {
                 Text(
                     buildAnnotatedString {
-                        append("Bulundu: ")
+                        append(t("Bulundu: "))
                         withStyle(SpanStyle(fontStyle = FontStyle.Italic)) { append(foundSp?.latinName ?: found) }
                     },
                     color = Deep, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp,

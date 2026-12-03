@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Context
 import android.graphics.BitmapFactory
 import androidx.compose.animation.core.RepeatMode
@@ -100,44 +101,44 @@ private class TPage(val title: String, val image: String, val marks: List<Mark>)
 
 private val CROP = Rect(0f, 130f, 1080f, 2268f)  // durum çubuğu ve alt gezinme çubuğu hariç
 
-private val pages = listOf(
-    TPage("Ana sayfa", "home.jpg", listOf(
-        Mark(Rect(45f, 788f, 1035f, 925f), "Bu karta dokununca iyi fotoğraf çekme ipuçları açılır."),
-        Mark(Rect(45f, 962f, 1035f, 1662f), "Mantarın üstten, yandan ve alttan fotoğrafını ekleyin. Karta dokunup kamerayla çekin ya da galeriden seçin. Köşedeki X fotoğrafı kaldırır."),
-        Mark(Rect(118f, 1708f, 962f, 1878f), "Üç fotoğraf eklenince \"Tanımla\"ya basın. Uygulama fotoğrafları 1000'i aşkın türle karşılaştırır."),
-        Mark(Rect(300f, 1912f, 780f, 1992f), "Uygulama ve geliştirici bilgileri, iletişim, fotoğraf lisansları ve bu rehber buradan açılır."),
-        Mark(Rect(290f, 2068f, 515f, 2232f), "Geçmiş: önceki tanımlamalarınız fotoğraf, tarih ve konumla saklanır."),
-        Mark(Rect(565f, 2068f, 790f, 2232f), "Atlas: uygulamanın tanıdığı tüm türleri fotoğraf ve bilgileriyle inceleyin."),
-        Mark(Rect(845f, 2068f, 1060f, 2232f), "Kendini Sına: mantar bilginizi sınayan puanlı oyun."),
+private val pages get() = listOf(
+    TPage(t("Ana sayfa"), "home.jpg", listOf(
+        Mark(Rect(45f, 788f, 1035f, 925f), t("Bu karta dokununca iyi fotoğraf çekme ipuçları açılır.")),
+        Mark(Rect(45f, 962f, 1035f, 1662f), t("Mantarın üstten, yandan ve alttan fotoğrafını ekleyin. Karta dokunup kamerayla çekin ya da galeriden seçin. Köşedeki X fotoğrafı kaldırır.")),
+        Mark(Rect(118f, 1708f, 962f, 1878f), t("Üç fotoğraf eklenince \"Tanımla\"ya basın. Uygulama fotoğrafları 1000'i aşkın türle karşılaştırır.")),
+        Mark(Rect(300f, 1912f, 780f, 1992f), t("Uygulama ve geliştirici bilgileri, iletişim, fotoğraf lisansları ve bu rehber buradan açılır.")),
+        Mark(Rect(290f, 2068f, 515f, 2232f), t("Geçmiş: önceki tanımlamalarınız fotoğraf, tarih ve konumla saklanır.")),
+        Mark(Rect(565f, 2068f, 790f, 2232f), t("Atlas: uygulamanın tanıdığı tüm türleri fotoğraf ve bilgileriyle inceleyin.")),
+        Mark(Rect(845f, 2068f, 1060f, 2232f), t("Kendini Sına: mantar bilginizi sınayan puanlı oyun.")),
     )),
-    TPage("Sonuç", "sonuc1.jpg", listOf(
-        Mark(Rect(80f, 395f, 740f, 550f), "En olası tür: büyük yazı Latince adı, altındaki Türkçe adı."),
-        Mark(Rect(820f, 420f, 1005f, 615f), "Yüzde ve çubuk modelin ne kadar emin olduğunu gösterir. Düşükse \"emin değil\" uyarısı çıkar."),
-        Mark(Rect(40f, 675f, 1040f, 1050f), "Tanımlamada kullanılan sizin fotoğraflarınız."),
-        Mark(Rect(88f, 1128f, 572f, 1230f), "Yenilebilirlik etiketi. Dokununca tüm kategorilerin açıklaması açılır. Zehirli türlerde simge yanıp söner."),
-        Mark(Rect(88f, 1645f, 992f, 1955f), "Zehirli türlerde zehirlilik özeti."),
-        Mark(Rect(88f, 1978f, 992f, 2265f), "Zehirlenme kutusu: zehir, belirtilerin başlama süresi, ilk yardım ve 112 / 114 arama düğmeleri."),
+    TPage(t("Sonuç"), "sonuc1.jpg", listOf(
+        Mark(Rect(80f, 395f, 740f, 550f), t("En olası tür: büyük yazı Latince adı, altındaki Türkçe adı.")),
+        Mark(Rect(820f, 420f, 1005f, 615f), t("Yüzde ve çubuk modelin ne kadar emin olduğunu gösterir. Düşükse \"emin değil\" uyarısı çıkar.")),
+        Mark(Rect(40f, 675f, 1040f, 1050f), t("Tanımlamada kullanılan sizin fotoğraflarınız.")),
+        Mark(Rect(88f, 1128f, 572f, 1230f), t("Yenilebilirlik etiketi. Dokununca tüm kategorilerin açıklaması açılır. Zehirli türlerde simge yanıp söner.")),
+        Mark(Rect(88f, 1645f, 992f, 1955f), t("Zehirli türlerde zehirlilik özeti.")),
+        Mark(Rect(88f, 1978f, 992f, 2265f), t("Zehirlenme kutusu: zehir, belirtilerin başlama süresi, ilk yardım ve 112 / 114 arama düğmeleri.")),
     )),
-    TPage("Tür bilgileri", "sonuc2.jpg", listOf(
-        Mark(Rect(85f, 320f, 995f, 835f), "Türü tanımaya yarayan özellikler; elinizdeki mantarla karşılaştırın."),
-        Mark(Rect(88f, 868f, 992f, 1518f), "Bu türle karıştırılabilecek türler. Altı çizili adlara dokununca o türün fotoğrafları açılır."),
-        Mark(Rect(88f, 1550f, 992f, 2265f), "Temel Bilgiler: alemden cinse sınıflandırma, sezon, yaşam alanı, spor izi, koku, tat ve renk değişimi."),
+    TPage(t("Tür bilgileri"), "sonuc2.jpg", listOf(
+        Mark(Rect(85f, 320f, 995f, 835f), t("Türü tanımaya yarayan özellikler; elinizdeki mantarla karşılaştırın.")),
+        Mark(Rect(88f, 868f, 992f, 1518f), t("Bu türle karıştırılabilecek türler. Altı çizili adlara dokununca o türün fotoğrafları açılır.")),
+        Mark(Rect(88f, 1550f, 992f, 2265f), t("Temel Bilgiler: alemden cinse sınıflandırma, sezon, yaşam alanı, spor izi, koku, tat ve renk değişimi.")),
     )),
-    TPage("Örnekler ve uyarı", "sonuc3.jpg", listOf(
-        Mark(Rect(42f, 1155f, 1038f, 1772f), "Bu türün örnek fotoğrafları. Dokununca büyür; fotoğrafçının adı ve lisansı yazar."),
-        Mark(Rect(42f, 1800f, 1038f, 2030f), "Unutmayın: hiçbir mantarı yalnızca uygulamaya bakarak yemeyin, mutlaka uzmana danışın."),
-        Mark(Rect(42f, 2058f, 1038f, 2228f), "\"Fotoğrafları değiştir\" aynı mantarı yeniden dener; \"Yeni tanıma\" baştan başlar."),
+    TPage(t("Örnekler ve uyarı"), "sonuc3.jpg", listOf(
+        Mark(Rect(42f, 1155f, 1038f, 1772f), t("Bu türün örnek fotoğrafları. Dokununca büyür; fotoğrafçının adı ve lisansı yazar.")),
+        Mark(Rect(42f, 1800f, 1038f, 2030f), t("Unutmayın: hiçbir mantarı yalnızca uygulamaya bakarak yemeyin, mutlaka uzmana danışın.")),
+        Mark(Rect(42f, 2058f, 1038f, 2228f), t("\"Fotoğrafları değiştir\" aynı mantarı yeniden dener; \"Yeni tanıma\" baştan başlar.")),
     )),
-    TPage("Atlas", "atlas.jpg", listOf(
-        Mark(Rect(45f, 400f, 1035f, 558f), "Türkçe veya Latince adla arayın; Türkçe karakter yazmanız gerekmez."),
-        Mark(Rect(40f, 580f, 1080f, 685f), "Türleri yenilebilirliğe göre süzün."),
-        Mark(Rect(40f, 785f, 1040f, 955f), "Bir türe dokununca fotoğrafları ve tüm bilgileri açılır."),
+    TPage(t("Atlas"), "atlas.jpg", listOf(
+        Mark(Rect(45f, 400f, 1035f, 558f), t("Türkçe veya Latince adla arayın; Türkçe karakter yazmanız gerekmez.")),
+        Mark(Rect(40f, 580f, 1080f, 685f), t("Türleri yenilebilirliğe göre süzün.")),
+        Mark(Rect(40f, 785f, 1040f, 955f), t("Bir türe dokununca fotoğrafları ve tüm bilgileri açılır.")),
     )),
-    TPage("Kendini Sına", "sinav.jpg", listOf(
-        Mark(Rect(90f, 828f, 990f, 1018f), "Bu haftaki, en iyi haftanızdaki ve toplam puanınız. Haftalık puan her pazartesi sıfırlanır."),
-        Mark(Rect(90f, 1087f, 990f, 1522f), "Seviyeyi seçin. Kolay: birbirinden farklı türler. Zor: birbirine benzeyen türler."),
-        Mark(Rect(90f, 1585f, 990f, 1755f), "Oyunu başlatır: 10 soru, her soru için 15 saniye. Hızlı cevap bonus puan kazandırır."),
-        Mark(Rect(380f, 1825f, 700f, 1900f), "Kuralları ve puanlamayı ayrıntılı anlatır."),
+    TPage(t("Kendini Sına"), "sinav.jpg", listOf(
+        Mark(Rect(90f, 828f, 990f, 1018f), t("Bu haftaki, en iyi haftanızdaki ve toplam puanınız. Haftalık puan her pazartesi sıfırlanır.")),
+        Mark(Rect(90f, 1087f, 990f, 1522f), t("Seviyeyi seçin. Kolay: birbirinden farklı türler. Zor: birbirine benzeyen türler.")),
+        Mark(Rect(90f, 1585f, 990f, 1755f), t("Oyunu başlatır: 10 soru, her soru için 15 saniye. Hızlı cevap bonus puan kazandırır.")),
+        Mark(Rect(380f, 1825f, 700f, 1900f), t("Kuralları ve puanlamayı ayrıntılı anlatır.")),
     )),
 )
 
@@ -174,7 +175,7 @@ fun TutorialScreen(onDone: () -> Unit) {
         Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             Text("${page + 1}/${pages.size}  ${pages[page].title}", color = Color.White,
                 fontWeight = FontWeight.Bold, fontSize = 16.sp, modifier = Modifier.weight(1f))
-            if (!isLast) TextButton(onClick = onDone) { Text("Geç", color = Color.White) }
+            if (!isLast) TextButton(onClick = onDone) { Text(t("Geç"), color = Color.White) }
             else Spacer(Modifier.height(48.dp))
         }
         // Parmakla sola kaydırma: ileri, sağa kaydırma: geri (son adımda sola kaydırmak rehberi kapatmaz)
@@ -198,13 +199,13 @@ fun TutorialScreen(onDone: () -> Unit) {
         }
         Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             if (!isFirst) {
-                TextButton(onClick = { prev() }) { Text("Geri", color = Color.White, fontSize = 16.sp) }
+                TextButton(onClick = { prev() }) { Text(t("Geri"), color = Color.White, fontSize = 16.sp) }
             }
             Spacer(Modifier.weight(1f))
             Button(
                 onClick = { next() },
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF4E9A2F)),
-            ) { Text(if (isLast) "Mantarların Dünyasına Giriş" else "İleri", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
+            ) { Text(if (isLast) t("Mantarların Dünyasına Giriş") else t("İleri"), fontWeight = FontWeight.Bold, fontSize = 16.sp) }
         }
     }
 }

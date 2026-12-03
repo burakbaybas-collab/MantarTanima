@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima
 
+import com.burakbaybas.mantartanima.data.t
 import android.app.Application
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
@@ -24,10 +25,14 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 /** Mantarın fotoğraflanacağı üç açı. */
-enum class PhotoAngle(val title: String, val hint: String) {
+enum class PhotoAngle(private val trTitle: String, private val trHint: String) {
     TOP("Üstten", "Şapkanın üst yüzeyi"),
     SIDE("Yandan", "Şapka, sap ve taban birlikte"),
     BOTTOM("Alttan", "Lameller / gözenekler"),
+    ;
+
+    val title: String get() = t(trTitle)
+    val hint: String get() = t(trHint)
 }
 
 sealed interface UiState {
@@ -147,7 +152,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val t0 = android.os.SystemClock.elapsedRealtime()
             try {
                 val result = withContext(Dispatchers.Default) {
-                    val bitmaps = uris.map { decodeBitmap(it) ?: error("Fotoğraf açılamadı") }
+                    val bitmaps = uris.map { decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
                     val predictions = withSeason(classifier.classify(bitmaps, topK = Int.MAX_VALUE)).take(3)
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince
@@ -173,7 +178,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 }
                 _state.value = result
             } catch (e: Exception) {
-                _state.value = UiState.Error(e.message ?: "Bilinmeyen hata")
+                _state.value = UiState.Error(e.message ?: t("Bilinmeyen hata"))
             }
         }
     }

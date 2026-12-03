@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Context
 import android.media.AudioAttributes
 import android.media.SoundPool
@@ -48,7 +49,7 @@ fun SoundToggle(tint: Color, modifier: Modifier = Modifier) {
     IconButton(onClick = { AppSound.set(context, !on) }, modifier = modifier) {
         Icon(
             if (on) Icons.AutoMirrored.Outlined.VolumeUp else Icons.AutoMirrored.Outlined.VolumeOff,
-            if (on) "Sesleri kapat" else "Sesleri aç", tint = tint,
+            if (on) t("Sesleri kapat") else t("Sesleri aç"), tint = tint,
         )
     }
 }

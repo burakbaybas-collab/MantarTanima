@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import androidx.compose.ui.res.painterResource
 
 import android.content.Context
@@ -97,10 +98,10 @@ private const val ROUND = 10
 private const val LIMIT_MS = 15_000L
 /** Seviyeler: ad, açıklama, doğru cevap puanı, en fazla hız bonusu. */
 private class Level(val name: String, val sub: String, val base: Int, val bonus: Int)
-private val LEVELS = listOf(
-    Level("Kolay", "Bilinen türler, çok farklı seçenekler", 50, 25),
-    Level("Orta", "Bilinen türler, aynı takımdan seçenekler", 75, 35),
-    Level("Zor", "Tüm türler, aynı cins veya aileden seçenekler", 100, 50),
+private val LEVELS get() = listOf(
+    Level(t("Kolay"), t("Bilinen türler, çok farklı seçenekler"), 50, 25),
+    Level(t("Orta"), t("Bilinen türler, aynı takımdan seçenekler"), 75, 35),
+    Level(t("Zor"), t("Tüm türler, aynı cins veya aileden seçenekler"), 100, 50),
 )
 private class CoinEvent(val id: Int, val start: Offset, val base: Int, val bonus: Int)
 private val QGreen = Color(0xFF17502A)
@@ -226,12 +227,12 @@ fun QuizScreen(onBack: () -> Unit) {
     Box(Modifier.fillMaxSize().onGloballyPositioned { rootPos = it.positionInRoot() }) {
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).safeDrawingPadding()) {
         Image(
-            painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu",
+            painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), t("FungiLens logosu"),
             modifier = Modifier.padding(top = 6.dp).size(56.dp).align(Alignment.CenterHorizontally),
         )
         Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen) }
-            Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = QGreen, modifier = Modifier.weight(1f))
+            IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, t("Geri"), tint = QGreen) }
+            Text(t("Kendini Sına"), fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = QGreen, modifier = Modifier.weight(1f))
             if (!finished && round.isNotEmpty()) {
                 val pulse = remember { Animatable(1f) }
                 LaunchedEffect(scorePulse) { if (scorePulse > 0) { pulse.snapTo(1.35f); pulse.animateTo(1f, tween(350)) } }
@@ -247,7 +248,7 @@ fun QuizScreen(onBack: () -> Unit) {
             }
         }
         if (round.isEmpty()) {
-            Text("Soru hazırlanamadı.", modifier = Modifier.padding(24.dp))
+            Text(t("Soru hazırlanamadı."), modifier = Modifier.padding(24.dp))
             return@Column
         }
         if (finished) {
@@ -282,7 +283,7 @@ fun QuizScreen(onBack: () -> Unit) {
             goNext() // süre doldu: cevapsız, doğrudan sonraki soru
         }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
-            Text("Soru ${index + 1} / $ROUND  ·  ${lv.name}", color = QText, fontSize = 14.sp)
+            Text(t("Soru {0} / {1}  ·  {2}", index + 1, ROUND, lv.name), color = QText, fontSize = 14.sp)
             Spacer(Modifier.height(4.dp))
             LinearProgressIndicator(
                 progress = { (index + if (chosen != null) 1 else 0).toFloat() / ROUND },
@@ -304,7 +305,7 @@ fun QuizScreen(onBack: () -> Unit) {
                 Text("${(remaining + 999) / 1000} sn", fontWeight = FontWeight.Bold, color = tColor, fontSize = 14.sp)
             }
             Spacer(Modifier.height(12.dp))
-            Text("Bu mantar hangisi?", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QText)
+            Text(t("Bu mantar hangisi?"), fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QText)
             Spacer(Modifier.height(8.dp))
             QuizPhotos(q.answer)
             Spacer(Modifier.height(14.dp))
@@ -326,7 +327,7 @@ fun QuizScreen(onBack: () -> Unit) {
             if (chosen != null) {
                 val right = chosen == q.answer.id
                 Text(
-                    if (right) "Doğru! +${lv.base} puan" + (((lv.bonus * remaining / LIMIT_MS).toInt()).takeIf { it > 0 }?.let { ", +$it hız bonusu" } ?: "") else "Yanlış. Doğru cevap: ${q.answer.latinName}",
+                    if (right) t("Doğru! +{0} puan", lv.base) + (((lv.bonus * remaining / LIMIT_MS).toInt()).takeIf { it > 0 }?.let { t(", +{0} hız bonusu", it) } ?: "") else t("Yanlış. Doğru cevap: {0}", q.answer.latinName),
                     color = if (right) QFresh else QRed, fontWeight = FontWeight.Bold, fontSize = 15.sp,
                 )
             }
@@ -413,12 +414,12 @@ private fun QuizPhotos(sp: Species) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         images.forEachIndexed { i, img ->
             Box(Modifier.weight(1f).aspectRatio(1f).clip(RoundedCornerShape(12.dp)).background(Color(0xFFE6EBE3))) {
-                if (img != null) Image(img, "Fotoğraf ${i + 1}", contentScale = ContentScale.Crop,
+                if (img != null) Image(img, t("Fotoğraf {0}", i + 1), contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize().clickable { open = i })
             }
         }
     }
-    Text("Büyütmek için fotoğrafa dokunun.", fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(top = 4.dp))
+    Text(t("Büyütmek için fotoğrafa dokunun."), fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(top = 4.dp))
     open?.let { i ->
         images.getOrNull(i)?.let { img ->
             Dialog(onDismissRequest = { open = null }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
@@ -463,25 +464,25 @@ private fun Finish(score: Int, correct: Int, best: Int, levelName: String, onAga
         Icon(Icons.Outlined.EmojiEvents, null, tint = Color(0xFFC79A00), modifier = Modifier.size(72.dp))
         Spacer(Modifier.height(12.dp))
         Text("$score puan", fontWeight = FontWeight.ExtraBold, fontSize = 44.sp, color = QGreen)
-        Text("$correct / $ROUND doğru · $levelName", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QFresh)
+        Text(t("{0} / {1} doğru · {2}", correct, ROUND, levelName), fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QFresh)
         Text(
             when {
-                correct == ROUND -> "Mükemmel! Gerçek bir mantar uzmanısınız."
-                correct >= 8 -> "Çok iyi!"
-                correct >= 5 -> "Fena değil, biraz daha pratik."
-                else -> "Mantarlar zordur; tekrar deneyin."
+                correct == ROUND -> t("Mükemmel! Gerçek bir mantar uzmanısınız.")
+                correct >= 8 -> t("Çok iyi!")
+                correct >= 5 -> t("Fena değil, biraz daha pratik.")
+                else -> t("Mantarlar zordur; tekrar deneyin.")
             },
             fontSize = 17.sp, color = QText, fontWeight = FontWeight.SemiBold,
         )
         Spacer(Modifier.height(6.dp))
-        Text(if (score >= best && score > 0) "Yeni tur rekoru!" else "En iyi turunuz: $best puan", fontSize = 14.sp, color = Color(0xFF6B716C))
+        Text(if (score >= best && score > 0) t("Yeni tur rekoru!") else t("En iyi turunuz: {0} puan", best), fontSize = 14.sp, color = Color(0xFF6B716C))
         Spacer(Modifier.height(4.dp))
-        Text("Bu hafta toplam: ${QuizPrefs.week(LocalContext.current)} puan", fontSize = 15.sp, color = QGreen, fontWeight = FontWeight.Bold)
+        Text(t("Bu hafta toplam: {0} puan", QuizPrefs.week(LocalContext.current)), fontSize = 15.sp, color = QGreen, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(24.dp))
         Button(onClick = onAgain, colors = ButtonDefaults.buttonColors(containerColor = QGreen),
-            modifier = Modifier.fillMaxWidth().height(50.dp)) { Text("Ana ekran", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
+            modifier = Modifier.fillMaxWidth().height(50.dp)) { Text(t("Ana ekran"), fontWeight = FontWeight.Bold, fontSize = 16.sp) }
         Spacer(Modifier.height(12.dp))
-        Text("Unutmayın: bu bir oyundur; mantarları yemeden önce mutlaka uzmana danışın.",
+        Text(t("Unutmayın: bu bir oyundur; mantarları yemeden önce mutlaka uzmana danışın."),
             fontSize = 12.sp, color = Color(0xFF8C1D18))
     }
 }
@@ -495,29 +496,29 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
     val record = remember { QuizPrefs.weekRecord(context) }
     Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color(0xFFEFF6EA), Color(0xFFD9EBCF)))).safeDrawingPadding()) {
         IconButton(onClick = onBack, modifier = Modifier.align(Alignment.TopStart)) {
-            Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri", tint = QGreen)
+            Icon(Icons.AutoMirrored.Filled.ArrowBack, t("Geri"), tint = QGreen)
         }
         SoundToggle(QGreen, Modifier.align(Alignment.TopEnd))
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 28.dp, vertical = 8.dp),
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
         ) {
-            Image(painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), "FungiLens logosu", modifier = Modifier.size(84.dp))
-            Text("Kendini Sına", fontWeight = FontWeight.ExtraBold, fontSize = 30.sp, color = QGreen, lineHeight = 34.sp)
-            Text("Mantar bilgini sına, puanları topla!", fontSize = 15.sp, color = Color(0xFFA0522D), fontWeight = FontWeight.SemiBold)
+            Image(painterResource(com.burakbaybas.mantartanima.R.drawable.logo_mark), t("FungiLens logosu"), modifier = Modifier.size(84.dp))
+            Text(t("Kendini Sına"), fontWeight = FontWeight.ExtraBold, fontSize = 30.sp, color = QGreen, lineHeight = 34.sp)
+            Text(t("Mantar bilgini sına, puanları topla!"), fontSize = 15.sp, color = Color(0xFFA0522D), fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(12.dp))
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.85f))
                     .border(1.dp, QGreen.copy(alpha = 0.15f), RoundedCornerShape(16.dp)).padding(vertical = 6.dp),
             ) {
-                Stat("Bu hafta", week, Modifier.weight(1f))
-                Stat("Haftalık rekor", record, Modifier.weight(1f))
-                Stat("Toplam", total, Modifier.weight(1f))
+                Stat(t("Bu hafta"), week, Modifier.weight(1f))
+                Stat(t("Haftalık rekor"), record, Modifier.weight(1f))
+                Stat(t("Toplam"), total, Modifier.weight(1f))
             }
             Spacer(Modifier.height(14.dp))
             LEVELS.forEachIndexed { i, l ->
                 if (i > 0) Spacer(Modifier.height(8.dp))
-                ModeButton(l.name, "${l.sub}\nSoru başı ${l.base} puan + ${l.bonus}'e kadar bonus", level == i) { onLevel(i) }
+                ModeButton(l.name, t("{0}\nSoru başı {1} puan + {2}'e kadar bonus", l.sub, l.base, l.bonus), level == i) { onLevel(i) }
             }
             Spacer(Modifier.height(14.dp))
             Box(
@@ -528,12 +529,12 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Filled.PlayArrow, null, tint = Color.White, modifier = Modifier.size(30.dp))
                     Spacer(Modifier.width(6.dp))
-                    Text("BAŞLA", color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, letterSpacing = 2.sp)
+                    Text(t("BAŞLA"), color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, letterSpacing = 2.sp)
                 }
             }
             Spacer(Modifier.height(4.dp))
             Text(
-                "Nasıl oynanır?", color = QGreen, fontWeight = FontWeight.Bold, fontSize = 15.sp,
+                t("Nasıl oynanır?"), color = QGreen, fontWeight = FontWeight.Bold, fontSize = 15.sp,
                 textDecoration = TextDecoration.Underline,
                 modifier = Modifier.clip(RoundedCornerShape(6.dp)).clickable { showHelp = true }.padding(8.dp),
             )
@@ -542,21 +543,21 @@ private fun StartScreen(level: Int, onLevel: (Int) -> Unit, onBack: () -> Unit, 
     if (showHelp) {
         AlertDialog(
             onDismissRequest = { showHelp = false },
-            confirmButton = { TextButton(onClick = { showHelp = false }) { Text("Anladım", color = QGreen, fontWeight = FontWeight.Bold) } },
-            title = { Text("Nasıl oynanır?", fontWeight = FontWeight.Bold, color = QGreen) },
+            confirmButton = { TextButton(onClick = { showHelp = false }) { Text(t("Anladım"), color = QGreen, fontWeight = FontWeight.Bold) } },
+            title = { Text(t("Nasıl oynanır?"), fontWeight = FontWeight.Bold, color = QGreen) },
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState())) {
                     listOf(
-                        "Kolay, Orta veya Zor seviyesini seçip BAŞLA'ya dokunun.",
-                        "Her turda $ROUND soru vardır. Her soruda bir mantarın 3 fotoğrafı ve 4 seçenek gösterilir.",
-                        "Fotoğraflara dokunarak büyütebilirsiniz.",
-                        "Her soru için ${LIMIT_MS / 1000} saniyeniz var. Süre dolarsa soru boş geçer ve sonraki soruya geçilir.",
-                        "Doğru cevap altın kazandırır; ne kadar hızlı cevaplarsanız o kadar hız bonusu alırsınız.",
-                        "Kolay: bilinen türler, seçenekler birbirinden çok farklı. Soru başı 50 puan + 25'e kadar bonus.",
-                        "Orta: bilinen türler, seçenekler aynı takımdan. Soru başı 75 puan + 35'e kadar bonus.",
-                        "Zor: tüm türler, seçenekler aynı cins veya aileden. Soru başı 100 puan + 50'ye kadar bonus.",
-                        "Kazandığınız puanlar birikir. Haftalık puan her pazartesi sıfırlanır; en yüksek haftanız rekor olarak saklanır.",
-                        "Bu bir bilgi oyunudur. Doğadan topladığınız mantarları uzman onayı olmadan yemeyin.",
+                        t("Kolay, Orta veya Zor seviyesini seçip BAŞLA'ya dokunun."),
+                        t("Her turda {0} soru vardır. Her soruda bir mantarın 3 fotoğrafı ve 4 seçenek gösterilir.", ROUND),
+                        t("Fotoğraflara dokunarak büyütebilirsiniz."),
+                        t("Her soru için {0} saniyeniz var. Süre dolarsa soru boş geçer ve sonraki soruya geçilir.", LIMIT_MS / 1000),
+                        t("Doğru cevap altın kazandırır; ne kadar hızlı cevaplarsanız o kadar hız bonusu alırsınız."),
+                        t("Kolay: bilinen türler, seçenekler birbirinden çok farklı. Soru başı 50 puan + 25'e kadar bonus."),
+                        t("Orta: bilinen türler, seçenekler aynı takımdan. Soru başı 75 puan + 35'e kadar bonus."),
+                        t("Zor: tüm türler, seçenekler aynı cins veya aileden. Soru başı 100 puan + 50'ye kadar bonus."),
+                        t("Kazandığınız puanlar birikir. Haftalık puan her pazartesi sıfırlanır; en yüksek haftanız rekor olarak saklanır."),
+                        t("Bu bir bilgi oyunudur. Doğadan topladığınız mantarları uzman onayı olmadan yemeyin."),
                     ).forEachIndexed { i, t ->
                         Row(Modifier.padding(vertical = 3.dp)) {
                             Text("${i + 1}.", fontWeight = FontWeight.Bold, color = QGreen, modifier = Modifier.width(22.dp))

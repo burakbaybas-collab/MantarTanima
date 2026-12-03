@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -22,6 +23,7 @@ import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.outlined.Email
 import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material.icons.outlined.PersonOutline
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material.icons.outlined.PhotoLibrary
@@ -97,7 +99,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
             ) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        "Hakkımda",
+                        t("Hakkımda"),
                         color = Ink,
                         fontSize = 26.sp,
                         fontWeight = FontWeight.ExtraBold,
@@ -114,7 +116,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                             .clickable(onClick = onDismiss),
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(Icons.Filled.Close, "Kapat", tint = Green, modifier = Modifier.size(26.dp))
+                        Icon(Icons.Filled.Close, t("Kapat"), tint = Green, modifier = Modifier.size(26.dp))
                     }
                 }
                 Spacer(Modifier.height(4.dp))
@@ -137,7 +139,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                 Text(DEVELOPER_NAME, color = Ink, fontSize = 25.sp, fontWeight = FontWeight.ExtraBold)
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    "Mühendis · Mantar Araştırmacısı",
+                    t("Mühendis · Mantar Araştırmacısı"),
                     color = Ink,
                     fontSize = 14.sp,
                     fontWeight = FontWeight.SemiBold,
@@ -150,9 +152,9 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                 Box(Modifier.fillMaxWidth().height(1.dp).background(GreenLine))
                 Spacer(Modifier.height(8.dp))
 
-                Paragraph("T.C. Tarım ve Orman Bakanlığı'na bağlı Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü'nün bünyesinde bulunan Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü'nde mantar yetiştiriciliği, misel teknolojileri ve mantar genetik kaynakları üzerine araştırmalar yürütüyorum.")
+                Paragraph(t("T.C. Tarım ve Orman Bakanlığı'na bağlı Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü'nün bünyesinde bulunan Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü'nde mantar yetiştiriciliği, misel teknolojileri ve mantar genetik kaynakları üzerine araştırmalar yürütüyorum."))
                 Spacer(Modifier.height(6.dp))
-                Paragraph("FungiLens'i, tamamen ücretsiz olarak mantar türlerinin yapay zekâ destekli tanımlanmasını kolaylaştırmak ve mikolojik bilgiyi daha erişilebilir kılmak amacıyla geliştiriyorum.")
+                Paragraph(t("FungiLens'i, tamamen ücretsiz olarak mantar türlerinin yapay zekâ destekli tanımlanmasını kolaylaştırmak ve mikolojik bilgiyi daha erişilebilir kılmak amacıyla geliştiriyorum."))
 
                 Spacer(Modifier.height(8.dp))
                 Box(Modifier.fillMaxWidth().height(1.dp).background(GreenLine))
@@ -177,7 +179,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                     // Tek satıra sığana kadar yazı boyutunu küçült
                     var expertFont by remember { mutableStateOf(14.sp) }
                     Text(
-                        "Mikoloji · Biyoteknoloji · Yapay Zekâ",
+                        t("Mikoloji · Biyoteknoloji · Yapay Zekâ"),
                         color = Ink,
                         fontSize = expertFont,
                         fontWeight = FontWeight.Bold,
@@ -191,15 +193,20 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
                 Spacer(Modifier.height(8.dp))
                 LinkBox(Icons.Outlined.Email, DEVELOPER_EMAIL) { uriHandler.openUri("mailto:$DEVELOPER_EMAIL") }
                 Spacer(Modifier.height(8.dp))
-                LinkBox(Icons.Outlined.PhotoCamera, "Instagram: $INSTAGRAM_HANDLE") { uriHandler.openUri(INSTAGRAM_URL) }
+                LinkBox(Icons.Outlined.PhotoCamera, t("Instagram: {0}", INSTAGRAM_HANDLE)) { uriHandler.openUri(INSTAGRAM_URL) }
                 Spacer(Modifier.height(8.dp))
                 var showCredits by remember { mutableStateOf(false) }
-                LinkBox(Icons.Outlined.PhotoLibrary, "Kaynaklar ve lisanslar") { showCredits = true }
+                var showLang by remember { mutableStateOf(false) }
+                LinkBox(Icons.Outlined.PhotoLibrary, t("Kaynaklar ve lisanslar")) { showCredits = true }
+                Spacer(Modifier.height(8.dp))
+                LinkBox(Icons.Outlined.Language, t("Dil") + " · " +
+                    (com.burakbaybas.mantartanima.data.I18n.LANGS.firstOrNull { it.first == com.burakbaybas.mantartanima.data.I18n.lang }?.second ?: "")) { showLang = true }
                 if (onOpenTutorial != null) {
                     Spacer(Modifier.height(8.dp))
-                    LinkBox(Icons.Outlined.Info, "Nasıl kullanılır?") { onOpenTutorial() }
+                    LinkBox(Icons.Outlined.Info, t("Nasıl kullanılır?")) { onOpenTutorial() }
                 }
                 if (showCredits) PhotoCreditsDialog { showCredits = false }
+                if (showLang) LanguageDialog { showLang = false }
             }
         }
     }

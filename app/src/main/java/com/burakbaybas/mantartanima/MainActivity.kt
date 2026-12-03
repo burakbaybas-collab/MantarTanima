@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima
 
+import com.burakbaybas.mantartanima.data.t
 import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -63,8 +64,14 @@ class MainActivity : ComponentActivity() {
         setContent {
             MantarTanimaTheme {
                 val context = LocalContext.current
+                var langChosen by remember {
+                    com.burakbaybas.mantartanima.data.I18n.init(context)
+                    mutableStateOf(com.burakbaybas.mantartanima.data.I18n.isChosen(context))
+                }
                 var accepted by remember { mutableStateOf(Disclaimer.isAccepted(context)) }
-                if (!accepted) {
+                if (!langChosen) {
+                    com.burakbaybas.mantartanima.ui.LanguageScreen(onChosen = { langChosen = true })
+                } else if (!accepted) {
                     DisclaimerScreen(onAccept = {
                         Disclaimer.accept(context)
                         accepted = true
@@ -106,10 +113,10 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
             if (showBar) {
                 NavigationBar(containerColor = Color.White, tonalElevation = 4.dp) {
                     val items = listOf(
-                        Triple("Keşfet", Icons.Outlined.PhotoCamera, 0),
-                        Triple("Geçmiş", Icons.Outlined.History, 1),
-                        Triple("Atlas", Icons.AutoMirrored.Outlined.MenuBook, 2),
-                        Triple("Kendini Sına", Icons.Outlined.EmojiEvents, 3),
+                        Triple(t("Keşfet"), Icons.Outlined.PhotoCamera, 0),
+                        Triple(t("Geçmiş"), Icons.Outlined.History, 1),
+                        Triple(t("Atlas"), Icons.AutoMirrored.Outlined.MenuBook, 2),
+                        Triple(t("Kendini Sına"), Icons.Outlined.EmojiEvents, 3),
                     )
                     items.forEach { (label, icon, i) ->
                         NavigationBarItem(

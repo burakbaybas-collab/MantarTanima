@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.graphics.BitmapFactory
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -78,13 +79,13 @@ fun AtlasScreen() {
     }
 
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).statusBarsPadding()) {
-        Text("Atlas", fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = AGreen,
+        Text(t("Atlas"), fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = AGreen,
             modifier = Modifier.padding(start = 16.dp, top = 12.dp))
-        Text("${all.size} türü inceleyin; dokununca fotoğrafları ve bilgileri açılır.", fontSize = 13.sp,
+        Text(t("{0} türü inceleyin; dokununca fotoğrafları ve bilgileri açılır.", all.size), fontSize = 13.sp,
             color = Color(0xFF5F6660), modifier = Modifier.padding(horizontal = 16.dp))
         OutlinedTextField(
             value = query, onValueChange = { query = it },
-            placeholder = { Text("Tür ara (Türkçe veya Latince)") },
+            placeholder = { Text(t("Tür ara (Türkçe veya Latince)")) },
             leadingIcon = { Icon(Icons.Outlined.Search, null) },
             singleLine = true,
             shape = RoundedCornerShape(50),
@@ -97,7 +98,7 @@ fun AtlasScreen() {
             val opts = listOf(null) + listOf(Edibility.EDIBLE, Edibility.EDIBLE_WITH_CAUTION, Edibility.INEDIBLE, Edibility.POISONOUS, Edibility.DEADLY)
             opts.forEach { e ->
                 val sel = filter == e
-                val label = e?.style?.label ?: "Tümü"
+                val label = e?.style?.label ?: t("Tümü")
                 Text(
                     label, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
                     color = if (sel) Color.White else (e?.style?.color ?: AGreen),
@@ -109,7 +110,7 @@ fun AtlasScreen() {
                 )
             }
         }
-        Text("${shown.size} tür", fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(start = 16.dp, top = 6.dp))
+        Text(t("{0} tür", shown.size), fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(start = 16.dp, top = 6.dp))
         LazyColumn(Modifier.fillMaxSize()) {
             items(shown, key = { it.id }) { s -> SpeciesRow(s) { open = s } }
         }
@@ -143,7 +144,7 @@ private fun SpeciesRow(s: Species, onClick: () -> Unit) {
             Text(s.latinName, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF22262A))
             if (s.turkishName.isNotBlank()) Text(s.turkishName, fontSize = 13.sp, color = Color(0xFF5F6660))
             com.burakbaybas.mantartanima.data.Synonyms.currentOf(s.id)?.let {
-                Text("güncel adı: $it", fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF8A908B))
+                Text(t("güncel adı: {0}", it), fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF8A908B))
             }
             com.burakbaybas.mantartanima.data.Synonyms.label(s.id)?.let { (lb, nm) ->
                 Text("${lb.lowercase()}: $nm", fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF8A908B))

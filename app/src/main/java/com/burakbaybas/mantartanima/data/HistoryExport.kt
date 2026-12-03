@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.data
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Context
 import android.content.Intent
 import androidx.core.content.FileProvider
@@ -21,8 +22,8 @@ object HistoryExport {
 
     fun csv(entries: List<HistoryEntry>): String {
         val header = listOf(
-            "No", "Tarih", "Saat", "Türkçe ad", "Latince ad", "Yenilebilirlik", "Oran (%)",
-            "2. olasılık", "3. olasılık", "Enlem", "Boylam", "Konum", "Konum kaynağı", "Harita bağlantısı", "Fotoğraflar",
+            "No", t("Tarih"), t("Saat"), t("Türkçe ad"), t("Latince ad"), t("Yenilebilirlik"), "Oran (%)",
+            t("2. olasılık"), t("3. olasılık"), t("Enlem"), t("Boylam"), t("Konum"), t("Konum kaynağı"), t("Harita bağlantısı"), t("Fotoğraflar"),
         )
         val day = SimpleDateFormat("dd.MM.yyyy", tr)
         val hour = SimpleDateFormat("HH:mm", tr)
@@ -40,7 +41,7 @@ object HistoryExport {
                 sp?.edibility?.label ?: "", top?.let { (it.confidence * 100).toInt().toString() } ?: "",
                 other(1), other(2),
                 p?.let { "%.6f".format(Locale.US, it.lat) } ?: "", p?.let { "%.6f".format(Locale.US, it.lon) } ?: "",
-                p?.name ?: "", p?.let { if (it.source == "foto") "Fotoğraf" else "Telefon" } ?: "",
+                p?.name ?: "", p?.let { if (it.source == "foto") t("Fotoğraf") else t("Telefon") } ?: "",
                 p?.let { "https://maps.google.com/?q=${it.lat},${it.lon}" } ?: "",
                 e.photos.keys.joinToString(", ") { "${folderName(e)}/${it.name.lowercase()}.jpg" },
             )
@@ -63,7 +64,7 @@ object HistoryExport {
             val sp = e.predictions.firstOrNull()?.let { SpeciesCatalog.find(it.label) }
             val name = (sp?.displayName ?: e.predictions.firstOrNull()?.label ?: "Kayıt").replace("&", "&amp;").replace("<", "&lt;")
             sb.append("<Placemark><name>$name</name><description>")
-                .append(SimpleDateFormat("dd.MM.yyyy HH:mm", tr).format(Date(e.time)))
+                .append(SimpleDateFormat(t("dd.MM.yyyy HH:mm"), tr).format(Date(e.time)))
                 .append(sp?.let { " · " + it.edibility.label } ?: "")
                 .append("</description><Point><coordinates>${p.lon},${p.lat},0</coordinates></Point></Placemark>\n")
         }
@@ -109,9 +110,9 @@ object HistoryExport {
         val send = Intent(Intent.ACTION_SEND).apply {
             type = mime
             putExtra(Intent.EXTRA_STREAM, uri)
-            putExtra(Intent.EXTRA_SUBJECT, "FungiLens tanımlama kayıtları")
+            putExtra(Intent.EXTRA_SUBJECT, t("FungiLens tanımlama kayıtları"))
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }
-        ctx.startActivity(Intent.createChooser(send, "Kayıtları paylaş / kaydet").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        ctx.startActivity(Intent.createChooser(send, t("Kayıtları paylaş / kaydet")).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     }
 }

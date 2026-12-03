@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -81,10 +82,10 @@ import java.util.Locale
 private val HGreen = Color(0xFF1B5E2E)
 
 fun formatDate(time: Long): String =
-    SimpleDateFormat("d MMMM yyyy, HH:mm", Locale("tr", "TR")).format(Date(time))
+    SimpleDateFormat(t("d MMMM yyyy, HH:mm"), Locale("tr", "TR")).format(Date(time))
 
 fun placeText(p: HistoryPlace): String =
-    p.name ?: "%.5f, %.5f".format(Locale.US, p.lat, p.lon)
+    p.name ?: t("%.5f, %.5f").format(Locale.US, p.lat, p.lon)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -113,13 +114,13 @@ fun HistoryScreen(
         topBar = {
             TopAppBar(
                 title = {
-                    Text(if (selecting) "${selected.size} seçildi" else "Geçmiş Tanımlamalar", fontWeight = FontWeight.Bold)
+                    Text(if (selecting) t("{0} seçildi", selected.size) else t("Geçmiş Tanımlamalar"), fontWeight = FontWeight.Bold)
                 },
                 navigationIcon = {
                     if (selecting) {
-                        IconButton(onClick = { exitSelection() }) { Icon(Icons.Filled.Close, "Seçimi bitir") }
+                        IconButton(onClick = { exitSelection() }) { Icon(Icons.Filled.Close, t("Seçimi bitir")) }
                     } else {
-                        IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Geri") }
+                        IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, t("Geri")) }
                     }
                 },
                 actions = {
@@ -128,21 +129,21 @@ fun HistoryScreen(
                             Icon(Icons.Outlined.Share, null, tint = if (selected.isNotEmpty()) HGreen else Color.Gray,
                                 modifier = Modifier.size(18.dp))
                             Spacer(Modifier.width(4.dp))
-                            Text("Aktar", color = if (selected.isNotEmpty()) HGreen else Color.Gray, fontWeight = FontWeight.Bold)
+                            Text(t("Aktar"), color = if (selected.isNotEmpty()) HGreen else Color.Gray, fontWeight = FontWeight.Bold)
                         }
                     } else if (mode == "sil") {
                         TextButton(enabled = selected.isNotEmpty(), onClick = { confirmAll = true }) {
                             val c = if (selected.isNotEmpty()) Color(0xFFC62828) else Color.Gray
                             Icon(Icons.Outlined.DeleteOutline, null, tint = c, modifier = Modifier.size(18.dp))
                             Spacer(Modifier.width(4.dp))
-                            Text("Sil", color = c, fontWeight = FontWeight.Bold)
+                            Text(t("Sil"), color = c, fontWeight = FontWeight.Bold)
                         }
                     } else if (entries.isNotEmpty()) {
                         IconButton(onClick = { mode = "aktar" }) {
-                            Icon(Icons.Outlined.Share, "Dışa aktar", tint = HGreen)
+                            Icon(Icons.Outlined.Share, t("Dışa aktar"), tint = HGreen)
                         }
                         IconButton(onClick = { mode = "sil" }) {
-                            Icon(Icons.Outlined.DeleteSweep, "Kayıtları sil", tint = Color(0xFFC62828))
+                            Icon(Icons.Outlined.DeleteSweep, t("Kayıtları sil"), tint = Color(0xFFC62828))
                         }
                     }
                 },
@@ -158,9 +159,9 @@ fun HistoryScreen(
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Icon(Icons.Outlined.History, null, tint = HGreen.copy(alpha = 0.5f), modifier = Modifier.size(56.dp))
                     Spacer(Modifier.height(12.dp))
-                    Text("Henüz kayıtlı tanımlama yok.", fontWeight = FontWeight.SemiBold, color = HGreen)
+                    Text(t("Henüz kayıtlı tanımlama yok."), fontWeight = FontWeight.SemiBold, color = HGreen)
                     Text(
-                        "Yaptığınız her tanımlama; tarihi, fotoğrafları ve konumuyla birlikte burada saklanır.",
+                        t("Yaptığınız her tanımlama; tarihi, fotoğrafları ve konumuyla birlikte burada saklanır."),
                         style = MaterialTheme.typography.bodySmall, color = Color(0xFF4B5563),
                     )
                 }
@@ -188,10 +189,10 @@ fun HistoryScreen(
                                     colors = CheckboxDefaults.colors(checkedColor = HGreen),
                                 )
                                 Column(Modifier.weight(1f)) {
-                                    Text("Tümünü seç (${entries.size})", fontWeight = FontWeight.Bold, color = HGreen)
+                                    Text(t("Tümünü seç ({0})", entries.size), fontWeight = FontWeight.Bold, color = HGreen)
                                     Text(
-                                        if (mode == "sil") "Silinecek kayıtları işaretleyin, sonra sağ üstteki Sil'e dokunun."
-                                        else "Aktarılacak kayıtları işaretleyin, sonra sağ üstteki Aktar'a dokunun.",
+                                        if (mode == "sil") t("Silinecek kayıtları işaretleyin, sonra sağ üstteki Sil'e dokunun.")
+                                        else t("Aktarılacak kayıtları işaretleyin, sonra sağ üstteki Aktar'a dokunun."),
                                         fontSize = 12.sp, color = Color(0xFF4B5563),
                                     )
                                 }
@@ -216,10 +217,10 @@ fun HistoryScreen(
         val chosen = entries.filter { it.id in selected }
         AlertDialog(
             onDismissRequest = { exportAsk = false },
-            title = { Text("${chosen.size} kaydı dışa aktar") },
+            title = { Text(t("{0} kaydı dışa aktar", chosen.size)) },
             text = {
                 Column {
-                    Text("Nasıl dışa aktarılsın?")
+                    Text(t("Nasıl dışa aktarılsın?"))
                     Spacer(Modifier.height(10.dp))
                     OutlinedButton(onClick = {
                         exportAsk = false; exporting = true
@@ -227,7 +228,7 @@ fun HistoryScreen(
                             val (f, m) = withContext(Dispatchers.IO) { HistoryExport.build(context, chosen, withPhotos = false) }
                             exporting = false; HistoryExport.send(context, f, m)
                         }
-                    }, modifier = Modifier.fillMaxWidth()) { Text("Tablo (Excel / CSV)") }
+                    }, modifier = Modifier.fillMaxWidth()) { Text(t("Tablo (Excel / CSV)")) }
                     Spacer(Modifier.height(6.dp))
                     OutlinedButton(onClick = {
                         exportAsk = false; exporting = true
@@ -235,18 +236,18 @@ fun HistoryScreen(
                             val (f, m) = withContext(Dispatchers.IO) { HistoryExport.build(context, chosen, withPhotos = true) }
                             exporting = false; HistoryExport.send(context, f, m)
                         }
-                    }, modifier = Modifier.fillMaxWidth()) { Text("Tablo + fotoğraflar + harita (ZIP)") }
+                    }, modifier = Modifier.fillMaxWidth()) { Text(t("Tablo + fotoğraflar + harita (ZIP)")) }
                 }
             },
             confirmButton = {},
-            dismissButton = { TextButton(onClick = { exportAsk = false }) { Text("Vazgeç") } },
+            dismissButton = { TextButton(onClick = { exportAsk = false }) { Text(t("Vazgeç")) } },
         )
     }
     if (exporting) {
         AlertDialog(
             onDismissRequest = {},
             confirmButton = {},
-            title = { Text("Hazırlanıyor…") },
+            title = { Text(t("Hazırlanıyor…")) },
             text = { LinearProgressIndicator(Modifier.fillMaxWidth()) },
         )
     }
@@ -254,23 +255,23 @@ fun HistoryScreen(
         val chosen = entries.filter { it.id in selected }
         AlertDialog(
             onDismissRequest = { confirmAll = false },
-            title = { Text(if (chosen.size == entries.size) "Tüm kayıtları sil" else "Kayıtları sil") },
-            text = { Text("${chosen.size} tanımlama kaydı ve fotoğrafları silinsin mi? Bu işlem geri alınamaz.") },
+            title = { Text(if (chosen.size == entries.size) t("Tüm kayıtları sil") else t("Kayıtları sil")) },
+            text = { Text(t("{0} tanımlama kaydı ve fotoğrafları silinsin mi? Bu işlem geri alınamaz.", chosen.size)) },
             confirmButton = {
                 TextButton(onClick = { onDeleteMany(chosen); confirmAll = false; exitSelection() }) {
-                    Text("Sil", color = Color(0xFFC62828), fontWeight = FontWeight.Bold)
+                    Text(t("Sil"), color = Color(0xFFC62828), fontWeight = FontWeight.Bold)
                 }
             },
-            dismissButton = { TextButton(onClick = { confirmAll = false }) { Text("Vazgeç") } },
+            dismissButton = { TextButton(onClick = { confirmAll = false }) { Text(t("Vazgeç")) } },
         )
     }
     toDelete?.let { e ->
         AlertDialog(
             onDismissRequest = { toDelete = null },
-            title = { Text("Kaydı sil") },
-            text = { Text("Bu tanımlama kaydı ve fotoğrafları silinsin mi?") },
-            confirmButton = { TextButton(onClick = { onDelete(e); toDelete = null }) { Text("Sil") } },
-            dismissButton = { TextButton(onClick = { toDelete = null }) { Text("Vazgeç") } },
+            title = { Text(t("Kaydı sil")) },
+            text = { Text(t("Bu tanımlama kaydı ve fotoğrafları silinsin mi?")) },
+            confirmButton = { TextButton(onClick = { onDelete(e); toDelete = null }) { Text(t("Sil")) } },
+            dismissButton = { TextButton(onClick = { toDelete = null }) { Text(t("Vazgeç")) } },
         )
     }
 }
@@ -329,7 +330,7 @@ private fun HistoryCard(
                 Checkbox(checked = checked, onCheckedChange = { onClick() },
                     colors = CheckboxDefaults.colors(checkedColor = HGreen))
             } else {
-                IconButton(onClick = onDelete) { Icon(Icons.Outlined.DeleteOutline, "Sil", tint = Color(0xFF9CA3AF)) }
+                IconButton(onClick = onDelete) { Icon(Icons.Outlined.DeleteOutline, t("Sil"), tint = Color(0xFF9CA3AF)) }
             }
         }
     }
@@ -348,7 +349,7 @@ fun HistoryInfoCard(e: HistoryEntry) {
             Text(formatDate(e.time), fontWeight = FontWeight.SemiBold, color = Color(0xFF1F2A1F))
             val p = e.place
             if (p == null) {
-                Text("Konum kaydedilmedi.", fontSize = 13.sp, color = Color(0xFF4B5563))
+                Text(t("Konum kaydedilmedi."), fontSize = 13.sp, color = Color(0xFF4B5563))
             } else {
                 Spacer(Modifier.height(4.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -357,9 +358,9 @@ fun HistoryInfoCard(e: HistoryEntry) {
                     Column(Modifier.weight(1f)) {
                         if (p.name != null) Text(p.name, fontSize = 14.sp, color = Color(0xFF1F2A1F))
                         Text(
-                            "%.5f, %.5f".format(Locale.US, p.lat, p.lon) +
+                            t("%.5f, %.5f").format(Locale.US, p.lat, p.lon) +
                                 (p.accuracyM?.let { " (±${it.toInt()} m)" } ?: "") +
-                                if (p.source == "foto") " · fotoğraftan" else " · telefon konumu",
+                                if (p.source == "foto") t(" · fotoğraftan") else t(" · telefon konumu"),
                             fontSize = 12.sp, color = Color(0xFF4B5563),
                         )
                     }
@@ -371,7 +372,7 @@ fun HistoryInfoCard(e: HistoryEntry) {
                 }) {
                     Icon(Icons.Outlined.Map, null, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(6.dp))
-                    Text("Haritada aç")
+                    Text(t("Haritada aç"))
                 }
             }
         }

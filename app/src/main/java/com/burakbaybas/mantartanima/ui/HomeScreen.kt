@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import com.burakbaybas.mantartanima.data.PlaceFinder
 
 import androidx.compose.material.icons.outlined.History
@@ -106,15 +107,15 @@ private fun PhotoAngle.exampleRes() = when (this) {
 }
 
 private fun PhotoAngle.cardTitle() = when (this) {
-    PhotoAngle.TOP -> "Üstten"
-    PhotoAngle.SIDE -> "Yandan"
-    PhotoAngle.BOTTOM -> "Alttan"
+    PhotoAngle.TOP -> t("Üstten")
+    PhotoAngle.SIDE -> t("Yandan")
+    PhotoAngle.BOTTOM -> t("Alttan")
 }
 
 private fun PhotoAngle.cardHint() = when (this) {
-    PhotoAngle.TOP -> "Şapka üstü"
-    PhotoAngle.SIDE -> "Şapka ve sap"
-    PhotoAngle.BOTTOM -> "Lameller / gözenekler"
+    PhotoAngle.TOP -> t("Şapka üstü")
+    PhotoAngle.SIDE -> t("Şapka ve sap")
+    PhotoAngle.BOTTOM -> t("Lameller / gözenekler")
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -211,11 +212,11 @@ fun HomeScreen(
             ) {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Icon(Icons.Outlined.Info, "İpuçları", tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
+                        Icon(Icons.Outlined.Info, t("İpuçları"), tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
                         var tipFont by remember { mutableStateOf(13.sp) }
                         Text(
-                            "Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın",
+                            t("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın"),
                             fontSize = tipFont, color = Color(0xFF33373D), maxLines = 1, softWrap = false,
                             onTextLayout = { r -> if (r.hasVisualOverflow && tipFont.value > 9f) tipFont = (tipFont.value - 0.5f).sp },
                         )
@@ -239,13 +240,13 @@ fun HomeScreen(
 
             AnalyzeButton(
                 enabled = allReady,
-                label = if (allReady) "Tanımla" else "Tanımla (${photos.size}/3)",
+                label = if (allReady) t("Tanımla") else t("Tanımla ({0}/3)", photos.size),
                 onClick = analyzeWithLocation,
             )
             if (isDemo) {
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "Demo modu: tanıma modeli yüklenmedi.",
+                    t("Demo modu: tanıma modeli yüklenmedi."),
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.colorScheme.secondary,
                 )
@@ -260,7 +261,7 @@ fun HomeScreen(
                     .clickable { showAbout = true }
                     .padding(horizontal = 8.dp, vertical = 2.dp),
             ) {
-                Text("Geliştirici: ", style = MaterialTheme.typography.labelMedium, color = DeepGreen.copy(alpha = 0.7f))
+                Text(t("Geliştirici: "), style = MaterialTheme.typography.labelMedium, color = DeepGreen.copy(alpha = 0.7f))
                 Text(DEVELOPER_NAME, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = DeepGreen)
             }
             Spacer(Modifier.height(8.dp))
@@ -271,7 +272,7 @@ fun HomeScreen(
     sheetFor?.let { angle ->
         ModalBottomSheet(onDismissRequest = { sheetFor = null }) {
             Text(
-                "${angle.cardTitle()} görünüm fotoğrafı",
+                t("{0} görünüm fotoğrafı", angle.cardTitle()),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold,
                 modifier = Modifier.padding(horizontal = 24.dp, vertical = 4.dp),
@@ -283,7 +284,7 @@ fun HomeScreen(
             )
             Spacer(Modifier.height(8.dp))
             ListItem(
-                headlineContent = { Text("Kamera ile çek") },
+                headlineContent = { Text(t("Kamera ile çek")) },
                 leadingContent = { Icon(Icons.Filled.PhotoCamera, null, tint = DeepGreen) },
                 colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                 modifier = Modifier.clickable {
@@ -295,7 +296,7 @@ fun HomeScreen(
                 },
             )
             ListItem(
-                headlineContent = { Text("Galeriden seç") },
+                headlineContent = { Text(t("Galeriden seç")) },
                 leadingContent = { Icon(Icons.Filled.PhotoLibrary, null, tint = DeepGreen) },
                 colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                 modifier = Modifier.clickable {
@@ -324,13 +325,13 @@ private fun Header() {
     Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
         Image(
             painter = painterResource(R.drawable.logo_mark),
-            contentDescription = "FungiLens logosu",
+            contentDescription = t("FungiLens logosu"),
             modifier = Modifier.size(110.dp),
         )
         Text(
             buildAnnotatedString {
-                withStyle(SpanStyle(color = DeepGreen)) { append("Fungi") }
-                withStyle(SpanStyle(color = FreshGreen)) { append("Lens") }
+                withStyle(SpanStyle(color = DeepGreen)) { append(t("Fungi")) }
+                withStyle(SpanStyle(color = FreshGreen)) { append(t("Lens")) }
             },
             fontSize = 40.sp,
             fontWeight = FontWeight.ExtraBold,
@@ -338,7 +339,7 @@ private fun Header() {
             textAlign = TextAlign.Center,
         )
         Text(
-            "Yapay Zekâ Destekli Mantar Tanımlama Sistemi",
+            t("Yapay Zekâ Destekli Mantar Tanımlama Sistemi"),
             style = MaterialTheme.typography.titleSmall,
             fontWeight = FontWeight.SemiBold,
             color = DeepGreen,
@@ -358,7 +359,7 @@ private fun Header() {
         )
         Spacer(Modifier.height(6.dp))
         Text(
-            "Doğayı Keşfet, Mantarları Tanı.",
+            t("Doğayı Keşfet, Mantarları Tanı."),
             style = MaterialTheme.typography.bodyMedium,
             fontStyle = FontStyle.Italic,
             color = MaterialTheme.colorScheme.secondary,
@@ -401,7 +402,7 @@ private fun AngleCard(
                 )
                 Icon(
                     Icons.Filled.CheckCircle,
-                    contentDescription = "Eklendi",
+                    contentDescription = t("Eklendi"),
                     tint = Color.White,
                     modifier = Modifier
                         .align(Alignment.TopStart)
@@ -418,12 +419,12 @@ private fun AngleCard(
                         .clickable(onClick = onRemove),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Icon(Icons.Filled.Close, "Kaldır", tint = Color.White, modifier = Modifier.size(16.dp))
+                    Icon(Icons.Filled.Close, t("Kaldır"), tint = Color.White, modifier = Modifier.size(16.dp))
                 }
             } else {
                 Image(
                     painter = painterResource(angle.exampleRes()),
-                    contentDescription = "${angle.title} çizimi",
+                    contentDescription = t("{0} çizimi", angle.title),
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize(),
                 )
@@ -462,7 +463,7 @@ private fun AngleCard(
             Icon(Icons.Outlined.AddAPhoto, null, tint = DeepGreen, modifier = Modifier.size(24.dp))
             Spacer(Modifier.height(2.dp))
             Text(
-                if (uri == null) "Fotoğraf Yükle" else "Değiştir",
+                if (uri == null) t("Fotoğraf Yükle") else t("Değiştir"),
                 fontSize = 11.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = DeepGreen,

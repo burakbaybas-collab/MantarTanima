@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import android.content.Context
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -87,7 +88,7 @@ fun DisclaimerScreen(onAccept: () -> Unit) {
         ) {
             Image(
                 painter = painterResource(R.drawable.logo_mark),
-                contentDescription = "FungiLens logosu",
+                contentDescription = t("FungiLens logosu"),
                 modifier = Modifier.size(90.dp),
             )
             Spacer(Modifier.height(12.dp))
@@ -106,18 +107,18 @@ fun DisclaimerScreen(onAccept: () -> Unit) {
                 Icon(Icons.Filled.Warning, null, tint = WarnRed, modifier = Modifier.size(40.dp))
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "Önemli Güvenlik Uyarısı",
+                    t("Önemli Güvenlik Uyarısı"),
                     fontSize = 22.sp,
                     fontWeight = FontWeight.Bold,
                     color = WarnRed,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(14.dp))
-                Bullet("FungiLens yapay zekâ ile tahmin yapan bir yardımcı araçtır; sonuçları hatalı olabilir.")
-                Bullet("Bir mantarın yenilebilir olduğuna asla yalnızca bu uygulamaya bakarak karar vermeyin.")
-                Bullet("Bazı ölümcül zehirli türler, yenen türlere çok benzer. Köygöçüren gibi türlerde tek bir mantar ölüme yol açabilir.")
-                Bullet("Toplanan mantarları tüketmeden önce mutlaka bir mantar uzmanına gösterin.")
-                Bullet("Zehirlenme şüphesinde vakit kaybetmeden 112'yi veya Ulusal Zehir Danışma Merkezi'ni (114) arayın.")
+                Bullet(t("FungiLens yapay zekâ ile tahmin yapan bir yardımcı araçtır; sonuçları hatalı olabilir."))
+                Bullet(t("Bir mantarın yenilebilir olduğuna asla yalnızca bu uygulamaya bakarak karar vermeyin."))
+                Bullet(t("Bazı ölümcül zehirli türler, yenen türlere çok benzer. Köygöçüren gibi türlerde tek bir mantar ölüme yol açabilir."))
+                Bullet(t("Toplanan mantarları tüketmeden önce mutlaka bir mantar uzmanına gösterin."))
+                Bullet(t("Zehirlenme şüphesinde vakit kaybetmeden 112'yi veya Ulusal Zehir Danışma Merkezi'ni (114) arayın."))
 
                 Spacer(Modifier.height(10.dp))
                 Row(
@@ -134,7 +135,7 @@ fun DisclaimerScreen(onAccept: () -> Unit) {
                         colors = CheckboxDefaults.colors(checkedColor = DeepGreen),
                     )
                     Text(
-                        "Uyarıyı okudum ve anladım.",
+                        t("Uyarıyı okudum ve anladım."),
                         style = MaterialTheme.typography.bodyMedium,
                         fontWeight = FontWeight.SemiBold,
                         color = DeepGreen,
@@ -155,7 +156,7 @@ fun DisclaimerScreen(onAccept: () -> Unit) {
                         .clickable(enabled = checked, onClick = onAccept),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text("Onaylıyorum, devam et", color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                    Text(t("Onaylıyorum, devam et"), color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                 }
             }
         }

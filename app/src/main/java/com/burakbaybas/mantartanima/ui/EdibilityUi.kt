@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.t
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
@@ -68,26 +69,24 @@ data class EdibilityStyle(
 val Edibility.style: EdibilityStyle
     get() = when (this) {
         Edibility.EDIBLE -> EdibilityStyle(
-            "Yenir", Color(0xFF1F8F4E), Color(0xFFEAF7EE), Color(0xFFB9E2C6),
-            "Bilinen kaynaklara göre yenilebilir kabul edilir. Tüketim öncesi uzman doğrulaması önerilir.",
+            t("Yenir"), Color(0xFF1F8F4E), Color(0xFFEAF7EE), Color(0xFFB9E2C6),
+            t("Bilinen kaynaklara göre yenilebilir kabul edilir. Tüketim öncesi uzman doğrulaması önerilir."),
         )
         Edibility.EDIBLE_WITH_CAUTION -> EdibilityStyle(
-            "Dikkatle Yenir", Color(0xFFC58A00), Color(0xFFFFF7E0), Color(0xFFF1D98C),
-            "Yalnızca belirli koşullarda tüketilebilir. Karışma riski, iyi pişirme gerekliliği veya " +
-                "bireysel hassasiyetler nedeniyle dikkat gerekir.",
+            t("Dikkatle Yenir"), Color(0xFFC58A00), Color(0xFFFFF7E0), Color(0xFFF1D98C),
+            t("Yalnızca belirli koşullarda tüketilebilir. Karışma riski, iyi pişirme gerekliliği veya bireysel hassasiyetler nedeniyle dikkat gerekir."),
         )
         Edibility.INEDIBLE -> EdibilityStyle(
-            "Yenmez", Color(0xFF6B7280), Color(0xFFF1F2F4), Color(0xFFD3D6DB),
-            "Gıda olarak tüketilmesi önerilmez. Zehirli olmayabilir; ancak acı, sert veya " +
-                "tatsız olduğu için yenilebilir mantar olarak değerlendirilmez.",
+            t("Yenmez"), Color(0xFF6B7280), Color(0xFFF1F2F4), Color(0xFFD3D6DB),
+            t("Gıda olarak tüketilmesi önerilmez. Zehirli olmayabilir; ancak acı, sert veya tatsız olduğu için yenilebilir mantar olarak değerlendirilmez."),
         )
         Edibility.POISONOUS -> EdibilityStyle(
-            "Zehirli", Color(0xFFD97706), Color(0xFFFFF1E4), Color(0xFFF5C99A),
-            "Tüketilmemelidir. Sağlık açısından zararlı etkiler oluşturabilir.",
+            t("Zehirli"), Color(0xFFD97706), Color(0xFFFFF1E4), Color(0xFFF5C99A),
+            t("Tüketilmemelidir. Sağlık açısından zararlı etkiler oluşturabilir."),
         )
         Edibility.DEADLY -> EdibilityStyle(
-            "Ölümcül Zehirli", Color(0xFFC62828), Color(0xFFFDECEC), Color(0xFFF2B8B8),
-            "Çok yüksek risk taşır. Kesinlikle tüketilmemelidir. Hayati tehlike oluşturabilir.",
+            t("Ölümcül Zehirli"), Color(0xFFC62828), Color(0xFFFDECEC), Color(0xFFF2B8B8),
+            t("Çok yüksek risk taşır. Kesinlikle tüketilmemelidir. Hayati tehlike oluşturabilir."),
         )
     }
 
@@ -150,7 +149,7 @@ fun EdibilityBadge(edibility: Edibility) {
         Spacer(Modifier.width(8.dp))
         Text(s.label, color = s.color, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleSmall)
         Spacer(Modifier.width(6.dp))
-        Icon(Icons.Outlined.Info, "Kategoriler", tint = s.color.copy(alpha = 0.7f), modifier = Modifier.size(16.dp))
+        Icon(Icons.Outlined.Info, t("Kategoriler"), tint = s.color.copy(alpha = 0.7f), modifier = Modifier.size(16.dp))
     }
     if (showLegend) EdibilityLegendDialog(onDismiss = { showLegend = false })
 }
@@ -191,9 +190,9 @@ fun EdibilityLegendDialog(onDismiss: () -> Unit) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Filled.Restaurant, null, tint = Color(0xFF1F8F4E), modifier = Modifier.size(26.dp))
                     Spacer(Modifier.width(10.dp))
-                    Text("Yenilebilirlik Kategorileri", style = MaterialTheme.typography.titleMedium,
+                    Text(t("Yenilebilirlik Kategorileri"), style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold, color = Color(0xFF1B5E2E), modifier = Modifier.weight(1f))
-                    IconButton(onClick = onDismiss) { Icon(Icons.Filled.Close, "Kapat") }
+                    IconButton(onClick = onDismiss) { Icon(Icons.Filled.Close, t("Kapat")) }
                 }
                 Spacer(Modifier.height(8.dp))
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -229,11 +228,10 @@ fun EdibilityLegendDialog(onDismiss: () -> Unit) {
                     Icon(Icons.Outlined.GppMaybe, null, tint = Color(0xFFC62828), modifier = Modifier.size(24.dp))
                     Spacer(Modifier.width(10.dp))
                     Column {
-                        Text("Güvenlik Uyarısı", fontWeight = FontWeight.Bold, color = Color(0xFFC62828),
+                        Text(t("Güvenlik Uyarısı"), fontWeight = FontWeight.Bold, color = Color(0xFFC62828),
                             style = MaterialTheme.typography.labelLarge)
                         Text(
-                            "Bu değerlendirme yalnızca bilgilendirme amaçlıdır. Fotoğrafa dayalı tür tanımlaması " +
-                                "ve yenilebilirlik bilgisi, tüketim kararı için tek başına kullanılmamalıdır.",
+                            t("Bu değerlendirme yalnızca bilgilendirme amaçlıdır. Fotoğrafa dayalı tür tanımlaması ve yenilebilirlik bilgisi, tüketim kararı için tek başına kullanılmamalıdır."),
                             style = MaterialTheme.typography.bodySmall, color = Color(0xFF8C1D18),
                         )
                     }

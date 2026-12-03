@@ -1,0 +1,73 @@
+package com.burakbaybas.mantartanima.data
+
+import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+
+/**
+ * Uygulama dili. Arayüz metinleri kaynakta Türkçe yazılır ve [t] ile çevrilir:
+ * assets/i18n/ui.tsv (sütunlar: tr, en, de, fr, it, es). Çevirisi olmayan metin Türkçe kalır.
+ * Metin içindeki {0}, {1} … yer tutucuları [t]'nin ek bağımsız değişkenleriyle doldurulur.
+ */
+object I18n {
+    val LANGS = listOf(
+        Triple("tr", "Türkçe", "🇹🇷"),
+        Triple("en", "English", "🇬🇧"),
+        Triple("de", "Deutsch", "🇩🇪"),
+        Triple("fr", "Français", "🇫🇷"),
+        Triple("it", "Italiano", "🇮🇹"),
+        Triple("es", "Español", "🇪🇸"),
+    )
+    private const val PREFS = "ayarlar"
+    private const val KEY = "dil"
+
+    /** Seçili dil kodu; Compose bu değeri okuyan ekranları dil değişince yeniden çizer. */
+    var lang by mutableStateOf("tr")
+        private set
+    private var table: Map<String, Map<String, String>> = emptyMap()
+    private var loaded = false
+
+    fun init(context: Context) {
+        if (loaded) return
+        loaded = true
+        lang = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(KEY, null) ?: "tr"
+        table = runCatching {
+            context.assets.open("i18n/ui.tsv").bufferedReader(Charsets.UTF_8).readLines()
+        }.getOrDefault(emptyList()).let { lines ->
+            val head = lines.firstOrNull()?.split('\t') ?: return@let emptyMap()
+            lines.drop(1).mapNotNull { l ->
+                val c = l.split('\t')
+                if (c.isEmpty() || c[0].isBlank()) null
+                else unescape(c[0]) to head.indices.drop(1).associate { i -> head[i] to unescape(c.getOrElse(i) { "" }) }
+            }.toMap()
+        }
+    }
+
+    /** Kullanıcı ilk açılışta dil seçti mi? */
+    fun isChosen(context: Context) =
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).contains(KEY)
+
+    fun set(context: Context, code: String) {
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, code).apply()
+        lang = code
+        SpeciesCatalog.reload(context)
+    }
+
+    fun t(tr: String): String {
+        if (lang == "tr") return tr
+        return table[tr]?.get(lang)?.takeIf { it.isNotBlank() } ?: tr
+    }
+
+    private fun unescape(s: String) = s.replace("\\n", "\n")
+}
+
+/** Türkçe metni seçili dile çevirir. */
+fun t(tr: String): String = I18n.t(tr)
+
+/** Yer tutuculu metin: t("{0} tür tanınıyor", 1057). */
+fun t(tr: String, vararg args: Any?): String {
+    var s = I18n.t(tr)
+    args.forEachIndexed { i, a -> s = s.replace("{$i}", a?.toString() ?: "") }
+    return s
+}

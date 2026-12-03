@@ -59,7 +59,7 @@ object Season {
     }
 
     fun weight(species: Species?, month: Int): Float {
-        val months = species?.let { months(it.season) } ?: return IN
+        val months = species?.let { months(it.seasonTr) } ?: return IN
         val w = when {
             month in months -> IN
             ((month + 10) % 12 + 1) in months || (month % 12 + 1) in months -> NEAR
