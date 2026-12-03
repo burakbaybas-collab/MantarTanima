@@ -17,6 +17,18 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: {cache-read-only: true}
       - run: chmod +x gradlew && ./gradlew testDebugUnitTest --stacktrace
+      - name: Test sayısı
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import glob, xml.etree.ElementTree as ET
+          t = f = 0
+          for p in glob.glob("app/build/test-results/testDebugUnitTest/*.xml"):
+              r = ET.parse(p).getroot(); t += int(r.get("tests")); f += int(r.get("failures")) + int(r.get("errors"))
+              print(r.get("name"), r.get("tests"), "test")
+          print(f"TOPLAM {t} test, {f} hata")
+          assert t > 0, "hiç test çalışmadı"
+          PY
       - if: always()
         uses: actions/upload-artifact@v4
         with: {name: birim-test-raporu, path: app/build/reports/tests/testDebugUnitTest}

@@ -29,10 +29,11 @@ jobs:
           # Eğitim fotoğrafları önbelleği silinmesin diye Gradle önbelleği yazılmaz
           cache-read-only: true
 
-      - name: Debug APK derle
+      - name: Testler ve debug APK
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --stacktrace
+          # Birim/veri testleri başarısız olursa APK yayınlanmaz
+          ./gradlew testDebugUnitTest assembleDebug --stacktrace
 
       - name: APK'yı "son-surum" sürümüne yükle
         env:
