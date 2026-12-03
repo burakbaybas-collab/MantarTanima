@@ -46,9 +46,17 @@ def dataset_key(q, must):
 
 
 def facet(**flt):
-    p = {"limit": 0, "facet": "speciesKey", "speciesKey.facetLimit": 20000, **flt}
-    f = get("occurrence/search", p).get("facets") or []
-    return {int(c["name"]): c["count"] for c in (f[0]["counts"] if f else [])}
+    """speciesKey sayıları; GBIF facetleri sayfa sayfa (1000'er) döner."""
+    out, off, step = {}, 0, 1000
+    while True:
+        p = {"limit": 0, "facet": "speciesKey", "facetLimit": step, "facetOffset": off, **flt}
+        f = get("occurrence/search", p).get("facets") or []
+        counts = f[0]["counts"] if f else []
+        for c in counts:
+            out[int(c["name"])] = c["count"]
+        if len(counts) < step or off > 50000:
+            return out
+        off += step
 
 
 def main():
