@@ -1,0 +1,11 @@
+name: Örnek fotoğraf kırpım denetimi
+on: {workflow_dispatch: {}}
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q ai-edge-litert pillow numpy
+      - run: python training/ornek_kirpim.py
