@@ -33,17 +33,18 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-07b"                         # protokol: eğitim numarası
-OUT = WORK / "out_E07b"
+EGITIM = "E-07c"                         # protokol: eğitim numarası
+OUT = WORK / "out_E07c"
 TURLER = "training/turler_E07b.txt"     # E-07 listesi - eski türlerle karışan/öğrenilemeyen 52 tür (e07b_cikarilan.txt)
-INIT = ("son-egitim", "best_model.pt")  # E-07b: eğitim önceki kabul edilmiş modelin üzerinden başlar (sıcak başlangıç)
+INIT = ("pc-egitim", "best_model.pt")   # E-07c: E-07b modelinden devam (düşük öğrenme hızıyla 2 tur)
+HEAD_EPOCHS, LR = 0, 3e-5              # E-07c: sınıflandırıcı turu yok, öğrenme hızı 1.5e-4 -> 3e-5
 TUR_TABLOSU = "training/species_E07.tsv"  # uygulamadaki tür tablosu + E-07 yeni türlerin kimlikleri
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 6, 60.0  # E-07b: sıcak başlangıçla 6 epoch, epoch başı tür tavanı 400
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 2, 60.0  # E-07c: 2 epoch, epoch başı tür tavanı 400
 DENEME = "--deneme" in sys.argv
 
 
@@ -244,7 +245,7 @@ def step_train():
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
-        "--limit-per-class", str(PER_SPECIES), "--head-epochs", "1",
+        "--limit-per-class", str(PER_SPECIES), "--head-epochs", str(HEAD_EPOCHS), "--lr", str(LR),
         "--max-epochs", str(EPOCHS), "--patience", "3", "--hours", f"{hours:.2f}", "--per-epoch", str(PER_EPOCH),
         "--out", str(OUT), "--report", str(OUT / "rapor_fungi.md"), "--ckpt", str(ckpt),
         "--final", "--no-export",

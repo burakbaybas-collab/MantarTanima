@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       deneme: {description: "Hız denemesi (tam eğitim yerine)", type: boolean, default: false}
-      dal: {description: "Aday dalı", default: "aday-E07b"}
+      dal: {description: "Aday dalı", default: "aday-E07c"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
 
 permissions:
@@ -105,7 +105,7 @@ jobs:
           tail -n 40 s/egitim.log | tr '\r' '\n' | tail -n 25 | sed 's/^/    /' >> $GITHUB_STEP_SUMMARY || true
           [ -f s/basarili.txt ] && [ "${{ inputs.deneme }}" != true ] || { echo "Tam sonuç yok ($RESULT)"; [ -f s/basarili.txt ]; exit $?; }
           # Önceki eğitimin modeli silinmeden tarihli adla saklanır (sıcak başlangıç / geri dönüş için)
-          ESKI=$(gh api repos/$R/releases/tags/pc-egitim --jq '.assets[]|select(.name=="best_model.pt")|.updated_at[0:10]' || true)
+          ESKI=$(gh api repos/$R/releases/tags/pc-egitim --jq '.assets[]|select(.name=="best_model.pt")|.updated_at[0:16]|gsub(":";"")' || true)
           if [ -n "$ESKI" ]; then
             gh release download pc-egitim -p best_model.pt -R $R -D eski && mv eski/best_model.pt eski/best_model_$ESKI.pt \
               && gh release upload pc-egitim eski/best_model_$ESKI.pt -R $R --clobber || true
