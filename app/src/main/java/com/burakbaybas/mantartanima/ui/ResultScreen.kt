@@ -822,12 +822,35 @@ internal object CoverageWarnings {
         }.toMap()
     }.getOrDefault(emptyMap()).also { genus = it }
 
+    /** assets/tr_eksik.tsv: cins -> Türkiye'de bulunan (Mantarlı Yaşam listesi) ama uygulamanın tanımadığı türler. */
+    private var turkey: Map<String, List<String>>? = null
+
+    private fun turkeyTable(context: android.content.Context) = turkey ?: runCatching {
+        context.assets.open("tr_eksik.tsv").bufferedReader().readLines().drop(1).mapNotNull { l ->
+            val c = l.split('\t')
+            if (c.size >= 2) c[0] to c[1].split("; ") else null
+        }.toMap()
+    }.getOrDefault(emptyMap()).also { turkey = it }
+
+    /** Konum Türkiye'deyse: bu cinsten Türkiye'de bulunan, modelin tanımadığı türler (en fazla 4). */
+    private fun turkeyNote(context: android.content.Context, genus: String): String? {
+        if (com.burakbaybas.mantartanima.data.EmergencyNumbers.current.country != "TR") return null
+        val list = turkeyTable(context)[genus] ?: return null
+        val tr = com.burakbaybas.mantartanima.data.I18n.lang == "tr"
+        val names = list.take(4).joinToString(", ") { if (tr) it else it.substringBefore(" (") } +
+            if (list.size > 4) " …" else ""
+        return t("Türkiye'de bu cinsten uygulamanın henüz tanımadığı türler de var: {0}. Fotoğraftaki mantar bunlardan biri olabilir; kesin ayrım çoğu zaman mikroskopla yapılır.", names)
+    }
+
     fun forSpecies(context: android.content.Context, id: String, latin: String): String? {
         map[id]?.let { return t(it) }
         val g = latin.substringBefore(' ')
-        val (share, total, missing) = genusTable(context)[g] ?: return null
-        if (share < GENUS_WARN_SHARE || total < 50 || missing.isBlank()) return null
-        return t("Avrupa'daki {0} gözlemlerinin yaklaşık %{1}'i uygulamanın henüz tanımadığı türlere ait (ör. {2}). Fotoğraftaki mantar bunlardan biri olabilir.", g, (share * 100).toInt(), missing)
+        val europe = genusTable(context)[g]?.let { (share, total, missing) ->
+            if (share < GENUS_WARN_SHARE || total < 50 || missing.isBlank()) null
+            else t("Avrupa'daki {0} gözlemlerinin yaklaşık %{1}'i uygulamanın henüz tanımadığı türlere ait (ör. {2}). Fotoğraftaki mantar bunlardan biri olabilir.", g, (share * 100).toInt(), missing)
+        }
+        val tr = turkeyNote(context, g)
+        return listOfNotNull(tr, europe).joinToString("\n\n").ifBlank { null }
     }
 }
 
