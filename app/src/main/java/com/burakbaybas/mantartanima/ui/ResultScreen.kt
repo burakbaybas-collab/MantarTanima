@@ -296,7 +296,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             if (species != null && expanded) {
             if (rank > 0 || unknown) Spacer(Modifier.height(10.dp))
             // Diğer olasılıklarda kutucuk başlıkta zaten var; açılınca yalnızca açıklama kutusu
-            CoverageWarnings.forSpecies(LocalContext.current, species.id, species.latinName)?.let { msg ->
+            CoverageWarnings.forSpecies(LocalContext.current, species.id, species.latinName, prediction.confidence, species.edibility)?.let { msg ->
                 Row(
                     Modifier
                         .fillMaxWidth()
@@ -822,6 +822,8 @@ internal object CoverageWarnings {
         }.toMap()
     }.getOrDefault(emptyMap()).also { genus = it }
 
+    private const val TR_NOTE_MAX_CONF = 0.75f
+
     /** assets/tr_eksik.tsv: cins -> Türkiye'de bulunan (Mantarlı Yaşam listesi) ama uygulamanın tanımadığı türler. */
     private var turkey: Map<String, List<String>>? = null
 
@@ -842,14 +844,21 @@ internal object CoverageWarnings {
         return t("Türkiye'de bu cinsten uygulamanın henüz tanımadığı türler de var: {0}. Fotoğraftaki mantar bunlardan biri olabilir; kesin ayrım çoğu zaman mikroskopla yapılır.", names)
     }
 
-    fun forSpecies(context: android.content.Context, id: String, latin: String): String? {
+    fun forSpecies(
+        context: android.content.Context, id: String, latin: String,
+        confidence: Float = 0f, edibility: com.burakbaybas.mantartanima.data.Edibility? = null,
+    ): String? {
         map[id]?.let { return t(it) }
         val g = latin.substringBefore(' ')
         val europe = genusTable(context)[g]?.let { (share, total, missing) ->
             if (share < GENUS_WARN_SHARE || total < 50 || missing.isBlank()) null
             else t("Avrupa'daki {0} gözlemlerinin yaklaşık %{1}'i uygulamanın henüz tanımadığı türlere ait (ör. {2}). Fotoğraftaki mantar bunlardan biri olabilir.", g, (share * 100).toInt(), missing)
         }
-        val tr = turkeyNote(context, g)
+        // Türkiye notu yalnızca model emin değilken ve tür zehirli/ölümcül değilken gösterilir:
+        // emin bir sonuçta gereksiz kalabalık yapar, tehlikeli bir sonuçta "başka tür olabilir" algısı riskli
+        val dangerous = edibility == com.burakbaybas.mantartanima.data.Edibility.POISONOUS ||
+            edibility == com.burakbaybas.mantartanima.data.Edibility.DEADLY
+        val tr = if (confidence < TR_NOTE_MAX_CONF && !dangerous) turkeyNote(context, g) else null
         return listOfNotNull(tr, europe).joinToString("\n\n").ifBlank { null }
     }
 }
