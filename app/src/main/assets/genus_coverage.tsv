@@ -1,346 +1,396 @@
 genus	uncovered_share	total_obs	missing_top
 Abortiporus	0.00	1152	
-Agaricus	0.06	7671	
-Agrocybe	0.06	1845	
+Agaricus	0.04	7675	
+Agrocybe	0.06	1846	
 Albatrellopsis	0.00	244	
-Albatrellus	0.13	340	Albatrellus subrubescens, Albatrellus citrinus
-Aleuria	0.00	4983	
-Amanita	0.03	145266	
+Albatrellus	0.06	340	Albatrellus citrinus
+Aleuria	0.00	4986	
+Aleurodiscus	0.28	118	Aleurodiscus wakefieldiae
+Amanita	0.02	145337	
 Amaropostia	0.00	106	
 Ampulloclitocybe	0.00	508	
 Amyloporia	0.00	162	
+Amylostereum	0.55	40	
 Anthracobia	0.34	68	
+Antrodia	0.53	36	
 Aphroditeola	0.00	27	
-Apioperdon	0.00	9213	
-Armillaria	0.00	9129	
-Arrhenia	0.40	1273	Arrhenia retiruga, Arrhenia epichysium, Arrhenia discorosea
-Artomyces	0.05	5195	Artomyces microsporus
-Ascocoryne	0.01	3572	
+Apioperdon	0.00	9217	
+Armillaria	0.00	9142	
+Arrhenia	0.16	1274	Arrhenia epichysium, Arrhenia discorosea
+Artomyces	0.00	5197	
+Ascobolus	0.78	105	
+Ascocoryne	0.01	3581	
 Aspropaxillus	0.02	356	
-Asterophora	0.00	644	
-Astraeus	0.02	1835	
+Asterodon	0.00	54	
+Asterophora	0.00	645	
+Astraeus	0.02	1837	
+Atheniella	0.03	404	
 Atractosporocybe	0.00	46	
-Aureoboletus	0.83	780	Aureoboletus projectellus, Aureoboletus moravicus
-Auricularia	0.00	31745	
-Auriscalpium	0.00	2427	
+Aureoboletus	0.05	780	Aureoboletus moravicus
+Aureonarius	0.33	70	
+Auricularia	0.00	31767	
+Auriscalpium	0.00	2428	
 Baeospora	0.03	967	Baeospora myriadophylla
 Battarrea	0.00	288	
-Bjerkandera	0.00	5678	
-Bolbitius	0.02	6034	
-Boletopsis	0.66	146	Boletopsis grisea, Boletopsis mediterraneensis
-Boletus	0.00	29107	
+Bjerkandera	0.00	5683	
+Bolbitius	0.02	6040	
+Boletopsis	0.29	146	Boletopsis mediterraneensis
+Boletus	0.00	29112	
 Bonomyces	0.57	44	Bonomyces arnoldii
 Bovista	0.21	494	Bovista nigrescens
 Britzelmayria	0.00	400	
-Bulgaria	0.00	3094	
-Butyriboletus	0.42	788	Butyriboletus subappendiculatus, Butyriboletus fuscoroseus, Butyriboletus fechtneri
-Byssomerulius	0.00	1135	
+Bulgaria	0.00	3095	
+Butyriboletus	0.24	788	Butyriboletus fuscoroseus, Butyriboletus fechtneri
+Byssomerulius	0.00	1136	
 Byssonectria	0.01	409	
+Calcipostia	0.00	211	
 Callistosporium	0.18	60	
 Caloboletus	0.01	3174	
-Calocera	0.01	22437	
+Calocera	0.01	22444	
 Calocybe	0.04	2717	
-Calonarius	0.88	1349	Calonarius odorifer, Calonarius atrovirens, Calonarius elegantissimus
+Calonarius	0.69	1349	Calonarius atrovirens, Calonarius dibaphus, Calonarius xanthophyllus
 Caloscypha	0.00	455	
-Calvatia	0.01	3622	
-Candolleomyces	0.01	2627	
-Cantharellula	0.00	565	
-Cantharellus	0.01	13124	
-Cerioporus	0.00	19690	
-Cerrena	0.00	1279	
-Chalciporus	0.06	1509	Chalciporus rubinus
-Chlorociboria	0.04	2471	Chlorociboria aeruginosa
-Chlorophyllum	0.00	3132	
+Calvatia	0.01	3623	
+Calyptella	0.22	49	
+Candolleomyces	0.01	2628	
+Cantharellula	0.00	566	
+Cantharellus	0.01	13127	
+Cerioporus	0.00	19694	
+Cerrena	0.00	1278	
+Chalciporus	0.06	1510	Chalciporus rubinus
+Cheilymenia	0.48	101	
+Chlorociboria	0.04	2473	Chlorociboria aeruginosa
+Chlorophyllum	0.00	3133	
 Choiromyces	0.08	24	
-Chondrostereum	0.00	5919	
-Chroogomphus	0.20	850	Chroogomphus helveticus, Chroogomphus fulmineus
-Chrysomphalina	0.45	146	Chrysomphalina grossula
-Clathrus	0.00	11756	
-Clavaria	0.42	1896	Clavaria fumosa, Clavaria acuta, Clavaria rosea
+Chondrostereum	0.00	5925	
+Chroogomphus	0.20	851	Chroogomphus helveticus, Chroogomphus fulmineus
+Chrysomphalina	0.00	146	
+Clathrus	0.00	11770	
+Clavaria	0.20	1895	Clavaria acuta, Clavaria rosea, Clavaria incarnata
 Clavariadelphus	0.03	974	
-Claviceps	0.13	1395	Claviceps bavariensis, Claviceps arundinis
-Clavulina	0.02	2968	
-Clavulinopsis	0.50	2977	Clavulinopsis corniculata, Clavulinopsis luteoalba
+Claviceps	0.13	1398	Claviceps bavariensis, Claviceps arundinis
+Clavulina	0.02	2970	
+Clavulinopsis	0.07	2977	Clavulinopsis luteoalba
 Climacocystis	0.00	639	
-Climacodon	0.00	554	
-Clitocybe	0.01	16434	
+Climacodon	0.00	555	
+Clitocybe	0.01	16449	
 Clitopilus	0.01	1334	
-Collybia	0.22	10791	Collybia odora
-Collybiopsis	0.01	2622	
-Coltricia	0.02	1357	
+Collybia	0.19	10798	Collybia odora
+Collybiopsis	0.00	2623	
+Coltricia	0.02	1353	
 Colus	0.00	193	
+Connopus	0.00	54	
 Conocybe	0.16	856	Conocybe aurea
 Contumyces	0.33	55	
-Coprinellus	0.02	14239	
-Coprinopsis	0.03	17144	
-Coprinus	0.00	38800	
-Cordyceps	0.04	1596	
+Coprinellus	0.01	14245	
+Coprinopsis	0.03	17164	
+Coprinus	0.00	38819	
+Cordyceps	0.04	1597	
 Coriolopsis	0.00	1069	
-Cortinarius	0.58	551	Cortinarius hercynicus, Cortinarius spilomeus, Cortinarius mirandus
-Craterellus	0.01	9705	
-Crepidotus	0.18	1407	Crepidotus crocophyllus
+Cortinarius	0.57	477	Cortinarius hercynicus, Cortinarius mirandus, Cortinarius lignicola
+Craterellus	0.01	9706	
+Crepidotus	0.04	1409	
 Crinipellis	0.04	595	
-Crucibulum	0.00	3297	
-Cuphophyllus	0.04	10124	
+Crucibulum	0.00	3301	
+Cuphophyllus	0.01	10145	
 Cyanoboletus	0.06	409	
-Cyanosporus	0.14	896	Cyanosporus subcaesius, Cyanosporus alni
-Cyathus	0.03	5683	
-Cyclocybe	0.04	3871	Cyclocybe erebia
+Cyanosporus	0.11	896	Cyanosporus subcaesius
+Cyathus	0.00	5685	
+Cyclocybe	0.00	3874	
+Cylindrobasidium	0.59	185	Cylindrobasidium laeve
 Cystinarius	0.50	32	
-Cystoderma	0.02	2572	
+Cystoderma	0.02	2573	
 Cystodermella	0.02	246	
-Cystolepiota	0.38	269	Cystolepiota bucknallii
-Dacrymyces	0.03	2730	
-Daedaleopsis	0.00	8680	
-Daldinia	0.01	6410	
+Cystolepiota	0.11	269	
+Dacrymyces	0.01	2732	
+Dacryobolus	0.16	19	
+Daedaleopsis	0.00	8682	
+Daldinia	0.01	6411	
 Datronia	0.00	871	
-Deconica	0.54	510	Deconica montana, Deconica horizontalis
+Deconica	0.06	510	
 Delicatula	0.00	390	
+Dendrothele	0.14	115	
+Dermoloma	0.22	169	Dermoloma magicum
 Desarmillaria	0.02	414	
+Diplomitoporus	0.06	87	
 Discina	0.14	395	Discina perlata
 Disciotis	0.00	409	
 Dissingia	0.04	533	Dissingia confusa
+Ditiola	0.04	119	
 Dumontinia	0.00	505	
-Echinoderma	0.02	1460	
-Entoloma	0.32	3729	Entoloma porphyrophaeum, Entoloma nitidum
-Exidia	0.17	6871	Exidia truncata
-Favolaschia	0.00	1930	
+Echinoderma	0.02	1462	
+Entoloma	0.18	3730	Entoloma nitidum
+Exidia	0.17	6904	Exidia truncata
+Favolaschia	0.00	1933	
 Fistulina	0.00	10258	
 Flammula	0.12	455	Flammula pinicola
-Flammulina	0.14	419	
-Fomes	0.01	29401	
-Fomitiporia	0.59	3335	Fomitiporia punctata, Fomitiporia hartigii, Fomitiporia hippophaicola
-Fomitopsis	0.02	75057	
-Fuscoporia	0.36	1227	Fuscoporia viticola, Fuscoporia ferruginosa
-Galerina	0.12	2297	
-Ganoderma	0.00	10532	
-Geastrum	0.13	7166	
+Flammulaster	0.67	216	Flammulaster muricatus, Flammulaster carpophilus
+Flammulina	0.15	423	
+Fomes	0.01	29408	
+Fomitiporia	0.13	3335	Fomitiporia hartigii, Fomitiporia hippophaicola
+Fomitopsis	0.02	75077	
+Fuscoporia	0.36	1228	Fuscoporia viticola, Fuscoporia ferruginosa
+Fuscopostia	0.17	127	
+Galerina	0.09	2303	
+Ganoderma	0.00	10529	
+Geastrum	0.04	7179	
 Geopora	0.18	451	Geopora arenosa
 Geopyxis	0.21	80	
-Gliophorus	0.32	6934	Gliophorus laetus, Gliophorus irrigatus, Gliophorus reginae
-Gloeophyllum	0.00	2931	
+Gliophorus	0.01	6942	
+Gloeophyllum	0.00	2929	
 Gloeoporus	0.07	661	Gloeoporus pannocinctus
-Gomphidius	0.21	2984	Gomphidius roseus
-Gomphus	0.03	313	
+Gomphidius	0.00	2984	
+Gomphus	0.03	314	
 Grifola	0.00	1438	
 Guepinia	0.00	1616	
 Guepiniopsis	0.84	122	Guepiniopsis buccina
-Gymnopilus	0.06	4146	
-Gymnopus	0.04	4092	
+Gymnopilus	0.02	4151	
+Gymnopus	0.04	4095	
 Gyrodon	0.00	145	
-Gyromitra	0.00	3072	
+Gyromitra	0.00	3073	
 Gyroporus	0.01	1612	
-Hapalopilus	0.00	1157	
+Hapalopilus	0.00	1156	
 Hebeloma	0.23	1055	Hebeloma cistophilum
-Helvella	0.03	12322	
+Helvella	0.03	12333	
 Hemileccinum	0.16	769	Hemileccinum depilatum
-Hemimycena	0.65	223	Hemimycena mairei, Hemimycena candida, Hemimycena cucullata
-Hemipholiota	0.00	1838	
+Hemimycena	0.54	223	Hemimycena mairei, Hemimycena cucullata
+Hemipholiota	0.00	1839	
 Hemitrichia	0.34	1602	Hemitrichia serpula, Hemitrichia calyculata
 Hericium	0.03	5125	
 Heterobasidion	0.22	668	Heterobasidion parviporum
-Hohenbuehelia	0.44	310	Hohenbuehelia mastrucata
+Hohenbuehelia	0.43	311	Hohenbuehelia mastrucata
+Homophron	0.02	124	
 Hortiboletus	0.11	1637	Hortiboletus bubalinus
 Humaria	0.00	645	
-Hydnellum	0.20	1509	Hydnellum suaveolens
-Hydnum	0.06	3221	Hydnum pallidum
+Hydnellum	0.10	1530	
+Hydnoporia	0.00	790	
+Hydnum	0.06	3222	Hydnum pallidum
 Hydropodia	0.00	164	
-Hygrocybe	0.19	19336	Hygrocybe quieta
+Hygrocybe	0.05	19364	
 Hygronarius	0.00	23	
-Hygrophoropsis	0.02	7059	
-Hygrophorus	0.30	4934	Hygrophorus pustulatus
-Hymenochaete	0.06	2693	Hymenochaete cruenta
-Hypholoma	0.01	24527	
-Hypocreopsis	0.33	476	Hypocreopsis lichenoides
+Hygrophoropsis	0.02	7061	
+Hygrophorus	0.17	4936	
+Hymenochaete	0.06	2694	Hymenochaete cruenta
+Hypholoma	0.01	24541	
+Hypocreopsis	0.33	478	Hypocreopsis lichenoides
 Hypomyces	0.30	1545	Hypomyces lateritius, Hypomyces aurantius, Hypomyces papulasporae
-Hypoxylon	0.15	2841	Hypoxylon howeanum
-Imleria	0.00	13043	
+Hypoxylon	0.15	2842	Hypoxylon howeanum
+Imleria	0.00	13098	
 Imperator	0.60	216	Imperator luteocupreus, Imperator torosus
-Infundibulicybe	0.02	4928	
-Inocutis	0.77	712	Inocutis tamaricis, Inocutis dryophila, Inocutis levis
-Inocybe	0.30	1141	Inocybe godeyi
-Inonotus	0.03	6241	
+Infundibulicybe	0.02	4933	
+Inocutis	0.10	712	Inocutis dryophila, Inocutis levis
+Inocybe	0.28	1145	Inocybe godeyi
+Inonotus	0.01	6243	
 Inosperma	0.12	362	
 Irpex	0.21	358	Irpex latemarginatus
 Irpiciporus	0.00	59	
-Ischnoderma	0.00	1409	
-Jackrogersella	0.00	2146	
-Kretzschmaria	0.00	1685	
-Kuehneromyces	0.01	7732	
-Laccaria	0.02	17539	
+Ischnoderma	0.00	1408	
+Jackrogersella	0.00	2147	
+Kretzschmaria	0.00	1686	
+Kuehneromyces	0.01	7734	
+Laccaria	0.01	17545	
+Lachnella	0.06	109	
 Lachnum	0.25	179	
-Lacrymaria	0.01	1875	
-Lactarius	0.09	23428	
-Lactifluus	0.11	1648	Lactifluus rugatus
-Laetiporus	0.01	35050	
+Lacrymaria	0.01	1876	
+Lactarius	0.04	23437	
+Lactifluus	0.11	1649	Lactifluus rugatus
+Laetiporus	0.01	35070	
 Lanmaoa	0.00	162	
 Laricifomes	0.00	53	
 Lasiosphaeria	0.01	167	
+Laxitextum	0.00	95	
 Leccinellum	0.04	1343	
-Leccinum	0.09	14296	Leccinum duriusculum
+Leccinum	0.16	14296	Leccinum leucopodium
 Legaliana	0.10	152	
-Lentinellus	0.30	498	Lentinellus micheneri, Lentinellus vulpinus
+Lentinellus	0.14	498	Lentinellus vulpinus
 Lentinula	0.00	9	
-Lentinus	0.13	5154	Lentinus substrictus
+Lentinus	0.00	5154	
 Leotia	0.00	2376	
-Lepiota	0.13	3906	
-Lepista	0.06	493	
-Leptoporus	0.40	254	Leptoporus erubescens
-Leratiomyces	0.06	3391	Leratiomyces squamosus
+Lepiota	0.11	3911	
+Lepista	0.46	494	Lepista luscina
+Leptoporus	0.40	253	Leptoporus erubescens
+Leratiomyces	0.00	3396	
 Leucocoprinus	0.15	4077	Leucocoprinus barssii, Leucocoprinus ianthinus
 Leucocortinarius	0.00	442	
 Leucocybe	0.04	567	Leucocybe houghtonii
+Leucogyrophana	0.09	106	
 Leucopaxillus	0.34	348	Leucopaxillus lepistoides, Leucopaxillus paradoxus, Leucopaxillus tricolor
-Lichenomphalia	0.08	529	
-Lulesia	0.82	73	Lulesia popinalis
-Lycoperdon	0.04	20761	
+Lichenomphalia	0.06	529	
+Lulesia	0.82	72	Lulesia popinalis
+Lycoperdon	0.01	20764	
 Lyophyllum	0.14	1000	
 Macrocystidia	0.01	562	
-Macrolepiota	0.03	22930	
-Macrotyphula	0.67	1849	Macrotyphula fistulosa, Macrotyphula contorta
+Macrolepiota	0.03	22940	
+Macrotyphula	0.67	1851	Macrotyphula fistulosa, Macrotyphula contorta
 Marasmiellus	0.08	223	
-Marasmius	0.06	9529	
+Marasmius	0.01	9537	
 Maublancomyces	0.00	3287	
 Megacollybia	0.00	2066	
-Melanoleuca	0.43	686	Melanoleuca verrucipes, Melanoleuca grammopodia, Melanoleuca polioleuca
-Mensularia	0.03	1948	
+Melanoleuca	0.10	686	Melanoleuca polioleuca
+Melanophyllum	0.10	215	Melanophyllum eyrei
+Mensularia	0.00	1949	
 Meottomyces	0.00	140	
-Meripilus	0.01	12045	
-Merulius	0.00	6618	
+Meripilus	0.01	12046	
+Merismodes	0.69	150	Merismodes fasciculata
+Merulius	0.00	6623	
 Metatrichia	0.86	820	Metatrichia vesparia
 Microstoma	0.00	125	
 Montagnea	0.01	161	
 Morchella	0.05	4516	
-Mutinus	0.00	3246	
-Mycena	0.06	23890	
+Mucronella	0.24	45	
+Multiclavula	0.02	334	
+Mutinus	0.00	3251	
+Mycena	0.03	23918	
 Mycenastrum	0.00	170	
-Mycetinis	0.00	2462	
+Mycetinis	0.00	2465	
 Mycosarcoma	0.00	1384	
 Myriostoma	0.00	572	
-Myxarium	0.01	1421	
+Myxarium	0.01	1422	
 Myxomphalia	0.00	56	
-Naematelia	0.23	1984	Naematelia encephala
-Nectria	0.01	3678	
-Neoboletus	0.00	5784	
-Neofavolus	0.02	756	
+Naematelia	0.00	1984	
+Naucoria	0.65	31	
+Nectria	0.01	3685	
+Neoboletus	0.00	5790	
+Neofavolus	0.02	757	
 Neogyromitra	1.00	225	Neogyromitra grandis
+Neohygrocybe	0.67	214	Neohygrocybe ovina, Neohygrocybe ingrata
 Neolentinus	0.06	1982	Neolentinus adhaerens
-Omphalotus	0.04	1963	Omphalotus illudens
+Neottiella	0.45	69	Neottiella vivida
+Nidularia	0.00	116	
+Omphalina	0.18	217	Omphalina galericolor
+Omphalotus	0.04	1966	Omphalotus illudens
+Onnia	0.23	230	Onnia leporina
 Osmoporus	0.00	2729	
 Osteina	0.65	85	Osteina obducta
-Otidea	0.03	1061	
-Oudemansiella	0.00	14706	
-Panaeolus	0.03	3888	
-Panellus	0.01	4256	
+Otidea	0.03	1062	
+Oudemansiella	0.00	14791	
+Panaeolus	0.02	3889	
+Panellus	0.01	4259	
 Panus	0.00	919	
-Paragyromitra	0.00	1727	
-Paralepista	0.00	2478	
-Parasola	0.06	2104	
-Paxillus	0.02	5375	
+Paragymnopus	0.00	369	
+Paragyromitra	0.00	1728	
+Paralepista	0.00	2482	
+Parasola	0.04	2104	
+Paxillus	0.01	5378	
 Peniophora	0.83	2065	Peniophora quercina, Peniophora rufa, Peniophora cinerea
-Peziza	0.27	919	Peziza ammophila, Peziza domiciliana
-Phaeolus	0.00	8383	
+Peziza	0.09	920	Peziza domiciliana
+Phaeoclavulina	0.31	222	Phaeoclavulina flaccida
+Phaeolus	0.00	8382	
 Phaeomarasmius	0.21	183	Phaeomarasmius rimulincola
 Phaeotremella	0.21	1211	Phaeotremella foliacea
-Phallus	0.00	13476	
-Phellinus	0.28	9389	Phellinus nigricans, Phellinus alni, Phellinus laevigatus
-Phellodon	0.27	543	Phellodon fuligineoalbus, Phellodon melaleucus, Phellodon violascens
+Phallus	0.00	13480	
+Phellinidium	0.00	608	
+Phellinopsis	0.00	729	
+Phellinus	0.21	9390	Phellinus nigricans, Phellinus alni
+Phellodon	0.12	543	Phellodon melaleucus
 Phellopilus	0.00	90	
 Phellorinia	0.00	14	
-Phlebia	0.08	4804	Phlebia centrifuga
-Phlegmacium	0.38	2336	Phlegmacium balteatocumatile, Phlegmacium vulpinum
-Phloeomana	0.34	248	Phloeomana hiemalis, Phloeomana alba
-Pholiota	0.05	7605	
+Phlebia	0.08	4806	Phlebia centrifuga
+Phlegmacium	0.29	2337	
+Phloeomana	0.19	248	Phloeomana alba
+Pholiota	0.02	7615	
 Pholiotina	0.16	169	
+Phylloporia	0.00	73	
 Phylloscypha	0.08	201	
-Phyllotopsis	0.00	2581	
-Picipes	0.02	2110	
-Pisolithus	0.20	640	Pisolithus tinctorius, Pisolithus microcarpus
-Pithya	0.33	123	Pithya vulgaris
+Phyllotopsis	0.00	2582	
+Picipes	0.01	2110	
+Pisolithus	0.20	643	Pisolithus tinctorius, Pisolithus microcarpus
+Pithya	0.00	123	
 Plectania	0.24	92	Plectania rhytidia
 Pleurocybella	0.00	518	
-Pleurotus	0.00	11532	
-Plicatura	0.06	5295	Plicatura nivea
-Pluteus	0.11	4874	
-Polyporus	0.00	2834	
-Porodaedalea	0.07	2356	Porodaedalea abietis
-Porphyrellus	0.00	593	
-Porpolomopsis	0.00	1200	
-Protostropharia	0.06	940	Protostropharia alcis
-Psathyrella	0.13	1793	
+Pleurotus	0.00	11546	
+Plicatura	0.01	5302	
+Pluteus	0.09	4877	
+Polyporus	0.00	2835	
+Porodaedalea	0.03	2354	
+Porphyrellus	0.00	594	
+Porpolomopsis	0.00	1201	
+Postia	0.49	71	Postia lactea
+Protostropharia	0.03	940	
+Psathyrella	0.11	1796	
 Pseudoboletus	0.00	600	
-Pseudoclitocybe	0.04	1182	Pseudoclitocybe obbata
-Pseudohydnum	0.00	2629	
+Pseudoclitocybe	0.04	1187	Pseudoclitocybe obbata
+Pseudohydnum	0.00	2630	
 Pseudoinonotus	0.00	1136	
 Pseudolyophyllum	0.00	55	
 Pseudombrophila	0.18	94	
+Pseudomerulius	0.00	129	
 Pseudoplectania	0.06	214	
 Pseudosperma	0.20	198	
-Psilocybe	0.27	3400	Psilocybe serbica, Psilocybe fimetaria
-Pycnoporellus	0.04	1342	Pycnoporellus alboluteus
+Psilocybe	0.22	3400	Psilocybe serbica
+Pterula	0.20	45	
+Pycnoporellus	0.04	1340	Pycnoporellus alboluteus
 Pyronema	0.13	68	
-Ramaria	0.65	386	Ramaria boreimaxima, Ramaria sanguinea, Ramaria testaceoflava
-Ramariopsis	0.89	192	Ramariopsis kunzei, Ramariopsis pulchella, Ramariopsis robusta
+Pyrrhulomyces	0.00	67	
+Ramaria	0.37	386	Ramaria boreimaxima, Ramaria cedretorum
+Ramariopsis	0.22	192	Ramariopsis robusta
+Resupinatus	0.34	214	Resupinatus vetlinianus
+Rhizina	0.00	180	
 Rhizocybe	0.00	221	
 Rhizopogon	0.28	263	Rhizopogon occidentalis
-Rhodocollybia	0.02	3817	
+Rhodocollybia	0.01	3821	
 Rhodocybe	0.12	363	
+Rhodonia	0.00	158	
 Rhodophana	0.05	58	
 Rhodotus	0.00	1182	
-Rickenella	0.15	2427	Rickenella swartzii
-Rigidoporus	0.03	1143	
+Rickenella	0.15	2428	Rickenella swartzii
+Rigidoporus	0.03	1142	
 Roridomyces	0.03	152	
-Rubroboletus	0.14	1507	Rubroboletus rubrosanguineus, Rubroboletus pulchrotinctus
-Russula	0.12	18317	
+Rubroboletus	0.14	1508	Rubroboletus rubrosanguineus, Rubroboletus pulchrotinctus
+Russula	0.07	18325	
 Saproamanita	0.04	664	
-Sarcodon	0.02	1873	
-Sarcomyxa	0.00	2469	
-Sarcoscypha	0.01	4851	
-Sarcosoma	0.00	403	
+Sarcodon	0.02	1874	
+Sarcomyxa	0.00	2472	
+Sarcoscypha	0.01	4854	
+Sarcosoma	0.00	404	
 Sarcosphaera	0.11	340	Sarcosphaera crassa
-Schizophyllum	0.00	22655	
-Scleroderma	0.01	8541	
-Scutellinia	0.75	326	Scutellinia crinita, Scutellinia trechispora, Scutellinia setosa
+Schizophyllum	0.00	22665	
+Scleroderma	0.01	8544	
+Scutellinia	0.62	326	Scutellinia trechispora, Scutellinia setosa, Scutellinia subhirtella
 Simocybe	0.42	153	Simocybe sumptuosa, Simocybe haustellaris
-Sparassis	0.06	6485	Sparassis brevipes
+Sparassis	0.00	6488	
 Spathularia	0.08	648	Spathularia rufa
 Sphaerobolus	0.00	401	
+Sphagnurus	0.00	113	
 Spongiporus	0.00	19	
 Steccherinum	0.48	581	Steccherinum bourdotii, Steccherinum collabens, Steccherinum nitidum
-Stereum	0.04	15660	
+Stereum	0.04	15673	
 Strobilomyces	0.00	1503	
 Strobilurus	0.06	1087	Strobilurus conigenus
-Stropharia	0.07	4870	Stropharia hornemannii
+Stropharia	0.02	4871	
 Suillellus	0.03	5394	
-Suillus	0.05	21488	Suillus viscidus
-Tapinella	0.00	4864	
+Suillus	0.02	21493	
+Szczepkamyces	0.00	233	
+Tapinella	0.00	4863	
 Tarzetta	0.71	99	Tarzetta cupularis
 Tephrocybe	0.07	251	
-Terana	0.00	1064	
-Thaxterogaster	0.68	250	Thaxterogaster croceocoeruleus, Thaxterogaster vibratilis
-Thelephora	0.27	3619	Thelephora palmata, Thelephora caryophyllea
-Trametes	0.01	47853	
+Terana	0.00	1067	
+Thaxterogaster	0.29	250	
+Thelephora	0.04	3619	
+Trametes	0.01	47867	
 Trametopsis	0.00	184	
-Tremella	0.01	13539	
-Trichaptum	0.00	4939	
+Tremella	0.01	13551	
+Trichaptum	0.00	4937	
 Trichoglossum	0.10	134	
-Tricholoma	0.05	10793	
+Tricholoma	0.04	10797	
 Tricholomella	0.00	105	
-Tricholomopsis	0.01	4944	
-Tubaria	0.06	1611	
+Tricholomopsis	0.01	4946	
+Tubaria	0.04	1611	
 Tuber	0.50	214	Tuber rufum
-Tulostoma	0.20	1103	Tulostoma fimbriatum, Tulostoma melanocyclum
-Tylopilus	0.00	2921	
+Tulasnella	0.09	64	
+Tulostoma	0.08	1103	
+Tylopilus	0.00	2922	
+Typhula	0.57	172	Typhula quisquiliaris, Typhula setipes
 Tyromyces	0.25	163	Tyromyces kmetii
-Urnula	0.01	802	
-Vanderbylia	0.00	166	
+Urnula	0.01	803	
+Vanderbylia	0.00	167	
 Verpa	0.00	2773	
 Volvariella	0.05	2115	
-Volvopluteus	0.00	5477	
-Xerocomellus	0.09	3955	
-Xerocomus	0.01	1505	
-Xeromphalina	0.16	861	Xeromphalina cauticinalis
+Volvopluteus	0.00	5481	
+Xerocomellus	0.09	3958	
+Xerocomus	0.01	1504	
+Xeromphalina	0.02	861	
 Xerula	0.39	205	Xerula melanotricha
-Xylaria	0.03	23000	
-Xylobolus	0.10	544	Xylobolus subpileatus
+Xylaria	0.03	23044	
+Xylobolus	0.10	545	Xylobolus subpileatus
 Xylodon	0.67	307	Xylodon raduloides, Xylodon flaviporus
