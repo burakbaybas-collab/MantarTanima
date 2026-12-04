@@ -6,18 +6,33 @@ plugins {
 
 android {
     namespace = "com.burakbaybas.mantartanima"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.fungilens.app"  // Play paket adı (kalıcı); kod paketi (namespace) aynı kalır
         minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        targetSdk = 36  // Google Play: yeni uygulamalar 31 Ağustos 2026'dan beri API 36 hedeflemeli
+        // Play'e her yüklemede artmalı: CI'da GitHub çalışma numarası kullanılır
+        versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
+        versionName = "1.0.0"
+    }
+
+    // Play yükleme anahtarı yalnızca GitHub gizli değişkenlerinden gelir (depoda anahtar yok)
+    val uploadStore = System.getenv("UPLOAD_KEYSTORE_PATH")
+    signingConfigs {
+        if (uploadStore != null) {
+            create("upload") {
+                storeFile = file(uploadStore)
+                storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+                keyAlias = "fungilens-upload"
+                keyPassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
+            if (uploadStore != null) signingConfig = signingConfigs.getByName("upload")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),

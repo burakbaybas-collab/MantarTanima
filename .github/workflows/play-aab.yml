@@ -1,0 +1,47 @@
+name: Google Play paketi (AAB)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: true
+      - name: İmzalı AAB derle
+        env:
+          UPLOAD_KEYSTORE_B64: ${{ secrets.UPLOAD_KEYSTORE_B64 }}
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$UPLOAD_KEYSTORE_B64" ] || [ -z "$UPLOAD_KEYSTORE_PASSWORD" ]; then
+            echo "::error::UPLOAD_KEYSTORE_B64 ve UPLOAD_KEYSTORE_PASSWORD gizli değişkenleri eklenmemiş"; exit 1
+          fi
+          echo "$UPLOAD_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.jks"
+          export VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
+          chmod +x gradlew
+          ./gradlew testDebugUnitTest bundleRelease --stacktrace
+          cp app/build/outputs/bundle/release/app-release.aab FungiLens.aab
+          rm -f "$RUNNER_TEMP/upload.jks"
+          ls -la FungiLens.aab
+      - name: AAB'yi "play-paketi" sürümüne yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NOTES="Google Play'e yüklenecek imzalı paket. Sürüm kodu: $((100 + GITHUB_RUN_NUMBER)), commit ${GITHUB_SHA::7}."
+          if gh release view play-paketi >/dev/null 2>&1; then
+            gh release upload play-paketi FungiLens.aab --clobber
+            gh release edit play-paketi --notes "$NOTES" --prerelease
+          else
+            gh release create play-paketi FungiLens.aab --title "Google Play paketi" --notes "$NOTES" --prerelease
+          fi
