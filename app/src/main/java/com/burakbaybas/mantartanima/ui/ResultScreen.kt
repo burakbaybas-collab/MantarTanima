@@ -406,7 +406,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
     }
 }
 
-/** Zehirli türlerde: toksin, belirtilerin başlama süresi, belirtiler ve ilk yardım. */
+/** Zehirli türlerde: toksin, belirtilerin başlama süresi, belirtiler ve ne yapılmalı (acil numaraya yönlendirme). */
 @Composable
 private fun PoisoningBox(sy: Syndrome) {
     val context = LocalContext.current
@@ -429,7 +429,7 @@ private fun PoisoningBox(sy: Syndrome) {
         PoisonLine(t("Belirtiler başlar"), sy.onset)
         PoisonLine(t("Belirtiler"), sy.symptoms)
         val em = com.burakbaybas.mantartanima.data.EmergencyNumbers.current
-        PoisonLine(t("İlk yardım"), t("Belirtileri beklemeden acil numarayı ({0}) arayın.", em.emergency) +
+        PoisonLine(t("Ne yapmalı?"), t("Belirtileri beklemeden acil numarayı ({0}) arayın.", em.emergency) +
             (em.poison?.let { " " + t("Zehir danışma hattı: {0}.", it) } ?: "") + " " +
             t("Kalan mantarı ve yemek artığını saklayın, aynı yemeği yiyen herkes başvursun. Kendiliğinizden kusturmaya çalışmayın."))
         Spacer(Modifier.height(6.dp))

@@ -117,7 +117,7 @@ private val pages get() = listOf(
         Mark(Rect(40f, 675f, 1040f, 1050f), t("Tanımlamada kullanılan sizin fotoğraflarınız.")),
         Mark(Rect(88f, 1128f, 572f, 1230f), t("Yenilebilirlik etiketi. Dokununca tüm kategorilerin açıklaması açılır. Zehirli türlerde simge yanıp söner.")),
         Mark(Rect(88f, 1645f, 992f, 1955f), t("Zehirli türlerde zehirlilik özeti.")),
-        Mark(Rect(88f, 1978f, 992f, 2265f), t("Zehirlenme kutusu: zehir, belirtilerin başlama süresi, ilk yardım ve bulunduğunuz ülkenin acil arama düğmeleri.")),
+        Mark(Rect(88f, 1978f, 992f, 2265f), t("Zehirlenme kutusu: zehir, belirtilerin başlama süresi ve bulunduğunuz ülkenin acil arama düğmeleri.")),
     )),
     TPage(t("Tür bilgileri"), "sonuc2.jpg", listOf(
         Mark(Rect(85f, 320f, 995f, 835f), t("Türü tanımaya yarayan özellikler; elinizdeki mantarla karşılaştırın.")),
