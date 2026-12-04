@@ -140,7 +140,7 @@ sarcodon_imbricatus	Chapeau brun avec grandes écailles inversées; épines brun
 ramaria_botrytis	Branchement de corail de type chou-fleur à partir d'une base blanche épaisse, avec des bouts rose-violet.	Ramaria formosa	Été–automne	Sous hêtre et chêne	Jaune ocre	Parce qu'elle peut être confondue avec des espèces toxiques Ramaria, elle ne devrait être recueillie que par des experts.
 ramaria_formosa	Branches de saumon rose avec pointes jaunâtres; Ça s'obscurcit quand on est coupé.	Ramaria botrytis	Automne	Bois à feuilles larges	Jaune ocre	Cause la diarrhée et les crampes abdominales.
 clavulina_cristata	Petit corail blanc aux extrémités frangées et armoiries.		Été–automne	Toutes sortes de bois	Blanc	Pas venimeux mais sans goût; ne collectez pas de spécimens obscurcis par un champignon parasitaire.
-clavariadelphus_pistillaris	Grand corps jaune-orange en forme de club, non ramifié.		Automne	Sous hêtre sur sol crayeux	Blanc–crème	Bitterish; protégé dans de nombreux pays.
+clavariadelphus_pistillaris	Grand corps jaune-orange en forme de massue, non ramifié.		Automne	Sous hêtre sur sol crayeux	Blanc–crème	Bitterish; protégé dans de nombreux pays.
 lactarius_zonarius	Chapeau à crème orange avec bandes concentriques; lait blanc âcre.	Lactarius deliciosus	Été–automne	Sous chêne et peuplier	Crème	Le lait âcre provoque des troubles gastro-intestinaux.
 lactarius_quietus	Chapeau brun-rougeâtre, lait blanc; Ça sent comme un insecticide.		Automne	Sous chêne	Crème	Considéré comme sans goût.
 lactarius_chrysorrheus	Chapeau de crème de saumon; Le lait blanc devient vite jaune dans l'air.		Été–automne	Sous chêne et châtaignier	Crème	âcre; provoque des troubles gastro-intestinaux.
@@ -232,7 +232,7 @@ daldinia_concentrica	Hémisphère noir et dur avec anneaux coupés.		Toute l'ann
 xylaria_hypoxylon	Noir, en forme de bois, avec des pointes poudreuses blanches.		Toute l'année	Tiges à feuilles larges rotatives	Pas de sporée (ascomycète)	C'est inébranlable.
 leotia_lubrica	Bouton jaune-olive, gelée; pied jaune.		Été–automne	Bois de damp	Pas de sporée (ascomycète)	C'est inébranlable.
 chlorociboria_aeruginascens	Petites tasses bleu-vert; teintes vert bois.		Toute l'année	Bois de chêne et de hêtre	Pas de sporée (ascomycète)	Inedible; le bois vert est utilisé dans les boiseries décoratives.
-cordyceps_militaris	Orange, en forme de club; pousse à partir d'un pupa insecte enterré dans le sol.		Automne	Planchers de bois; cultivés	Pas de sporée (ascomycète)	Le produit cultivé est utilisé comme supplément; rare dans la nature.
+cordyceps_militaris	Orange, en forme de massue; pousse à partir d'un pupa insecte enterré dans le sol.		Automne	Planchers de bois; cultivés	Pas de sporée (ascomycète)	Le produit cultivé est utilisé comme supplément; rare dans la nature.
 mycena_seynii	Petit chapeau en forme de cloche en lilas rose; un pied mince.		Automne–hiver	Sur les cônes de pin (en particulier le pin rouge turc)	Blanc	Très petite; pas de valeur alimentaire.
 russula_parazurea	Gris-bleu, mat, cape de pruinose; lames à crème blanche; un goût doux.	Russula ionochlora; Russula cyanoxantha	Été–automne	Bois et parcs à feuilles larges, sous chêne et chaux	Crème	Parmi les Russula, évitez ceux qui ont un goût âcre.
 geopora_sumneriana	Une tasse épaisse se développe sous terre et se divise comme une étoile quand elle s'ouvre; crème à l'intérieur, brun et poilu dehors.	Sarcosphaera coronaria	Fin de l'hiver–printemps	Dans le sol sous les cèdres	Blanc	
@@ -244,7 +244,7 @@ paralepista_flaccida	Chapeau orange-brun en forme d'entonnoir avec un centre dé
 phellinus_pomaceus	Fongus gris-brun perpétuel, dur, semblable à une étagère, pressé contre l'écorce.	Phellinus igniarius	Toute l'année	Sur les arbres Prunus comme la prune, l'abricot et la cerise	Blanc	Cause la pourriture du bois dans les arbres fruitiers.
 cyathus_olla	Gobelet brun plomb, poilu à l'extérieur; Des paquets de spores gris ressemblant à des lentilles à l'intérieur.	Crucibulum laeve; Cyathus striatus	Été–automne	Débris végétaux dans les champs, débris de bois	—	
 ganoderma_resinaceum	Surface supérieure vernie rouge-brun brillant, resine-like, marge crème; grande étagère.	Ganoderma lucidum; Ganoderma adspersum	Été–automne	Au tronc des chênes et autres feuillus	Brun	Dur et boisé; non comestible.
-hygrophorus_eburneus	Entièrement blanc ivoire, très collant, cap et pied visqueux.	Clitocybe dealbata; Cuphophyllus virgineus	Automne	Bois de hêtre	Blanc	Peut être confondu avec des espèces blanches toxiques Clitocybe .
+hygrophorus_eburneus	Entièrement blanc ivoire, très collant, chapeau et pied visqueux.	Clitocybe dealbata; Cuphophyllus virgineus	Automne	Bois de hêtre	Blanc	Peut être confondu avec des espèces blanches toxiques Clitocybe .
 russula_risigallina	Petite chapeau jaune-orange, parfois aux tons roses; lames jaunes; un goût doux.	Russula lutea	Été–automne	Bois à feuilles larges et bois mélangés	Jaune	Petit et mince.
 mycena_rosea	Chapeau rose en forme de cloche, odeur de radis; pied rose-blanc.	Mycena pura; Laccaria laccata	Été–automne	Sur la litière des feuilles dans les bois à feuilles larges	Blanc	Contient de la muscarine; provoque la transpiration, la salivation et les symptômes gastro-intestinaux.
 humaria_hemisphaerica	Petite tasse hémisphérique; blanc-gris à l'intérieur, brun et poilu dehors.		Été–automne	Dans le sol humide, parmi les mousses	Blanc	
@@ -330,7 +330,7 @@ russula_rosea	Chapeau rose-rouge mat; chair ferme; pied rose teinté.	Russula em
 xylobolus_frustulatus	Croûte cassée en petits morceaux de crème dure, anguleux et gris-crème sur bois de chêne mort.		Toute l'année	Bois de chêne rocailleux	Blanc	
 russula_atropurpurea	Chapeau violet-maron foncé avec un centre noirâtre; Des lames blanches.	Russula emetica	Été–automne	Forêts de chêne et de hêtre	Blanc	âcre.
 pluteus_romellii	Chapeau brun, pied jaune vif; les lames roses.	Pluteus leoninus	Été–automne	Bois feuillus morts	Rose	
-pisolithus_arhizus	Un « dyeball » en forme de club rempli de chambres de gravier à l'intérieur qui libèrent la poudre colorée lorsqu'elle est cassée.	espèces de Scleroderma	Été–automne	Sandy, pauvre sol sous le pin	Brun	
+pisolithus_arhizus	Un « dyeball » en forme de massue rempli de chambres de gravier à l'intérieur qui libèrent la poudre colorée lorsqu'elle est cassée.	espèces de Scleroderma	Été–automne	Sandy, pauvre sol sous le pin	Brun	
 collybiopsis_ramealis	Petits chapeaux à la crème en grappes sur brindilles.		Été–automne	Perruques mortes et tiges brassues	Blanc	
 tubaria_conspersa	Petite chapeau brun cannelle aux fines écailles.	espèces de Galerina	Automne–hiver	Débris de bois, bords de routes	Brun	
 mycena_aetites	Petit chapeau gris-brun en forme de cloche; parmi l'herbe.		Automne	Pâtures, pelouses	Blanc	
@@ -385,7 +385,7 @@ coprinopsis_nivea	Blanche-neige, chapeau farineuse; bientôt se dissout et noirc
 trichaptum_biforme	De minces crochets, gris-blanc poilu et bagués au-dessus, avec une marge pourpre et des pores.	Trichaptum abietinum	Toute l'année	Bois feuillus morts	Blanc	
 pluteus_salicinus	Chapeau aux tons gris-bleu; la base du pied devient bleue; les lames roses.	Pluteus cervinus	Été–automne	Bois morts de saules et d'autres feuillus	Rose	Peut contenir de la psilocybine.
 clavaria_fragilis	Des touffes blanches, fragiles et non ramifiées.	espèces de Clavulinopsis	Automne	Pâtes alimentaires, pâturages	Blanc	
-geastrum_rufescens	Earthstar aux bras brun rosé qui se répandent sur le sol.	Geastrum fimbriatum	Automne	Litière de bois	Brun	
+geastrum_rufescens	géastre aux bras brun rosé qui se répandent sur le sol.	Geastrum fimbriatum	Automne	Litière de bois	Brun	
 coprinopsis_romagnesiana	Chapeau gris-brun en forme de cloche avec des écailles orange-brune; en grappes.	Coprinopsis atramentaria	Printemps–automne	Autour du bois enterré	Noir	Des espèces similaires Coprinopsis causent une intoxication à l'alcool; il n'est pas recommandé de les manger.
 byssomerulius_corium	Crème blanche, croûte ridée qui s'étend sur les brindilles.		Toute l'année	Branches mortes d'arbres à feuilles larges	Blanc	
 trichaptum_fuscoviolaceum	Supports gris-blanc sur bois de pin; Pourpre, comme des pores dentés.	Trichaptum abietinum	Toute l'année	Bois de pin	Blanc	
@@ -406,7 +406,7 @@ mycetinis_scorodonius	Petite chapeau brun rosé; pied foncée brillante; l'odeur
 amanita_ovoidea	Très grand chapeau blanc avec une marge crémeuse; Anneau crémeux sur le pied et une grande volva.	Amanita proxima; Amanita verna; Amanita virosa	Automne	Région méditerranéenne, sous chêne et pin sur sol crayeux	Blanc	Peut être confondu avec l'espèce toxique Amanita proxima et blanche mortelle Amanita; ne pas manger.
 amanita_crocea	Chapeau orange-saffron avec une marge striée; pied avec bandes de zigzag orange; Volva blanche; Pas de anneau.	Amanita fulva; Amanita muscaria	Été–automne	Sous bouleau et autres feuillus	Blanc	Brut empoisonné; ne pas manger, en raison du risque de confusion entre Amanita espèces.
 amanita_excelsa	Chapeau gris-brun avec des restes de voile gris; Anneau strié; base de pied bulbeuse.	Amanita pantherina	Été–automne	Bois de feuillus et de conifères	Blanc	Facilement confondu avec la chapeau de panthère toxique; ne pas manger.
-geastrum_striatum	Earthstar avec une boule de spores en forme de cône, à bouche striée sur un pied courte.	Geastrum pectinatum	Automne	Litière de conifères	Brun	
+geastrum_striatum	géastre avec une boule de spores en forme de cône, à bouche striée sur un pied courte.	Geastrum pectinatum	Automne	Litière de conifères	Brun	
 psilocybe_coronilla	Chapeau de crème jaune pâle; anneau sur le pied; Les lames brun-violet.	espèces de Stropharia	Été–automne	Pâtes alimentaires, pâturages	Brun pourpré	
 arrhenia_rickenii	Petit entonnoir gris-brun parmi la mousse.		Automne–hiver	Sols mousseux	Blanc	
 armillaria_gallica	Chapeau brun, anneau fragile et cotonneux; base de pied gonflée; simples ou en petits groupes.	Armillaria mellea; Galerina marginata	Automne	À la base des feuillus et sur leurs racines	Blanc	crus ou cuits à l'empoisonnement; doivent être bien cuits.
@@ -433,7 +433,7 @@ armillaria_borealis	Chapeau brun aux fines écailles foncées, anneau cotonneux 
 pholiota_aurivella	Chapeau jaune d'or, collant avec écailles brunes; sur des troncs d'arbres vivants.	Pholiota squarrosa; Pholiota adiposa	Automne	Trunks de feuillus vivants	Brun rouille	
 jackrogersella_cohaerens	Petites croûtes brun-noires en forme de boule en grappes sur le bois de hêtre.	Hypoxylon fragiforme	Toute l'année	Bois de hêtre mort	Noir	
 helvella_macropus	Coupe poilue brun-gris; longue pied mince.	espèces de Helvella	Été–automne	Sols boisés	Blanc	Helvella les espèces sont brutes et toxiques; ne mangent pas.
-clavaria_falcata	Petits clubs blancs, non ramifiés avec des bouts légèrement pointus.	Clavaria fragilis	Automne	Mâchoires	Blanc	
+clavaria_falcata	Petits massues blancs, non ramifiés avec des bouts légèrement pointus.	Clavaria fragilis	Automne	Mâchoires	Blanc	
 peniophora_incarnata	Croûte rose-orange plate sur les brindilles.		Toute l'année	Branches mortes d'arbres à feuilles larges	Rosâtre	
 stereum_subtomentosum	Pince, supports souples, poilu brun orangé et bagué au-dessus, jaune au-dessous; les jaunes lorsqu'ils sont frottés.	Stereum hirsutum; Trametes versicolor	Toute l'année	Bois d'aulne et de hêtre	Blanc	
 lenzites_betulinus	Support gris, poilu et bagué au-dessus; Des plaques ressemblant à des lames ci-dessous.	Trametes versicolor	Toute l'année	Bois de bouleau et autres feuillus	Blanc	
@@ -475,10 +475,10 @@ arrhenia_spathulata	Petit chapeau gris, en forme de cuillère parmi la mousse.		
 asterophora_parasitica	Petites chapeau soyeuses gris-blanc sur Russulas pourrissantes.	Asterophora lycoperdoides	Automne	En cas de pourriture Russula and Lactarius mushrooms	Blanc	
 psilocybe_semilanceata	Petit, pointu, brun-olive, chapeau humide; mince pied ondulée.	espèces de Panaeolus; espèces de Inocybe	Automne	Prés et pâturages manufacturés	Brun pourpré	Contient la psilocybine hallucinogène, soumise à des restrictions légales.
 hydnellum_caeruleum	Chapeau dur avec une marge bleu-blanc et un centre brun; Des épines en dessous.	espèces de Hydnellum	Été–automne	Bois de conifères	Brun	
-xylaria_longipes	Petits clubs noirs en forme de doigts émergeant du bois.	Xylaria polymorpha	Toute l'année	Bois morts d'érable et d'autres feuillus	Noir	
+xylaria_longipes	Petits massues noirs en forme de doigts émergeant du bois.	Xylaria polymorpha	Toute l'année	Bois morts d'érable et d'autres feuillus	Noir	
 thelephora_terrestris	Chocolat brun, fibreux, en éventail empilés l'un sur l'autre.		Été–automne	Sol sableux sous le pin	Brun	
 hortiboletus_engelii	Chapeau velouté brun; pores jaunes; points rouges à la base du pied.	Hortiboletus rubellus	Été–automne	Sous chêne	Brun olive	Ça doit être bien cuit.
-clavulinopsis_helvola	Petits clubs jaune-orange, non ramifiés.	Clavulinopsis fusiformis	Automne	Mâchoires	Blanc	
+clavulinopsis_helvola	Petits massues jaune-orange, non ramifiés.	Clavulinopsis fusiformis	Automne	Mâchoires	Blanc	
 lactarius_aurantiacus	Petite chapeau orange; lait blanc, légèrement âcre.	espèces de Lactarius	Automne	Bois de conifères	Crème	
 lycoperdon_echinatum	Petite boule brune couverte de longues épines courbées.	Lycoperdon perlatum	Été–automne	Bois de hêtre	Brun	
 cuphophyllus_pratensis	Chapeau de chair orange-salmon; les lames épaisses, distantes et décurrentes.	Hygrophoropsis aurantiaca	Automne	Meadows et pâturages	Blanc	
@@ -696,12 +696,12 @@ megacollybia_rodmanii	Grande chapeau fibreuse brun-gris; Grandes lames lointaine
 xerula_pudens	Chapeau velouté brun; long, poilu, racine.	Hyménopellis radicata	Été–automne	Bois à feuilles larges	Blanc	
 lentinellus_cochleatus	Chapeau brun rose, entonnoir à oreille; lames à dents de scie; l'odeur d'anis.	espèces de Lentinellus	Automne	Tiges à feuilles larges	Blanc	
 armillaria_cepistipes	Chapeau brun-jaune aux fines écailles brunes; anneau mince et facile à déchirer.	Armillaria mellea; Galerina marginata	Automne	Arbres à feuilles larges et conifères, en grappes	Blanc	crus ou cuits à l'empoisonnement; doivent être bien cuits.
-clavariadelphus_truncatus	Jaune-orange, en forme de club avec un plateau plat et tronqué.	Clavariadelphus pistillaris	Automne	Bois de conifères	Ocre	Il a un goût sucré.
+clavariadelphus_truncatus	Jaune-orange, en forme de massue avec un plateau plat et tronqué.	Clavariadelphus pistillaris	Automne	Bois de conifères	Ocre	Il a un goût sucré.
 morchella_tridentina	Chapeau conique pointu, jaune crème; Les bords des fosses sont pâles, ne pas être mangés crus.		Printemps	Bois de conifères en régions montagneuses	Crème	
 morchella_semilibera	Petit chapeau suspendu libre comme une jupe vers le bas jusqu'au milieu du pied; longue pied scorbute, à ne pas manger cru.		Printemps	Banques de frêne, de peupliers et de ruisseaux	Crème	
 morchella_vulgaris	Chapeau rond gris-brun avec fosses irrégulières; Un seul creux à l'intérieur, à ne pas manger cru.		Printemps	Arbres, jardins et parcs à feuilles caduques	Crème	
 morchella_rufobrunnea	Chapeau gris-blanc lorsqu'il est jeune, avec des taches orange-brun avec l'âge. Ne pas manger cru.		Fin de l'hiver–printemps	Jardins, paillis et sciure	Crème	
-morchella_steppicola	Courte pied, cap rond pâle avec des fosses irrégulières bondées. Ne pas manger cru.		Printemps	Steppe, prairie ouverte	Crème	
+morchella_steppicola	Courte pied, chapeau rond pâle avec des fosses irrégulières bondées. Ne pas manger cru.		Printemps	Steppe, prairie ouverte	Crème	
 morchella_deliciosa	Chapeau allongé, gris jaunâtre; les fosses dans les rangées verticales. Ne pas manger cru.		Printemps	Bois feuillus et mixtes	Crème	
 gyromitra_gigas	Grand chapeau plié, brun-jaune, ressemblant à un cerveau; épaisse pied blanche.		Printemps	Dans les bois de conifères de montagne après la fonte des neiges	Crème	
 montagnea_arenaria	Grandit dans les dunes : longue pied boisée, chapeau en forme de disque avec des lames noires.		Printemps–automne	Dunes et zones sablonneuses sèches	Noir	
@@ -1002,12 +1002,12 @@ hydnellum_ferrugineum	Chapeau brun roussâtre, dur liège; gouttelettes rouges l
 dacrymyces_chrysospermus	Petites grappes orange-jaunes, de type gelée, ressemblant à un cerveau; base blanchâtre.		Toute l'année, surtout par temps humide	Tiges et branches de conifères rotatives	Jaunâtre	
 stereum_rugosum	Couche coriace dure, rose crème, étalée sur l'écorce; taches rouges lorsqu'elles sont éraflées.		Toute l'année	troncs morts et branches d'arbres à feuilles larges, en particulier la noisette et le hêtre	Blanc	
 tyromyces_chioneus	Fongus poré blanc, doux et aqueux, en forme de support, qui jaunit avec l'âge; Une odeur sucrée.		Été–automne	Arbres à feuilles larges morts, en particulier le bouleau	Blanc	
-ampulloclitocybe_clavipes	Chapeau brun-gris, lames crémeuses décurrentes, pied avec une base en forme de club gonflée.		Automne	Litière de feuilles tombées dans les bois de conifères et de feuillus	Blanc	Mangez avec de l'alcool, il peut causer un empoisonnement semblable à celui de la coprine (broufflures faciales, palpitations, nausées).
+ampulloclitocybe_clavipes	Chapeau brun-gris, lames crémeuses décurrentes, pied avec une base en forme de massue gonflée.		Automne	Litière de feuilles tombées dans les bois de conifères et de feuillus	Blanc	Mangez avec de l'alcool, il peut causer un empoisonnement semblable à celui de la coprine (broufflures faciales, palpitations, nausées).
 mycena_inclinata	Chapeau brun avec une marge pétoncle; base de pied orange-brun; en grappes.		Automne	Tiges et racines de chêne	Blanc	
 scutellinia_scutellata	Disque rouge-orange vif de 0,5 à 1,5 cm de diamètre, avec des poils noirs ressemblant à des cils sur la marge.		Été–automne	Bois pourri humide et sol humide	Blanc	
 exidia_recisa	Petits corps brun-ambre, en gelée, en forme de feuilles ou d'entonnoir.		Automne–printemps	Perruques de saule mortes	Blanc	
 rhodocollybia_asema	Chapeau gris-brun qui semble gras quand humide; base de pied enflée, poilue.		Automne	Bois de conifères et feuillus	Crème rosâtre	Très semblable à la chapeau de beurre (Rhodocollybia butyracea).
-macrotyphula_juncea	Très mince, en forme de fil, jaune pâle-brun clubs droits; 3-10 cm de haut.		Automne	Litière de feuilles et brindilles pourrissantes	Blanc	
+macrotyphula_juncea	Très mince, en forme de fil, jaune pâle-brun massues droits; 3-10 cm de haut.		Automne	Litière de feuilles et brindilles pourrissantes	Blanc	
 ischnoderma_benzoinum	Marron foncé à noir, zoné, support velouté; gouttelettes de résine sur la marge quand elles sont jeunes.		Automne	Stampes de pins morts et d'épinettes	Blanc	Le même Ischnoderma resinosum pousse sur des feuillus.
 phaeolepiota_aurea	Grande chapeau jaune doré à orange aux granules poudreux; large anneau membraneux sur le pied.		Automne	Lits nébuleux et sols riches en azote, bordures boisées	Brun jaunâtre	Peut contenir du cyanure d'hydrogène; des empoisonnements gastro-intestinaux ont été rapportés.
 lentinellus_ursinus	Chapeau en forme de plateau ou de ventilateur avec poils bruns; lames à dents de scie; goût brûlant.		Été–automne	Arbres à feuilles larges morts	Blanc	
@@ -1018,14 +1018,14 @@ cantharellula_umbonata	Bouchon d'entonnoir gris avec bosse centrale; les lames b
 spathularia_flavida	Tête jaune, aplatie, en forme de cuillère ou de pagaie; un pied blanchâtre.		Été–automne	En litière dans les bois de conifères	Blanc	
 laccaria_proxima	Marron orangé, chapeau rugueuse; lames rosées lointaines; longue pied fibreuse.		Été–automne	Bois acides, humides et landes	Blanc	
 collybiopsis_quercophila	Très petit chapeau de crème blanche, mince pied noire; sur les feuilles de chêne tombées.		Automne	Feuilles de chêne déchues	Blanc	
-clavulinopsis_laeticolor	Petits clubs orange-jaune brillant debout seul.		Automne	Dans l'herbe dans les prairies et les bords de forêt	Blanc	
+clavulinopsis_laeticolor	Petits massues orange-jaune brillant debout seul.		Automne	Dans l'herbe dans les prairies et les bords de forêt	Blanc	
 psathyrella_longipes	Chapeau conique brun, très longue pied blanche fragile.		Été–automne	Bois feuillus	Brun-noir foncé	
 crepidotus_crocophyllus	Petit chapeau sans pied, en forme d'oreille; Les lames jaunes d'orange.		Été–automne	Branches à feuilles larges mortes	Brun	
 hydnellum_concrescens	Chapeau d'entonnoir avec des zones brunes et une marge pâle; colonne vertébrale en dessous; Des corps fusionnés.		Été–automne	Bois de conifères et feuillus	Brun	
 leucopaxillus_albissimus	Chapeau à crème blanche, épais, avec marge laminée; lames blanches bondées; Amère.		Automne	Bois de conifères	Blanc	
 laccaria_bicolor	Chapeau brun rose, lames de lilas; base de pied avec poils violets.		Été–automne	Bois de conifères et feuillus	Blanc	
 albatrellus_ovinus	Crème blanche, bouchon poré épais; Jaunes et fissures avec l'âge.		Été–automne	Bois de conifères (spruce)	Blanc	
-clavariadelphus_ligula	Clubs jaune-orange, en forme de langue avec pointes arrondies; en groupes.		Automne	Litière de conifères	Blanc	
+clavariadelphus_ligula	massues jaune-orange, en forme de langue avec pointes arrondies; en groupes.		Automne	Litière de conifères	Blanc	
 phloeomana_speirea	Très petit chapeau de cloche gris-brun; pied mince; Ils grandissent seuls.		Automne	Perruques mortes et broussailles	Blanc	
 trichoglossum_hirsutum	Tête noire, veloutée, aplatie en forme de langue.		Automne	Prés mousseux	Brun	
 mycena_polygramma	Chapeau brun-gris; pied dure argentée, longe-longueur.		Été–automne	Autour des souches de feuillus	Blanc	
@@ -1131,8 +1131,8 @@ cellulariella_warnieri	Étagère blanche crème avec un dessous épais de pores 
 cheilymenia_granulata	Petits disques d'orange plats sur le fumier de vache.	espèces de Scutellinia	Toute l'année	Porcs de bovins	Blanc	Très petite, sans valeur alimentaire.
 cheilymenia_stercorea	Petits disques orange avec une marge poilue sur le fumier.	espèces de Scutellinia	Toute l'année	Plongée	Blanc	Très petite, sans valeur alimentaire.
 chrysomphalina_grossula	Petit chapeau d'olive jaune avec un centre dépressif sur bois pourri; les lames en cours d'exécution.	espèces de Arrhenia	Automne	Bois de conifères pourris	Blanc	Petits et minces; sans valeur alimentaire.
-clavaria_fumosa	Clubs gris-brun, non ramifiés en grappes.	Clavaria fragilis	Automne	Mâchoires	Blanc	Petits et minces; sans valeur alimentaire.
-clavaria_tenuipes	Petit, mince, blanc non ramifié aux clubs à la crème.	espèces de Clavaria	Automne	Sols et prairies à l'état sec	Blanc	Petits et minces; sans valeur alimentaire.
+clavaria_fumosa	massues gris-brun, non ramifiés en grappes.	Clavaria fragilis	Automne	Mâchoires	Blanc	Petits et minces; sans valeur alimentaire.
+clavaria_tenuipes	Petit, mince, blanc non ramifié aux massues à la crème.	espèces de Clavaria	Automne	Sols et prairies à l'état sec	Blanc	Petits et minces; sans valeur alimentaire.
 clavulinopsis_corniculata	Petit corail jaune-orange aux pointes fourchues en forme de bois.	Clavulinopsis fusiformis	Automne	Mâchoires	Blanc	Petits et minces; sans valeur alimentaire.
 clavulinopsis_umbrinella	Petit corail brun-gris ramifié.	espèces de Clavulina	Automne	Mâchoires	Blanc	Petits et minces; sans valeur alimentaire.
 clitocybe_barbularum	Petite chapeau blanche à crème avec un centre dépressif; dans les dunes de sable.	espèces de Clitocybe	Automne	Dunes	Blanc	Susceptible de contenir de la muscarine; non comestible.
@@ -1153,7 +1153,7 @@ cortinarius_lucorum	Chapeau pourpre-brun, charnu; apex du pied pourpre avec une 
 cortinarius_purpureus	Chapeau brun; Les lames et la chair deviennent violettes lorsqu'elles sont touchées.	espèces de Cortinarius	Automne	Bois de conifères	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
 cortinarius_quarciticus	Chapeau brun qui pâlit sur le séchage; bandes blanches sur le pied.	espèces de Cortinarius	Automne	Sous le pin, sol sableux	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
 cortinarius_raphanoides	Chapeau et lames brun olive; odeur de radis.	espèces de Cortinarius	Automne	Sous le bouleau, les endroits humides	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
-cortinarius_salor	Bleu-violet, cap et pied très collants; s'estompe avec l'âge.	espèces de Cortinarius	Automne	Sous hêtre et bouleau	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
+cortinarius_salor	Bleu-violet, chapeau et pied très collants; s'estompe avec l'âge.	espèces de Cortinarius	Automne	Sous hêtre et bouleau	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
 cortinarius_saturninus	Chapeau brun foncé qui pâlit sur le séchage, avec des restes de voiles blancs à la marge; jeunes lames et apex de pied pourpre.	espèces de Cortinarius	Automne	Sous saule, peuplier et bouleau	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
 cortinarius_spilomeus	Chapeau brun-gris; taches écailles brun-rouge sur le pied.	espèces de Cortinarius	Automne	Bois de conifères	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
 cortinarius_umbrinolens	Chapeau brun foncé; odeur d'asperges ou de terre.	espèces de Cortinarius	Automne	Sous bouleau et pin	Rouille-brun	Certaines espèces de Cortinarius and genres apparentés contiennent de l'orellanine, qui détruit les reins; les champignons de ce groupe ne doivent pas être consommés.
@@ -1199,7 +1199,7 @@ galerina_uncialis	Très petite chapeau brun pâle; parmi les mousses.	espèces d
 geastrum_campestre	Étoile de terre éraflée avec un sac de spores rugueux; dans des endroits secs et sablonneux.	espèces de Geastrum	Automne	Steppe sèche et sablonneuse	Brun	Petits et minces; sans valeur alimentaire.
 geastrum_corollinum	Petite étoile de terre avec une bouche annelée sur le sac de spores central; dans des endroits sablonneux.	espèces de Geastrum	Automne	Sols sableux calcaires	Brun	Petits et minces; sans valeur alimentaire.
 geastrum_coronatum	Sac de spores gris foncé sur une étoile des bras.	espèces de Geastrum	Automne	Sous le pin, sol calcaire	Brun	Petits et minces; sans valeur alimentaire.
-geastrum_lageniforme	Earthstar avec de longs bras pointus; Le sac de spores central sans haricot.	Geastrum triplex	Automne	Bois à feuilles larges	Brun	Petits et minces; sans valeur alimentaire.
+geastrum_lageniforme	géastre avec de longs bras pointus; Le sac de spores central sans haricot.	Geastrum triplex	Automne	Bois à feuilles larges	Brun	Petits et minces; sans valeur alimentaire.
 geastrum_melanocephalum	Sac de spores noir et poilu au centre de l'étoile, dont la peau externe s'éloigne.	Geastrum triplex	Automne	Forêts à feuilles larges, sol calcaire	Brun	Une espèce rare sans valeur alimentaire.
 geastrum_saccatum	Sac à spores sans agrafes avec une bouche annelée au centre de l'étoile.	Geastrum triplex	Automne	Bois de feuillus et de conifères	Brun	Petits et minces; sans valeur alimentaire.
 gliophorus_irrigatus	Petite chapeau gris-brun, très collante, striée.	espèces de Gliophorus	Automne	Anciennes prairies non fertilisées	Blanc	Petits et minces; sans valeur alimentaire.
@@ -1272,7 +1272,7 @@ leratiomyces_squamosus	Chapeau orange-brun, écailleux; long, squameux pied; C'e
 leucogyrophana_mollusca	Doux croûte jaune-orange avec des plis en forme de filet sur le bois.	espèces de Serpula	Été–automne	Bois de conifères pourris	Jaunâtre	Une espèce habitante de bois sans valeur alimentaire.
 lichenomphalia_hudsoniana	Petit chapeau de crème jaune parmi les granules verts; un champignon lichenisé.	espèces de Lichenomphalia	Été–automne	Tourbières de montagne et lieux mousseux	Blanc	Petits et minces; sans valeur alimentaire.
 lycoperdon_lividum	Petite boule de bouffon gris-brun, finement granulaire; dans les prairies sablonneuses.	espèces de Lycoperdon; espèces de Scleroderma	Automne	Prairies sablonneuses	Poudre brune	Seuls les jeunes spécimens qui sont blancs purs et sans caractéristiques à l'intérieur sont mangés; coupés en deux et vérifier l' dedans.
-lycoperdon_mammiforme	Puffball avec un mamelon, dont le manteau blanc cotonneux se brise en patchs.	Lycoperdon perlatum	Automne	Bois à feuilles larges sur sol crayeux	Poudre brune	Une espèce rare qui a besoin d'être protégée; elle ne doit pas être recueillie.
+lycoperdon_mammiforme	vesse-de-loup avec un mamelon, dont le manteau blanc cotonneux se brise en patchs.	Lycoperdon perlatum	Automne	Bois à feuilles larges sur sol crayeux	Poudre brune	Une espèce rare qui a besoin d'être protégée; elle ne doit pas être recueillie.
 lycoperdon_nigrescens	Boule bouffante brune en forme de poire avec épines noires.	Lycoperdon perlatum; espèces de Scleroderma	Été–automne	Forêts conifères et landes	Poudre brune	Seuls les jeunes spécimens qui sont blancs purs et sans caractéristiques à l'intérieur sont mangés; coupés en deux et vérifier l' dedans.
 marasmius_curreyi	Chapeau rainuré, rouge-orange minuscule, en parachute, sur les graminées.	espèces de Marasmius	Été–automne	Tiges d'herbe morte	Blanc	Petits et minces; sans valeur alimentaire.
 marasmius_epiphylloides	Petit chapeau de parachute blanc sur les feuilles de lierre.	Marasmius epiphyllus	Automne	Feuilles mortes de lierre	Blanc	Petits et minces; sans valeur alimentaire.
@@ -1284,7 +1284,7 @@ melanophyllum_haematospermum	Petite chapeau dorée-écailleuse; Des lames rouges
 mensularia_nodulosa	Des rangées de petites étagères brun rouille sur des troncs de hêtre.	espèces de Inonotus	Toute l'année	Coffrets de hêtre morts	Jaunâtre	Une espèce habitante de bois sans valeur alimentaire.
 merismodes_anomala	Clusters de petites tasses sur l'écorce, brun poil dehors et crème à l'intérieur.	espèces de Lachnella	Toute l'année	Branches à feuilles larges mortes	Brun	Très petite, sans valeur alimentaire.
 mucronella_calva	Petites épines blanches, en forme d'aiguille, suspendues au bois pourri.	Multiclavula mucida	Automne	Bois de conifères pourris	Blanc	Très petite, sans valeur alimentaire.
-multiclavula_mucida	Petits clubs blancs à crème sur bois pourri recouvert d'algues vertes.	Mucronella calva	Été–automne	Bois pourri recouverts d'algues vertes	Blanc	Un champignon lichenisé vivant en partenariat avec des algues.
+multiclavula_mucida	Petits massues blancs à crème sur bois pourri recouvert d'algues vertes.	Mucronella calva	Été–automne	Bois pourri recouverts d'algues vertes	Blanc	Un champignon lichenisé vivant en partenariat avec des algues.
 mycena_acicula	Très petite, chapeau orange vif; mince pied jaune.	Atheniella adonis	Été–automne	Perruques en déclin et litière de feuilles	Blanc	Petits et minces; sans valeur alimentaire.
 mycena_arcangeliana	Chapeau brun-gris, en forme de cloche; apex du pied pourpre; Une odeur d'iode.	espèces de Mycena	Automne	Branches à feuilles larges mortes	Blanc	Petits et minces; sans valeur alimentaire.
 mycena_capillaris	Chapeau blanc minuscule sur un pied mince de poils, sur des feuilles de hêtre.	espèces de Mycena	Automne	Feuilles de hêtre tombées	Blanc	Petits et minces; sans valeur alimentaire.
@@ -1356,21 +1356,21 @@ rhizina_undulata	Brun foncé, croûte ondulée avec des fils ressemblant à des 
 rhodocollybia_prolixa	Chapeau brun-rouge, à l'aspect gras; en grappes.	Rhodocollybia butyracea	Automne	Débris ligneux de conifères	Crème	Sans valeur alimentaire; ne pas manger parce qu'il peut être confondu avec des espèces semblables.
 rhodofomes_roseus	Étagère dure, en forme de sabot; pores rose-rose; dessus gris-brun.	Fomitopsis pinicola	Toute l'année (pérenne)	Conifères morts	Blanc	Une espèce habitante de bois sans valeur alimentaire.
 rhodonia_placenta	Crème rose, croûte poreuse s'étendant sur le bois.	espèces de Antrodia	Toute l'année	Bois de conifères travaillés et morts	Blanc	Cause la pourriture brune dans le bois de construction.
-russula_aquosa	Chapeau de couleur rouge pâle, d'aspect aqueux; dans les tourbières; goût âcre.	espèces de Russula	Automne	Tourbières, mousse de sphaigne	Blanc	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
+russula_aquosa	Chapeau de couleur rouge pâle, d'aspect aqueux; dans les tourbières; goût âcre.	espèces de Russula	Automne	Tourbières, mousse de sphaigne	Blanc	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
 russula_aurora	Bouchon rose-rose, velouté avec un centre pâle; lames blanches; un goût doux.	espèces de Russula	Été–automne	Forêts à feuilles larges, sol calcaire	Crème	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
-russula_badia	Chapeau brun-rouge foncé; goût très âcre qui apparaît très tard; Une odeur de bois de cèdre.	espèces de Russula	Automne	Sous le pin	Crème-ocre	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
+russula_badia	Chapeau brun-rouge foncé; goût très âcre qui apparaît très tard; Une odeur de bois de cèdre.	espèces de Russula	Automne	Sous le pin	Crème-ocre	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
 russula_cessans	Chapeau rouge-vin avec une marge striée; lames jaune ocre; un goût doux.	espèces de Russula	Automne	Sous le pin, sol sableux	Ocre-jaune	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
 russula_ionochlora	Chapeau mixte violet, vert et gris; lames blanches; un goût doux.	Russula cyanoxantha; espèces de Russula	Été–automne	Sous hêtre	Blanc-crème	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
-russula_laccata	Chapeau rouge brillant; sous saule; goût âcre.	espèces de Russula	Été–automne	Sous les saules, les endroits humides	Crème	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
-russula_nana	Petite chapeau rouge vif; sous saule nain dans les prairies de montagne; goût âcre.	Russula emetica	Été	Prés de montagne, sous saule nain	Blanc	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
+russula_laccata	Chapeau rouge brillant; sous saule; goût âcre.	espèces de Russula	Été–automne	Sous les saules, les endroits humides	Crème	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
+russula_nana	Petite chapeau rouge vif; sous saule nain dans les prairies de montagne; goût âcre.	Russula emetica	Été	Prés de montagne, sous saule nain	Blanc	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
 russula_nitida	Petit chapeau rouge-violet avec un centre plus foncé et une marge striée; lames jaune crème; un goût doux.	espèces de Russula	Été–automne	Sous le bouleau, les endroits humides	Ocre-jaune	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
 russula_olivacea	Grand chapeau mélange d'olive et de violet; rose au sommet du pied; Des lames à la crème jaune.	Russula alutacea; espèces de Russula	Été–automne	Sous hêtre, sol calcaire	Ocre-jaune	Des intoxications gastro-intestinales ont été rapportées lorsqu'elles sont consommées sous-cuisinées ou crues; elles ne sont pas recommandées.
 russula_pectinatoides	Petit chapeau brun-gris avec une marge rainurée; faible odeur désagréable.	Russula pectinata; espèces de Russula	Été–automne	Bois à feuilles larges, parcs	Crème	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
-russula_persicina	Chapeau rouge pêche; pied aux tons roses; goût âcre.	espèces de Russula	Été–automne	Sous hêtre	Crème	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
-russula_rhodopus	Chapeau rouge-sang; pied rose-rouge; goût âcre.	espèces de Russula	Automne	Forêts conifères, tourbières	Crème	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
+russula_persicina	Chapeau rouge pêche; pied aux tons roses; goût âcre.	espèces de Russula	Été–automne	Sous hêtre	Crème	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
+russula_rhodopus	Chapeau rouge-sang; pied rose-rouge; goût âcre.	espèces de Russula	Automne	Forêts conifères, tourbières	Crème	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
 russula_turci	Chapeau de vin pourpre; odeur d'iode à la base du pied; lames ocres; un goût doux.	espèces de Russula	Été–automne	Bois de conifères	Ocre-jaune	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
 russula_velenovskyi	Chapeau rouge-cuivre; ton rose sur le pied; lames jaune crème; un goût doux.	espèces de Russula	Été–automne	Sous bouleau et chêne	Crème-ocre	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
-russula_versicolor	Petit chapeau de couleur variable (rose, pourpre, vert); goût âcre.	espèces de Russula	Été–automne	Sous bouleau	Crème	Goût d'acrid (brûlure); les espèces d'acrides Russula causent des empoisonnements gastro-intestinaux.
+russula_versicolor	Petit chapeau de couleur variable (rose, pourpre, vert); goût âcre.	espèces de Russula	Été–automne	Sous bouleau	Crème	Goût âcre (brûlure); les espèces âcres Russula causent des empoisonnements gastro-intestinaux.
 russula_vinosa	Chapeau rouge-vin; la chair devient grise puis noire lorsqu'elle est coupée; un goût doux.	espèces de Russula	Été–automne	Sous l'épinette, les endroits humides	Crème-ocre	Des goûts légers, mais Russula espèces sont difficiles à distinguer et peuvent être confondus avec des espèces acrides et toxiques.
 scutellinia_crinita	Petits disques orange rouge avec une marge noire.	Scutellinia scutellata	Été–automne	Bois pourri et sol humide	Blanc	Petits et minces; sans valeur alimentaire.
 sparassis_brevipes	Grande boule de lobes larges, ondulés crème-jaune; courte pied.	Sparassis crispa	Été–automne	Base de chênes et de sapins	Blanc	Le sol entre les plis doit être bien nettoyé, bien cuit.
@@ -1398,7 +1398,7 @@ tubaria_confragosa	Chapeau brun; anneau distinct sur le pied; les grappes sur le
 tulasnella_violea	Revêtement fin, pourpre-lilas, cireux sur bois.	Champignons en croûte	Toute l'année	Bois mort	Blanc	Une espèce habitante de bois sans valeur alimentaire.
 tulostoma_fimbriatum	Petite boule blanche-brun avec une bouche frangée sur le dessus d'un pied mince.	Tulostoma brumale	Automne	Sols secs calcaires et sableux	Brun	Petits et minces; sans valeur alimentaire.
 tulostoma_melanocyclum	Petite boule blanche avec une bouche à anneaux foncés au-dessus d'un pied mince.	Tulostoma brumale	Automne	Sols secs calcaires et sableux	Brun	Petits et minces; sans valeur alimentaire.
-typhula_contorta	Petits corps, tordus et irréguliers en forme de club de crème brune.	espèces de Typhula	Automne–hiver	Perruques mortes	Blanc	Très petite, sans valeur alimentaire.
-typhula_erythropus	Petits clubs blancs sur pied minces rougeâtres, provenant d'un petit tubercule noir.	espèces de Typhula	Automne	Pâtes foliaires en déclin	Blanc	Très petite, sans valeur alimentaire.
-typhula_fistulosa	Long, mince, brun-jaune, creux, club solitaire.	Macrotyphula juncea	Automne	Perruques mortes et litière de feuilles	Blanc	Très petite, sans valeur alimentaire.
+typhula_contorta	Petits corps, tordus et irréguliers en forme de massue de crème brune.	espèces de Typhula	Automne–hiver	Perruques mortes	Blanc	Très petite, sans valeur alimentaire.
+typhula_erythropus	Petits massues blancs sur pied minces rougeâtres, provenant d'un petit tubercule noir.	espèces de Typhula	Automne	Pâtes foliaires en déclin	Blanc	Très petite, sans valeur alimentaire.
+typhula_fistulosa	Long, mince, brun-jaune, creux, massue solitaire.	Macrotyphula juncea	Automne	Perruques mortes et litière de feuilles	Blanc	Très petite, sans valeur alimentaire.
 xeromphalina_cauticinalis	Petite chapeau orange-brun avec un centre dépressif; Pied sombre et mince.	Xeromphalina campanella	Automne	Litière à aiguilles de conifères	Blanc	Petits et minces; sans valeur alimentaire.

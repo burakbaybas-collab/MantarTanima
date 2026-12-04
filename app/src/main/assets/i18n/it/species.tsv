@@ -215,7 +215,7 @@ hapalopilus_rutilans	Staffa morbida cannella-arancio; diventa viola con ammoniac
 tremella_mesenterica	Giallo brillante, simile a gelatina, pieghe simili al cervello.		Tutto l'anno, nei periodi umidi	Rami di latifoglie morti	Bianco	Non velenoso, ma insapore.
 exidia_glandulosa	Croste nere e gelatinose.		Tutto l'anno	Rami di quercia	Bianco	Incredibile.
 calocera_viscosa	Rami giallo-arancioni, appiccicosi, simili a formiche.	specie di Ramaria	Autunno	Legno di conifere	Giallastro	Incredibile.
-apioperdon_pyriforme	Piccolo puffball a forma di pera in grappoli su ceppi.	Scleroderma citrinum	Estate–autunno	su legno marcio	Polvere bruno-oliva a maturità	E' commestibile solo quando è completamente bianco all'interno.
+apioperdon_pyriforme	Piccolo vescia a forma di pera in grappoli su ceppi.	Scleroderma citrinum	Estate–autunno	su legno marcio	Polvere bruno-oliva a maturità	E' commestibile solo quando è completamente bianco all'interno.
 bovista_plumbea	Piccola pallina bianca; diventa grigio piombo con l'età.	Scleroderma citrinum	Estate–autunno	Prati, pascoli	Polvere bruna a maturità	E' commestibile solo quando è completamente bianco all'interno.
 geastrum_triplex	Una sfera seduta su una pelle esterna che si apre come una stella.		Autunno	Sotto latifoglie, lettiera	Polvere bruna	Incredibile.
 astraeus_hygrometricus	Sfera con le braccia crepate a forma di stella che si aprono quando umido e si chiudono quando asciutto.	specie di Geastrum	Tutto l'anno	Terreno sabbioso, sotto il pino	Polvere bruna	Incredibile.
@@ -304,7 +304,7 @@ macrocystidia_cucumis	Cappello marrone scuro con margine più chiaro; odore di c
 helvella_acetabulum	Tazza marrone; costole bianche venose che corrono dal gambo fino alla base della tazza.	Dissingia leucomelaena	Primavera	Legni di latifoglie, terreni calcarei	Bianco	Helvella le specie sono crude velenose; non mangiare.
 panaeolus_papilionaceus	Cappello a campana grigio-marrone con resti di velo bianco simile a un dente sul margine; lamelle scure scure scolpate.	Panaeolus semiovatus	Primavera–autunno	Su sterco, pascoli	Nero	Considerato velenoso.
 russula_nobilis	Cappello rosso brillante, lamelle bianche e gambo; Sapore molto acre.	Russula emetica	Estate–autunno	Legni di faggio	Bianco	Emetico.
-lactifluus_volemus	Cappello vellutato arancio-marrone; latte bianco abbondante; Odore di pesce.	Lactarius fulvissimus	Estate–autunno	Legni di foglie di foglia e di conifere	Bianco	Il latte bianco abbondante e l'odore di pesce sono tipici; non acrid.
+lactifluus_volemus	Cappello vellutato arancio-marrone; latte bianco abbondante; Odore di pesce.	Lactarius fulvissimus	Estate–autunno	Legni di foglie di foglia e di conifere	Bianco	Il latte bianco abbondante e l'odore di pesce sono tipici; non acre.
 phallus_hadriani	Un 'corno puzzolente' che emerge da un uovo con una volva rosastra e una testa viscida marrone-verde.	Phallus impudicus	Estate–autunno	Dune e terreni sabbiosi	—	Ha un cattivo odore.
 dacrymyces_stillatus	Piccole macchie arancioni, a forma di gocciolina su legno.	specie di Calocera	Tutto l'anno	Legno di conifere morto e bagnato	Bianco-giallastro	
 delicatula_integrella	Cappello molto piccolo, sottile, bianco, traslucido.		Estate–autunno	Frammenti di ramoscello marcio bagnato	Bianco	
@@ -330,7 +330,7 @@ russula_rosea	Cappello opaco rosa-rosso; carne ferma; gambo tinto rosa.	Russula 
 xylobolus_frustulatus	Crosta rotta in piccoli pezzi, angolari, di colore grigio crema duro su legno di quercia morta.		Tutto l'anno	Legno rotondo di quercia	Bianco	
 russula_atropurpurea	Berretto scuro viola-marognolo con centro nerastro; lamelle bianche.	Russula emetica	Estate–autunno	Foreste di quercia e faggio	Bianco	Acrid.
 pluteus_romellii	Cappello marrone, gambo giallo brillante; lamelle rosa.	Pluteus leoninus	Estate–autunno	Legno di latifoglie morto	Rosa	
-pisolithus_arhizus	Un 'dieball' a forma di club riempito di camere di ghiaia-come all'interno che rilasciano polvere colorata quando rotto.	specie di Scleroderma	Estate–autunno	Sandy, povero terreno sotto il pino	Bruno	
+pisolithus_arhizus	Un 'dieball' a forma di clava riempito di camere di ghiaia-come all'interno che rilasciano polvere colorata quando rotto.	specie di Scleroderma	Estate–autunno	Sandy, povero terreno sotto il pino	Bruno	
 collybiopsis_ramealis	Piccoli tappi di crema rosa in grappoli su ramoscelli.		Estate–autunno	ramoscelli morti e fusti di rombo	Bianco	
 tubaria_conspersa	Piccolo cappello bruno cannella con squame fini.	specie di Galerina	Autunno–inverno	Rovine di legno, strade	Bruno	
 mycena_aetites	Piccolo cappello grigio-marrone a forma di campana; tra l'erba.		Autunno	Pascoli, prati	Bianco	
@@ -385,7 +385,7 @@ coprinopsis_nivea	Cappello di colore bianco-neve; presto si dissolve e si anneri
 trichaptum_biforme	Staffe sottili, grigio-bianco pelose e fasciate sopra, con un margine violaceo e pori.	Trichaptum abietinum	Tutto l'anno	Legno di latifoglie morto	Bianco	
 pluteus_salicinus	Cappello con toni grigio-blu; base dello gambo diventa blu; lamelle rosa.	Pluteus cervinus	Estate–autunno	Legna da ardere di salice e altri latifoglie	Rosa	Può contenere psilocibina.
 clavaria_fragilis	Ciuffi bianchi, fragili, non ramificati simili a vermi.	specie di Clavulinopsis	Autunno	Prati, pascoli	Bianco	
-geastrum_rufescens	Earthstar con le braccia bruno-rosastre che si diffusero sul terreno.	Geastrum fimbriatum	Autunno	Cucciolata di terreno legnoso	Bruno	
+geastrum_rufescens	geastro con le braccia bruno-rosastre che si diffusero sul terreno.	Geastrum fimbriatum	Autunno	Cucciolata di terreno legnoso	Bruno	
 coprinopsis_romagnesiana	Cappello a campana grigio-marrone con squame arancio-marroni; nei cluster.	Coprinopsis atramentaria	Primavera–autunno	Intorno al bosco sepolto	Nero	Simili Coprinopsis specie causano avvelenamento con alcol; mangiare non è raccomandato.
 byssomerulius_corium	Crema bianca, crosta rugosa che si diffonde sui ramoscelli.		Tutto l'anno	Rami morti di latifoglie	Bianco	
 trichaptum_fuscoviolaceum	Staffe bianco-grigio su legno di pino; pori viola, come i denti.	Trichaptum abietinum	Tutto l'anno	Legno di pino	Bianco	
@@ -406,7 +406,7 @@ mycetinis_scorodonius	Piccolo cappello rosato-marrone; gambo scuro lucido; Odore
 amanita_ovoidea	Cappello bianco molto grande con margine cremoso; Anello cremoso sul gambo e una grande volva.	Amanita proxima; Amanita verna; Amanita virosa	Autunno	Regione mediterranea, sotto quercia e pino su terreno gessoso	Bianco	Può essere confuso con la specie velenosa Amanita proxima e bianca letale Amanita; non mangiare.
 amanita_crocea	Cappello di zafferano arancione con margine striato; gambo con bande arancione a zigzag; volva bianca; Niente anello.	Amanita fulva; Amanita muscaria	Estate–autunno	Sotto betulla e altri latifoglie	Bianco	Velenoso crudo; non mangiare, a causa del rischio di confusione tra Amanita specie.
 amanita_excelsa	Cappello grigio-marrone con residui di velo grigio; striato; base dello gambo bulboso.	Amanita pantherina	Estate–autunno	Legni di foglie di foglia e di conifere	Bianco	Facilmente confuso con il cappello velenoso della pantera; non mangiare.
-geastrum_striatum	Earthstar con una palla di spore a forma di cono con bocca striata su uno gambo corto.	Geastrum pectinatum	Autunno	Spazzatura di conifere	Bruno	
+geastrum_striatum	geastro con una palla di spore a forma di cono con bocca striata su uno gambo corto.	Geastrum pectinatum	Autunno	Spazzatura di conifere	Bruno	
 psilocybe_coronilla	Cappello a crema giallo pallido; anello sul gambo; lamelle viola-marrone.	specie di Stropharia	Estate–autunno	Prati, pascoli	Bruno porpora	
 arrhenia_rickenii	Piccolo imbuto grigio-marrone tra il muschio.		Autunno–inverno	Terreno muschiato	Bianco	
 armillaria_gallica	Cappello marrone, anello fragile cotone; base dello gambo gonfio; singoli o in piccoli gruppi.	Armillaria mellea; Galerina marginata	Autunno	Alla base di latifoglie e sulle loro radici	Bianco	Velenoso crudo o sottocotto; deve essere cotto bene.
@@ -478,7 +478,7 @@ hydnellum_caeruleum	Cappello duro con margine bianco-azzurro e centro marrone; s
 xylaria_longipes	Piccoli fiori neri a forma di dito che emergono dal legno.	Xylaria polymorpha	Tutto l'anno	Legno morto di acero e altri latifoglie	Nero	
 thelephora_terrestris	Cioccolato marrone, fibroso, a forma di ventaglio accatastati uno sopra l'altro.		Estate–autunno	Terreno sabbioso sotto il pino	Bruno	
 hortiboletus_engelii	Cappello vellutato marrone; pori gialli; punti rossiccia alla base del gambo.	Hortiboletus rubellus	Estate–autunno	Sotto quercia	Bruno oliva	Dev'essere cotto bene.
-clavulinopsis_helvola	Piccoli club gialli-arancioni, non ramificati.	Clavulinopsis fusiformis	Autunno	Meadows	Bianco	
+clavulinopsis_helvola	Piccoli clava gialli-arancioni, non ramificati.	Clavulinopsis fusiformis	Autunno	Meadows	Bianco	
 lactarius_aurantiacus	Piccolo cappello arancione; latte bianco, leggermente acre.	specie di Lactarius	Autunno	Legni di conifere	Crema	
 lycoperdon_echinatum	Piccola palla marrone ricoperta da lunghe spine curve.	Lycoperdon perlatum	Estate–autunno	Legni di faggio	Bruno	
 cuphophyllus_pratensis	Cappello carnoso di arance-salmone; lamelle spesse, distanti e decorrenti.	Hygrophoropsis aurantiaca	Autunno	Prati e pascoli	Bianco	
@@ -540,7 +540,7 @@ rhizocybe_vermicularis	Cappello grigio-marrone con centro depresso; fili bianchi
 lactarius_tabidus	Piccolo cappello arancio-marrone con capezzolo centrale; Gialli di latte bianco su un tessuto.	Lactarius subdulcis; Lactarius quietus	Estate–autunno	Damp latifoglie, sotto betulla	Crema	
 lactarius_quieticolor	Cappello arancio-marrone con zone scure; latte arancione e colorazione verde quando toccati.	Lactarius deliciosus; Lactarius semisanguifluus	Autunno	Foreste di pini	Crema	Appartiene al gruppo del cappello di latte di zafferano.
 lactarius_circellatus	Cappello grigio-marrone con anelli distinti; latte bianco acrido.	Lactarius blennius	Estate–autunno	Solo sotto il carpino	Crema	Inevitabile a causa del suo latte acre.
-lactarius_scrobiculatus	Grande cappello giallo imbuto con un margine peloso; macchie pitte sul gambo; Gialli di latte bianco nell'aria.	Lactarius torminosus	Autunno	Foreste di abete rosso e abeti	Crema	Il latte acrid causa avvelenamento gastrointestinale.
+lactarius_scrobiculatus	Grande cappello giallo imbuto con un margine peloso; macchie pitte sul gambo; Gialli di latte bianco nell'aria.	Lactarius torminosus	Autunno	Foreste di abete rosso e abeti	Crema	Il latte acre causa avvelenamento gastrointestinale.
 lactarius_alnicola	Crema gialla, cappello zonato con margine peloso; latte bianco acrido.	Lactarius scrobiculatus	Autunno	Sotto ontano e quercia	Crema	
 lactarius_hepaticus	Cappello di fegato-marrone; Gialli di latte bianco su un tessuto.	Lactarius rufus	Autunno–inverno	Terreno sabbioso sotto il pino	Crema	
 lactarius_semisanguifluus	Cappello arancione che diventa verde; il latte d'arancia diventa rosso vino in pochi minuti.	Lactarius deliciosus; Lactarius sanguifluus	Autunno	Pinete, terreno calcareo	Crema	Appartiene al gruppo del cappello di latte di zafferano.
@@ -696,7 +696,7 @@ megacollybia_rodmanii	Cappello fibroso grigio-marrone grande; lamelle larghe dis
 xerula_pudens	Cappello vellutato marrone; lungo, peloso, gambo radicante.	Imenonellis radicata	Estate–autunno	Legni di latifoglie	Bianco	
 lentinellus_cochleatus	Cappello a forma di imbuto, di colore rosa bruno; lamelle dentate di seghe; Odore di anice.	specie di Lentinellus	Autunno	Ceppi a foglia larga	Bianco	
 armillaria_cepistipes	Cappello giallo-marrone con squame bruno fine; Anello sottile, facilmente strappato.	Armillaria mellea; Galerina marginata	Autunno	Latifoglie e conifere, in grappoli	Bianco	Velenoso crudo o sottocotto; deve essere cotto bene.
-clavariadelphus_truncatus	Giallo-arancione, a forma di club con un piano piatto, troncato.	Clavariadelphus pistillaris	Autunno	Legni di conifere	Ocra	Ha un sapore dolciastro.
+clavariadelphus_truncatus	Giallo-arancione, a forma di clava con un piano piatto, troncato.	Clavariadelphus pistillaris	Autunno	Legni di conifere	Ocra	Ha un sapore dolciastro.
 morchella_tridentina	Cappello conico appuntito giallo crema; I bordi dei pozzi sono pallidi, non devono essere mangiati crudi.		Primavera	Boschi di conifere in località montuose	Crema	
 morchella_semilibera	Piccolo cappello appeso libero come una gonna giù al centro del gambo; gambo lungo e scorbuto, da non mangiare crudo.		Primavera	Banche di ceneri, pioppo e ruscello	Crema	
 morchella_vulgaris	Cappello rotondo grigio-marrone con buche irregolari; una singola cavità all'interno, da non mangiare cruda.		Primavera	Alberi decidui, giardini e parchi	Crema	
@@ -978,7 +978,7 @@ polyporus_umbellatus	A grappolo molto ramificato di piccole calotte rotonde.		Es
 pluteus_plautus	Piccolo berretto vellutato marrone.		Estate–autunno	Legno marcio	Rosa	
 agaricus_devoniensis	Piccolo cappello bianco; sepolto nella sabbia.		Estate–autunno	Dune	Bruno	
 xerocomus_ferrugineus	Cappello vellutato marrone, pori gialli.		Estate–autunno	Foresta di conifere	Bruno oliva	
-macrolepiota_excoriata	Crema cap la cui pelle appare sbucciata al margine; gambo semplice.		Estate–autunno	Prati e campi	Bianco	
+macrolepiota_excoriata	Crema cappello la cui pelle appare sbucciata al margine; gambo semplice.		Estate–autunno	Prati e campi	Bianco	
 tricholoma_psammopus	Cappello marrone, puntini marroni sul gambo; amaro.		Autunno	Sotto il larice	Bianco	
 hygrophorus_cossus	Cappello appiccicoso bianco; odore di larve di falena di capra.		Autunno	Sotto faggio	Bianco	
 gloeophyllum_trabeum	Staffa marrone sottile con pori simili a labirinto.		Tutto l'anno	Legno lavorato, travi	Bianco	
@@ -989,7 +989,7 @@ amanita_ponderosa	Cappello bianco-pinkish grande; cresce sepolto nel terreno, vo
 amanita_mairei	Cappello grigio con margine striato; gambo senza anello, con una volva bianca.		Autunno	Foresta mediterranea di querce e pini	Bianco	
 hygrophorus_latitabundus	Cappello marrone-olivo grande, molto viscido; gambo con bande appiccicose.		Autunno–inverno	pinete mediterranee	Bianco	
 choiromyces_meandriformis	Tubero sotterraneo grande crema bianca sporca; vene meandri all'interno. Non mangiare crudo; può causare disturbi di stomaco.	Tuber magnatum, Tuber borchii	Estate–autunno	Foresta decidua	—	
-phellorinia_herculeana	Gambo lungo squamoso con una testa polverosa in cima; Deserto Puffball.		Primavera–autunno	Steppa sabbiosa secca	Bruno	
+phellorinia_herculeana	Gambo lungo squamoso con una testa polverosa in cima; Deserto vescia.		Primavera–autunno	Steppa sabbiosa secca	Bruno	
 butyriboletus_appendiculatus	Cappello marrone, pori gialli, gambo con rete gialla; blues leggermente quando tagliato.		Estate–autunno	Rovere e faggio, terreno gessoso	Bruno oliva	
 rubroboletus_legaliae	Cappello rosa-rossastro, pori rossi; diventa blu quando taglia.		Estate–autunno	Foresta calda di quercia e faggio	Bruno oliva	
 imperator_rhodopurpureus	Cappello viola-rosa screziato, pori rossi; diventa blu scuro quando tagliato.		Estate–autunno	Quercia e faggio	Bruno oliva	
@@ -1120,7 +1120,7 @@ atheniella_adonis	Piccolo, luminoso cappello a forma di campana rosa-rosso; gamb
 atheniella_flavoalba	Piccolo cappello striato a forma di campana, giallo crema; gambo sottile.	specie di Mycena	Autunno	Pavimento boschivo di erba e muschio	Bianco	Molto piccolo; di nessun valore alimentare.
 aureoboletus_projectellus	Cappello rosso-marrone; gambo lungo con un modello simile alla rete; pori gialli.	specie di Boletus	Estate–autunno	Sotto il pino, terreno sabbioso (nativo dell'America, diffuso in Europa)	Bruno oliva	Non deve essere mangiato se non ben cotto; sottocotto, può causare disturbi di stomaco.
 aureonarius_limonius	Cappello giallo arancio che asciuga il giallo limone; bande gialle sul gambo.	Cortinarius orellanus; specie di Cortinarius	Autunno	Foreste di conifere, suolo acido	Rust-brown	Segnalato per contenere la tossina renale orellanina; non commestibile.
-bovista_aestivalis	Piccolo, bianco a crema, puffball rotondo; nelle praterie secche.	Bovista plumbea; specie di Scleroderma	Estate–autunno	Praterie secche e sabbiose	Polvere bruna	Si mangiano solo esemplari giovani bianchi puri e privi di caratteristiche interne; si tagliano a metà e si controllano all'interno.
+bovista_aestivalis	Piccolo, bianco a crema, vescia rotondo; nelle praterie secche.	Bovista plumbea; specie di Scleroderma	Estate–autunno	Praterie secche e sabbiose	Polvere bruna	Si mangiano solo esemplari giovani bianchi puri e privi di caratteristiche interne; si tagliano a metà e si controllano all'interno.
 calcipostia_guttulata	Scaffale bianco crema morbido con gocce d'acqua sulla superficie; Sapore amaro.	specie di Postia	Estate–autunno	Testuggine di conifera	Bianco	Una specie che vive in legno senza alcun valore alimentare.
 calonarius_citrinus	Cappello appiccicoso giallo-limone; lamelle gialle; lampadina con bordo.	specie di Cortinarius	Autunno	Sotto faggio e quercia, terreno calcareo	Rust-brown	Alcune specie di Cortinarius and generi correlati contengono orellanina, che distrugge i reni; i funghi di questo gruppo non devono essere mangiati.
 calonarius_cupreorufus	Rosso rame, cappello appiccicoso; gambo con una lampadina rimbalzata.	specie di Cortinarius	Autunno	Foreste di conifere, suolo calcareo	Rust-brown	Alcune specie di Cortinarius and generi correlati contengono orellanina, che distrugge i reni; i funghi di questo gruppo non devono essere mangiati.
@@ -1196,10 +1196,10 @@ fomitiporia_punctata	Crosta dura, marrone ruggine, finemente pored che si estend
 fuscopostia_fragilis	Scaffale bianco morbido che diventa rosso-marrone quando viene toccato.	specie di Postia	Autunno	Testuggine di conifera	Bianco	Una specie che vive in legno senza alcun valore alimentare.
 galerina_sideroides	Piccolo cappello giallo-marrone appiccicoso; su legno.	Galerina marginata; Kuehneromyces mutabilis	Autunno	Legno di conifere marcio	Rust-brown	Alcune Galerina specie contengono amatossine mortali; i piccoli funghi bruni non devono mai essere mangiati.
 galerina_uncialis	Cappello molto piccolo di colore bruno chiaro; tra il muschio.	specie di Galerina	Autunno	Tra muschio	Rust-brown	Alcune Galerina specie contengono amatossine mortali; i piccoli funghi bruni non devono mai essere mangiati.
-geastrum_campestre	Stalked earthstar con una sacca di spore ruvida; in luoghi sabbiosi asciutti.	specie di Geastrum	Autunno	Steppa secca e sabbiosa	Bruno	Piccolo e magro; di nessun valore alimentare.
+geastrum_campestre	Stalked geastro con una sacca di spore ruvida; in luoghi sabbiosi asciutti.	specie di Geastrum	Autunno	Steppa secca e sabbiosa	Bruno	Piccolo e magro; di nessun valore alimentare.
 geastrum_corollinum	Piccola stella della terra con una bocca ad anello sul sacco di spore centrale; in luoghi sabbiosi.	specie di Geastrum	Autunno	Terreni sabbiosi e calcarei	Bruno	Piccolo e magro; di nessun valore alimentare.
 geastrum_coronatum	Sacchetta di spore scura e grigia su una stella di braccia.	specie di Geastrum	Autunno	Sotto il pino, terreno calcareo	Bruno	Piccolo e magro; di nessun valore alimentare.
-geastrum_lageniforme	Earthstar con lunghe braccia appuntite; Sacco di spore centrale senza stalker.	Geastrum triplex	Autunno	Legni di latifoglie	Bruno	Piccolo e magro; di nessun valore alimentare.
+geastrum_lageniforme	geastro con lunghe braccia appuntite; Sacco di spore centrale senza stalker.	Geastrum triplex	Autunno	Legni di latifoglie	Bruno	Piccolo e magro; di nessun valore alimentare.
 geastrum_melanocephalum	Nero, peloso sacco di spore al centro della stella, la cui pelle esterna cade via.	Geastrum triplex	Autunno	Foreste di latifoglie, suolo calcareo	Bruno	Una specie rara senza alcun valore alimentare.
 geastrum_saccatum	Sacco di spore senza stalkless con bocca ad anello al centro della stella.	Geastrum triplex	Autunno	Legni di foglie di foglia e di conifere	Bruno	Piccolo e magro; di nessun valore alimentare.
 gliophorus_irrigatus	Piccolo cappello grigio-marrone, molto appiccicoso, striato.	specie di Gliophorus	Autunno	Vecchie praterie non fertilizzate	Bianco	Piccolo e magro; di nessun valore alimentare.
@@ -1247,7 +1247,7 @@ lactarius_flexuosus	Cappello grigio-viola, spessamente sfoderato con margine ond
 lactarius_fuliginosus	Cappello saporito-marrone, vellutato; Il latte bianco rende la carne rosa.	specie di Lactarius	Estate–autunno	Legni di latifoglie	Crema-ocra	Una coppa di latte di nessun valore alimentare o con un sapore acre o sgradevole.
 lactarius_hysginus	Berretto rosso-marrone appiccicoso; Latte bianco, acrido.	specie di Lactarius	Autunno	Legni di conifere e misti	Crema	Le specie acidulate Lactarius causano avvelenamento gastrointestinale se mangiate crude o non sufficientemente trattate.
 lactarius_lacunarum	Cappello rosso arancione; in cavità umide; Latte bianco.	specie di Lactarius	Estate–autunno	Luoghi da palude, corsi d'acqua	Crema	Una coppa di latte di nessun valore alimentare o con un sapore acre o sgradevole.
-lactarius_lilacinus	Piccolo lilla rosa, cap squamoso; sotto alder; Latte bianco.	specie di Lactarius	Autunno	Sotto l'alder	Crema	Una coppa di latte di nessun valore alimentare o con un sapore acre o sgradevole.
+lactarius_lilacinus	Piccolo lilla rosa, cappello squamoso; sotto alder; Latte bianco.	specie di Lactarius	Autunno	Sotto l'alder	Crema	Una coppa di latte di nessun valore alimentare o con un sapore acre o sgradevole.
 lactarius_mammosus	Cappello grigio-marrone scuro con capezzolo centrale; odore di cocco; Latte bianco.	Lactarius glyciosmus	Autunno	Legni di conifere	Crema	Una coppa di latte di nessun valore alimentare o con un sapore acre o sgradevole.
 lactarius_musteus	Cappello appiccicoso grigio crema pallido; Latte bianco; sotto i pini.	specie di Lactarius	Autunno	Sotto il pino, terreno sabbioso	Crema	Le specie acidulate Lactarius causano avvelenamento gastrointestinale se mangiate crude o non sufficientemente trattate.
 lactarius_obscuratus	Cappello di oliva bruno piccolo; sotto alder; Latte bianco.	specie di Lactarius	Autunno	Sotto l'alder	Crema	Una coppa di latte di nessun valore alimentare o con un sapore acre o sgradevole.
@@ -1271,9 +1271,9 @@ lepiota_felina	Piccolo cappello bianco con squame nero-marrone e centro scuro; b
 leratiomyces_squamosus	Cappello bruno-arancione, squamoso; gambo lungo e squamoso; Anello.	specie di Stropharia	Autunno	I detriti legnosi e il pavimento della foresta	Nero porpora	Di nessun valore alimentare; non mangiato perché può essere confuso con specie simili.
 leucogyrophana_mollusca	Crosta giallo-arancio morbido con pieghe reticolari su legno.	specie di Serpula	Estate–autunno	Legno di conifere marcio	Giallastro	Una specie che vive in legno senza alcun valore alimentare.
 lichenomphalia_hudsoniana	Piccolo cappello giallo-crema tra granuli verdi; un fungo lichenizzato.	specie di Lichenomphalia	Estate–autunno	Torbiere di montagna e luoghi muschiati	Bianco	Piccolo e magro; di nessun valore alimentare.
-lycoperdon_lividum	Piccolo puffball grigio-marrone finemente granulare; in prati sabbiosi.	specie di Lycoperdon; specie di Scleroderma	Autunno	Praterie sabbiose	Polvere bruna	Si mangiano solo esemplari giovani bianchi puri e privi di caratteristiche interne; si tagliano a metà e si controllano all'interno.
-lycoperdon_mammiforme	Puffball con un capezzolo, il cui cappotto bianco in cotone si rompe in patch.	Lycoperdon perlatum	Autunno	Legni di latifoglie su terreno gessoso	Polvere bruna	Una specie rara che necessita di protezione; non deve essere raccolta.
-lycoperdon_nigrescens	Puffball marrone a forma di pera con spine nere.	Lycoperdon perlatum; specie di Scleroderma	Estate–autunno	Foreste di conifere e brughiera	Polvere bruna	Si mangiano solo esemplari giovani bianchi puri e privi di caratteristiche interne; si tagliano a metà e si controllano all'interno.
+lycoperdon_lividum	Piccolo vescia grigio-marrone finemente granulare; in prati sabbiosi.	specie di Lycoperdon; specie di Scleroderma	Autunno	Praterie sabbiose	Polvere bruna	Si mangiano solo esemplari giovani bianchi puri e privi di caratteristiche interne; si tagliano a metà e si controllano all'interno.
+lycoperdon_mammiforme	vescia con un capezzolo, il cui cappotto bianco in cotone si rompe in patch.	Lycoperdon perlatum	Autunno	Legni di latifoglie su terreno gessoso	Polvere bruna	Una specie rara che necessita di protezione; non deve essere raccolta.
+lycoperdon_nigrescens	vescia marrone a forma di pera con spine nere.	Lycoperdon perlatum; specie di Scleroderma	Estate–autunno	Foreste di conifere e brughiera	Polvere bruna	Si mangiano solo esemplari giovani bianchi puri e privi di caratteristiche interne; si tagliano a metà e si controllano all'interno.
 marasmius_curreyi	Piccolo arancio-rosso, paracadute-come scanalato berretto su erbe.	specie di Marasmius	Estate–autunno	Steli d'erba morti	Bianco	Piccolo e magro; di nessun valore alimentare.
 marasmius_epiphylloides	Piccoli tappi di paracadute bianchi sulle foglie di edera.	Marasmius epiphyllus	Autunno	Foglie di edera morta	Bianco	Piccolo e magro; di nessun valore alimentare.
 marasmius_torquescens	Cappello marrone con un centro più scuro che impallidisce all'asciugatura; apice dello gambo bianco.	specie di Marasmius	Estate–autunno	Cucciolata della foresta a foglia larga	Bianco	Piccolo e magro; di nessun valore alimentare.
@@ -1335,7 +1335,7 @@ picipes_tubaeformis	Cappello marrone a forma di imbuto con centro depresso; base
 pithya_vulgaris	Piccolo arancio-rosso coppe su ramoscelli di abete; alla fine dell'inverno.	specie di Sarcoscypha	Inverno–primavera	Rami di abete caduti	Bianco	Piccolo e magro; di nessun valore alimentare.
 plicatura_nivea	Crosta bianca morbida con bordi rialzati e una parte inferiore piegata.	Plicaturopsis crispa	Autunno–inverno	Rami di alder e salice	Bianco	Una specie che vive in legno senza alcun valore alimentare.
 pluteus_chrysophaeus	Piccolo cappello bruno-giallo rugoso; lamelle rosa.	specie di Pluteus	Estate–autunno	Legno di latifoglie marcio	Rosa	Piccolo e magro; di nessun valore alimentare.
-pluteus_semibulbosus	Piccolo bianco a crema, striate cap; base del gambo gonfio.	specie di Pluteus	Estate–autunno	Legno di latifoglie marcio	Rosa	Piccolo e magro; di nessun valore alimentare.
+pluteus_semibulbosus	Piccolo bianco a crema, striate cappello; base del gambo gonfio.	specie di Pluteus	Estate–autunno	Legno di latifoglie marcio	Rosa	Piccolo e magro; di nessun valore alimentare.
 porodaedalea_abietis	Ripiano marrone duro con pori simili a labirinto su tronchi di abete rosso e abeti.	Porodaedalea pini	Tutto l'anno (perenne)	Bauli di abete rosso e abeti	Bruno	Una specie che vive in legno senza alcun valore alimentare.
 postia_ptychogaster	Cuscino bianco, morbido, rotondo; uno stadio asessuato che si trasforma in polvere marrone quando matura.	specie di Postia	Estate–autunno	Testuggine di conifera	Bianco	Una specie che vive in legno senza alcun valore alimentare.
 postia_tephroleuca	Scaffale bianco-grigio, morbido, acquoso; Sapore amaro.	specie di Postia	Estate–autunno	Legno di latifoglie e conifere morto	Bianco	Una specie che vive in legno senza alcun valore alimentare.
@@ -1356,21 +1356,21 @@ rhizina_undulata	Marrone scuro, crosta ondulata con fili simili a radice sotto; 
 rhodocollybia_prolixa	Berretto rosso-marrone dall'aspetto unto; nei cluster.	Rhodocollybia butyracea	Autunno	Detriti legnosi di conifere	Crema	Di nessun valore alimentare; non mangiato perché può essere confuso con specie simili.
 rhodofomes_roseus	Mensola rigida a forma di zoccolo; pori rosa-rosa; superficie superiore grigio-marrone.	Fomitopsis pinicola	Tutto l'anno (perenne)	Conifere morte	Bianco	Una specie che vive in legno senza alcun valore alimentare.
 rhodonia_placenta	Crema rosa, crosta color poro che si diffonde sul legno.	specie di Antrodia	Tutto l'anno	Legno di conifere lavorato e morto	Bianco	Cause marciume marrone in legno da costruzione.
-russula_aquosa	Cappello dall'aspetto acquoso, di colore rosso chiaro; nelle torbiere; Sapore acre.	specie di Russula	Autunno	Torbiere di torbiere, muschio di sfagno	Bianco	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_aquosa	Cappello dall'aspetto acquoso, di colore rosso chiaro; nelle torbiere; Sapore acre.	specie di Russula	Autunno	Torbiere di torbiere, muschio di sfagno	Bianco	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
 russula_aurora	Cappello rosato vellutato con centro pallido; lamelle bianche; Sapore delicato.	specie di Russula	Estate–autunno	Foreste di latifoglie, suolo calcareo	Crema	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
-russula_badia	Cappello rosso-marrone scuro; gusto molto acre che sembra molto tardi; Odore di legno di cedro.	specie di Russula	Autunno	Sotto il pino	Crema-ocra	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_badia	Cappello rosso-marrone scuro; gusto molto acre che sembra molto tardi; Odore di legno di cedro.	specie di Russula	Autunno	Sotto il pino	Crema-ocra	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
 russula_cessans	Cappello rosso vino con margine striato; lamelle ocra-gialle; Sapore delicato.	specie di Russula	Autunno	Sotto il pino, terreno sabbioso	Giallo ocra	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
 russula_ionochlora	Cappello misto viola, verde e grigio; lamelle bianche; Sapore delicato.	Russula cyanoxantha; specie di Russula	Estate–autunno	Sotto faggio	Bianco-crema	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
-russula_laccata	Cappello rosso brillante; sotto salice; Sapore acre.	specie di Russula	Estate–autunno	Sotto salice, luoghi umidi	Crema	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
-russula_nana	Piccolo cappello rosso brillante; sotto il salice nano nei prati di montagna; Sapore acre.	Russula emetica	Estate	Prati di montagna, sotto il salice nano	Bianco	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_laccata	Cappello rosso brillante; sotto salice; Sapore acre.	specie di Russula	Estate–autunno	Sotto salice, luoghi umidi	Crema	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_nana	Piccolo cappello rosso brillante; sotto il salice nano nei prati di montagna; Sapore acre.	Russula emetica	Estate	Prati di montagna, sotto il salice nano	Bianco	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
 russula_nitida	Piccolo cappello rosso porpora con un centro più scuro e margine striato; lamelle di colore giallo crema; Sapore delicato.	specie di Russula	Estate–autunno	Sotto betulla, luoghi umidi	Giallo ocra	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
 russula_olivacea	Cappello grande misto olivo e viola; gambo apice rosa; lamelle di crema gialla.	Russula alutacea; specie di Russula	Estate–autunno	Sotto faggio, terreno calcareo	Giallo ocra	È stato riportato avvelenamento gastrointestinale quando mangiato sottocotto o crudo; non raccomandato.
 russula_pectinatoides	Piccolo cappello grigio-marrone con margine scanalato; un debole odore sgradevole.	Russula pectinata; specie di Russula	Estate–autunno	Boschi di latifoglie, parchi	Crema	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
-russula_persicina	Cappello rosso di pesca; gambo con toni rosa; Sapore acre.	specie di Russula	Estate–autunno	Sotto faggio	Crema	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
-russula_rhodopus	Cappello rosso sangue; gambo rosa-rosso; Sapore acre.	specie di Russula	Autunno	Foreste di conifere, torbiere	Crema	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_persicina	Cappello rosso di pesca; gambo con toni rosa; Sapore acre.	specie di Russula	Estate–autunno	Sotto faggio	Crema	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_rhodopus	Cappello rosso sangue; gambo rosa-rosso; Sapore acre.	specie di Russula	Autunno	Foreste di conifere, torbiere	Crema	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
 russula_turci	Cappello di vino viola; odore di iodio alla base dello gambo; lamelle di ocra; Sapore delicato.	specie di Russula	Estate–autunno	Legni di conifere	Giallo ocra	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
 russula_velenovskyi	Cappello di rame-rosso; tono rosa sul gambo; lamelle crema-giallastre; Sapore delicato.	specie di Russula	Estate–autunno	Sotto betulla e quercia	Crema-ocra	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
-russula_versicolor	Piccola calotta di colore variabile (rosa, viola, verde); Sapore acre.	specie di Russula	Estate–autunno	Sotto la betulla	Crema	Sapore acrid (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
+russula_versicolor	Piccola calotta di colore variabile (rosa, viola, verde); Sapore acre.	specie di Russula	Estate–autunno	Sotto la betulla	Crema	Sapore acre (bruciante); specie acride Russula causano avvelenamento gastrointestinale.
 russula_vinosa	Cappellino rosso vino; carne diventa grigio poi nero quando tagliato; Sapore delicato.	specie di Russula	Estate–autunno	Sotto abete rosso, luoghi umidi	Crema-ocra	Degustazione lieve, ma Russula le specie sono difficili da distinguere e possono essere confuse con specie acride e velenose.
 scutellinia_crinita	Piccoli dischi rosso-arancioni con un margine nero.	Scutellinia scutellata	Estate–autunno	Legno marcio e terreno umido	Bianco	Piccolo e magro; di nessun valore alimentare.
 sparassis_brevipes	Ampia palla di ampi lobi color crema ondulata; gambo corto.	Sparassis crispa	Estate–autunno	Base di quercia e abete	Bianco	Il terreno tra le pieghe deve essere pulito bene; deve essere ben cotto.
@@ -1400,5 +1400,5 @@ tulostoma_fimbriatum	Piccola palla marrone-bianco con una bocca frangiata sulla 
 tulostoma_melanocyclum	Piccola palla bianca con una bocca dall'anello scuro sulla parte superiore di un gambo sottile.	Tulostoma brumale	Autunno	Terreni sabbiosi, calcarei secchi	Bruno	Piccolo e magro; di nessun valore alimentare.
 typhula_contorta	Piccoli corpi, attorcigliati, irregolari, a forma di clama marrone.	specie di Typhula	Autunno–inverno	ramoscelli morti	Bianco	Molto piccolo; di nessun valore alimentare.
 typhula_erythropus	Piccoli mazze bianche su steli rossicci sottili, derivanti da un piccolo tubero nero.	specie di Typhula	Autunno	Steli di foglie in decomposizione	Bianco	Molto piccolo; di nessun valore alimentare.
-typhula_fistulosa	Lungo, sottile, giallo-marrone, cavo, solitario club.	Macrotyphula juncea	Autunno	ramoscelli morti e lettiera di foglie	Bianco	Molto piccolo; di nessun valore alimentare.
+typhula_fistulosa	Lungo, sottile, giallo-marrone, cavo, solitario clava.	Macrotyphula juncea	Autunno	ramoscelli morti e lettiera di foglie	Bianco	Molto piccolo; di nessun valore alimentare.
 xeromphalina_cauticinalis	Piccolo cappello arancio-marrone con centro depresso; gambo scuro e sottile.	Xeromphalina campanella	Autunno	Spazzatura dell'ago di conifere	Bianco	Piccolo e magro; di nessun valore alimentare.

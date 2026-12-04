@@ -29,7 +29,7 @@ xerocomellus_chrysenteron	Braune Hut mit rötlichen Rissen, gelbe Poren.		Sommer
 suillus_luteus	Schlank braune Hut, Ring am Stiel; Unter Kiefer. Schälen Sie die Hut Haut.	Suillus granulatus	Herbst	Unter jungen Kiefern	Braun	Die schleimige Hut Haut verursacht Durchfall bei einigen Menschen; schälen Sie sie.
 suillus_granulatus	Schlanke gelb-orange Hut, kein Ring, milchige Tröpfchen an den Poren.	Suillus luteus	Sommer–Herbst	Unter Kiefer	Braun	Schälen Sie die Hut Haut; kann bei einigen Menschen Empfindlichkeit verursachen.
 suillus_bovinus	Braun-rosa Hut, breite eckige Poren; Unter Kiefer.		Herbst	Kiefernwälder auf sandigem Boden	Braun	Essbar, aber von durchschnittlichem Geschmack.
-rubroboletus_satanas	Whitish Cap, rote Poren und ein geschwollener roter Stiel; Wird blau, wenn geschnitten.	Neoboletus erythropus	Sommer	Unter Eiche und Buche auf kalkigem Boden	Olivbraun	Verursacht schweres Erbrechen und Durchfall roh oder gekocht. Bleiben Sie weg von rotporigen Boleten, die blau werden, wenn geschnitten.
+rubroboletus_satanas	Whitish Hut, rote Poren und ein geschwollener roter Stiel; Wird blau, wenn geschnitten.	Neoboletus erythropus	Sommer	Unter Eiche und Buche auf kalkigem Boden	Olivbraun	Verursacht schweres Erbrechen und Durchfall roh oder gekocht. Bleiben Sie weg von rotporigen Boleten, die blau werden, wenn geschnitten.
 neoboletus_erythropus	Braune Hut, rote Poren, sofort dunkelblau beim Schnitt. Muss gut gekocht werden.	Rubroboletus satanas	Sommer–Herbst	Hölzer auf saurem Boden	Olivbraun	Giftig roh; muss gründlich gekocht werden. Kann mit dem Boletin des Teufels verwechselt werden.
 leccinum_scabrum	Braune Hut, schwarze Krätze auf einem weißen Stiel; unter Birke.		Sommer–Herbst	Unter Birke	Braun	Muss gut gekocht werden; unterkocht kann es Magenverstimmung verursachen.
 tylopilus_felleus	Sieht aus wie der Cep.; Poren werden rosa und es schmeckt sehr bitter.	Boletus edulis	Sommer–Herbst	Nadelhölzer auf saurem Boden	Rosabraun	Nicht giftig, aber sehr bitter; ein einziges Stück macht ein ganzes Gericht ungenießbar.
@@ -44,7 +44,7 @@ lactarius_deliciosus	Orangenmütze, verströmt Orangenmilch, wenn sie gebrochen 
 lactarius_sanguifluus	Existiert weinrote Milch; Unter Kiefer.	Lactarius deliciosus	Herbst	Unter Kiefer auf kalkigem Boden	Creme	Die meistgesuchte Milchobergrenze in den Mittelmeerländern.
 lactarius_deterrimus	Orange, Flecken grünlich; unter Fichte.		Sommer–Herbst	Unter Fichte	Creme	Kann etwas bitter sein; muss gut gekocht werden.
 lactarius_torminosus	Rosa Hut mit wolligem Rand, affektiver weißer Milch; Magen-Darm-Vergiftung.	Lactarius deliciosus	Spätsommer–Herbst	Unter Birke	Creme	Verursacht gastrointestinale Vergiftung roh oder schlecht vorbereitet.
-russula_cyanoxantha	Cap aus gemischten lila und grünen Farben, flexible Lamellen.		Sommer–Herbst	Breitblättrige Wälder unter Buche und Eiche	Weiß	Die Lamellen sind flexibel, nicht spröde. Unter Russulas, vermeiden Sie diejenigen mit einem affektiven Geschmack.
+russula_cyanoxantha	Hut aus gemischten lila und grünen Farben, flexible Lamellen.		Sommer–Herbst	Breitblättrige Wälder unter Buche und Eiche	Weiß	Die Lamellen sind flexibel, nicht spröde. Unter Russulas, vermeiden Sie diejenigen mit einem affektiven Geschmack.
 russula_virescens	Grüne Hut mit einer geknackten Oberfläche.	Amanita phalloides	Sommer	Unter Buche und Eiche	Creme–weiß	Seine grüne Hut bedeutet, dass sie mit der Todeskappe verwechselt werden kann; es darf keine Volva an der Stammbasis und keinen Ring am Stiel geben.
 russula_vesca	Rosabraune Hut; die Mützenhaut sieht am Rand zurückgezogen aus.		Sommer–Herbst	Breitblättrige Hölzer	Weiß	Geschmack von Haselnuss; eine gute essbare.
 russula_emetica	Helle rote Hut, weiße Lamellen und Stiel, sehr akridisch.		Sommer–Herbst	Säure, feuchte Nadelhölzer	Weiß	Sehr akridisch; verursacht Erbrechen und Durchfall.
@@ -140,10 +140,10 @@ sarcodon_imbricatus	Braune Hut mit großen umgedrehten Schuppen; darunter graubr
 ramaria_botrytis	Blumenkohl-wie Korallen verzweigt von einer dicken weißen Basis, mit rosa-violetten Spitzen.	Ramaria formosa	Sommer–Herbst	Unter Buche und Eiche	Ockergelb	Da sie mit giftigen Ramaria Arten verwechselt werden kann, sollte sie nur von Experten gesammelt werden.
 ramaria_formosa	Lachs-rosa Zweige mit gelblichen Spitzen; Verdunkelt sich, wenn geschnitten wird.	Ramaria botrytis	Herbst	Breitblättrige Hölzer	Ockergelb	Verursacht Durchfall und Bauchkrämpfe.
 clavulina_cristata	Kleine weiße Koralle mit Fransen, Kammspitzen.		Sommer–Herbst	Alle Arten von Wäldern	Weiß	Nicht giftig, aber geschmacklos; sammeln Sie keine Proben, die durch einen parasitären Pilz verdunkelt werden.
-clavariadelphus_pistillaris	Große gelb-orange Club-förmige, unverzweigte Körper.		Herbst	Unter Buche auf kalkigem Boden	Weiß–creme	Bitterlich; in vielen Ländern geschützt.
+clavariadelphus_pistillaris	Große gelb-orange keulenförmige, unverzweigte Körper.		Herbst	Unter Buche auf kalkigem Boden	Weiß–creme	Bitterlich; in vielen Ländern geschützt.
 lactarius_zonarius	Orange-Creme-Hut mit konzentrischen Bändern; weißer Milch.	Lactarius deliciosus	Sommer–Herbst	Unter Eiche und Pappel	Creme	Die affektive Milch verursacht Magen-Darm-Erregung.
 lactarius_quietus	Rotbraune Hut, weiße Milch; Riechen wie ein Insektizid.		Herbst	Unter Eiche	Creme	Als geschmacklos.
-lactarius_chrysorrheus	Lachscrememütze; Weiße Milch wird schnell gelb in der Luft.		Sommer–Herbst	Unter Eiche und Kastanie	Creme	Akrid; verursacht Magen-Darm-Erregung.
+lactarius_chrysorrheus	Lachscrememütze; Weiße Milch wird schnell gelb in der Luft.		Sommer–Herbst	Unter Eiche und Kastanie	Creme	Scharf; verursacht Magen-Darm-Erregung.
 lactarius_turpis	Dunkle olivbraune klebrige Hut; weißer Milch.		Sommer–Herbst	Unter Birke und Fichte	Creme	Wird gemeldet, um eine mutagene Substanz zu enthalten; nicht essen.
 lactifluus_vellereus	Große weiße samtige Hut, entfernte Lamellen, affektive Milch.	Russula delica	Sommer–Herbst	Breitblättrige Hölzer	Weiß	Essbar, weil es sehr kriminell ist.
 russula_delica	Große weiße Trichterkappe, verschmutzt mit Erde; keine Milch ausstrahlt.	Lactifluus vellereus	Sommer–Herbst	Laub- und Nadelhölzer	Weiß–creme	Essbar, aber von schlechtem Geschmack; Werfen Sie skrupellose.
@@ -151,7 +151,7 @@ russula_aurea	Golden-rote Hut, gold-gelbe Kiemenkanten und Stiel.	Russula emetic
 russula_integra	Braune bis weinfarbene Hut, cremegelbe Lamellen.		Sommer–Herbst	Nadelhölzer	Ockergelb	Es muss mild schmecken.
 russula_xerampelina	Weinrote bis lila Hut; Gerüche von Fischen mit Alter; Fleischbraune.		Sommer–Herbst	Unter Kiefer und Fichte	Ockergelb	Der fischige Geruch verschwindet beim Kochen.
 russula_heterophylla	Hut mit Grün-Oliven-Tönen, überfüllte weiße Lamellen.	Amanita phalloides	Sommer–Herbst	Breitblättrige Hölzer	Weiß	Mit grünen Pilzen stellen Sie sicher, dass es keine Volva und keinen Ring gibt.
-russula_sanguinea	Blutrote Hut, Sahneküken, die den Stiel hinunterlaufen, rosa Stiel.	Russula emetica	Herbst	Unter Kiefer	Creme	Akrid; kann Magenverstimmung verursachen.
+russula_sanguinea	Blutrote Hut, Sahneküken, die den Stiel hinunterlaufen, rosa Stiel.	Russula emetica	Herbst	Unter Kiefer	Creme	Scharf; kann Magenverstimmung verursachen.
 russula_ochroleuca	Ochre-gelbe Hut, weiße Lamellen und Stiel.		Sommer–Herbst	Alle Arten von Wäldern	Weiß	Leicht skrupellos; von keinem Wert betrachtet.
 russula_fellea	Strohgelb bis Ockermütze, Lamellen und Stiel; Sehr akribisch, riecht nach Äpfeln.		Herbst	Unter Buche	Weiß–creme	Sehr skrupellos; verursacht Magenverstimmung.
 tricholoma_portentosum	Graue Hut mit schwarzen Fasern; gelbliche Färbung auf den Lamellen.	Tricholoma pardinum	Herbst–Frühwinter	Unter Kiefer	Weiß	Kann mit giftigen grauen Tricholoma Arten verwechselt werden.
@@ -215,7 +215,7 @@ hapalopilus_rutilans	Weiche Zimt-orange Halterung; wird violett mit Ammoniak.		S
 tremella_mesenterica	Hellgelbe, geleeartige, hirnähnliche Falten.		Ganzjährig, in feuchten Perioden	Blattstämme, abgestorben	Weiß	Nicht giftig, aber geschmacklos.
 exidia_glandulosa	Schwarze, geleeartige Krusten.		Ganzjährig	Eichenzweige	Weiß	Nicht essbar.
 calocera_viscosa	Orange-gelbe, klebrige, geweihte Äste.	Ramaria-Arten	Herbst	Rotierendes Nadelholz	Gelblich	Nicht essbar.
-apioperdon_pyriforme	Kleiner birnenförmiger Puffball in Büscheln auf Stümpfen.	Scleroderma citrinum	Sommer–Herbst	Auf verrottendem Holz	Reif olivbraunes Pulver	Essbar nur während völlig weiß innen.
+apioperdon_pyriforme	Kleiner birnenförmiger Bovist in Büscheln auf Stümpfen.	Scleroderma citrinum	Sommer–Herbst	Auf verrottendem Holz	Reif olivbraunes Pulver	Essbar nur während völlig weiß innen.
 bovista_plumbea	Kleiner weißer Ball; wird bleigrau mit dem Alter.	Scleroderma citrinum	Sommer–Herbst	Wiesen, Weiden	Reif braunes Pulver	Essbar nur während völlig weiß innen.
 geastrum_triplex	Eine Kugel, die auf einer äußeren Haut sitzt, die sich wie ein Stern öffnet.		Herbst	Unter Laubbäumen, Laubstreu	Braunes Pulver	Nicht essbar.
 astraeus_hygrometricus	Kugel mit geknackten sternähnlichen Armen, die sich bei Feuchtigkeit öffnen und beim Trocknen schließen.	Geastrum-Arten	Ganzjährig	Sandiger Boden, unter Kiefern	Braunes Pulver	Nicht essbar.
@@ -316,7 +316,7 @@ marasmius_hudsonii	Winzige Hut mit roten Haaren bedeckt, auf Holly-Blättern.		H
 hygrophorus_hypothejus	Olive-braune klebrige Hut; gelb-orange-decurrent Lamellen.		Herbst–Winter	Kiefernwälder	Weiß	Ein Spätherbstpilz.
 gymnopus_fusipes	Rotbraune Hut; lange, spindelförmige, wurzelnde, pelzte Stiel; in Clustern.		Sommer–Herbst	auf Eichenwurzeln	Weiß	Kann Magen-Darm-Erregung verursachen.
 mycena_meliigena	Kleine lila-lila Hüte auf Baumrinde.	Mycena pseudocorticola	Herbst–Winter	Moschusrinde von lebenden Laubbäumen	Weiß	
-russula_solaris	Hellgelbe, klebrige Hut; Es ist skrupelloser Geschmack.	Russula ochroleuca	Sommer–Herbst	Buchenwälder	Creme	Akrid und leicht giftig.
+russula_solaris	Hellgelbe, klebrige Hut; Es ist skrupelloser Geschmack.	Russula ochroleuca	Sommer–Herbst	Buchenwälder	Creme	Scharf und leicht giftig.
 psathyrella_bipellis	Maroon-braune Hut, die beim Trocknen verblasst, mit dünnen weißen Schleierresten am Rand.	Psathyrella-Arten	Frühling–Herbst	Holzabfälle, Parks	Dunkelbraun	
 agrocybe_molesta	Creme-weiße Hut, die bei trockenem Wetter knackt; Ring auf dem Stiel.	Agaricus-Arten	Frühling–Sommer	Wiesen, Gärten	Braun	
 russula_graveolens	Maroon-braune Hut; Fleisch und Lamellen braun mit Alter; Fischiger Geruch.	Russula xerampelina	Sommer–Herbst	Eichenwälder	Cremegelb	
@@ -337,7 +337,7 @@ mycena_aetites	Kleine grau-braune Glockenkappe; unter Gras.		Herbst	Weiden, Rase
 cuphophyllus_virgineus	Ganz weiß, wachsartig, mit dicken Lamellen.	Clitocybe dealbata; Hygrophorus eburneus	Herbst	Weiden und Wiesen	Weiß	Kann mit giftigen weißen Clitocybe Arten verwechselt werden.
 scleroderma_verrucosum	Gelblich-braune schuppige Kugel; kurzer Wurzelstamm unten; Im Inneren dunkel.	Lycoperdon-Arten	Sommer–Herbst	Sandige Waldböden	Braunschwarz	Verursacht Magen-Darm-Vergiftung.
 suillellus_queletii	Orange-braune Hut, orange-rote Poren; Rübenwurzel-rote Stammbasis; Wird blau, wenn geschnitten.	Rubroboletus satanas; Neoboletus erythropus	Sommer–Herbst	Breitblättrige Hölzer, kalkhaltiger Boden	Olivbraun	Muss gut gekocht werden; kann mit giftigen rotporigen Boletus Arten verwechselt werden.
-lactifluus_piperatus	Großer weißer Trichter; sehr überfüllte Lamellen; reichlich, sehr skrupellose weiße Milch.	Lactifluus vellereus	Sommer–Herbst	Breitblättrige Hölzer	Weiß	Sehr acrid; obwohl nach der Verarbeitung in einigen Regionen gegessen, wird es nicht empfohlen.
+lactifluus_piperatus	Großer weißer Trichter; sehr überfüllte Lamellen; reichlich, sehr skrupellose weiße Milch.	Lactifluus vellereus	Sommer–Herbst	Breitblättrige Hölzer	Weiß	Sehr scharf; obwohl nach der Verarbeitung in einigen Regionen gegessen, wird es nicht empfohlen.
 gymnopilus_penetrans	Orange-gelbe Hut, gelbe Lamellen mit rostigen Flecken.	Galerina-Arten	Herbst	Holzreste in Kiefernwäldern	Rostbraun	Bitter.
 coprinellus_domesticus	Hut mit orangefarbenem Granulat; eine Matte aus orangefarbenen Haaren (Ozonium) an der Basis.	Coprinellus micaceus	Frühling–Herbst	Rotierendes Holz, feuchte Gebäude	Schwarz	
 lactarius_blennius	Grau-grünlich, klebrige Hut mit gefleckten Ringen; Weiße Acrid-Milch.		Sommer–Herbst	Buchenwälder	Creme	Verschwunden.
@@ -548,7 +548,7 @@ lactarius_uvidus	Grau-Lilak-Klebstoffkappe; weiße Milch Flecken beschädigt Ber
 lactarius_pterosporus	Samtbraune Hut; Weiße Milch verfärbt das Fleisch rosa-rot.	Lactarius fuliginosus; Lactarius azonites	Sommer–Herbst	Unter Hainbuche und Buche	Creme	Essbar wegen seines skrupellosen Geschmacks.
 lactarius_azonites	Samtbraun-graue Hut; Weiße Milch verfärbt das Fleisch rosa.	Lactarius pterosporus	Sommer–Herbst	Unter Eiche	Creme-ocker	
 lactarius_acris	Graubraune klebrige Hut; Weiße Milch wird schnell rosa; Sehr skrupellos.	Lactarius pterosporus	Herbst	Buche Hölzer, Kreideboden	Creme	Essbar wegen seines skrupellosen Geschmacks.
-lactarius_evosmus	Pale Creme-Ocker Zoned Cap; Fruchtiger Geruch; weißer Milch.	Lactarius zonarius	Sommer–Herbst	Unter Eiche und Pappel, kalkiger Boden	Creme	Kann Magen-Darm-Vergiftung verursachen.
+lactarius_evosmus	Pale Creme-Ocker Zoned Hut; Fruchtiger Geruch; weißer Milch.	Lactarius zonarius	Sommer–Herbst	Unter Eiche und Pappel, kalkiger Boden	Creme	Kann Magen-Darm-Vergiftung verursachen.
 lactarius_albocarneus	Pale lilac-creme klebrige Hut; Weiße Milchgelbe; scharf.	Lactarius uvidus	Herbst	Tannen- und Fichtenwälder	Creme	
 russula_queletii	Weinrote bis lila Hut; rosa-lila Stiel; Geruch von Äpfeln; Sehr skrupellos.	Russula sardonia; Russula emetica	Herbst	Fichten- und Tannenwälder	Creme	Acrid Russulas verursachen Magen-Darm-Vergiftung.
 russula_decolorans	Orangerote Hut; Fleisch wird grau und schwärzt beim Schnitt; milder Geschmack.	Russula paludosa	Sommer–Herbst	Unter Kiefer und Fichte, in moosigen feuchten Stellen	Creme-ocker	
@@ -700,7 +700,7 @@ clavariadelphus_truncatus	Gelb-orange, clubförmig mit flachem, verkürztem Ober
 morchella_tridentina	cremegelbe, spitze konische Hut; Grubenkanten blass. Nicht roh zu essen.		Frühling	Nadelwälder in bergigen Orten	Creme	
 morchella_semilibera	Kleine Hut hängen frei wie ein Rock bis in die Mitte des Stiels; Langer, skurfiger Stiel, nicht roh zu essen.		Frühling	Asche-, Pappeln- und Bachbänke	Creme	
 morchella_vulgaris	Graubraune runde Hut mit unregelmäßigen Gruben; Eine einzige Höhle im Inneren. Nicht roh gegessen werden.		Frühling	Laubbäume, Gärten und Parks	Creme	
-morchella_rufobrunnea	Cap grau-weiß, wenn jung, mit orange-braunen Flecken mit Alter. Nicht roh gegessen werden.		Spätwinter–Frühling	Gärten, Mulch und Sägemehl	Creme	
+morchella_rufobrunnea	Hut grau-weiß, wenn jung, mit orange-braunen Flecken mit Alter. Nicht roh gegessen werden.		Spätwinter–Frühling	Gärten, Mulch und Sägemehl	Creme	
 morchella_steppicola	Kurzer Stiel, blass runde Hut mit überfüllten unregelmäßigen Gruben. Nicht roh zu essen.		Frühling	Steppe, offenes Grasland	Creme	
 morchella_deliciosa	Gelblich-graue, längliche Hut; Gruben in senkrechten Reihen. Nicht roh zu essen.		Frühling	Laubhölzer und gemischte Hölzer	Creme	
 gyromitra_gigas	Große, gelb-braune, hirnähnliche Faltkappe; dicker weißer Stiel.		Frühling	In Berg-Koniferwäldern nach Schneeschmelze	Creme	
@@ -984,7 +984,7 @@ hygrophorus_cossus	Weiße klebrige Hut; Geruch von Ziegenmottenlarven.		Herbst	U
 gloeophyllum_trabeum	Dünnbraune Halterung mit Labyrinth-ähnlichen Poren.		Ganzjährig	Bearbeitetes Holz, Balken	Weiß	
 conocybe_rugosa	Kleine rostig-braune Hut, Ring am Stiel. Enthält Amatoxine.		Sommer–Herbst	Sägemehl, Gärten, Waldrand	Rostbraun	
 tuber_melanosporum	Schwarze Haut mit polygonalen Warzen; innen dunkel-violett-schwarz mit weißen Adern. Sehr starker Geruch.		Winter	Eiche und Haselnusswurzeln, kalkhaltige Böden	—	
-lactarius_vinosus	Weinrote bis purpurfarbene Milch; orange-rosa Zoned Cap.		Herbst	Mittelmeerkiefernwälder	Creme	
+lactarius_vinosus	Weinrote bis purpurfarbene Milch; orange-rosa Zoned Hut.		Herbst	Mittelmeerkiefernwälder	Creme	
 amanita_ponderosa	Große weiß-rosa Hut; wächst begraben im Boden, Volva auf dem Stiel. Kann mit tödlichen weißen Amanitas verwechselt werden.		Frühling	Mittelmeer-Eiche und Steinrose Peeling	Weiß	
 amanita_mairei	Graue Hut mit gestreiftem Rand; Stiel ohne Ring, mit einer weißen Volva.		Herbst	Mittelmeerische Eichen- und Kiefernwälder	Weiß	
 hygrophorus_latitabundus	Große braun-oliv, sehr schleimige Hut; Stiel mit klebrigen Bändern.		Herbst–Winter	Mittelmeerkiefernwälder	Weiß	
@@ -1120,7 +1120,7 @@ atheniella_adonis	Kleine, leuchtend rosarote, glockenförmige Hut; weißer Stiel
 atheniella_flavoalba	Kleine, cremegelbe, gestreifte Glockenkappe; dünner Stiel.	Mycena-Arten	Herbst	Grasland und moosiger Waldboden	Weiß	Sehr klein; ohne Nährwert.
 aureoboletus_projectellus	Rotbraune Hut; langer Stiel mit einem Netz-ähnlichen Muster; gelbe Poren.	Boletus-Arten	Sommer–Herbst	Unter Kiefer, sandiger Boden (nativ zu Amerika, Verbreitung in Europa)	Olivbraun	Es darf nicht gegessen werden, es sei denn, gut gekocht; unterkocht, kann es Magenverstimmung verursachen.
 aureonarius_limonius	Orange-gelbe Hut, die zitronengelb trocknet; gelbe Bänder am Stiel.	Cortinarius orellanus; Cortinarius-Arten	Herbst	Nadelwälder, saure Böden	Rostbraun	Berichten zufolge enthalten das Nierengift Orellanin; nicht essbar.
-bovista_aestivalis	Klein, weiß bis creme, runder Puffball; in trockenem Grasland.	Bovista plumbea; Scleroderma-Arten	Sommer–Herbst	Trockenes, sandiges Grasland	Braunes Pulver	Nur junge Exemplare, die rein weiß und funktionslos innen sind, werden gegessen; schneiden Sie in die Hälfte und überprüfen Sie die Innenseite.
+bovista_aestivalis	Klein, weiß bis creme, runder Bovist; in trockenem Grasland.	Bovista plumbea; Scleroderma-Arten	Sommer–Herbst	Trockenes, sandiges Grasland	Braunes Pulver	Nur junge Exemplare, die rein weiß und funktionslos innen sind, werden gegessen; schneiden Sie in die Hälfte und überprüfen Sie die Innenseite.
 calcipostia_guttulata	Weiches cremeweißes Regal mit Wassertröpfchen auf der Oberfläche; Bitter Geschmack.	Postia-Arten	Sommer–Herbst	Stümpfe von Nadelbäumen	Weiß	Eine holzbewohnende Art ohne Nährwert.
 calonarius_citrinus	Zitronegelbe, klebrige Hut; gelbe Lamellen; Glühbirne mit einer Felge.	Cortinarius-Arten	Herbst	Unter Buche und Eiche, kalkhaltiger Boden	Rostbraun	Einige Arten Cortinarius and verwandter Gattungen enthalten Orellanin, das die Nieren zerstört; Pilze dieser Gruppe dürfen nicht gegessen werden.
 calonarius_cupreorufus	Kupferrote, klebrige Hut; Stiel mit einer geriffelten Glühbirne.	Cortinarius-Arten	Herbst	Nadelwälder, kalkhaltige Böden	Rostbraun	Einige Arten Cortinarius and verwandter Gattungen enthalten Orellanin, das die Nieren zerstört; Pilze dieser Gruppe dürfen nicht gegessen werden.
@@ -1198,7 +1198,7 @@ galerina_sideroides	Kleine gelb-braune, klebrige Hut; auf Holz.	Galerina margina
 galerina_uncialis	Sehr kleine blassbraune Hut; unter Moos.	Galerina-Arten	Herbst	Unter Moos	Rostbraun	Einige Galerina Arten enthalten tödliche Amatoxine; kleine braune Pilze dürfen nie gegessen werden.
 geastrum_campestre	Gezapfter Erdstern mit einem groben Sporensack; an trockenen sandigen Stellen.	Geastrum-Arten	Herbst	Trockene, sandige Steppe	Braun	Klein und dünn; ohne Nährwert.
 geastrum_corollinum	Kleiner Erdstern mit geläutetem Mund auf dem zentralen Sporensack; an sandigen Stellen.	Geastrum-Arten	Herbst	Sandige, kalkhaltige Böden	Braun	Klein und dünn; ohne Nährwert.
-geastrum_coronatum	Geredeter, dunkelgrauer Sporensack auf einem Stern der Arme.	Geastrum-Arten	Herbst	Unter Kiefer, kalkhaltiger Boden	Braun	Klein und dünn; ohne Nährwert.
+geastrum_coronatum	Gestielter, dunkelgrauer Sporensack auf einem Stern der Arme.	Geastrum-Arten	Herbst	Unter Kiefer, kalkhaltiger Boden	Braun	Klein und dünn; ohne Nährwert.
 geastrum_lageniforme	Erdstern mit langen, spitzen Armen; Stengellose Sporensack.	Geastrum triplex	Herbst	Breitblättrige Hölzer	Braun	Klein und dünn; ohne Nährwert.
 geastrum_melanocephalum	Schwarzer, haariger Sporensack in der Mitte des Sterns, dessen äußere Haut abfällt.	Geastrum triplex	Herbst	Breitblättrige Wälder, kalkhaltige Böden	Braun	Eine seltene Art ohne Nährwert.
 geastrum_saccatum	Stalklose Sporensack mit einem geläuteten Mund in der Mitte des Sterns.	Geastrum triplex	Herbst	Laub- und Nadelhölzer	Braun	Klein und dünn; ohne Nährwert.
@@ -1271,9 +1271,9 @@ lepiota_felina	Kleine weiße Hut mit schwarz-braunen Schuppen und dunkler Mitte;
 leratiomyces_squamosus	Orange-braune, schuppige Hut; langer, schuppiger Stiel; ring.	Stropharia-Arten	Herbst	Holzabfälle und Waldboden	Purpurschwarz	Von keinem Lebensmittelwert; nicht gegessen, weil es mit ähnlichen Arten verwechselt werden kann.
 leucogyrophana_mollusca	Weiche gelb-orange Kruste mit Netz-ähnlichen Falten auf Holz.	Serpula-Arten	Sommer–Herbst	Rotten Nadelhölzer	Gelblich	Eine holzbewohnende Art ohne Nährwert.
 lichenomphalia_hudsoniana	Kleine gelbe Crememütze unter grünem Granulat; einen Flechtenpilz.	Lichenomphalia-Arten	Sommer–Herbst	Bergtorfmoore und Moose	Weiß	Klein und dünn; ohne Nährwert.
-lycoperdon_lividum	Kleiner grau-brauner, fein granularer Puffball; in sandigem Grasland.	Lycoperdon-Arten; Scleroderma-Arten	Herbst	Sandgrünland	Braunes Pulver	Nur junge Exemplare, die rein weiß und funktionslos innen sind, werden gegessen; schneiden Sie in die Hälfte und überprüfen Sie die Innenseite.
-lycoperdon_mammiforme	Puffball mit einem Nippel, dessen weißer Baumwollmantel in Flecken zerbricht.	Lycoperdon perlatum	Herbst	Breitblättrige Hölzer auf kalkigem Boden	Braunes Pulver	Eine seltene Art, die Schutz braucht; sie sollte nicht gesammelt werden.
-lycoperdon_nigrescens	Brauner, birnenförmiger Puffball mit schwarzen Dornen.	Lycoperdon perlatum; Scleroderma-Arten	Sommer–Herbst	Nadelwälder und Heideland	Braunes Pulver	Nur junge Exemplare, die rein weiß und funktionslos innen sind, werden gegessen; schneiden Sie in die Hälfte und überprüfen Sie die Innenseite.
+lycoperdon_lividum	Kleiner grau-brauner, fein granularer Bovist; in sandigem Grasland.	Lycoperdon-Arten; Scleroderma-Arten	Herbst	Sandgrünland	Braunes Pulver	Nur junge Exemplare, die rein weiß und funktionslos innen sind, werden gegessen; schneiden Sie in die Hälfte und überprüfen Sie die Innenseite.
+lycoperdon_mammiforme	Bovist mit einem Nippel, dessen weißer Baumwollmantel in Flecken zerbricht.	Lycoperdon perlatum	Herbst	Breitblättrige Hölzer auf kalkigem Boden	Braunes Pulver	Eine seltene Art, die Schutz braucht; sie sollte nicht gesammelt werden.
+lycoperdon_nigrescens	Brauner, birnenförmiger Bovist mit schwarzen Dornen.	Lycoperdon perlatum; Scleroderma-Arten	Sommer–Herbst	Nadelwälder und Heideland	Braunes Pulver	Nur junge Exemplare, die rein weiß und funktionslos innen sind, werden gegessen; schneiden Sie in die Hälfte und überprüfen Sie die Innenseite.
 marasmius_curreyi	Tiny orange-rote, Fallschirm-ähnliche Rillenkappe auf Gräsern.	Marasmius-Arten	Sommer–Herbst	Stängel aus totem Gras	Weiß	Klein und dünn; ohne Nährwert.
 marasmius_epiphylloides	Kleine weiße Fallschirmkappen auf Efeu-Blättern.	Marasmius epiphyllus	Herbst	Blätter von totem Efeu	Weiß	Klein und dünn; ohne Nährwert.
 marasmius_torquescens	Braune Hut mit einer dunkleren Mitte, die beim Trocknen blass; Stielspitze weiß.	Marasmius-Arten	Sommer–Herbst	Breitblättrige Waldstreu	Weiß	Klein und dünn; ohne Nährwert.
@@ -1356,21 +1356,21 @@ rhizina_undulata	Dunkelbraune, wellige Kruste mit wurzelartigen Fäden darunter;
 rhodocollybia_prolixa	Rotbraune, fettige Hut; in Clustern.	Rhodocollybia butyracea	Herbst	Holzreste von Nadelbäumen	Creme	Von keinem Lebensmittelwert; nicht gegessen, weil es mit ähnlichen Arten verwechselt werden kann.
 rhodofomes_roseus	Hartes, hufförmiges Regal; Rosenrosenporen; obere Oberfläche grau-braun.	Fomitopsis pinicola	Ganzjährig (mehrjährig)	Toter Nadelhölzer	Weiß	Eine holzbewohnende Art ohne Nährwert.
 rhodonia_placenta	Rosacreme, geporte Kruste, die sich über Holz ausbreitet.	Antrodia-Arten	Ganzjährig	Bearbeitetes und totes Nadelholz	Weiß	Verursacht braune Fäule in Bauholz.
-russula_aquosa	Wasserig aussehende, blassrote Hut; in Torfmooren; Es ist skrupelloser Geschmack.	Russula-Arten	Herbst	Torfmoore, Sphagnummoos	Weiß	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_aquosa	Wasserig aussehende, blassrote Hut; in Torfmooren; Es ist skrupelloser Geschmack.	Russula-Arten	Herbst	Torfmoore, Sphagnummoos	Weiß	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
 russula_aurora	Rose-rosa, samtige Hut mit blasser Mitte; weiße Lamellen; milder Geschmack.	Russula-Arten	Sommer–Herbst	Breitblättrige Wälder, kalkhaltige Böden	Creme	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
-russula_badia	Dunkelrot-braune Hut; sehr acrid Geschmack, der sehr spät erscheint; Zedernholzgeruch.	Russula-Arten	Herbst	Unter Kiefer	Creme-ocker	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_badia	Dunkelrot-braune Hut; sehr scharf Geschmack, der sehr spät erscheint; Zedernholzgeruch.	Russula-Arten	Herbst	Unter Kiefer	Creme-ocker	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
 russula_cessans	Weinrote Hut mit gestreiftem Rand; Ockergelbe Lamellen; milder Geschmack.	Russula-Arten	Herbst	Unter Kiefer, sandiger Boden	Ochregelb	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
-russula_ionochlora	Cap gemischt lila, grün und grau; weiße Lamellen; milder Geschmack.	Russula cyanoxantha; Russula-Arten	Sommer–Herbst	Unter Buche	Weiß-creme	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
-russula_laccata	Glänzende rote Hut; unter Weide; Es ist skrupelloser Geschmack.	Russula-Arten	Sommer–Herbst	Unter Weide, feuchte Plätze	Creme	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
-russula_nana	Kleine, helle rote Hut; unter Zwergweide in Bergwiesen; Es ist skrupelloser Geschmack.	Russula emetica	Sommer	Bergwiesen, unter Zwergweide	Weiß	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_ionochlora	Hut gemischt lila, grün und grau; weiße Lamellen; milder Geschmack.	Russula cyanoxantha; Russula-Arten	Sommer–Herbst	Unter Buche	Weiß-creme	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
+russula_laccata	Glänzende rote Hut; unter Weide; Es ist skrupelloser Geschmack.	Russula-Arten	Sommer–Herbst	Unter Weide, feuchte Plätze	Creme	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_nana	Kleine, helle rote Hut; unter Zwergweide in Bergwiesen; Es ist skrupelloser Geschmack.	Russula emetica	Sommer	Bergwiesen, unter Zwergweide	Weiß	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
 russula_nitida	Kleine lila-rote Hut mit dunklerer Mitte und Streifenrand; cremegelbe Lamellen; milder Geschmack.	Russula-Arten	Sommer–Herbst	Unter Birke, feuchte Stellen	Ochregelb	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
 russula_olivacea	Große Hut gemischt Oliven und lila; Stiel Spitze rosa; Gelb-Cream Lamellen.	Russula alutacea; Russula-Arten	Sommer–Herbst	Unter Buche, kalkhaltiger Boden	Ochregelb	Gastrointestinale Vergiftungen wurden berichtet, wenn sie unterkocht oder roh gegessen wurden; nicht empfohlen.
 russula_pectinatoides	Kleine grau-braune Hut mit gerilltem Rand; schwacher unangenehmer Geruch.	Russula pectinata; Russula-Arten	Sommer–Herbst	Breitblättrige Wälder, Parks	Creme	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
-russula_persicina	Pfirsichrote Hut; Stiel mit rosa Tönen; Es ist skrupelloser Geschmack.	Russula-Arten	Sommer–Herbst	Unter Buche	Creme	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
-russula_rhodopus	Blutrote Hut; rosa-roter Stiel; Es ist skrupelloser Geschmack.	Russula-Arten	Herbst	Nadelwälder, Torfmoore	Creme	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_persicina	Pfirsichrote Hut; Stiel mit rosa Tönen; Es ist skrupelloser Geschmack.	Russula-Arten	Sommer–Herbst	Unter Buche	Creme	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_rhodopus	Blutrote Hut; rosa-roter Stiel; Es ist skrupelloser Geschmack.	Russula-Arten	Herbst	Nadelwälder, Torfmoore	Creme	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
 russula_turci	Lila-Wein-Hut; Jodgeruch an der Stammbasis; Ockerkiefer; milder Geschmack.	Russula-Arten	Sommer–Herbst	Nadelhölzer	Ochregelb	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
 russula_velenovskyi	Kupferrote Hut; rosa Ton auf dem Stiel; cremegelbe Lamellen; milder Geschmack.	Russula-Arten	Sommer–Herbst	Unter Birke und Eiche	Creme-ocker	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
-russula_versicolor	Kleine Hut mit variabler Farbe (rosa, lila, grün); Es ist skrupelloser Geschmack.	Russula-Arten	Sommer–Herbst	Unter Birke	Creme	Akrid (Brennung) Geschmack; acrid Russula Arten verursachen Magen-Darm-Vergiftung.
+russula_versicolor	Kleine Hut mit variabler Farbe (rosa, lila, grün); Es ist skrupelloser Geschmack.	Russula-Arten	Sommer–Herbst	Unter Birke	Creme	Scharf (Brennung) Geschmack; scharf Russula Arten verursachen Magen-Darm-Vergiftung.
 russula_vinosa	Weinrote Hut; Fleisch wird grau, dann schwarz, wenn geschnitten; milder Geschmack.	Russula-Arten	Sommer–Herbst	Unter Fichte, feuchte Stellen	Creme-ocker	Mild schmeckende, aber Russula Arten sind schwer zu unterscheiden und können mit acriden und giftigen Arten verwechselt werden.
 scutellinia_crinita	Winzige rot-orange Scheiben mit einem schwarz geschlitzten Rand.	Scutellinia scutellata	Sommer–Herbst	Verrottetes Holz und feuchter Boden	Weiß	Klein und dünn; ohne Nährwert.
 sparassis_brevipes	Großer Ball aus breiten, welligen cremegelben Lappen; kurzes Stiel.	Sparassis crispa	Sommer–Herbst	Basis von Eichen und Tannen	Weiß	Boden zwischen den Falten muss gut gereinigt werden; muss gut gekocht werden.
@@ -1398,7 +1398,7 @@ tubaria_confragosa	Braune Hut; deutlicher Ring am Stiel; Cluster auf Holz.	Tubar
 tulasnella_violea	Dünne, lila-lila, wachsartige Beschichtung auf Holz.	Krustenpilze	Ganzjährig	Totes Holz	Weiß	Eine holzbewohnende Art ohne Nährwert.
 tulostoma_fimbriatum	Kleine braun-weiße Kugel mit einem gefransten Mund auf einem dünnen Stiel.	Tulostoma brumale	Herbst	Sandige, kalkhaltige trockene Böden	Braun	Klein und dünn; ohne Nährwert.
 tulostoma_melanocyclum	Kleine weiße Kugel mit einem dunkelgeringten Mund auf einem dünnen Stiel.	Tulostoma brumale	Herbst	Sandige, kalkhaltige trockene Böden	Braun	Klein und dünn; ohne Nährwert.
-typhula_contorta	Kleine, verdrehte, unregelmäßige braun-cream Club-förmige Körper.	Typhula-Arten	Herbst–Winter	Gestorbene Zweige	Weiß	Sehr klein; ohne Nährwert.
+typhula_contorta	Kleine, verdrehte, unregelmäßige braun-cream keulenförmige Körper.	Typhula-Arten	Herbst–Winter	Gestorbene Zweige	Weiß	Sehr klein; ohne Nährwert.
 typhula_erythropus	Winzige weiße Keulen auf rötlich dünnen Stielen, die aus einer kleinen schwarzen Knolle entstehen.	Typhula-Arten	Herbst	Blattstämme verrotten	Weiß	Sehr klein; ohne Nährwert.
-typhula_fistulosa	Langer, dünner, gelbbrauner, hohler, einsamer Club.	Macrotyphula juncea	Herbst	Abgestorbene Zweige und Blattstreu	Weiß	Sehr klein; ohne Nährwert.
+typhula_fistulosa	Langer, dünner, gelbbrauner, hohler, einzeln wachsende Keule.	Macrotyphula juncea	Herbst	Abgestorbene Zweige und Blattstreu	Weiß	Sehr klein; ohne Nährwert.
 xeromphalina_cauticinalis	Kleine orange-braune Hut mit depressiver Mitte; Dunkler, dünner Stiel.	Xeromphalina campanella	Herbst	Nadelstreu	Weiß	Klein und dünn; ohne Nährwert.
