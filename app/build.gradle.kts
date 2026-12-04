@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.burakbaybas.mantartanima"
+        applicationId = "com.fungilens.app"  // Play paket adı (kalıcı); kod paketi (namespace) aynı kalır
         minSdk = 26
         targetSdk = 35
         versionCode = 1
