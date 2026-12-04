@@ -8,7 +8,7 @@ exec > >(tee -a "$LOG") 2>&1
 API="https://api.github.com/repos/$REPO"
 AUTH="Authorization: Bearer $GH_TOKEN"
 export FUNGILENS_KOK=/work/FungiLens PYTHONUTF8=1
-OUT=$FUNGILENS_KOK/egitim/out_E07
+OUT=$FUNGILENS_KOK/egitim/out_E07b
 
 upload() {
   [ -f "$1" ] || return 0

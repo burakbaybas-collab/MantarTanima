@@ -33,16 +33,17 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-07"                         # protokol: eğitim numarası
-OUT = WORK / "out_E07"
-TURLER = "training/turler_E07.txt"      # E-06 türleri (1057) + E-07 yeni türler (438)
+EGITIM = "E-07b"                         # protokol: eğitim numarası
+OUT = WORK / "out_E07b"
+TURLER = "training/turler_E07b.txt"     # E-07 listesi - eski türlerle karışan/öğrenilemeyen 52 tür (e07b_cikarilan.txt)
+INIT = ("son-egitim", "best_model.pt")  # E-07b: eğitim önceki kabul edilmiş modelin üzerinden başlar (sıcak başlangıç)
 TUR_TABLOSU = "training/species_E07.tsv"  # uygulamadaki tür tablosu + E-07 yeni türlerin kimlikleri
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 300, 9, 60.0  # E-07: epoch başı tür tavanı 450->300 (1495 türde E-06 ile aynı süre)
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 6, 60.0  # E-07b: sıcak başlangıçla 6 epoch, epoch başı tür tavanı 400
 DENEME = "--deneme" in sys.argv
 
 
@@ -248,6 +249,13 @@ def step_train():
         "--out", str(OUT), "--report", str(OUT / "rapor_fungi.md"), "--ckpt", str(ckpt),
         "--final", "--no-export",
     ]
+    if INIT and not ckpt.exists():
+        init = OUT / "init.pt"
+        rel = requests.get(f"https://api.github.com/repos/{REPO}/releases/tags/{INIT[0]}", timeout=60).json()
+        a = next(x for x in rel["assets"] if x["name"] == INIT[1])
+        download(a, init)
+        cmd += ["--init", str(init)]
+        print(f"  Başlangıç modeli: {INIT[0]}/{INIT[1]}", flush=True)
     if DENEME:
         cmd += ["--bench", "400"]
         print("  HIZ DENEMESİ: 400 adım eğitilip tahmini süre yazılacak", flush=True)
