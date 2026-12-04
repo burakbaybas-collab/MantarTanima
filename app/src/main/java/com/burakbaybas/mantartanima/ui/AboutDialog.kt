@@ -154,7 +154,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
 
                 Paragraph(t("T.C. Tarım ve Orman Bakanlığı'na bağlı Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü'nün bünyesinde bulunan Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü'nde mantar yetiştiriciliği, misel teknolojileri ve mantar genetik kaynakları üzerine araştırmalar yürütüyorum."))
                 Spacer(Modifier.height(6.dp))
-                Paragraph(t("FungiLens'i, tamamen ücretsiz olarak mantar türlerinin yapay zekâ destekli tanımlanmasını kolaylaştırmak ve mikolojik bilgiyi daha erişilebilir kılmak amacıyla geliştiriyorum.") + " " + t("Uygulama şu anda 1.373 mantar türünü tanımlayabiliyor; yapay zekâ modelinin eğitiminde 750.000'den fazla fotoğraftan yararlanıldı."))
+                Paragraph(t("FungiLens'i, tamamen ücretsiz olarak mantar türlerinin yapay zekâ destekli tanımlanmasını kolaylaştırmak ve mikolojik bilgiyi daha erişilebilir kılmak amacıyla geliştiriyorum.") + " " + t("Uygulama şu anda 1.373 mantar türünü tanımlayabilmektedir; ilerleyen dönemde yapılacak çalışmalarla bu sayının artırılması planlanmaktadır. Uygulamanın yapay zekâ modelinin eğitiminde 750.000'den fazla fotoğraftan yararlanılmıştır."))
 
                 Spacer(Modifier.height(8.dp))
                 Box(Modifier.fillMaxWidth().height(1.dp).background(GreenLine))
