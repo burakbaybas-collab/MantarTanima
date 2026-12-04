@@ -69,4 +69,12 @@ curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/egit_pc.py" -o 
 # Eğitim, GitHub işinin süresi dolmadan bitsin (sonuçların yüklenmesi için 25 dk pay)
 export EGITIM_BITIS=$(( DEADLINE - 30 * 60 ))  # sonuçların yüklenmesi için 30 dk pay
 if [ "$DENEME" = "1" ]; then python egit_pc.py --deneme && finish basarili || finish hata
-else python egit_pc.py && finish basarili || finish hata; fi
+else
+  # Hız bekçisi: sunucu yavaşsa (ör. disk/CPU darboğazı) eğitimi bırakıp başka sunucu istenir
+  ( while sleep 120; do
+      N=$(grep -c "foto/sn" "$LOG"); [ "$N" -ge 8 ] || continue
+      H=$(grep -o "[0-9]* foto/sn" "$LOG" | tail -n 5 | awk '{s+=$1} END {print int(s/NR)}')
+      if [ "$H" -lt 150 ]; then echo "Sunucu yavaş ($H foto/sn), başka sunucu isteniyor"; pkill -f train_fungi.py; pkill -f egit_pc.py; finish gpuyok; fi
+    done ) &
+  python egit_pc.py && finish basarili || { grep -q "Sunucu yavaş" "$LOG" && sleep 900; finish hata; }
+fi
