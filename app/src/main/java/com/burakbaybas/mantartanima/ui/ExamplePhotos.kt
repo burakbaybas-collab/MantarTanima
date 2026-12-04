@@ -126,7 +126,7 @@ fun ExamplePhotos(speciesId: String) {
         val img = images.getOrNull(i)
         if (img != null) {
             Dialog(onDismissRequest = { open = null }) {
-                // Fotoğraflar 448 piksel; çok büyütülünce bulanıklaşmasın diye en çok 320dp genişlikte gösterilir
+                // Fotoğraflar 400 piksel; çok büyütülünce bulanıklaşmasın diye en çok 320dp genişlikte gösterilir
                 Column(
                     Modifier.widthIn(max = 320.dp).clip(RoundedCornerShape(14.dp)).background(Color.White).clickable { open = null },
                 ) {

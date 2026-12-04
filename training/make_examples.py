@@ -73,8 +73,8 @@ def main():
     ap.add_argument("--per", type=int, default=3)
     ap.add_argument("--cand", type=int, default=40)
     ap.add_argument("--detector", default="app/src/main/assets/detector.tflite")
-    ap.add_argument("--size", type=int, default=448)
-    ap.add_argument("--quality", type=int, default=60)
+    ap.add_argument("--size", type=int, default=400)
+    ap.add_argument("--quality", type=int, default=50)
     args = ap.parse_args()
 
     from ai_edge_litert.interpreter import Interpreter
