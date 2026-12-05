@@ -14,6 +14,9 @@ on:
         default: ""
       per_species:
         default: "200"
+      species_file:
+        description: "Tür tablosu (id, taxon)"
+        default: "app/src/main/assets/species.tsv"
       upload:
         description: "Sürüme yükle (deneme için kapatın)"
         type: boolean
@@ -55,7 +58,7 @@ jobs:
         continue-on-error: true
         run: |
           python training/fetch_gbif.py --plan plan-${{ matrix.shard }}.json.gz --per-species ${{ inputs.per_species }} \
-            --api-workers 3 --shard ${{ matrix.shard }} --shards $PLAN_SHARDS --skip-file mevcut.txt --only "${{ inputs.only }}"
+            --api-workers 3 --shard ${{ matrix.shard }} --shards $PLAN_SHARDS --skip-file mevcut.txt --only "${{ inputs.only }}" --species "${{ inputs.species_file }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
