@@ -710,7 +710,7 @@ cortinarius_bolaris	Cortinarius bolaris	Benekli Örümcek Mantarı	POISONOUS	Bey
 pseudoplectania_nigrella	Pseudoplectania nigrella	Abanoz Çanak Mantarı	INEDIBLE	Parlak siyah iç yüzlü küçük çanak; dışı kadifemsi.		İlkbahar	İğne yapraklı ormanda yosun arasında	Beyaz		
 sarcoscypha_austriaca	Sarcoscypha austriaca	Kızıl Peri Kadehi	INEDIBLE	Parlak kırmızı iç yüz, beyaz tüylü dış yüz; kısa saplı çanak.		Kış sonu–ilkbahar	Nemli ormanda çürüyen dallar	Beyaz		
 phlebia_radiata	Phlebia radiata	Kıllı flebya	INEDIBLE	Turuncu-pembe, ışınsal kırışık yüzeyli kabuk şeklinde.		Sonbahar–kış	Ölü odun üzerinde	Beyaz		Kırışık Kabuk Mantarı
-leucocoprinus_cepistipes	Leucocoprinus cepistipes	Kısaşalvarlı Mantar	POISONOUS	Beyaz-krem, unsu pullu ince şapka; sap tabanı şişkin.		Yaz–sonbahar	Kompost, talaş, sera	Beyaz		Soğan Saplı Şemsiye Mantarı
+leucocoprinus_cepistipes	Leucocoprinus cepistipes	Kısa şalvarlı	POISONOUS	Beyaz-krem, unsu pullu ince şapka; sap tabanı şişkin.		Yaz–sonbahar	Kompost, talaş, sera	Beyaz		Soğan Saplı Şemsiye Mantarı
 helvella_monachella	Helvella monachella	Tek semermantarı	POISONOUS	Siyah-kahve eyer şeklinde şapka, beyaz pürüzsüz sap. Çiğ zehirli.		İlkbahar	Kavak ve söğüt altında kumlu toprak	Beyaz		Top Semermantarı, Soluk Ayaklı Eyer Mantarı
 discina_brunnea	Neogyromitra brunnea	Fil Kulağı	POISONOUS	Kahverengi, kenarı kıvrık disk; kısa kalın sap.		İlkbahar	Çürük odun, iğne yapraklı orman	Beyaz		
 sarcomyxa_serotina	Sarcomyxa serotina	Yoz cüceyelpaze	EDIBLE_WITH_CAUTION	Yeşil-zeytin, yapışkan yüzeyli istiridye şekli; turuncu lameller.		Sonbahar–kış	Yaprak döken ağaç gövdeleri	Soluk sarı		Geç İstiridye Mantarı
@@ -842,7 +842,7 @@ trametes_trogii	Coriolopsis trogii	Kaba Tüylü Raf Mantarı	INEDIBLE	Krem, kaba
 conocybe_arrhenii	Pholiotina arrhenii	Halkalı Koni Mantarı	POISONOUS	Kahve şapka, sapta halka. Amatoksin içerebilir.		Yaz–sonbahar	Orman kenarı, bahçe	Pas kahvesi		
 tricholoma_stiparophyllum	Tricholoma stiparophyllum	Gelinkarakız	INEDIBLE	Beyaz-krem şapka; keskin kötü koku.		Sonbahar	Huş altında	Beyaz		Kötü Kokulu Beyaz Şövalye Mantarı
 tricholoma_sciodes	Tricholoma sciodes	Zarifkarakız	POISONOUS	Gri, lifli konik şapka; acı tat.		Sonbahar	Kayın altında	Beyaz		Kayın Şövalye Mantarı
-leucocoprinus_brebissonii	Leucocoprinus brebissonii	Takke Şemsiyecik	POISONOUS	Beyaz şapka, ortası koyu kahve, siyah pullu.		Yaz–sonbahar	Orman çöpü	Beyaz		
+leucocoprinus_brebissonii	Leucocoprinus brebissonii	Ak şalvarlı	POISONOUS	Beyaz şapka, ortası koyu kahve, siyah pullu.		Yaz–sonbahar	Orman çöpü	Beyaz		Takke Şemsiyecik
 cortinarius_casimirii	Cortinarius casimirii	Gümüşi örümcekmantarı	POISONOUS	Küçük kahve şapka, mor tonlu sap.		Sonbahar	Orman	Pas kahvesi		Mor Saplı Küçük Örümcek Mantarı
 russula_albonigra	Russula albonigra	Boz Kirmit	INEDIBLE	Beyaz şapka, dokununca doğrudan kararır.		Yaz–sonbahar	Orman	Beyaz		Kararan Kırılgan Mantar
 entoloma_rhodocylix	Entoloma rhodocylix	Filiz kıvrıkbaş	INEDIBLE	Küçük, kahve, huni şapka.		Sonbahar	Çürük odun	Pembe		Küçük Huni Pembe Lamelli Mantar
