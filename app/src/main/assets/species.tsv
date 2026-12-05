@@ -91,8 +91,8 @@ lepista_saeva	Collybia personata	Mor Bacak Mantarı	EDIBLE_WITH_CAUTION	Krem şa
 clitocybe_nebularis	Clitocybe nebularis	Dumanlı Mantar	INEDIBLE	Gri büyük şapka, sapa inen krem lameller; mide rahatsızlığı yapabilir.	Entoloma sinuatum	Sonbahar	Yapraklı ve iğne yapraklı ormanlar, yaprak çöpü	Krem	Birçok kişide mide-bağırsak rahatsızlığı yapar; tüketilmesi önerilmez.	Kara Balkadın
 clitocybe_dealbata	Collybia dealbata	Ağulu hunimantar	POISONOUS	Küçük beyaz çayır mantarı; muskarin içerir.	Marasmius oreades	Yaz–sonbahar	Çayırlar, çimenlik alanlar	Beyaz	Muskarin içerir; 15–30 dakikada terleme, salya, göz yaşarması ve yavaş nabız yapar.	Fildişi Huni Mantarı
 infundibulicybe_geotropa	Infundibulicybe geotropa	Balkadın (Ebişke) Mantarı	EDIBLE	Krem renkli huni biçimli büyük şapka, uzun sap.		Sonbahar	Açık ormanlar ve orman kenarları, halka oluşturur	Beyaz	Yalnızca genç şapkalar yenir; sap serttir.	Ebişke, Balkadın Mantarı
-tricholoma_terreum	Tricholoma terreum	Karakız (Karaoğlan) Mantarı	EDIBLE	Gri keçemsi şapka, beyaz lameller; çam altında.	Tricholoma pardinum	Sonbahar–kış başı	Çam altında	Beyaz	Gri pullu Tricholoma pardinum ile karıştırılabilir.	Karaoğlan, Karakız Mantarı
-tricholoma_equestre	Tricholoma equestre	Sarıkarakız Mantarı	POISONOUS	Sarı-yeşil şapka ve lameller; çok tüketilince kas yıkımı yapar.		Sonbahar	Kumlu topraklı çam ormanları	Beyaz	Arka arkaya birkaç öğün tüketildiğinde kas yıkımı (rabdomiyoliz) yapabilir; birçok ülkede satışı yasaktır.	
+tricholoma_terreum	Tricholoma terreum	Karakızmantarı	EDIBLE	Gri keçemsi şapka, beyaz lameller; çam altında.	Tricholoma pardinum	Sonbahar–kış başı	Çam altında	Beyaz	Gri pullu Tricholoma pardinum ile karıştırılabilir.	Karakız (Karaoğlan) Mantarı, Karaoğlan
+tricholoma_equestre	Tricholoma equestre	Sarıkarakız	POISONOUS	Sarı-yeşil şapka ve lameller; çok tüketilince kas yıkımı yapar.		Sonbahar	Kumlu topraklı çam ormanları	Beyaz	Arka arkaya birkaç öğün tüketildiğinde kas yıkımı (rabdomiyoliz) yapabilir; birçok ülkede satışı yasaktır.	
 tricholoma_pardinum	Tricholoma pardinum	Delikarakız	POISONOUS	Gri pullu iri şapka; şiddetli mide-bağırsak zehirlenmesi.	Tricholoma terreum	Yaz sonu–sonbahar	Kireçli topraklarda kayın ve köknar altında	Beyaz	Saatlerce süren şiddetli kusma ve ishal yapar.	
 entoloma_sinuatum	Entoloma sinuatum	Ağulu kıvrıkbaş	POISONOUS	Krem-gri iri şapka, sarıdan pembeye dönen lameller.	Calocybe gambosa; Clitocybe nebularis	Yaz–sonbahar	Yapraklı ormanlar, meşe ve kayın altında	Pembe	Şiddetli mide-bağırsak zehirlenmesi ve karaciğer etkilenmesi yapar. Pembe spor izi ayırt edicidir.	
 inosperma_erubescens	Inosperma erubescens	Ağlak Kümbet Mantarı	POISONOUS	Beyaz, konik, kırmızılaşan şapka; muskarin içerir.	Calocybe gambosa	İlkbahar sonu–yaz	Kireçli topraklarda yapraklı ağaç altı, parklar	Kahverengi	Yüksek oranda muskarin içerir; terleme, salya, nabız yavaşlaması yapar. Mayıs mantarıyla karıştırılır.	
@@ -154,12 +154,12 @@ russula_heterophylla	Russula heterophylla	Ters kirmit	EDIBLE	Yeşil-zeytin tonlu
 russula_sanguinea	Russula sanguinea	Körpe kirmit	INEDIBLE	Kan kırmızısı şapka, sapa inen krem lameller, pembe sap.	Russula emetica	Sonbahar	Çam altında	Krem	Acıdır; mide rahatsızlığı yapabilir.	Kan Kırmızısı Kırılgan Mantar
 russula_ochroleuca	Russula ochroleuca	Oyalı kirmit	INEDIBLE	Okr sarısı şapka, beyaz lameller ve sap.		Yaz–sonbahar	Her tür orman	Beyaz	Hafif acıdır; değersiz kabul edilir.	
 russula_fellea	Russula fellea	Eş kirmit	INEDIBLE	Saman sarısı-okr şapka, lameller ve sap; çok acı, elma kokulu.		Sonbahar	Kayın altında	Beyaz–krem	Çok acıdır; mide rahatsızlığı yapar.	Sardunya Kokulu Kırılgan Mantar
-tricholoma_portentosum	Tricholoma portentosum	Yapışkan Gri Şövalye Mantarı	EDIBLE	Gri, siyah lifli şapka; lamellerde sarımsı yansıma.	Tricholoma pardinum	Sonbahar–kış başı	Çam altında	Beyaz	Zehirli gri Tricholoma türleriyle karıştırılabilir.	
+tricholoma_portentosum	Tricholoma portentosum	Tüylükarakız	EDIBLE	Gri, siyah lifli şapka; lamellerde sarımsı yansıma.	Tricholoma pardinum	Sonbahar–kış başı	Çam altında	Beyaz	Zehirli gri Tricholoma türleriyle karıştırılabilir.	Yapışkan Gri Şövalye Mantarı
 tricholoma_columbetta	Tricholoma columbetta	Yiğitkarakız	EDIBLE	İpeksi parlak beyaz şapka, beyaz lameller ve sap.	Inosperma erubescens; Amanita türleri	Yaz–sonbahar	Asitli topraklı yapraklı ormanlar	Beyaz	Beyaz zehirli türlerle karışma riski vardır.	Güvercin Şövalye Mantarı
 tricholoma_scalpturatum	Tricholoma scalpturatum	Yabankarakız	EDIBLE	Gri-kahve pullu şapka; lameller yaşla sararır.	Tricholoma pardinum	Sonbahar	Parklar, kavak ve çam altı	Beyaz	Gri Tricholoma'lar arasında zehirli olanlar vardır; uzman kontrolü gerekir.	Sararan Şövalye Mantarı
-tricholoma_saponaceum	Tricholoma saponaceum	Kokulukarakız Mantarı	INEDIBLE	Değişken renkli şapka; sabun kokusu; sap tabanı pembeleşir.		Sonbahar	Her tür orman	Beyaz	Sabun kokusu ve tadı nedeniyle yenmez.	
-tricholoma_sulphureum	Tricholoma sulphureum	Boyalıkarakız Mantarı	POISONOUS	Kükürt sarısı şapka, lameller ve sap; havagazı kokusu.	Tricholoma equestre	Sonbahar	Yapraklı ve iğne yapraklı ormanlar	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
-tricholoma_ustale	Tricholoma ustale	Betkarakız Mantarı	POISONOUS	Kestane-kahve yapışkan şapka; lameller kahverengi lekelenir.		Sonbahar	Kayın altında	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
+tricholoma_saponaceum	Tricholoma saponaceum	Kokulukarakız	INEDIBLE	Değişken renkli şapka; sabun kokusu; sap tabanı pembeleşir.		Sonbahar	Her tür orman	Beyaz	Sabun kokusu ve tadı nedeniyle yenmez.	
+tricholoma_sulphureum	Tricholoma sulphureum	Boyalıkarakız	POISONOUS	Kükürt sarısı şapka, lameller ve sap; havagazı kokusu.	Tricholoma equestre	Sonbahar	Yapraklı ve iğne yapraklı ormanlar	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
+tricholoma_ustale	Tricholoma ustale	Betkarakız	POISONOUS	Kestane-kahve yapışkan şapka; lameller kahverengi lekelenir.		Sonbahar	Kayın altında	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
 leucopaxillus_giganteus	Aspropaxillus giganteus	Koca Huni Şapkası	EDIBLE_WITH_CAUTION	Çok iri, krem-beyaz huni şapka; sapa inen sık lameller.	Clitocybe nebularis	Yaz sonu–sonbahar	Çayırlar, orman kenarları; halka oluşturur	Beyaz	Bazı kişilerde mide rahatsızlığı yapabilir; iyi pişirilmelidir.	
 lyophyllum_decastes	Lyophyllum decastes	Küme Cincile Mantarı	EDIBLE	Gri-kahve şapkalı, tabandan birleşik sık kümeler.	Entoloma türleri	Yaz–sonbahar	Parklar, yol kenarları, gömülü odun çevresi	Beyaz	Zehirli küme halindeki türlerle karışmaması için spor izi beyaz olmalıdır.	
 clitocybe_odora	Clitocybe odora	Anason Kokulu Mantar	EDIBLE	Mavi-yeşil şapka; belirgin anason kokusu.		Sonbahar	Yapraklı ve iğne yapraklı ormanlar	Pembemsi krem	Kokusu güçlüdür; az miktarda baharat gibi kullanılır.	
@@ -257,7 +257,7 @@ cyanosporus_caesius	Cyanosporus caesius	Mavi Peynir Gözenek Mantarı	INEDIBLE	Y
 inocybe_petiginosa	Inocybe petiginosa	Üçkümbet	POISONOUS	Çok küçük, ipeksi-lifli kahve şapka, ortası koyu; ince sap.	Inocybe türleri	Sonbahar	Kayın ve meşe altında	Kahverengi	Inocybe türlerinin çoğu muskarin içerir.	Kepekli Lif Mantarı
 craterellus_undulatus	Craterellus undulatus	Garamantar	EDIBLE	Gri-kahve, kenarı dalgalı küçük huni; altı düz veya hafif kıvrımlı, gri.	Craterellus cornucopioides	Yaz–sonbahar	Yapraklı ormanlar, özellikle meşe altında	Beyaz-krem		
 chondrostereum_purpureum	Chondrostereum purpureum	Morraf	INEDIBLE	Ağaç kabuğunda yayılan, kenarları raf gibi kalkan, mor-leylak alt yüzeyli kabuk mantarı.	Stereum hirsutum	Yıl boyu	Meyve ağaçları ve diğer yapraklı ağaçlarda	Beyaz	Meyve ağaçlarında 'gümüş yaprak' hastalığı yapar.	Gümüş Yaprak Mantarı
-tricholomopsis_rutilans	Tricholomopsis rutilans	Acı Çilek Mantarı	INEDIBLE	Sarı zemin üzerinde mor-kırmızı pullu şapka; sarı lameller.	Tricholomopsis decora	Yaz–sonbahar	İğne yapraklı ağaçların kütükleri	Beyaz	Acımsı ve hafif mide rahatsızlığı yapabildiği bildirilir.	
+tricholomopsis_rutilans	Tricholomopsis rutilans	Morsarı	INEDIBLE	Sarı zemin üzerinde mor-kırmızı pullu şapka; sarı lameller.	Tricholomopsis decora	Yaz–sonbahar	İğne yapraklı ağaçların kütükleri	Beyaz	Acımsı ve hafif mide rahatsızlığı yapabildiği bildirilir.	Acı Çilek Mantarı
 baeospora_myosura	Baeospora myosura	Kozalak Başlık Mantarı	INEDIBLE	Küçük, açık kahve şapka, çok sık lameller; ince, tüylü sap.	Strobilurus türleri	Sonbahar–kış	Gömülü çam ve ladin kozalakları üzerinde	Beyaz		
 caloscypha_fulgens	Caloscypha fulgens	Portakalçanak Mantarı	INEDIBLE	Parlak turuncu-sarı kâse; dışı mavimsi-yeşil lekelenir.	Aleuria aurantia	İlkbahar	İğne yapraklı ormanlarda, kar erimesinden sonra	Beyaz		İlkbahar Portakal Kabuğu Mantarı
 ganoderma_adspersum	Ganoderma adspersum	Koca reyşi	INEDIBLE	Çok kalın, kahverengi, mat üst yüzeyli büyük raf mantarı; beyaz gözenek yüzeyi.	Ganoderma applanatum; Ganoderma resinaceum	Yıl boyu	Kayın, ıhlamur ve diğer yapraklı ağaçlarda	Kahverengi	Odunsudur; ağaçlarda kök ve gövde çürüklüğü yapar.	Kalın Kahve Raf Mantarı
@@ -448,7 +448,7 @@ hypomyces_rosellus	Hypomyces rosellus	Pembe Gözenek Küfü	INEDIBLE	Mantarları
 xerocomellus_pruinatus	Xerocomellus pruinatus	Mat Bolet	EDIBLE_WITH_CAUTION	Koyu bordo-kahve, buğulu şapka; sarı gözenekler; kesilince maviye döner.	Xerocomellus chrysenteron	Sonbahar	Kayın ve meşe altında	Zeytin kahvesi	İyi pişirilmelidir.	
 strobilurus_esculentus	Strobilurus esculentus	Hoş Kozalakebesi Mantarı	INEDIBLE	Ladin kozalağından çıkan küçük kahve şapka; uzun köklü sap.	Strobilurus tenacellus	Kış sonu–ilkbahar	Gömülü ladin kozalakları	Beyaz	Çok küçüktür.	Ladin Kozalağı Mantarı
 calocera_cornea	Calocera cornea	Sarıboynuz	INEDIBLE	Odundan çıkan küçük, sarı-turuncu, dallanmayan jöle boynuzlar.	Calocera furcata; Dacrymyces türleri	Yıl boyu	Yapraklı ağaçların ölü odunu	Beyaz		Topuz Jöle Boynuzu
-tricholoma_vaccinum	Tricholoma vaccinum	Kızıl Pullu Şövalye Mantarı	INEDIBLE	Kızıl-kahve, yünlü-pullu şapka; kenarı tüylü.	Tricholoma imbricatum	Sonbahar	Ladin ve çam altında	Beyaz	Acıdır.	
+tricholoma_vaccinum	Tricholoma vaccinum	Yemişkarakız	INEDIBLE	Kızıl-kahve, yünlü-pullu şapka; kenarı tüylü.	Tricholoma imbricatum	Sonbahar	Ladin ve çam altında	Beyaz	Acıdır.	Kızıl Pullu Şövalye Mantarı
 cystoderma_amianthinum	Cystoderma amianthinum	Topraksı Pudralı Mantar	INEDIBLE	Sarı-okra, toz kaplı, kırışık şapka; sapta unlu kılıf.	Cystodermella cinnabarina	Sonbahar	İğne yapraklı ormanlar, yosun arasında	Beyaz		
 steccherinum_ochraceum	Steccherinum ochraceum	Hardal Yayılan Diş Mantarı	INEDIBLE	Dallarda turuncu-okra, dikenli kabuk ve küçük raflar.		Yıl boyu	Yapraklı ağaçların ölü dalları	Beyaz		
 mycena_filopes	Mycena filopes	İyot Kokulu Başlık Mantarı	INEDIBLE	Gri-kahve, çan biçimli küçük şapka; kuruyunca iyot kokusu.	Mycena türleri	Sonbahar	Yaprak örtüsü	Beyaz		
@@ -484,7 +484,7 @@ lycoperdon_echinatum	Lycoperdon echinatum	Hosmantarı	INEDIBLE	Uzun, kıvrık di
 cuphophyllus_pratensis	Cuphophyllus pratensis	Çayır Mumşapkası	EDIBLE	Turuncu-somon, etli şapka; aşağı inen kalın, aralıklı lameller.	Hygrophoropsis aurantiaca	Sonbahar	Çayırlar ve meralar	Beyaz		
 agaricus_sylvicola	Agaricus sylvicola	Boylu kızıl	EDIBLE_WITH_CAUTION	Beyaz şapka, dokununca sararır; anason kokusu; sapta halka; sap tabanı şişkin.	Amanita phalloides; Amanita virosa; Agaricus xanthodermus	Yaz–sonbahar	İğne yapraklı ve yapraklı ormanlar	Koyu kahve	Ölümcül beyaz Amanita türleriyle karıştırılabilir; sap tabanında volva olmamalı, lameller pembe-kahve olmalıdır.	Orman Çayır Mantarı
 neoboletus_xanthopus	Neoboletus xanthopus	Sarıbacak Bolet Mantarı	EDIBLE_WITH_CAUTION	Koyu kahve, kadifemsi şapka; kırmızı gözenekler; sarı sap; kesilince hızla maviye döner.	Neoboletus erythropus; Rubroboletus satanas	Yaz–sonbahar	İğne yapraklı ve yapraklı ormanlar	Zeytin kahvesi	Çiğ zehirlidir; iyi pişirilmelidir.	
-tricholoma_populinum	Tricholoma populinum	Kavak Şövalye Mantarı	EDIBLE_WITH_CAUTION	Kızıl-kahve, yapışkan şapka; beyaz lameller kahve lekelenir; un kokusu; kümeler halinde.	Tricholoma pardinum; Tricholoma ustale	Sonbahar	Kavak altında	Beyaz	Zehirli Tricholoma türleriyle karışabilir.	
+tricholoma_populinum	Tricholoma populinum	Kavakkarakız	EDIBLE_WITH_CAUTION	Kızıl-kahve, yapışkan şapka; beyaz lameller kahve lekelenir; un kokusu; kümeler halinde.	Tricholoma pardinum; Tricholoma ustale	Sonbahar	Kavak altında	Beyaz	Zehirli Tricholoma türleriyle karışabilir.	Kavak Şövalye Mantarı
 lasiosphaeria_ovina	Lasiosphaeria ovina	Yünlü Odun Siğili	INEDIBLE	Çürüyen odun üzerinde kümelenmiş, beyaz tüylü minik toplar.		Yıl boyu	Çürüyen odun	Siyah		
 mycena_galopus	Mycena galopus	Sütlü Başlık Mantarı	INEDIBLE	Gri-kahve küçük çan şapka; sap kırılınca beyaz süt çıkar.	Mycena türleri	Yaz–sonbahar	Orman örtüsü	Beyaz		
 cortinarius_semisanguineus	Cortinarius semisanguineus	Allı örümcekmantarı	POISONOUS	Zeytin-kahve şapka; kan kırmızısı lameller.	Cortinarius sanguineus	Sonbahar	İğne yapraklı ormanlar	Pas kahvesi	Cortinarius cinsinde ölümcül türler bulunur.	Kırmızı Lamelli Örümcek Mantarı
@@ -648,10 +648,10 @@ lepista_glaucocana	Lepista glaucocana	Akan Cincile Mantarı	EDIBLE_WITH_CAUTION	
 lepista_luscina	Lepista luscina	Ay Cincile Mantarı	EDIBLE_WITH_CAUTION	Gri-kahve, damla lekeli şapka; halkalar halinde.	Lepista panaeolus; Clitocybe türleri	Sonbahar	Çayırlar ve otlaklar	Pembemsi krem	İyi pişirilmelidir.	Çakır Cincile Mantarı
 lepista_tarda	Lepista tarda	Geç Mor Mantar	EDIBLE_WITH_CAUTION	Leylak-kahve, ince şapka; leylak tonlu lameller.	Lepista sordida; Lepista nuda	Sonbahar	Gübreli yerler, bahçeler	Pembemsi krem	İyi pişirilmelidir.	
 tricholoma_atrosquamosum	Tricholoma atrosquamosum	Pullukarakız	EDIBLE_WITH_CAUTION	Gri zemin üzerinde siyah sık pullar; biber kokusu.	Tricholoma pardinum; Tricholoma terreum	Sonbahar	Yapraklı ve iğne yapraklı ormanlar, kireçli topraklar	Beyaz	Zehirli Kaplan mantarıyla (Tricholoma pardinum) karışabilir.	
-tricholoma_basirubens	Tricholoma basirubens	Kırmızı Tabanlı Şövalye Mantarı	INEDIBLE	Gri pullu şapka; sap tabanında kırmızı lekeler.	Tricholoma terreum	Sonbahar	Meşe ve çam altında	Beyaz		
-tricholoma_batschii	Tricholoma batschii	Çamkarakız Mantarı	INEDIBLE	Kestane-kahve, yapışkan şapka; sapta keskin sınırlı kuşak; acı.	Tricholoma ustale	Sonbahar	Çam ormanları	Beyaz	Acıdır; mide-bağırsak rahatsızlığı yapabilir.	
-tricholoma_lascivum	Tricholoma lascivum	Tatlı Kokulu Şövalye Mantarı	INEDIBLE	Soluk krem-kahve şapka; tatlımsı-kimyasal koku; acı.	Tricholoma sulphureum	Sonbahar	Kayın ve meşe ormanları	Beyaz		
-tricholoma_ustaloides	Tricholoma ustaloides	Yanık Şövalye Mantarı	POISONOUS	Kızıl-kahve, yapışkan şapka; beyaz lameller; un kokusu.	Tricholoma ustale	Sonbahar	Meşe ve kayın ormanları	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
+tricholoma_basirubens	Tricholoma basirubens	Altınkarakız	INEDIBLE	Gri pullu şapka; sap tabanında kırmızı lekeler.	Tricholoma terreum	Sonbahar	Meşe ve çam altında	Beyaz		Kırmızı Tabanlı Şövalye Mantarı
+tricholoma_batschii	Tricholoma batschii	Çamkarakız	INEDIBLE	Kestane-kahve, yapışkan şapka; sapta keskin sınırlı kuşak; acı.	Tricholoma ustale	Sonbahar	Çam ormanları	Beyaz	Acıdır; mide-bağırsak rahatsızlığı yapabilir.	
+tricholoma_lascivum	Tricholoma lascivum	Çilkarakız	INEDIBLE	Soluk krem-kahve şapka; tatlımsı-kimyasal koku; acı.	Tricholoma sulphureum	Sonbahar	Kayın ve meşe ormanları	Beyaz		Tatlı Kokulu Şövalye Mantarı
+tricholoma_ustaloides	Tricholoma ustaloides	Yozkarakız	POISONOUS	Kızıl-kahve, yapışkan şapka; beyaz lameller; un kokusu.	Tricholoma ustale	Sonbahar	Meşe ve kayın ormanları	Beyaz	Mide-bağırsak zehirlenmesi yapar.	Yanık Şövalye Mantarı
 tricholoma_virgatum	Tricholoma virgatum	Sivrikarakız	POISONOUS	Gri, sivri ortalı, koyu lifli şapka; acı ve yakıcı tat.	Tricholoma terreum	Sonbahar	İğne yapraklı ormanlar	Beyaz	Mide-bağırsak zehirlenmesi yapar.	Çizgili Acı Şövalye Mantarı
 tricholomella_constricta	Tricholomella constricta	Akkızmantarı	EDIBLE_WITH_CAUTION	Bembeyaz şapka; sapta belirgin zarlı halka; un kokusu.	Clitocybe türleri; Amanita türleri	Sonbahar	Gübreli çayırlar, bahçeler	Beyaz	Beyaz zehirli türlerle karışabilir.	
 melanoleuca_melaleuca	Melanoleuca melaleuca	Saf yılanmantarı	EDIBLE_WITH_CAUTION	Koyu kahve şapka, beyaz lameller; ince lifli sap.	Melanoleuca türleri	İlkbahar–sonbahar	Çayırlar, orman kenarları	Beyaz		Akkara Mantarı
@@ -719,7 +719,7 @@ entoloma_vernum	Entoloma vernum	İlkbahar Pembe Lamelli Mantarı	POISONOUS	Gri-k
 pholiota_populnea	Hemipholiota populnea	Kavak Yamağı Mantarı	INEDIBLE	İri, beyaz pamuksu pullu şapka; kavak kesiklerinde.		Sonbahar	Kavak kütük ve gövdeleri	Kahverengi		Yıkıcı Kavak Pullu Mantarı
 panaeolus_antillarum	Panaeolus antillarum	Beyaz Benekli Lamel Mantarı	POISONOUS	Beyaz-krem, düzgün yüzeyli şapka; benekli siyah lameller.		Yaz–sonbahar	Gübre	Siyah		
 nectria_cinnabarina	Nectria cinnabarina	Üvezkızamığı	INEDIBLE	Ölü dallarda pembe-kırmızı küçük pustüller.		Tüm yıl	Ölü ince dallar	Beyaz		Mercan Leke Mantarı
-tricholoma_pessundatum	Tricholoma pessundatum	Kızıl Kahve Şövalye Mantarı	POISONOUS	Kızıl kahve, yağlı görünümlü, damla lekeli şapka; un kokulu.		Sonbahar	Çam altında	Beyaz		
+tricholoma_pessundatum	Tricholoma pessundatum	Benlikarakız	POISONOUS	Kızıl kahve, yağlı görünümlü, damla lekeli şapka; un kokulu.		Sonbahar	Çam altında	Beyaz		Kızıl Kahve Şövalye Mantarı
 amanita_vittadinii	Saproamanita vittadinii	Duvakluca Mantarı	POISONOUS	Beyaz şapkada dik, sivri pullar; sapta halka; açık alanlarda.		İlkbahar–sonbahar	Çayır ve tarla kenarları	Beyaz		Çıplak Ayaklı Amanita
 russula_brevipes	Russula brevipes	Bodur kirmit	INEDIBLE	İri, beyaz, huni şeklinde şapka; kısa sap.		Yaz–sonbahar	İğne yapraklı ormanlar	Beyaz–krem		Kısa Saplı Kırılgan Mantar
 guepiniopsis_alpina	Guepiniopsis alpina	Alp Jöle Konisi	INEDIBLE	Parlak sarı-turuncu, kadeh şeklinde küçük jöle mantar.		İlkbahar	Dağlık bölgelerde iğne yapraklı odun	Beyaz		
@@ -728,7 +728,7 @@ tricholoma_albobrunneum	Tricholoma albobrunneum	Bozkarakız	INEDIBLE	Kahve, lifl
 galerina_hypnorum	Galerina hypnorum	Yosun Çan Mantarı	POISONOUS	Çok küçük, bal sarısı çan şapka; yosun arasında.		Sonbahar	Yosun	Pas kahvesi		
 cyclocybe_cylindracea	Cyclocybe cylindracea	Kavak (Söğüt) Mantarı	EDIBLE	Krem-kahve şapka, sapta halka; kavak ve söğüt üzerinde demet.		İlkbahar–sonbahar	Kavak ve söğüt kütükleri	Kahverengi		Kavak Tarla Mantarı
 hygrocybe_chlorophana	Hygrocybe chlorophana	Yeşil mummantarı	INEDIBLE	Limon sarısı, yapışkan, mum gibi parlak şapka.		Sonbahar	Gübrelenmemiş çayırlar	Beyaz		Altın Mum Mantarı
-tricholoma_caligatum	Tricholoma caligatum	Nergis Mantarı	EDIBLE_WITH_CAUTION	Kahve pullu şapka, sapta çizme gibi pullu kılıf.		Sonbahar	Akdeniz çam ormanları	Beyaz		Yalancı Matsutake
+tricholoma_caligatum	Tricholoma caligatum	Nergismantarı	EDIBLE_WITH_CAUTION	Kahve pullu şapka, sapta çizme gibi pullu kılıf.		Sonbahar	Akdeniz çam ormanları	Beyaz		Yalancı Matsutake
 amanita_regalis	Amanita regalis	Kraliyet Sinek Mantarı	POISONOUS	Kahverengi şapka üzerinde sarımsı-beyaz pullar.		Yaz–sonbahar	Ladin ve huş ormanı	Beyaz		Sinek mantarı
 amanita_porphyria	Amanita porphyria	Karakese	POISONOUS	Gri-kahve-mor şapka, sapta gri halka, kenarlı soğanlı taban.		Yaz–sonbahar	İğne yapraklı orman	Beyaz		Gri Örtülü Amanita
 marasmius_siccus	Marasmius siccus	Turuncu Fırıldak Mantarı	INEDIBLE	Küçük turuncu-pembe, çizgili şemsiye şapka, kıl gibi sap.		Yaz–sonbahar	Yaprak çöpü	Beyaz		
@@ -777,10 +777,10 @@ phyllotopsis_nidulans	Phyllotopsis nidulans	Kütükdili	INEDIBLE	Turuncu, tüyl�
 helvella_fibrosa	Helvella fibrosa	Tüylü semermantarı	POISONOUS	Gri-kahve kadeh, kaburgasız sap. Çiğ zehirli.		Yaz–sonbahar	Nemli orman	Beyaz		Lifli Kadeh Mantarı
 phellopilus_nigrolimitatus	Phellopilus nigrolimitatus	Kara Hatlı Kav Mantarı	INEDIBLE	Kahve, odunsu kabuk; kesitte siyah çizgiler.		Tüm yıl	Ladin kütükleri	Kahverengi		
 helvella_corium	Helvella corium	Kum Kara Kadehi	POISONOUS	Siyah, küçük kadeh; kumlu yerlerde.		Yaz	Kum ve kumul	Beyaz		
-tricholoma_triste	Tricholoma triste	Gri Keçeli Şövalye Mantarı	INEDIBLE	Gri, keçemsi küçük şapka.		Sonbahar	İğne yapraklı orman	Beyaz		
+tricholoma_triste	Tricholoma triste	Cankarakız	INEDIBLE	Gri, keçemsi küçük şapka.		Sonbahar	İğne yapraklı orman	Beyaz		Gri Keçeli Şövalye Mantarı
 crepidotus_applanatus	Crepidotus applanatus	Düz ayaksız	INEDIBLE	Beyaz-krem, yassı, saplı olmayan küçük kulak.		Yaz–sonbahar	Ölü odun	Kahverengi		Yassı Küçük İstiridye
 hypoxylon_rubiginosum	Hypoxylon rubiginosum	Yakutdamla	INEDIBLE	Pas-kahve kabuk şeklinde odun mantarı.		Tüm yıl	Ölü dişbudak odunu	Kahverengi		Pas Rengi Odun Siğili
-tricholoma_imbricatum	Tricholoma imbricatum	Kiremit Pullu Şövalye Mantarı	EDIBLE_WITH_CAUTION	Kahve, keçemsi-pullu iri şapka.		Sonbahar	Çam ormanı	Beyaz		
+tricholoma_imbricatum	Tricholoma imbricatum	Kiremitkarakız	EDIBLE_WITH_CAUTION	Kahve, keçemsi-pullu iri şapka.		Sonbahar	Çam ormanı	Beyaz		Kiremit Pullu Şövalye Mantarı
 thaxterogaster_scaurus	Thaxterogaster scaurus	Dallı örümcekmantarı	INEDIBLE	Zeytin-kahve şapka, yeşilimsi lameller.		Sonbahar	İğne yapraklı orman	Pas kahvesi		Yeşil Örümcek Mantarı
 helvella_solitaria	Helvella solitaria	Ayrık semermantarı	POISONOUS	Gri-kahve kadeh, uzun sap. Çiğ zehirli.		İlkbahar–yaz	Orman kenarı	Beyaz		Yalnız Kadeh Mantarı
 trametes_pubescens	Trametes pubescens	Tüylü Raf Mantarı	INEDIBLE	Krem-sarı, kadifemsi ince raf.		Tüm yıl	Ölü yaprak döken odun	Beyaz		
@@ -802,12 +802,12 @@ hydnum_umbilicatum	Hydnum umbilicatum	Çukur Kirpi Mantarı	EDIBLE	Turuncu-kahve
 favolaschia_claudopus	Favolaschia claudopus	Turuncu Gözenek Mantarı	INEDIBLE	Parlak turuncu, petek gözenekli küçük yelpaze.		Tüm yıl	Ölü odun	Beyaz		
 hygrocybe_miniata	Hygrocybe miniata	Küçük mummantarı	INEDIBLE	Küçük, parlak kırmızı, kuru şapka.		Yaz–sonbahar	Çayır ve yosun	Beyaz		Zincifre Mum Mantarı
 hygrophorus_erubescens	Hygrophorus erubescens	Alaca gaypaşuk	EDIBLE_WITH_CAUTION	Beyaz-pembe, kırmızı benekli şapka.		Sonbahar	İğne yapraklı orman	Beyaz		Lekeli Balmumu Mantarı
-tricholoma_cingulatum	Tricholoma cingulatum	Kuşaklı Şövalye Mantarı	EDIBLE_WITH_CAUTION	Gri, ince pullu şapka; sapta yünlü halka.		Sonbahar	Söğüt altında	Beyaz		
+tricholoma_cingulatum	Tricholoma cingulatum	Konikkarakız	EDIBLE_WITH_CAUTION	Gri, ince pullu şapka; sapta yünlü halka.		Sonbahar	Söğüt altında	Beyaz		Kuşaklı Şövalye Mantarı
 lepiota_lilacea	Lepiota lilacea	Çayır Pullusu	POISONOUS	Küçük, mor-kahve pullu şapka.		Yaz–sonbahar	Kompost, orman kenarı	Beyaz		Leylak Şemsiyecik
 xylaria_polymorpha	Xylaria polymorpha	Ölü Adamın Parmakları Mantarı	INEDIBLE	Siyah, parmak şeklinde sert yapılar.		Tüm yıl	Gömülü odun, kütük	Siyah		
 leucopaxillus_gentianeus	Leucopaxillus gentianeus	Boz Huni Şapkası Mantarı	INEDIBLE	Kahve şapka, krem lameller; çok acı.		Sonbahar	İğne yapraklı orman	Beyaz		Acı Kahve Ak Kıvrık Mantar
 cortinarius_alboviolaceus	Cortinarius alboviolaceus	Gümüşi Mor Örümcek Mantarı	INEDIBLE	Gümüşi-leylak ipeksi şapka ve sap.		Sonbahar	Kayın ve huş	Pas kahvesi		
-tricholoma_aurantium	Tricholoma aurantium	Turuncu Şövalye Mantarı	INEDIBLE	Turuncu, yapışkan şapka; sapta turuncu kuşaklar.		Sonbahar	İğne yapraklı orman	Beyaz		
+tricholoma_aurantium	Tricholoma aurantium	Ağulukarakız	INEDIBLE	Turuncu, yapışkan şapka; sapta turuncu kuşaklar.		Sonbahar	İğne yapraklı orman	Beyaz		Turuncu Şövalye Mantarı
 russula_torulosa	Russula torulosa	Kanlı kirmit	INEDIBLE	Mor-bordo şapka, sapta mor ton; acı.		Sonbahar	Çam ormanı	Krem		Kaslı Kırılgan Mantar
 inosperma_adaequatum	Inosperma adaequatum	Şarap Rengi Lif Mantarı	POISONOUS	Kırmızımsı kahve, lifli şapka.		Yaz–sonbahar	Yaprak döken orman	Kahverengi		
 fuscoporia_ferrea	Fuscoporia ferrea	Demir dalkürkü	INEDIBLE	Pas kahvesi, ince kabuk şeklinde.		Tüm yıl	Yaprak döken odun	Kahverengi		Tarçın Gözenekli Kabuk Mantarı
@@ -835,7 +835,7 @@ trametopsis_cervina	Trametopsis cervina	Geyik Rengi Raf Mantarı	INEDIBLE	Kahve-
 pleurotus_calyptratus	Pleurotus calyptratus	Örtülü İstiridye Mantarı	EDIBLE	Gri-kahve, gençken zarla örtülü istiridye.		İlkbahar	Kavak gövdeleri	Beyaz		
 russula_grisea	Russula grisea	Sıska kirmit	EDIBLE	Gri-mor-yeşil karışık şapka, krem lameller.		Yaz–sonbahar	Kayın ve meşe	Krem		Gri Kırılgan Mantar
 scleroderma_cepa	Scleroderma cepa	Soğanfoslağı	POISONOUS	Kahve, düz kabuklu top; içi siyah-mor.		Yaz–sonbahar	Orman kenarı, kumlu toprak	Kahverengi		Soğan Sert Top Mantarı
-tricholoma_inamoenum	Tricholoma inamoenum	Havagazı Kokulu Şövalye Mantarı	INEDIBLE	Beyaz-krem şapka; havagazı kokusu.		Sonbahar	Ladin ormanı	Beyaz		
+tricholoma_inamoenum	Tricholoma inamoenum	Koçkarakız	INEDIBLE	Beyaz-krem şapka; havagazı kokusu.		Sonbahar	Ladin ormanı	Beyaz		Havagazı Kokulu Şövalye Mantarı
 russula_claroflava	Russula claroflava	Mera kirmiti	EDIBLE	Parlak sarı şapka; et kesilince grileşir.		Yaz–sonbahar	Huş altında nemli yerler	Krem		Sarı Bataklık Kırılgan Mantarı
 entoloma_incanum	Entoloma incanum	Kemerli kıvrıkbaş	POISONOUS	Küçük, zeytin-yeşil şapka, yeşil sap; fare kokusu.		Yaz–sonbahar	Kireçli çayırlar	Pembe		Fare Kokulu Pembe Lamelli Mantar
 trametes_trogii	Coriolopsis trogii	Kaba Tüylü Raf Mantarı	INEDIBLE	Krem, kaba tüylü raf, iri gözenekler.		Tüm yıl	Kavak ve söğüt	Beyaz		
@@ -866,7 +866,7 @@ galerina_paludosa	Galerina paludosa	Bataklık Çan Mantarı	POISONOUS	Küçük k
 tricholoma_frondosae	Tricholoma frondosae	Ek karakızmantarı	POISONOUS	Sarı şapka, sarı lameller. Kükürt sarısı kurt mantarı grubundan; kas yıkımı yapabilir.		Sonbahar	Kavak ve huş	Beyaz		Sarı Şövalye Mantarı
 geastrum_minimum	Geastrum minimum	Minik Yıldız Mantarı	INEDIBLE	Çok küçük, yıldız gibi açılan dış kabuk.		Sonbahar	Kumlu-kireçli topraklar	Kahverengi		
 rhizopogon_roseolus	Rhizopogon roseolus	Al tavşanböbreği	INEDIBLE	Yumru şeklinde; dokununca pembeleşir.		Sonbahar	Çam altında kumlu toprak	Zeytin		Tavşan Böbreği (Sahte Trüf) Mantarı, Kızaran Yalancı Trüf, Tavşan Böbreği Mantarı, Sahte Trüf
-tricholoma_arvernense	Tricholoma arvernense	Yeşil Sarı Şövalye Mantarı	INEDIBLE	Yeşil-sarı lifli şapka.		Sonbahar	Çam ormanı	Beyaz		
+tricholoma_arvernense	Tricholoma arvernense	İncekarakız	INEDIBLE	Yeşil-sarı lifli şapka.		Sonbahar	Çam ormanı	Beyaz		Yeşil Sarı Şövalye Mantarı
 inocybe_fraudans	Inocybe fraudans	Armut Kokulu Lif Mantarı	POISONOUS	Leylak tonlu, lifli şapka; armut kokusu.		Sonbahar	Orman	Kahverengi		
 geopyxis_carbonaria	Geopyxis carbonaria	Kömür kuşağzı	INEDIBLE	Küçük turuncu kadeh; yanık alanlarda.		İlkbahar–yaz	Yanmış orman zemini	Beyaz		Saplı Ateş Yeri Kadehi
 ganoderma_pfeifferi	Ganoderma pfeifferi	Balmumu Raf Mantarı	INEDIBLE	Bakır-kahve, mumsu kaplamalı raf.		Tüm yıl	Kayın gövdeleri	Kahverengi		
@@ -1391,9 +1391,9 @@ thelephora_caryophyllea	Thelephora caryophyllea		INEDIBLE	Kahve-mor, ince, karan
 thelephora_palmata	Thelephora palmata		INEDIBLE	Kahve-mor, el gibi dallanan, uçları beyaz yapı; çok kötü sarımsak-lahana kokusu.	Thelephora terrestris	Sonbahar	İğne yapraklı ormanlar	Kahverengi	Kötü kokusu nedeniyle yenmez.	
 thelephora_wakefieldiae	Thelephora wakefieldiae		INEDIBLE	Kahve-mor, kenarı beyaz, saçaklı yassı kabuk; kötü koku.	Thelephora terrestris	Sonbahar	Kumlu, asitli topraklar	Kahverengi	Küçük ve az etli olduğundan besin değeri yoktur.	
 trametes_suaveolens	Trametes suaveolens		INEDIBLE	Beyaz, kalın raf; güçlü anason kokusu.	Trametes türleri	Bütün yıl (çok yıllık)	Söğüt ve kavak gövdeleri	Beyaz	Odun üzerinde yaşayan, besin değeri olmayan bir türdür.	
-tricholoma_colossus	Tricholoma colossus		INEDIBLE	Çok iri, kızıl-kahve, sert etli şapka; sapta halka bölgesi.	Tricholoma türleri	Sonbahar	Çam altında, kumlu toprak	Beyaz	Sert ve acımsı olduğundan yenmez; nadir bir türdür.	
+tricholoma_colossus	Tricholoma colossus	Kocakarakız	INEDIBLE	Çok iri, kızıl-kahve, sert etli şapka; sapta halka bölgesi.	Tricholoma türleri	Sonbahar	Çam altında, kumlu toprak	Beyaz	Sert ve acımsı olduğundan yenmez; nadir bir türdür.	
 tricholoma_guldeniae	Tricholoma guldeniae		INEDIBLE	Gri-kahve, lifli şapka; sap dibinde kırmızımsı lekeler.	Tricholoma türleri	Sonbahar	Ladin altında	Beyaz	Benzer zehirli türler nedeniyle yenmez.	
-tricholoma_orirubens	Tricholoma orirubens		INEDIBLE	Gri, siyah pullu şapka; lamel kenarları ve sap dibi pembe-kırmızıya döner.	Tricholoma terreum; Tricholoma pardinum	Sonbahar	Yapraklı ormanlar, kireçli toprak	Beyaz	Zehirli Tricholoma pardinum ile karışabildiğinden yenmez.	
+tricholoma_orirubens	Tricholoma orirubens	Esmerkarakız	INEDIBLE	Gri, siyah pullu şapka; lamel kenarları ve sap dibi pembe-kırmızıya döner.	Tricholoma terreum; Tricholoma pardinum	Sonbahar	Yapraklı ormanlar, kireçli toprak	Beyaz	Zehirli Tricholoma pardinum ile karışabildiğinden yenmez.	
 tubaria_confragosa	Tubaria confragosa		INEDIBLE	Kahve şapka; sapta belirgin halka; odun üzerinde kümeler.	Tubaria furfuracea; Galerina türleri	Sonbahar	Çürük odun	Kahverengi	Küçük kahverengi mantarlardandır; ölümcül türlerle karışabildiğinden yenmez.	
 tulasnella_violea	Tulasnella violea		INEDIBLE	Odun üzerinde ince, mor-leylak, mumsu kaplama.	Kabuk mantarları	Bütün yıl	Ölü odun	Beyaz	Odun üzerinde yaşayan, besin değeri olmayan bir türdür.	
 tulostoma_fimbriatum	Tulostoma fimbriatum		INEDIBLE	İnce sapın tepesinde, ağzı saçaklı, kahve-beyaz küçük top.	Tulostoma brumale	Sonbahar	Kumlu, kireçli kuru topraklar	Kahverengi	Küçük ve az etli olduğundan besin değeri yoktur.	
