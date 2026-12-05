@@ -1,0 +1,107 @@
+Agaricus pampeanus
+Amanita torrendii
+Byssocorticium atrovirens
+Cantharellus ianthinoxanthus|Craterellus ianthinoxanthus
+Coleroa chaetomium
+Cotylidia diaphana|Neocotylidia diaphana
+Crustomyces subabruptus
+Dentipellis fragilis
+Didymium balearicum
+Dothidea insculpta
+Erythricium laetum
+Geastrum berkeleyi
+Hemileccinum depilatum
+Hypholoma acutum
+Infundibulicybe alkaliviolascens
+Lactarius affinis
+Lactarius decipiens
+Lactarius flavidus
+Lactarius fluens
+Lactarius mairei
+Lactarius porninsis|Lactarius porniniae
+Lactarius resimus
+Lactarius ruginosus
+Lactifluus luteolus
+Lepiota roseifolia|Leucocoprinus roseifolius
+Melanoleuca turrita
+Morchella anatolica
+Phellinus rimosus|Fulvifomes rimosus
+Pholiota mixta
+Physarum murinum
+Porotheleum fimbriatum
+Pyrenopeziza rubi
+Ramaria largentii
+Ramaria lutea
+Ramaria obtusissima
+Resinicium bicolor
+Rhodocybe parilis
+Russula alnetorum
+Russula amethystina
+Russula amoena
+Russula anthracina
+Russula atrorubens
+Russula borealis|Russula laeta
+Russula brunneoviolacea
+Russula cavipes
+Russula clariana
+Russula cremeoavellanea
+Russula cuprea
+Russula curtipes
+Russula decipiens
+Russula dryadicola
+Russula emeticicolor
+Russula exalbicans
+Russula faginea
+Russula farinipes
+Russula firmula
+Russula furcata
+Russula gracilis
+Russula insignis
+Russula livescens
+Russula medullata
+Russula melliolens
+Russula melzeri
+Russula minutula
+Russula olivaceoviolascens
+Russula pallidospora
+Russula pseudodelica
+Russula pseudointegra
+Russula roseipes
+Russula rubroalba
+Russula sanguinaria
+Russula seperina
+Russula sericatula
+Russula silvestris
+Russula subfoetens
+Russula subterfurcata
+Russula transiens
+Russula violacea
+Russula viscida
+Russula zonatula
+Russula zvarae
+Saccobolus glaber
+Scleroderma meridionale
+Scotomyces subviolaceus
+Stereum rameale
+Talaromyces luteus|Ascospirella lutea
+Tricholoma anatolicum
+Tricholoma bonii
+Tricholoma cedretorum
+Tricholoma chrysophyllum
+Tricholoma filamentosum
+Tricholoma inocybeoides
+Tricholoma josserandii
+Tricholoma magnivelare
+Tricholoma robustum
+Tricholoma rufenum
+Tricholoma sudum
+Tricholoma sulphurescens
+Tricholoma umbonatum
+Trichophaea gregaria|Wilcoxina gregaria
+Tuber borchii
+Serpula lacrymans
+Boletus satanoides|Rubroboletus satanoides
+Humidicutis calyptriformis|Porpolomopsis calyptriformis
+Volvariella turcica
+Leucopaxillus albissimus
+Russula velutipes

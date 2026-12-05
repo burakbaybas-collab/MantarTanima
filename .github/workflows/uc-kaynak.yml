@@ -1,0 +1,24 @@
+name: Üç kaynak fotoğraf sayımı (iNat + FungiTastic + GBIF)
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        default: "training/e08_aday2.txt"
+permissions:
+  contents: write
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pillow
+      - run: python training/uc_kaynak_say.py "${{ inputs.list }}" uc_kaynak.csv
+      - run: |
+          gh release view denetim >/dev/null 2>&1 || gh release create denetim --title "Veri denetimi" --notes "-" --prerelease
+          gh release upload denetim uc_kaynak.csv --clobber
