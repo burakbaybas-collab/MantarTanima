@@ -210,6 +210,7 @@ private fun MainContent(
             onBack = vm::backToHome,
             onStartOver = vm::startOver,
             noMushroom = s,
+            onShowAnyway = vm::showAnyway,
         )
         is UiState.Mismatch -> ResultScreen(
             photos = photos,

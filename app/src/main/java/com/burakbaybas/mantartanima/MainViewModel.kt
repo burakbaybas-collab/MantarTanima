@@ -45,7 +45,7 @@ sealed interface UiState {
     data class Mismatch(val guesses: List<Prediction>) : UiState
 
     /** Fotoğrafların çoğunda mantar algılanamadı; tür tahmini gösterilmez. */
-    data class NoMushroom(val mushroomPhotos: Int, val totalPhotos: Int) : UiState
+    data class NoMushroom(val mushroomPhotos: Int, val totalPhotos: Int, val predictions: List<Prediction> = emptyList()) : UiState
     data class Error(val message: String) : UiState
 
     /** Geçmiş tanımalar listesi */
@@ -159,7 +159,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     // eminse sonucu yine gösteririz; ikisi de emin değilse "mantar algılanamadı" deriz.
                     val classifierSure = (predictions.firstOrNull()?.confidence ?: 0f) >= CLASSIFIER_OVERRIDE
                     if (mushroomPhotos != null && mushroomPhotos < MIN_MUSHROOM_PHOTOS && !classifierSure) {
-                        UiState.NoMushroom(mushroomPhotos, bitmaps.size)
+                        UiState.NoMushroom(mushroomPhotos, bitmaps.size, predictions)
                     } else if (classifier.photosDisagree) {
                         UiState.Mismatch(classifier.lastPhotoGuesses)
                     } else {
@@ -181,6 +181,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 _state.value = UiState.Error(e.message ?: t("Bilinmeyen hata"))
             }
         }
+    }
+
+    /** "Mantar algılanamadı" ekranında kullanıcı yine de tür tahminini görmek isterse. */
+    fun showAnyway() {
+        val s = _state.value as? UiState.NoMushroom ?: return
+        if (s.predictions.isNotEmpty()) _state.value = UiState.Result(s.predictions, false)
     }
 
     /** Sonuçtan ana sayfaya döner; fotoğraflar korunur. */

@@ -104,6 +104,8 @@ fun ResultScreen(
     onBack: () -> Unit,
     onStartOver: () -> Unit,
     noMushroom: UiState.NoMushroom? = null,
+    /** "Mantar algılanamadı" durumunda tür tahminini yine de gösterir. */
+    onShowAnyway: () -> Unit = {},
     /** Fotoğraflar farklı mantarlara aitse her fotoğrafın kendi tahmini (fotoğraf sırasıyla). */
     mismatch: List<Prediction>? = null,
     /** Fotoğrafların altında gösterilecek ek kart (geçmiş ayrıntısında tarih ve konum). */
@@ -169,6 +171,13 @@ fun ResultScreen(
                         t("Fotoğraflarda mantar algılanamadı ({0} fotoğraftan {1} tanesinde mantar görüldü). ", noMushroom.totalPhotos, noMushroom.mushroomPhotos) +
                             t("Mantarı yakından, kadrajı dolduracak şekilde ve iyi ışıkta yeniden çekin.")
                     )
+                    if (noMushroom.predictions.isNotEmpty()) {
+                        Spacer(Modifier.height(8.dp))
+                        androidx.compose.material3.OutlinedButton(
+                            onClick = onShowAnyway,
+                            modifier = Modifier.fillMaxWidth(),
+                        ) { Text(t("Yine de tahmini göster")) }
+                    }
                 }
                 predictions == null -> item {
                     Box(Modifier.fillMaxWidth().padding(24.dp), contentAlignment = Alignment.Center) {
