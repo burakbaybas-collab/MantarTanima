@@ -1,0 +1,24 @@
+name: Küresel aday listesi (iNat + FungiTastic + GBIF)
+on:
+  workflow_dispatch:
+    inputs:
+      min_world:
+        default: "100"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pillow
+      - run: python training/kuresel_aday.py "${{ inputs.min_world }}"
+      - run: |
+          gh release view denetim >/dev/null 2>&1 || gh release create denetim --title "Veri denetimi" --notes "-" --prerelease
+          gh release upload denetim kuresel_aday.csv --clobber
