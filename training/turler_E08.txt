@@ -31,7 +31,6 @@ agrocybe_rivulosa
 albatrellus_confluens
 albatrellus_ovinus
 albatrellus_subrubescens
-albugo_candida
 aleuria_aurantia
 aleurodiscus_amorphus
 aleurodiscus_disciformis
@@ -97,7 +96,6 @@ artomyces_pyxidatus
 ascobolus_furfuraceus
 ascocoryne_cylichnium
 ascocoryne_sarcoides
-ascodichaena_rugosa
 ascotremella_faginea
 asterodon_ferruginosus
 asterophora_lycoperdoides
@@ -121,10 +119,8 @@ bertia_moriformis
 biscogniauxia_marginata
 biscogniauxia_nummularia
 biscogniauxia_repanda
-bispora_pallescens
 bjerkandera_adusta
 bjerkandera_fumosa
-blumeria_graminis
 bolbitius_reticulatus
 bolbitius_titubans
 boletopsis_grisea
@@ -136,7 +132,6 @@ boletus_reticulatus
 bonomyces_sinopicus
 botryobasidium_aureum
 botryobasidium_subcoronatum
-botrytis_cinerea
 bovista_aestivalis
 bovista_nigrescens
 bovista_plumbea
@@ -151,7 +146,6 @@ byssonectria_fusispora
 byssonectria_terrestris
 calcipostia_guttulata
 callistosporium_luteoolivaceum
-calloria_urticae
 caloboletus_calopus
 caloboletus_radicans
 calocera_cornea
@@ -253,14 +247,12 @@ clitopilus_prunulus
 clitopilus_scyphoides
 collybia_cirrhata
 collybia_cookei
-collybia_odora
 collybia_tuberosa
 collybiopsis_confluens
 collybiopsis_peronata
 collybiopsis_quercophila
 collybiopsis_ramealis
 collybiopsis_vaillantii
-colpoma_quercinum
 coltricia_cinnamomea
 coltricia_perennis
 colus_hirudinosus
@@ -435,7 +427,6 @@ diatrypella_favacea
 diatrypella_quercina
 dictydiaethalium_plumbeum
 didymium_squamulosum
-diplocarpon_rosae
 diplomitoporus_flavescens
 discina_ancilis
 discina_brunnea
@@ -445,8 +436,6 @@ ditiola_radicata
 dumontinia_tuberosa
 earliella_scabrosa
 echinoderma_asperum
-elaphomyces_granulatus
-elaphomyces_muricatus
 encoelia_furfuracea
 entocybe_nitida
 entoloma_abortivum
@@ -473,7 +462,6 @@ entoloma_jubatum
 entoloma_lividoalbum
 entoloma_mougeotii
 entoloma_neglectum
-entoloma_nitidum
 entoloma_pleopodium
 entoloma_porphyrophaeum
 entoloma_prunuloides
@@ -489,30 +477,6 @@ entoloma_sordidulum
 entoloma_subserrulatum
 entoloma_undatum
 entoloma_vernum
-entomophthora_muscae
-epichloe_typhina
-erysiphe_adunca
-erysiphe_alphitoides
-erysiphe_aquilegiae
-erysiphe_berberidis
-erysiphe_capreae
-erysiphe_circaeae
-erysiphe_convolvuli
-erysiphe_euonymi
-erysiphe_euonymicola
-erysiphe_flexuosa
-erysiphe_heraclei
-erysiphe_lonicerae
-erysiphe_macleayae
-erysiphe_necator
-erysiphe_pisi
-erysiphe_platani
-erysiphe_polygoni
-erysiphe_symphoricarpi
-erysiphe_tortilis
-erysiphe_trifoliorum
-erysiphe_urticae
-erysiphe_viburni
 erythricium_aurantiacum
 etheirodon_fimbriatum
 eutypa_spinosa
@@ -541,13 +505,11 @@ fomitopsis_betulina
 fomitopsis_cajanderi
 fomitopsis_officinalis
 fomitopsis_pinicola
-fomitopsis_rosea
 fomitopsis_spraguei
 fuligo_septica
 fuscoporia_ferrea
 fuscoporia_ferruginosa
 fuscoporia_torulosa
-fuscoporia_viticola
 fuscopostia_fragilis
 galerina_atkinsoniana
 galerina_graminea
@@ -600,14 +562,6 @@ gloeophyllum_sepiarium
 gloeophyllum_trabeum
 gloiothele_citrina
 glutinoglossum_glutinosum
-glyphium_elatum
-golovinomyces_artemisiae
-golovinomyces_asperifoliorum
-golovinomyces_cichoracearum
-golovinomyces_cynoglossi
-golovinomyces_depressus
-golovinomyces_sonchicola
-golovinomyces_sordidus
 gomphidius_glutinosus
 gomphidius_maculatus
 gomphidius_roseus
@@ -668,7 +622,6 @@ hemitrichia_decipiens
 hericium_cirrhatum
 hericium_coralloides
 hericium_erinaceus
-hesperomyces_harmoniae
 heterobasidion_annosum
 heterobasidion_parviporum
 hexagonia_hydnoides
@@ -772,7 +725,6 @@ hypoxylon_fuscum
 hypoxylon_howeanum
 hypoxylon_petriniae
 hypoxylon_rubiginosum
-illosporiopsis_christiansenii
 imleria_badia
 imleria_pallida
 imperator_rhodopurpureus
@@ -924,7 +876,6 @@ lentinus_brumalis
 lentinus_crinitus
 lentinus_substrictus
 lentinus_tigrinus
-lentoramaria_stricta
 lenzites_betulinus
 leocarpus_fragilis
 leotia_lubrica
@@ -968,8 +919,6 @@ leucopaxillus_gentianeus
 leucopaxillus_giganteus
 lichenomphalia_hudsoniana
 lichenomphalia_umbellifera
-lophodermium_juniperinum
-lophodermium_pinastri
 lycogala_epidendrum
 lycoperdon_echinatum
 lycoperdon_excipuliforme
@@ -988,8 +937,6 @@ macrolepiota_excoriata
 macrolepiota_mastoidea
 macrolepiota_procera
 macrolepiota_rhodosperma
-macrotyphula_contorta
-macrotyphula_fistulosa
 macrotyphula_juncea
 marasmiellus_candidus
 marasmiellus_luxurians
@@ -1028,7 +975,6 @@ microporus_xanthopus
 microstoma_protractum
 mitrula_paludosa
 mollisia_cinerea
-monilinia_fructigena
 montagnea_arenaria
 morchella_deliciosa
 morchella_elata
@@ -1094,7 +1040,6 @@ mycenastrum_corium
 mycetinis_alliaceus
 mycetinis_scorodonius
 mycoacia_uda
-mycocalicium_subtile
 mycosarcoma_maydis
 myriostoma_coliforme
 myxarium_nucleatum
@@ -1111,7 +1056,6 @@ neoboletus_praestigiator
 neoboletus_xanthopus
 neobulgaria_pura
 neodasyscypha_cerina
-neoerysiphe_galeopsidis
 neofavolus_alveolaris
 neohygrocybe_nitrata
 neolentinus_cyathiformis
@@ -1164,7 +1108,6 @@ peniophora_polygonia
 peniophora_quercina
 peniophora_rufa
 peroneutypa_scoparia
-peronospora_crustosa
 peziza_ammophila
 peziza_arvernensis
 peziza_fimeti
@@ -1213,7 +1156,6 @@ phlegmacium_balteatum
 phlegmacium_olidum
 phlegmacium_triumphans
 phlegmacium_vulpinum
-phleogena_faginea
 phloeomana_hiemalis
 phloeomana_speirea
 pholiota_adiposa
@@ -1233,8 +1175,6 @@ pholiota_squarrosa
 pholiota_squarrosoides
 pholiota_terrestris
 pholiota_tuberculosa
-phyllactinia_fraxini
-phyllactinia_guttata
 phylloporia_ribis
 phylloscypha_phyllogena
 phyllotopsis_nidulans
@@ -1246,7 +1186,6 @@ picipes_tubaeformis
 pisolithus_arhizus
 pithya_cupressina
 pithya_vulgaris
-plasmoverna_pygmaea
 plectania_melastoma
 pleurocybella_porrigens
 pleurotus_calyptratus
@@ -1275,16 +1214,6 @@ pluteus_semibulbosus
 pluteus_umbrosus
 podaxis_pistillaris
 podofomes_mollis
-podosphaera_aphanis
-podosphaera_clandestina
-podosphaera_epilobii
-podosphaera_erigerontis_canadensis
-podosphaera_filipendulae
-podosphaera_fuliginea
-podosphaera_leucotricha
-podosphaera_macularis
-podosphaera_mors_uvae
-podosphaera_pannosa
 polydesmia_pruinosa
 polyporus_tuberaster
 polyporus_umbellatus
@@ -1298,10 +1227,8 @@ porpolomopsis_calyptriformis
 postia_ptychogaster
 postia_stiptica
 postia_tephroleuca
-propolis_farinosa
 protostropharia_alcis
 protostropharia_semiglobata
-pruinomycena_acicula
 psathyrella_ammophila
 psathyrella_bipellis
 psathyrella_candolleana
@@ -1326,11 +1253,7 @@ psilocybe_fimetaria
 psilocybe_semilanceata
 psilocybe_serbica
 pterula_multifida
-ptychogaster_albus
 pycnoporellus_fulgens
-pyrenula_cruenta
-pyrenula_nitida
-pyrenula_pseudobufonia
 pyronema_omphalodes
 pyrrhulomyces_astragalinus
 radulomyces_confluens
@@ -1363,9 +1286,6 @@ rhodofomes_roseus
 rhodonia_placenta
 rhodophana_nitellina
 rhodotus_palmatus
-rhytisma_acerinum
-rhytisma_punctatum
-rhytisma_salicinum
 rickenella_fibula
 rickenella_swartzii
 rigidoporus_microporus
@@ -1457,9 +1377,6 @@ sarcoscypha_coccinea
 sarcoscypha_occidentalis
 sarcosoma_globosum
 sarcosphaera_coronaria
-sarea_resinae
-sawadaea_bicornis
-sawadaea_tulasnei
 schizophyllum_amplum
 schizophyllum_commune
 schizopora_paradoxa
@@ -1473,7 +1390,6 @@ scleroderma_verrucosum
 scutellinia_crinita
 scutellinia_scutellata
 scytinostroma_hemidichophyticum
-scytinotus_ringens
 sebacina_incrustans
 sebacina_schweinitzii
 serpula_himantioides
@@ -1487,7 +1403,6 @@ sparassis_crispa
 spathularia_flavida
 sphaerobolus_stellatus
 sphagnurus_paluster
-spinellus_fusiger
 spongiporus_floriformis
 steccherinum_fimbriatum
 steccherinum_nitidum
@@ -1536,8 +1451,6 @@ suillus_spraguei
 suillus_tomentosus
 suillus_variegatus
 suillus_viscidus
-synchytrium_taraxaci
-syzygites_megalocarpus
 szczepkamyces_campestris
 tapinella_atrotomentosa
 tapinella_panuoides
@@ -1581,12 +1494,6 @@ trichaptum_fuscoviolaceum
 trichia_crateriformis
 trichia_scabra
 trichia_varia
-trichoderma_aureoviride
-trichoderma_citrinum
-trichoderma_europaeum
-trichoderma_pulvinatum
-trichoderma_sulphureum
-trichoderma_viride
 trichoglossum_hirsutum
 tricholoma_acerbum
 tricholoma_aestuans
@@ -1639,8 +1546,6 @@ tricholoma_viridilutescens
 tricholomella_constricta
 tricholomopsis_decora
 tricholomopsis_rutilans
-trichothecium_roseum
-trochila_ilicina
 tubaria_confragosa
 tubaria_conspersa
 tubaria_dispersa
@@ -1657,10 +1562,8 @@ tylopilus_felleus
 typhula_contorta
 typhula_erythropus
 typhula_fistulosa
-typhula_juncea
 tyromyces_chioneus
 tyromyces_lacteus
-ulocolla_saccharina
 urnula_craterium
 vanderbylia_fraxinea
 verpa_bohemica
@@ -1693,4 +1596,3 @@ xylobolus_frustulatus
 xylodon_flaviporus
 xylodon_radula
 xylodon_subtropicus
-zythia_resinae
