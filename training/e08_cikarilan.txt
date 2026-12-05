@@ -86,7 +86,6 @@ bispora_pallescens	Bispora pallescens	mikrofungus/bitki hastalığı
 entoloma_nitidum	Entoloma nitidum	eş anlamlı
 erysiphe_macleayae	Erysiphe macleayae	mikrofungus/bitki hastalığı
 colpoma_quercinum	Colpoma quercinum	mikrofungus/bitki hastalığı
-elaphomyces_granulatus	Elaphomyces granulatus	mikrofungus/bitki hastalığı
 podosphaera_mors_uvae	Podosphaera mors-uvae	mikrofungus/bitki hastalığı
 erysiphe_tortilis	Erysiphe tortilis	mikrofungus/bitki hastalığı
 synchytrium_taraxaci	Synchytrium taraxaci	mikrofungus/bitki hastalığı
@@ -95,4 +94,3 @@ glyphium_elatum	Glyphium elatum	mikrofungus/bitki hastalığı
 erysiphe_circaeae	Erysiphe circaeae	mikrofungus/bitki hastalığı
 lophodermium_juniperinum	Lophodermium juniperinum	mikrofungus/bitki hastalığı
 trichoderma_europaeum	Trichoderma europaeum	mikrofungus/bitki hastalığı
-elaphomyces_muricatus	Elaphomyces muricatus	mikrofungus/bitki hastalığı

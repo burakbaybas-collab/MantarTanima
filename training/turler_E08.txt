@@ -436,6 +436,8 @@ ditiola_radicata
 dumontinia_tuberosa
 earliella_scabrosa
 echinoderma_asperum
+elaphomyces_granulatus
+elaphomyces_muricatus
 encoelia_furfuracea
 entocybe_nitida
 entoloma_abortivum
