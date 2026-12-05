@@ -1,9 +1,31 @@
-id	kitap_adi	kaynak
-agaricus_semotus	Kavuklu kızıl	Sesli vd. 2020 s.342
-agaricus_subperonatus	Kestane mantarı	Sesli vd. 2020 s.342
-agaricus_urinascens	Küt kızıl	Sesli vd. 2020 s.342
-bovista_aestivalis	Tavşanpufu	Sesli vd. 2020 s.343
-agrocybe_dura	Yaz meteliği	Sesli vd. 2020 s.631
-marasmius_curreyi	Narin paraşütmantarı	Sesli vd. 2020 s.718 (Ek bölüm)
-mycena_pterigena	Nazlı kukulcuk	Sesli vd. 2020 s.718 (Ek bölüm)
-collybiopsis_vaillantii	Dalgalı başdöndüren (Marasmiellus vaillantii)	Sesli vd. 2020 s.719 (Ek bölüm)
+id	kitap_adi	sayfa
+agaricus_bisporus	Kültürmantarı	339
+agaricus_campestris	İçikızıl	339
+agaricus_arvensis	Atmantarı	338
+agaricus_augustus	Şehzademantarı	338
+agaricus_bernardii	Belkızılı	339
+agaricus_bitorquis	Tarla mantarı	339
+agaricus_devoniensis	Kum kızılı	340
+agaricus_impudicus	Pullu kızıl	340
+agaricus_iodosmus	Sarıçalan	340
+agaricus_langei	Alçalan	340
+agaricus_litoralis	Yarık kızıl	341
+agaricus_moelleri	Çimen mantarı	341
+agaricus_semotus	Kavuklu kızıl	342
+agaricus_subperonatus	Kestane mantarı	342
+agaricus_sylvaticus	Orman mantarı	342
+agaricus_sylvicola	Boylu kızıl	342
+agaricus_urinascens	Küt kızıl	342
+agaricus_xanthodermus	Ağulu kızıl	342
+battarrea_phalloides	Boylubaş	343
+bovista_aestivalis	Tavşanpufu	343
+bovista_plumbea	Pufmantarı	343
+agrocybe_dura	Yaz meteliği	631
+agrocybe_molesta	Şen metelik	631
+stereum_sanguinolentum	Dalgalı katmantarı	630
+stereum_subtomentosum	Tüylü katmantarı	630
+xylobolus_frustulatus	Döşeme	630
+marasmius_curreyi	Narin paraşütmantarı	718
+mycena_pterigena	Nazlı kukulcuk	718
+collybiopsis_vaillantii	Dalgalı başdöndüren	719
+colus_hirudinosus	Leşkafesi	719
