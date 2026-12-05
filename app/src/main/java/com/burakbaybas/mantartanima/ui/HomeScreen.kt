@@ -151,6 +151,8 @@ fun HomeScreen(
     var pendingAngle by rememberSaveable { mutableStateOf<PhotoAngle?>(null) }
     var pendingCameraUri by rememberSaveable { mutableStateOf<Uri?>(null) }
     var sheetFor by remember { mutableStateOf<PhotoAngle?>(null) }
+    // Seçilen/çekilen fotoğraf önce kırpma ekranına gider
+    var cropFor by remember { mutableStateOf<Pair<PhotoAngle, Uri>?>(null) }
     var showTips by remember { mutableStateOf(false) }
     var showAbout by remember { mutableStateOf(false) }
 
@@ -158,14 +160,14 @@ fun HomeScreen(
         ActivityResultContracts.PickVisualMedia()
     ) { uri ->
         val angle = pendingAngle
-        if (uri != null && angle != null) onPhotoSelected(angle, uri)
+        if (uri != null && angle != null) cropFor = angle to uri
     }
     val cameraLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.TakePicture()
     ) { success ->
         val angle = pendingAngle
         val uri = pendingCameraUri
-        if (success && angle != null && uri != null) onPhotoSelected(angle, uri)
+        if (success && angle != null && uri != null) cropFor = angle to uri
     }
 
     val allReady = PhotoAngle.entries.all { it in photos }
@@ -320,6 +322,13 @@ fun HomeScreen(
 
     if (showTips) {
         PhotoGuideDialog(onDismiss = { showTips = false })
+    }
+    cropFor?.let { (angle, uri) ->
+        CropDialog(
+            uri = uri,
+            onDone = { cropped -> cropFor = null; onPhotoSelected(angle, cropped) },
+            onSkip = { cropFor = null; onPhotoSelected(angle, uri) },
+        )
     }
 }
 
