@@ -33,18 +33,18 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-07c"                         # protokol: eğitim numarası
-OUT = WORK / "out_E07c"
-TURLER = "training/turler_E07b.txt"     # E-07 listesi - eski türlerle karışan/öğrenilemeyen 52 tür (e07b_cikarilan.txt)
-INIT = ("pc-egitim", "best_model.pt")   # E-07c: E-07b modelinden devam (düşük öğrenme hızıyla 2 tur)
-HEAD_EPOCHS, LR = 0, 3e-5              # E-07c: sınıflandırıcı turu yok, öğrenme hızı 1.5e-4 -> 3e-5
-TUR_TABLOSU = "training/species_E07.tsv"  # uygulamadaki tür tablosu + E-07 yeni türlerin kimlikleri
+EGITIM = "E-08"                          # protokol: eğitim numarası
+OUT = WORK / "out_E08"
+TURLER = "training/turler_E08.txt"      # E-07c modelindeki 1373 tür + E-08 yeni 323 tür (Avrupa ≥500 fotoğraf)
+INIT = ("pc-egitim", "best_model.pt")   # E-08: kabul edilen E-07c modelinden sıcak başlangıç
+HEAD_EPOCHS, LR = 1, 1.5e-4             # E-08: yeni sınıflar için 1 sınıflandırıcı turu, sonra tam ince ayar
+TUR_TABLOSU = "training/species_E08.tsv"  # uygulama tablosu + E-08 yeni türlerin kimlikleri
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 2, 60.0  # E-07c: 2 epoch, epoch başı tür tavanı 400
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 6, 60.0  # E-08: E-07b protokolü (sıcak başlangıç, 6 epoch x 400)
 DENEME = "--deneme" in sys.argv
 
 

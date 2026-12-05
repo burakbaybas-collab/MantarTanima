@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       deneme: {description: "Hız denemesi (tam eğitim yerine)", type: boolean, default: false}
-      dal: {description: "Aday dalı", default: "aday-E07c"}
+      dal: {description: "Aday dalı", default: "aday-E08"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
 
 permissions:
