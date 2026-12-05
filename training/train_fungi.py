@@ -428,7 +428,13 @@ def main():
     train_ds = datasets.ImageFolder(os.path.join(tmp, "train"), transform=train_tf, loader=safe_loader)
     val_ds = datasets.ImageFolder(os.path.join(tmp, "val"), transform=val_tf, loader=safe_loader)
     assert train_ds.classes == classes == val_ds.classes
-    workers = max(1, min(ncpu - 1, 12))
+    # Birden fazla GPU varsa: DataParallel (yığın her GPU'ya bölünür), yığın ve veri işçisi sayısı GPU sayısıyla çarpılır
+    NGPU = torch.cuda.device_count() if DEVICE.type == "cuda" else 0
+    net = nn.DataParallel(model) if NGPU > 1 else model
+    if NGPU > 1:
+        args.batch *= NGPU
+        print(f"{NGPU} GPU kullanılıyor (DataParallel), yığın: {args.batch}", flush=True)
+    workers = max(1, min(ncpu - 1, 12 * max(1, NGPU)))
     pin = DEVICE.type == "cuda"
     sampler = PerClassSampler(train_ds.targets, args.per_epoch, SEED) if args.per_epoch > 0 else None
     train_dl = DataLoader(train_ds, batch_size=args.batch, shuffle=sampler is None, sampler=sampler,
@@ -497,7 +503,7 @@ def main():
             x, y = x.to(DEVICE, non_blocking=True), y.to(DEVICE, non_blocking=True)
             opt.zero_grad(set_to_none=True)
             with torch.autocast(DEVICE.type, enabled=DEVICE.type == "cuda"):
-                loss = loss_fn(model(x), y)
+                loss = loss_fn(net(x), y)
             scaler.scale(loss).backward()
             scaler.step(opt)
             scaler.update()
@@ -517,7 +523,7 @@ def main():
                 print(f"\nHIZ DENEMESİ: {speed:.0f} foto/sn (tam eğitim aşaması)", flush=True)
                 print(f"Bir epoch ~{ep_min:.0f} dk; {args.max_epochs} epoch'luk eğitim ~{total_h:.1f} saat.", flush=True)
                 return
-        acc, _, _ = evaluate(model, val_dl, len(classes))
+        acc, _, _ = evaluate(net, val_dl, len(classes))
         dt = time.time() - t0
         print(f"Epoch {epoch + 1}/{args.max_epochs} ({'sınıflandırıcı' if phase == 'head' else 'tam ince ayar'}): "
               f"kayıp {run_loss / seen:.3f}, doğrulama %{acc * 100:.1f}, {dt / 60:.1f} dk", flush=True)

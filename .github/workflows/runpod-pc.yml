@@ -10,6 +10,7 @@ on:
       deneme: {description: "Hız denemesi (tam eğitim yerine)", type: boolean, default: false}
       dal: {description: "Aday dalı", default: "aday-E08"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
+      gpu_count: {description: "GPU sayısı (2 = DataParallel; bulunamazsa 1)", default: "2"}
 
 permissions:
   contents: write
@@ -47,11 +48,12 @@ jobs:
           export START_CMD="mkdir -p /work && curl -sSL https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/training/runpod_pc.sh -o /work/job.sh && bash /work/job.sh"
           export DEADLINE=$(( $(date +%s) + 335 * 60 ))
           export DENEME=${{ inputs.deneme && '1' || '0' }}
-          body() { python3 - "$1" "$2" <<'PY'
+          export GPU_COUNT=${{ inputs.gpu_count }}
+          body() { python3 - "$1" "$2" "${3:-1}" <<'PY'
           import json, os, sys
           print(json.dumps({"name": "fungilens-" + os.environ["GITHUB_RUN_ID"],
             "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404", "cloud": sys.argv[2],
-            "gpu": {"id": sys.argv[1], "count": 1, "minRamPerGpu": 32, "minVcpuCountPerGpu": 16, "minCudaVersion": "12.8"},
+            "gpu": {"id": sys.argv[1], "count": int(sys.argv[3]), "minRamPerGpu": 32, "minVcpuCountPerGpu": 16, "minCudaVersion": "12.8"},
             "disk": 220, "entrypoint": ["bash", "-c"], "cmd": [os.environ["START_CMD"]],
             "env": {k: os.environ[k] for k in ("RUN_TAG", "GH_TOKEN", "RP_KEY", "DEADLINE", "DENEME")} | {"REPO": os.environ["GITHUB_REPOSITORY"]}}))
           PY
@@ -59,14 +61,17 @@ jobs:
           GPUS=("NVIDIA GeForce RTX 4090" "NVIDIA GeForce RTX 5090" "NVIDIA L40S" "NVIDIA RTX 6000 Ada Generation" "NVIDIA RTX A6000" "NVIDIA A40")
           kill_pod() { curl -sS -X DELETE -H "Authorization: Bearer $RP_KEY" "https://api.runpod.io/v2/pods/$1" >/dev/null || true; }
           open_pod() {
-            for TRY in 1 2 3; do for CLOUD in COMMUNITY SECURE; do for GPU in "${GPUS[@]}"; do
+            for TRY in 1 2 3; do
+            # İlk iki denemede istenen GPU sayısı, sonra tek GPU'ya düş
+            N=$GPU_COUNT; [ $TRY -ge 3 ] && N=1
+            for CLOUD in COMMUNITY SECURE; do for GPU in "${GPUS[@]}"; do
               RESP=$(curl -sS -w '\n%{http_code}' -X POST https://api.runpod.io/v2/pods -H "Authorization: Bearer $RP_KEY" \
-                -H "Content-Type: application/json" --data "$(body "$GPU" $CLOUD)")
+                -H "Content-Type: application/json" --data "$(body "$GPU" $CLOUD $N)")
               CODE=$(echo "$RESP" | tail -n1); B=$(echo "$RESP" | sed '$d')
               echo "$CLOUD / $GPU: HTTP $CODE $(echo "$B" | head -c 150)"
               if [ "$CODE" = 200 ] || [ "$CODE" = 201 ]; then
                 POD_ID=$(echo "$B" | python3 -c "import sys,json; print(json.load(sys.stdin)['id'])")
-                echo "### Sunucu: $GPU ($CLOUD), $(echo "$B" | python3 -c "import sys,json; print(json.load(sys.stdin).get('costPerHr','?'))") USD/saat" | tee -a $GITHUB_STEP_SUMMARY
+                echo "### Sunucu: ${N}x $GPU ($CLOUD), $(echo "$B" | python3 -c "import sys,json; print(json.load(sys.stdin).get('costPerHr','?'))") USD/saat" | tee -a $GITHUB_STEP_SUMMARY
                 echo "$POD_ID" >> /tmp/podlar.txt; return 0; fi
               case "$CODE" in 401|403) echo "API anahtarı yetkisiz"; exit 1;; esac
             done; done; sleep 60; done
