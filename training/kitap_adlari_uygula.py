@@ -25,6 +25,16 @@ for l in L[1:]:
         if f[ti]!=yeni or f[oi]!=', '.join(diger): n+=1
         f[ti]=yeni; f[oi]=', '.join(diger)
     out.append('\t'.join(f))
+# istisnalar (kitap adı yerine yerleşik ad)
+import os
+EX='training/tr_adlari_istisna.tsv'
+if os.path.exists(EX):
+    ex={}
+    for l in open(EX,encoding='utf-8').read().splitlines()[1:]:
+        if l.strip(): i,a,d,_=l.split('\t'); ex[i]=(a,d)
+    for k,l in enumerate(out):
+        f=l.split('\t')
+        if f and f[0] in ex: f[ti],f[oi]=ex[f[0]]; out[k]='\t'.join(f)
 open(SP,'w',encoding='utf-8').write('\n'.join(out))
 eksik=set(kit)-seen
 print('güncellenen:',n,'| bulunamayan id:',sorted(eksik))
