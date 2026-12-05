@@ -53,8 +53,17 @@ jobs:
           rm -f training/data/*/_kaynaklar.csv.bak
           python training/shrink_images.py training/data
           for d in training/data/*/; do echo "$d: $(ls $d | wc -l)"; done
-          tar -cf veri-yama-${{ inputs.prefix }}-${{ matrix.shard }}.tar -C training data
+          # GitHub sürüm dosyası sınırı 2 GB: türleri iki pakete böl
+          B=veri-yama-${{ inputs.prefix }}-${{ matrix.shard }}
+          ls -d training/data/*/ | sed 's#training/##' > dirs.txt
+          N=$(wc -l < dirs.txt); H=$(( (N+1)/2 ))
+          head -n $H dirs.txt > d1.txt; tail -n +$((H+1)) dirs.txt > d2.txt
+          tar -cf ${B}a.tar -C training -T d1.txt
+          [ -s d2.txt ] && tar -cf ${B}b.tar -C training -T d2.txt
+          ls -la ${B}*.tar
       - name: Yükle
         run: |
-          for i in 1 2 3 4 5; do gh release upload "$DATA_TAG" veri-yama-${{ inputs.prefix }}-${{ matrix.shard }}.tar --clobber && exit 0; sleep 20; done
-          exit 1
+          for f in veri-yama-${{ inputs.prefix }}-${{ matrix.shard }}*.tar; do
+            ok=0; for i in 1 2 3 4 5; do gh release upload "$DATA_TAG" $f --clobber && { ok=1; break; }; sleep 20; done
+            [ $ok = 1 ] || exit 1
+          done
