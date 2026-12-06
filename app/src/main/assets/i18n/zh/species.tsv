@@ -1407,7 +1407,6 @@ alloclavaria_purpurea	紫色至淡紫色、细长不分枝的棒状子实体，�
 amanita_bisporigera	全体白色；离生白色菌褶，菌柄有膜质菌环，基部有囊状菌托。	Amanita virosa; Amanita verna; Agaricus属物种	夏季–秋季	栎、山毛榉和松树下	白色	含鹅膏毒素；6–24小时后出现症状，导致肝肾衰竭。烹煮不能破坏毒素。
 amanita_brunnescens	菌盖褐色；菌柄基部膨大且开裂，伤后变红褐色。	Amanita citrina; Amanita phalloides	夏季–秋季	阔叶林和针叶林	白色	被视为有毒。
 amanita_flavoconia	菌盖亮黄橙色，具黄色疣片；菌环和菌柄带黄色。	Amanita muscaria; Amanita frostiana	夏季–秋季	阔叶林和针叶林	白色	被视为有毒。
-amanita_junquillea	菌盖淡黄色，具白色鳞片；边缘有条纹，基部有菌托。	Amanita gemmata; Amanita citrina; Amanita muscaria	春季–夏季	松树和山毛榉林	白色	可能含蝇蕈醇和鹅膏蕈氨酸；引起神经系统中毒。
 annulohypoxylon_truncatum	坚硬的褐黑色半球形子座，顶部平截。	Hypoxylon fragiforme; Annulohypoxylon multiforme	全年	栎及其他阔叶树枯木	黑色	不可食。
 antrodiella_serpula	薄的奶油色至赭色半平伏菌盖；孔口极小。	Antrodiella semisupina	全年	阔叶树的枯枝	白色	生于木材上，无食用价值。
 arcyria_cinerea	微小的灰色有柄圆柱体，裂开后呈棉絮状网。	Arcyria pomiformis	夏季–秋季	腐木	—	黏菌（粘菌）；不可食用。
@@ -1469,7 +1468,6 @@ eutypa_spinosa	去皮木材上大片黑色、具刺状突起的壳层。	Eutypa�
 eutypella_quaternata	小群冲出树皮的黑色具短颈疱状体。	Diatrypella属物种	全年	死去的山毛榉细枝	无孢子印（子囊菌）	不可食。
 eutypella_sorbi	树皮上星状成群的黑色尖颈。	Diatrypella属物种	全年	花楸及其他阔叶树枯枝	无孢子印（子囊菌）	不可食。
 exidia_thuretiana	白色半透明、脑状弯曲的胶质团。	Exidia nucleata; Ascotremella faginea	秋季–冬季	死去的山毛榉细枝	白色	不可食。
-exidia_truncata	黑色胶质盘，顶部平截，下表面绒状。	Exidia glandulosa	全年	阔叶树的枯枝	白色	不可食。
 exidiopsis_effusa	枝条下方薄的灰紫色蜡质平伏层。	Exidia属物种	秋季–冬季	阔叶树的枯枝	白色	个体极小，无食用价值。
 fomitopsis_cajanderi	薄而硬的菌盖，上表面褐黑色，孔面玫瑰粉色。	Rhodofomes roseus	全年	死去的针叶树木材	带粉色	质地坚韧，不可食用。
 fomitopsis_spraguei	白灰色、边缘厚的坚硬垫状菌盖。	Fomitopsis pinicola	夏季–秋季	栎及其他阔叶树枯木	白色	质地坚韧，不可食用。
@@ -1483,7 +1481,6 @@ geoglossum_fallax	草地中小型黑色舌状棒，柄具鳞片。	Geoglossum um
 geoglossum_umbratile	草地中黑色舌状菌，头部扁平，柄光滑。	Geoglossum fallax	秋季	未施肥的老草地	无孢子印（子囊菌）	不可食。
 gloiothele_citrina	柠檬黄色蜡质薄平伏层。	Botryobasidium aureum	全年	腐木	白色	生于木材上，无食用价值。
 glutinoglossum_glutinosum	草地中小型黑色黏滑舌状棒。	Geoglossum属物种	秋季	未施肥的老草地	无孢子印（子囊菌）	不可食。
-gymnopilus_spectabilis	树桩上簇生的大型金橙色菌盖；有菌环，孢子印锈褐色。	Gymnopilus junonius; Armillaria属物种; Pholiota属物种	夏季–秋季	阔叶树桩	锈褐色	味苦；某些类型含致幻物质。
 helminthosphaeria_clavariarum	使白色珊瑚菌变成灰紫色至黑色的寄生菌。	Clavulina cristata	秋季	生于锁瑚菌上	无孢子印（子囊菌）	被寄生的蘑菇不可食用。
 hemitrichia_clavata	微小黄色短柄杯形孢子囊，溢出黄色丝网。	Hemitrichia calyculata; Trichia属物种	夏季–秋季	腐木	—	黏菌（粘菌）；不可食用。
 heterobasidion_parviporum	树基部不规则褐色菌盖，边缘和孔面白色。	Heterobasidion annosum; Fomitopsis pinicola	全年	云杉树干基部和根	白色	重要的森林病原菌，导致云杉根腐和干基腐。
@@ -1508,12 +1505,10 @@ imleria_pallida	菌盖淡奶油带粉色，孔面黄色；切开后菌肉微变�
 laccaria_ochropurpurea	个体大而粗壮；菌盖淡紫褐色，菌褶紫色稀疏，菌柄纤维状。	Laccaria amethystina; Cortinarius属物种	夏季–秋季	栎树下	白色–淡紫丁香色	被认为可食，但易与相似物种混淆；需经专家确认。
 lactarius_fluens	橄榄灰色菌盖，边缘较浅有环带；乳汁白色量多，干后变灰。	Lactarius blennius	夏季–秋季	山毛榉下	奶油色	味辛辣；辛辣的乳菇会引起胃肠中毒。
 lactarius_indigo	全体靛蓝色；切开流出蓝色乳汁，老后有绿色斑。	Lactarius属物种	夏季–秋季	栎和松树下	奶油色	被认为可食，但易与相似物种混淆；需经专家确认。
-lactarius_necator	菌盖黏，暗橄榄褐色；乳汁白色辛辣。（被视为与 L. turpis 同种。）	Lactarius turpis; Lactarius plumbeus	夏季–秋季	桦树下	奶油色	乳汁辛辣的乳菇属物种生食或处理不当会引起胃肠道中毒。
 lactarius_resimus	大型白色至奶油色菌盖，边缘内卷有毛；白色乳汁遇空气变黄。	Lactarius scrobiculatus; Lactarius torminosus	夏季–秋季	桦树下	奶油色	乳汁辛辣的乳菇属物种生食或处理不当会引起胃肠道中毒。
 leccinum_albostipitatum	菌盖橙红色；菌柄白色具白色鳞片；菌肉切开后变暗。	Leccinum aurantiacum; Leccinum versipelle	夏季–秋季	杨树下	褐色	必须彻底煮熟方可食用；未煮熟可能引起肠胃不适。
 lentinus_crinitus	薄的漏斗形褐色菌盖，被硬毛；菌褶白色密。	Lentinus属物种	全年	温暖地区的阔叶树枯木	白色	质地坚韧，不可食用。
 leocarpus_fragilis	有光泽的黄橙至褐色、卵形、短柄易碎孢子囊。	Physarum属物种	夏季–秋季	落叶层	—	黏菌（粘菌）；不可食用。
-lepista_personata	菌盖厚，淡米褐色；菌柄具明显紫色纤维条纹。（被视为与 Lepista saeva 同种。）	Lepista saeva; Lepista nuda; Cortinarius属物种	秋季–冬季	草地和林缘	粉奶油色	必须彻底煮熟方可食用；未煮熟可能引起肠胃不适。
 lycogala_epidendrum	腐木上豌豆大小粉红色小球，后变灰褐色；内部粉红色糊状。	Lycoperdon属物种	夏季–秋季	腐木	—	黏菌（粘菌）；不可食用。
 lyomyces_sambuci	接骨木枝上白色粉笔状、如石灰涂层的薄平伏层。	Hyphodontia属物种	全年	接骨木枝	白色	个体极小，无食用价值。
 macrolepiota_rhodosperma	菌盖大，具褐色鳞片；双层可移动菌环；菌柄有蛇皮纹。	Macrolepiota procera; Chlorophyllum属物种; Lepiota属物种	夏季–秋季	草地和林缘	粉奶油色	被认为可食，但易与相似物种混淆；需经专家确认。
