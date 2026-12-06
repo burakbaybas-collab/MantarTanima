@@ -100,7 +100,12 @@ def translate(a):
                     keep.append(w.split()[0]); return f"[{len(keep)}] species"
                 keep.append(w); return f"[{len(keep)}]"
             return w
-        return latin.sub(rep, s), keep
+        t = latin.sub(rep, s)
+        # Sayı ve aralıklar (6–24, 10 cm, 1,5) korunur: NLLB "6–24" -> "624" yapabiliyordu
+        def num(m):
+            keep.append(m.group(0)); return f"[{len(keep)}]"
+        t = re.sub(r"(?<![\[\w])\d+(?:[.,]\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?)?(?![\]\w])", num, t)
+        return t, keep
 
     out, B = {}, 16
     for s in segs:  # yalnızca Latince ad (ve noktalama) olan parçalar çevrilmez
@@ -155,7 +160,7 @@ def assemble(a):
             y = SPECIES[a.hedef].format(g=SP_RE.match(q).group(1))
         else:
             y = out.get(q, p)
-            if li >= 0 and col != "habitat":
+            if li >= 0 and (col != "habitat" or a.hedef in ("ru", "pl", "uk")):
                 for pat, r in FIX[a.hedef]:
                     y = re.sub(pat, r, y)
         return y
