@@ -202,6 +202,12 @@ private fun MainContent(
             isDemo = s.isDemo,
             onBack = vm::backToHome,
             onStartOver = vm::startOver,
+            infoCard = if (s.note != null) ({ com.burakbaybas.mantartanima.ui.AnswerNoteCard(s.note) }) else null,
+        )
+        is UiState.Question -> com.burakbaybas.mantartanima.ui.QuestionScreen(
+            s = s,
+            onAnswer = vm::answerQuestion,
+            onBack = vm::backToHome,
         )
         is UiState.NoMushroom -> ResultScreen(
             photos = photos,

@@ -1,2 +1,26 @@
-edible_id	poisonous_id	hint
-lepista_tarda	clitocybe_fragrans	Anason kokusu varsa yemeyin.
+edible_id	poisonous_id	hint	question	test_exempt
+lepista_tarda	clitocybe_fragrans	Anason kokusu varsa yemeyin.	Mantarda belirgin anason (rezene) kokusu var mı?	1
+agaricus_campestris	amanita_virosa	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+agaricus_arvensis	amanita_virosa	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+agaricus_bisporus	amanita_virosa	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+agaricus_bitorquis	amanita_virosa	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+agaricus_sylvicola	amanita_virosa	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+leucoagaricus_leucothites	amanita_virosa	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+agaricus_campestris	agaricus_xanthodermus	Kesince sararıp mürekkep kokan mantarı yemeyin.	Sap dibini kestiğinizde et hemen parlak krom sarısına dönüyor ve mürekkep (fenol) kokusu geliyor mu?	
+agaricus_arvensis	agaricus_xanthodermus	Kesince sararıp mürekkep kokan mantarı yemeyin.	Sap dibini kestiğinizde et hemen parlak krom sarısına dönüyor ve mürekkep (fenol) kokusu geliyor mu?	
+agaricus_bisporus	agaricus_xanthodermus	Kesince sararıp mürekkep kokan mantarı yemeyin.	Sap dibini kestiğinizde et hemen parlak krom sarısına dönüyor ve mürekkep (fenol) kokusu geliyor mu?	
+agaricus_bitorquis	agaricus_xanthodermus	Kesince sararıp mürekkep kokan mantarı yemeyin.	Sap dibini kestiğinizde et hemen parlak krom sarısına dönüyor ve mürekkep (fenol) kokusu geliyor mu?	
+agaricus_sylvicola	agaricus_xanthodermus	Kesince sararıp mürekkep kokan mantarı yemeyin.	Sap dibini kestiğinizde et hemen parlak krom sarısına dönüyor ve mürekkep (fenol) kokusu geliyor mu?	
+agaricus_augustus	agaricus_xanthodermus	Kesince sararıp mürekkep kokan mantarı yemeyin.	Sap dibini kestiğinizde et hemen parlak krom sarısına dönüyor ve mürekkep (fenol) kokusu geliyor mu?	
+calocybe_gambosa	amanita_verna	Sap dibinde torba gibi kese (volva) olan beyaz mantarları asla yemeyin.	Sapı topraktan bütün olarak çıkardığınızda dibinde torba gibi bir kese (volva) var mı?	
+calocybe_gambosa	entoloma_sinuatum	Spor izi pembe olan mantarı yemeyin.	Olgun lameller pembe mi, ya da spor izi pembe mi?	
+cantharellus_cibarius	omphalotus_olearius	Kütük veya kök üzerinde demet halinde çıkan turuncu mantarları yemeyin.	Mantarlar ağaç kütüğü ya da kökü üzerinde sık demetler halinde mi çıkıyor?	
+armillaria_mellea	galerina_marginata	Spor izi pas kahvesi olan küçük, kütükte çıkan mantarları yemeyin.	Spor izi pas kahvesi (turuncu-kahve) mi?	
+armillaria_ostoyae	galerina_marginata	Spor izi pas kahvesi olan küçük, kütükte çıkan mantarları yemeyin.	Spor izi pas kahvesi (turuncu-kahve) mi?	
+kuehneromyces_mutabilis	galerina_marginata	Halkanın altı pulsuz, gümüşi lifliyse yemeyin.	Sapın halkanın altında kalan kısmı pullu değil de ince gümüşi lifli mi?	
+hypholoma_capnoides	hypholoma_fasciculare	Lamelleri kükürt sarısı-yeşil olan demet mantarlarını yemeyin.	Lameller kükürt sarısı veya yeşilimsi mi?	
+marasmius_oreades	clitocybe_rivulosa	Sık, sapa inen lamelli beyaz çayır mantarlarını yemeyin.	Lameller sık ve sapa doğru iniyor mu (seyrek ve serbest değil)?	
+clitopilus_prunulus	clitocybe_dealbata	Spor izi beyaz olan beyaz mantarları yemeyin.	Spor izi beyaz mı (pembe değil)?	
+macrolepiota_procera	lepiota_brunneoincarnata	Şapkası 10 cm'den küçük pullu mantarları yemeyin.	Açılmış şapkanın çapı 10 cm'den küçük mü?	
+lepista_nuda	cortinarius_camphoratus	Örümcek ağı gibi perdesi ya da pas kahvesi spor izi olan mor mantarları yemeyin.	Gençken lamellerin önünde örümcek ağı gibi bir perde var mı, ya da spor izi pas kahvesi mi?	
+tricholoma_terreum	tricholoma_pardinum	İri, etli ve kalın pullu gri Tricholoma'ları yemeyin.	Şapka 8 cm'den büyük, etli ve üzerindeki pullar kalın mı?	

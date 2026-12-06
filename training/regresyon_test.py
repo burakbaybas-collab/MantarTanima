@@ -63,8 +63,8 @@ def main():
     danger = []
     deadly_miss = []
     edible = {"EDIBLE", "EDIBLE_WITH_CAUTION"}
-    # Uygulamanın her zaman uyardığı yenir–zehirli çiftler (assets/uyari_ciftleri.tsv) tehlikeli hata sayılmaz
-    uyari = {(r[0], r[1]) for r in tsv("app/src/main/assets/uyari_ciftleri.tsv")[1] if len(r) >= 2}
+    # Uygulamanın her zaman uyardığı ve soru sorduğu, test_exempt=1 işaretli yenir–zehirli çiftler tehlikeli hata sayılmaz
+    uyari = {(r[0], r[1]) for r in tsv("app/src/main/assets/uyari_ciftleri.tsv")[1] if len(r) >= 5 and r[4] == "1"}
     uyarili = []
     for k, (sp, files) in enumerate(sorted(photos.items())):
         ps = [probs(f) for f in files]

@@ -55,6 +55,9 @@ data class SpeciesDetails(
     val syndrome: Syndrome?,
 )
 
+/** Yenir tür sonuç çıktığında zehirli eşini ayırmak için kullanıcıya sorulan soru; "Evet" zehirli eşi gösterir. */
+data class PairQuestion(val edibleId: String, val poisonousId: String, val question: String)
+
 object SpeciesCatalog {
     private var byId: Map<String, Species> = emptyMap()
 
@@ -64,6 +67,10 @@ object SpeciesCatalog {
      * aynı dosyayı okur. Değer: zehirli tür kimliği -> ayırt edici ipucu (Türkçe anahtar, ui.tsv'de çevrili).
      */
     var warningPairs: Map<String, List<Pair<String, String>>> = emptyMap()
+        private set
+
+    /** Sonuçtan önce sorulacak ayırt edici sorular (Evet = zehirli eşin özelliği), yenir tür kimliğine göre. */
+    var pairQuestions: Map<String, List<PairQuestion>> = emptyMap()
         private set
 
     val all: List<Species> get() = byId.values.sortedBy { it.latinName }
@@ -104,9 +111,11 @@ object SpeciesCatalog {
                 .associateBy { it.id }
         }
         if (I18n.lang != "tr") byId = localized(context, I18n.lang, byId)
-        warningPairs = readTsv(context, "uyari_ciftleri.tsv")
-            .filter { it.size >= 2 }
-            .groupBy({ it[0].trim() }, { it[1].trim() to it.getOrElse(2) { "" }.trim() })
+        val pairRows = readTsv(context, "uyari_ciftleri.tsv").filter { it.size >= 2 }
+        warningPairs = pairRows.groupBy({ it[0].trim() }, { it[1].trim() to it.getOrElse(2) { "" }.trim() })
+        pairQuestions = pairRows.filter { it.getOrElse(3) { "" }.isNotBlank() }
+            .map { PairQuestion(it[0].trim(), it[1].trim(), it[3].trim()) }
+            .groupBy { it.edibleId }
     }
 
     /**

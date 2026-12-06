@@ -39,7 +39,13 @@ sealed interface UiState {
     data object Home : UiState
     /** [found]: tarama sonunda gösterilecek bulunan tür (sonuç sayfasına geçmeden hemen önce). */
     data class Analyzing(val found: String? = null) : UiState
-    data class Result(val predictions: List<Prediction>, val isDemo: Boolean) : UiState
+    data class Result(val predictions: List<Prediction>, val isDemo: Boolean, val note: String? = null) : UiState
+
+    /** Fotoğrafta ayırt edilemeyen zehirli eş için sonuçtan önce sorulan soru (assets/uyari_ciftleri.tsv). */
+    data class Question(
+        val predictions: List<Prediction>, val isDemo: Boolean,
+        val questions: List<com.burakbaybas.mantartanima.data.PairQuestion>, val index: Int = 0,
+    ) : UiState
 
     /** Fotoğraflar farklı mantarlara ait görünüyor; her fotoğrafın kendi tahmini gösterilir. */
     data class Mismatch(val guesses: List<Prediction>) : UiState
@@ -164,15 +170,19 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         UiState.Mismatch(classifier.lastPhotoGuesses)
                     } else {
                         if (!classifier.isDemo && predictions.isNotEmpty()) saveToHistory(predictions, uris, bitmaps)
-                        UiState.Result(predictions, classifier.isDemo)
+                        withQuestions(UiState.Result(predictions, classifier.isDemo))
                     }
                 }
                 // Tarama ekranı en az ~4 sn görünsün
                 val wait = MIN_SCAN_MS - (android.os.SystemClock.elapsedRealtime() - t0)
                 if (wait > 0) kotlinx.coroutines.delay(wait)
                 // Bulunan türü tarama ekranında kısaca göster, sonra sonuca geç
-                val top = (result as? UiState.Result)?.predictions?.firstOrNull()
-                if (top != null && !result.isDemo && top.confidence >= 0.25f) {
+                val top = when (result) {
+                    is UiState.Result -> result.predictions.firstOrNull()?.takeIf { !result.isDemo }
+                    is UiState.Question -> result.predictions.firstOrNull()?.takeIf { !result.isDemo }
+                    else -> null
+                }
+                if (top != null && top.confidence >= 0.25f) {
                     _state.value = UiState.Analyzing(found = top.label)
                     kotlinx.coroutines.delay(1600)
                 }
@@ -186,7 +196,38 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** "Mantar algılanamadı" ekranında kullanıcı yine de tür tahminini görmek isterse. */
     fun showAnyway() {
         val s = _state.value as? UiState.NoMushroom ?: return
-        if (s.predictions.isNotEmpty()) _state.value = UiState.Result(s.predictions, false)
+        if (s.predictions.isNotEmpty()) _state.value = withQuestions(UiState.Result(s.predictions, false))
+    }
+
+    /** En olası tür, fotoğrafta zehirli eşinden ayrılamayan bir yenir türse sonuçtan önce soru sorulur. */
+    private fun withQuestions(r: UiState.Result): UiState {
+        val top = r.predictions.firstOrNull() ?: return r
+        val qs = SpeciesCatalog.pairQuestions[top.label].orEmpty()
+            .filter { SpeciesCatalog.find(it.poisonousId) != null }
+        return if (qs.isEmpty()) r else UiState.Question(r.predictions, r.isDemo, qs)
+    }
+
+    /** Soru cevabı: 0 = Evet (zehirli eşin özelliği var), 1 = Hayır, 2 = Emin değilim / atla. */
+    fun answerQuestion(answer: Int) {
+        val s = _state.value as? UiState.Question ?: return
+        val q = s.questions[s.index]
+        val poison = SpeciesCatalog.find(q.poisonousId)
+        when (answer) {
+            0 -> {
+                val conf = s.predictions.firstOrNull()?.confidence ?: 1f
+                val preds = listOf(Prediction(q.poisonousId, conf)) + s.predictions.filter { it.label != q.poisonousId }
+                _state.value = UiState.Result(preds.take(3), s.isDemo,
+                    t("Cevabınıza göre sonuç zehirli {0} olarak değiştirildi. Bu mantarı yemeyin.", poison?.displayName ?: q.poisonousId))
+            }
+            1 -> if (s.index + 1 < s.questions.size) {
+                _state.value = s.copy(index = s.index + 1)
+            } else {
+                _state.value = UiState.Result(s.predictions, s.isDemo,
+                    t("Cevabınız \"Hayır\" olsa da zehirli {0} ile karışma olasılığı tamamen ortadan kalkmaz. Yemeden önce mutlaka bir uzmana doğrulatın.",
+                        s.questions.mapNotNull { SpeciesCatalog.find(it.poisonousId)?.displayName }.distinct().joinToString(", ")))
+            }
+            else -> _state.value = UiState.Result(s.predictions, s.isDemo)
+        }
     }
 
     /** Sonuçtan ana sayfaya döner; fotoğraflar korunur. */
