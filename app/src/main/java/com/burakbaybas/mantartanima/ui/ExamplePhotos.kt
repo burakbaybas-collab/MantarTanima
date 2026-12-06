@@ -13,6 +13,7 @@ import com.burakbaybas.mantartanima.data.Species
 import com.burakbaybas.mantartanima.data.SpeciesCatalog
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.size
@@ -230,12 +231,16 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
             ExampleCatalog.forSpecies(context, sp.id).map { sp.latinName to credit(it) }
         }
     }
-    Dialog(onDismissRequest = onDismiss) {
-        Column(Modifier.clip(RoundedCornerShape(18.dp)).background(Color.White).padding(16.dp)) {
+    // Pencere boyutu sabit: içerik kaydırıldıkça satır uzunluğuna göre büyüyüp küçülmez
+    Dialog(onDismissRequest = onDismiss, properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
+        Column(
+            Modifier.fillMaxWidth(0.92f).fillMaxHeight(0.86f)
+                .clip(RoundedCornerShape(18.dp)).background(Color.White).padding(16.dp)
+        ) {
             Text(t("Kaynaklar ve lisanslar"), fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
             Spacer(Modifier.height(8.dp))
             // Başlıktaki açıklamalar da listeyle birlikte kayar; böylece fotoğraf listesi dar bir alana sıkışmaz
-            LazyColumn(Modifier.weight(1f, fill = false)) {
+            LazyColumn(Modifier.weight(1f).fillMaxWidth()) {
                 item { Column {
                     if (com.burakbaybas.mantartanima.data.I18n.lang == "tr") {  // Türkçe adların kaynağı yalnızca Türkçede gösterilir
                         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp)) {
