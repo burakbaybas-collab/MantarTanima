@@ -58,7 +58,7 @@ fun QuestionScreen(s: UiState.Question, onAnswer: (Int) -> Unit, onBack: () -> U
         containerColor = Color(0xFFFDFBF7),
         topBar = {
             TopAppBar(
-                title = { Text(t("Önce bir soru"), fontWeight = FontWeight.Bold) },
+                title = { Text(t("Güvenlik Kontrolü"), fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = t("Geri"))
