@@ -30,6 +30,14 @@ android {
         }
     }
 
+    // Örnek fotoğraflar ornekler_pack modülünde. Play paketi (AAB, -PassetPack) bunları ayrı varlık paketi
+    // olarak taşır; doğrudan APK derlemelerinde aynı klasör uygulamanın assets'ine eklenir.
+    if (project.hasProperty("assetPack")) {
+        assetPacks += listOf(":ornekler_pack")
+    } else {
+        sourceSets["main"].assets.srcDir("../ornekler_pack/src/main/assets")
+    }
+
     buildTypes {
         release {
             if (uploadStore != null) signingConfig = signingConfigs.getByName("upload")

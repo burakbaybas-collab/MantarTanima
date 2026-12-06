@@ -28,7 +28,7 @@ res = []
 for k, (sid, fn, *_r) in enumerate(rows):
     if sid not in index:
         continue
-    img = Image.open(f"{A}/examples/{fn}").convert("RGB")
+    img = Image.open(f"ornekler_pack/src/main/assets/examples/{fn}").convert("RGB")
     w, h = img.size; s = int(w * 0.5)
     grid = {}
     for gy, fy in enumerate((0, 0.5, 1)):

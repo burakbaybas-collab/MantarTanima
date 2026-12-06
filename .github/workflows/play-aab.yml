@@ -30,7 +30,7 @@ jobs:
           export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.jks"
           export VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
           chmod +x gradlew
-          ./gradlew testDebugUnitTest bundleRelease --stacktrace
+          ./gradlew testDebugUnitTest bundleRelease -PassetPack --stacktrace
           cp app/build/outputs/bundle/release/app-release.aab FungiLens.aab
           rm -f "$RUNNER_TEMP/upload.jks"
           ls -la FungiLens.aab

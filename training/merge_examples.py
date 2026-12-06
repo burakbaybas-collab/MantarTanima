@@ -23,7 +23,7 @@ for pk in sorted(os.listdir(src)):
         if sid not in best or prio > best[sid][0]:
             best[sid] = (prio, pk, rows)
 
-out_dir = os.path.join(assets, "examples")
+out_dir = os.environ.get("ORNEK_DIR", "ornekler_pack/src/main/assets/examples")  # fotoğraflar ayrı varlık paketinde
 lines = []
 if add:
     with open(os.path.join(assets, "examples.tsv"), encoding="utf-8") as f:

@@ -39,7 +39,7 @@ def main():
     photos = collections.defaultdict(list)
     for r in ex:
         if r[0] in idx:
-            photos[r[0]].append(f"{A}/examples/{r[1]}")
+            photos[r[0]].append(f"ornekler_pack/src/main/assets/examples/{r[1]}")
 
     it = Interpreter(model_path=f"{A}/model.tflite", num_threads=os.cpu_count() or 2)
     it.allocate_tensors()

@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "MantarTanima"
 include(":app")
+include(":ornekler_pack")
