@@ -79,7 +79,7 @@ jobs:
           }
           START=$(date +%s)
           for ATTEMPT in 1 2 3; do
-            open_pod; RESULT=""
+            open_pod; RESULT=""; POD_START=$(date +%s)
             while true; do
               sleep 120
               A=$(gh release view "$RUN_TAG" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' | tr '\n' ' ')
@@ -87,6 +87,9 @@ jobs:
               echo "$E dk | $A"
               case "$A" in *ilerleme.log*) gh release download "$RUN_TAG" -R "$GITHUB_REPOSITORY" -p ilerleme.log -D /tmp --clobber >/dev/null 2>&1 && tail -n 2 /tmp/ilerleme.log | sed 's/^/    > /';; esac
               case "$A" in *basarili.txt*) RESULT=ok; break;; *hata.txt*) RESULT=hata; break;; *gpuyok.txt*) RESULT=gpuyok; break;; esac
+              # Sunucu açıldı ama kapsayıcı başlamadıysa (ör. "not enough GPUs free") 20 dk içinde hiç dosya gelmez: başka sunucu dene
+              if [ -z "$(echo $A | tr -d ' ')" ] && [ $(( ($(date +%s) - POD_START) / 60 )) -ge 20 ]; then
+                echo "Sunucu 20 dk içinde başlamadı; kapatılıp başka sunucu deneniyor"; RESULT=gpuyok; break; fi
               [ $E -gt 345 ] && { RESULT=sure; break; }
             done
             [ "$RESULT" != gpuyok ] && break
