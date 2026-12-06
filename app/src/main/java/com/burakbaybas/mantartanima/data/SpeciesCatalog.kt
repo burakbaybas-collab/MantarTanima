@@ -58,6 +58,14 @@ data class SpeciesDetails(
 object SpeciesCatalog {
     private var byId: Map<String, Species> = emptyMap()
 
+    /**
+     * Zorunlu uyarı çiftleri (assets/uyari_ciftleri.tsv): fotoğrafta neredeyse ayırt edilemeyen yenir–zehirli
+     * çiftler. Yenir tür sonuç çıktığında zehirli eşi her zaman uyarı olarak gösterilir. Regresyon testi de
+     * aynı dosyayı okur. Değer: zehirli tür kimliği -> ayırt edici ipucu (Türkçe anahtar, ui.tsv'de çevrili).
+     */
+    var warningPairs: Map<String, List<Pair<String, String>>> = emptyMap()
+        private set
+
     val all: List<Species> get() = byId.values.sortedBy { it.latinName }
 
     private var loadedLang = ""
@@ -96,6 +104,9 @@ object SpeciesCatalog {
                 .associateBy { it.id }
         }
         if (I18n.lang != "tr") byId = localized(context, I18n.lang, byId)
+        warningPairs = readTsv(context, "uyari_ciftleri.tsv")
+            .filter { it.size >= 2 }
+            .groupBy({ it[0].trim() }, { it[1].trim() to it.getOrElse(2) { "" }.trim() })
     }
 
     /**

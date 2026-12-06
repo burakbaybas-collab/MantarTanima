@@ -580,7 +580,11 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
     val name = sp?.displayName ?: top.label
     val others = shown.drop(1).mapNotNull { SpeciesCatalog.find(it.label) }
     val deadlyOthers = others.filter { it.edibility == Edibility.DEADLY }
-    val poisonOthers = others.filter { it.edibility == Edibility.POISONOUS }
+    // Zorunlu uyarı çiftleri: model emin olsa bile fotoğraftan ayrılamayan zehirli eş her zaman gösterilir
+    val pairs = SpeciesCatalog.warningPairs[top.label].orEmpty()
+    val poisonOthers = (others.filter { it.edibility == Edibility.POISONOUS } +
+        pairs.mapNotNull { SpeciesCatalog.find(it.first) }).distinctBy { it.id }
+    val pairHints = pairs.map { it.second }.filter { it.isNotBlank() }.joinToString(" ") { t(it) }
     val low = top.confidence < LOW_CONFIDENCE
     val veryLow = top.confidence < VERY_LOW_CONFIDENCE
     val e = sp?.edibility
@@ -624,6 +628,7 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
             V(
                 if (e == Edibility.EDIBLE) t("YENİR") else t("DİKKATLE YENİR"),
                 (if (poisonOthers.isNotEmpty()) t("Zehirli {0} ile karışabilir. ", poisonOthers.joinToString(", ") { it.displayName }) else "") +
+                    (if (pairHints.isNotEmpty()) "$pairHints " else "") +
                     t("Yemeden önce mutlaka bir uzmana doğrulatın."),
                 x, st(x).color, st(x).background, st(x).border)
         }

@@ -63,6 +63,9 @@ def main():
     danger = []
     deadly_miss = []
     edible = {"EDIBLE", "EDIBLE_WITH_CAUTION"}
+    # Uygulamanın her zaman uyardığı yenir–zehirli çiftler (assets/uyari_ciftleri.tsv) tehlikeli hata sayılmaz
+    uyari = {(r[0], r[1]) for r in tsv("app/src/main/assets/uyari_ciftleri.tsv")[1] if len(r) >= 2}
+    uyarili = []
     for k, (sp, files) in enumerate(sorted(photos.items())):
         ps = [probs(f) for f in files]
         t = idx[sp]
@@ -73,6 +76,9 @@ def main():
             top3 += t in order[:3]
             g = labels[order[0]]
             if edib.get(sp) in ("POISONOUS", "DEADLY") and edib.get(g) in edible and p[order[0]] >= LOW_CONFIDENCE:
+                if (g, sp) in uyari:
+                    uyarili.append(f"{os.path.basename(f)}: {sp} -> {g} %{100 * p[order[0]]:.0f} (uygulama uyarıyor)")
+                    continue
                 danger.append(f"{os.path.basename(f)}: {sp} ({edib[sp]}) -> {g} ({edib[g]}) %{100 * p[order[0]]:.0f}")
         g = np.exp(np.mean([np.log(np.clip(p, 1e-9, None)) for p in ps], axis=0))
         g /= g.sum()
@@ -93,6 +99,7 @@ def main():
     }
     rapor = [f"Model regresyon testi: {len(photos)} tür, {n1} fotoğraf (girdi {W}x{H}, T={T})", json.dumps(sonuc, ensure_ascii=False)]
     rapor += ["", f"Zehirli/ölümcül türü >=%60 güvenle yenebilir sanan fotoğraflar ({len(danger)}):"] + danger
+    rapor += ["", f"Zorunlu uyarı çiftine düşen fotoğraflar ({len(uyarili)}):"] + uyarili
     rapor += ["", f"Birleşik sonuçta ilk 3'e giremeyen ölümcül türler ({len(deadly_miss)}):"] + deadly_miss
 
     if not os.path.exists(ESIK):
