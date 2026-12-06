@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       eski: {description: "Eski modelin commit'i", default: "56578b3"}
+      klasor: {description: "Fotoğraf klasörü", default: "training/dene"}
 jobs:
   d:
     runs-on: ubuntu-latest
@@ -14,5 +15,5 @@ jobs:
       - run: pip install -q ai-edge-litert pillow numpy
       - run: |
           mkdir eski && for f in model.tflite labels.txt temperature.txt; do git show ${{ inputs.eski }}:app/src/main/assets/$f > eski/$f; done
-          python training/foto_dene.py app/src/main/assets "YENİ (E-06)"
-          python training/foto_dene.py eski "ESKİ (E-04)"
+          python training/foto_dene.py app/src/main/assets "YENİ" ${{ inputs.klasor }}
+          python training/foto_dene.py eski "ESKİ" ${{ inputs.klasor }}

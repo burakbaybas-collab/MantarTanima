@@ -12,7 +12,7 @@ i, o = it.get_input_details()[0], it.get_output_details()[0]
 _, h, w, _ = i["shape"]
 P = []
 print(f"===== {ad} ({len(labels)} tür, T={T})")
-for f in sorted(glob.glob("training/dene/*.jpg")):
+for f in sorted(glob.glob((sys.argv[3] if len(sys.argv) > 3 else "training/dene") + "/*.jpg")):
     x = np.asarray(Image.open(f).convert("RGB").resize((w, h), Image.BILINEAR), np.float32)[None] / 255
     it.set_tensor(i["index"], x); it.invoke()
     v = it.get_tensor(o["index"])[0].astype(np.float64)
