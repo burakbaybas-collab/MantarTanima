@@ -340,6 +340,9 @@ def main():
     ap.add_argument("--lr", type=float, default=1.5e-4, help="Tam ince ayar öğrenme hızı")
     ap.add_argument("--calibrate-only", action="store_true", help="Eğitme; --init modelinin sıcaklığını ölç")
     ap.add_argument("--init", default="", help="Eğitilmiş bir modelden (best_model.pt) başla, ör. çözünürlük artırırken")
+    ap.add_argument("--danger-penalty", type=float, default=0.0,
+                    help="Zehirli/ölümcül fotoğrafta yenebilir türlere verilen toplam olasılığa ek ceza (0 = kapalı)")
+    ap.add_argument("--danger-boost", default="", help="Ağırlığı 3 katına çıkarılacak zehirli türler (virgülle)")
     ap.add_argument("--no-export", action="store_true",
                     help="TFLite dışa aktarmayı atla (GPU sunucusunda; dışa aktarma export_model.py ile yapılır)")
     args = ap.parse_args()
@@ -455,7 +458,25 @@ def main():
 
     total = sum(counts.values())
     weights = torch.tensor([total / (len(classes) * counts[c]) for c in classes], dtype=torch.float32)
-    loss_fn = nn.CrossEntropyLoss(weight=weights.to(DEVICE), label_smoothing=0.1)
+    for sid in filter(None, args.danger_boost.split(",")):
+        if sid in classes:
+            weights[classes.index(sid)] *= 3.0
+            print(f"Tehlike ağırlığı x3: {sid}", flush=True)
+    ce = nn.CrossEntropyLoss(weight=weights.to(DEVICE), label_smoothing=0.1)
+    with open(args.species, encoding="utf-8") as f:
+        edib = {r["id"]: (r.get("edibility") or "") for r in csv.DictReader(f, delimiter="\t")}
+    tox_m = torch.tensor([edib.get(c) in ("POISONOUS", "DEADLY") for c in classes], dtype=torch.float32, device=DEVICE)
+    edi_m = torch.tensor([edib.get(c) in ("EDIBLE", "EDIBLE_WITH_CAUTION") for c in classes], dtype=torch.float32, device=DEVICE)
+    if args.danger_penalty > 0:
+        print(f"Tehlike cezası {args.danger_penalty}: {int(tox_m.sum())} zehirli, {int(edi_m.sum())} yenebilir tür", flush=True)
+
+    def loss_fn(logits, y):
+        loss = ce(logits, y)
+        if args.danger_penalty > 0:
+            pe = (torch.softmax(logits.float(), 1) * edi_m).sum(1).clamp(max=1 - 1e-4)
+            t = tox_m[y]
+            loss = loss + args.danger_penalty * (t * -torch.log1p(-pe)).sum() / t.sum().clamp(min=1)
+        return loss
 
     def make_opt(phase):
         head = phase == "head"

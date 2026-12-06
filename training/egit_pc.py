@@ -33,18 +33,20 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-08b"
+EGITIM = "E-08c"
 OUT = WORK / "out_E08"
 TURLER = "training/turler_E08.txt"      # E-07c'deki 1373 tür + E-08 yeni türler (eş anlamlılar ve mikrofunguslar çıkarıldı: e08_cikarilan.txt)
+TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
+TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum"  # regresyonda yenebilir sanılan zehirliler
 INIT = ("pc-egitim", "best_model.pt")   # E-08: kabul edilen E-07c modelinden sıcak başlangıç
-HEAD_EPOCHS, LR = 0, 3e-5              # E-08b: E-08 (son katman eğitilmiş) üzerine düşük hızla ince ayar; 1.5e-4 doğruluğu düşürdü
+HEAD_EPOCHS, LR = 0, 2e-5              # E-08b: E-08 (son katman eğitilmiş) üzerine düşük hızla ince ayar; 1.5e-4 doğruluğu düşürdü
 TUR_TABLOSU = "training/species_E08.tsv"  # uygulama tablosu + E-08 yeni türlerin kimlikleri
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 5, 60.0  # E-08: E-07b protokolü (sıcak başlangıç, 6 epoch x 400)
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 2, 60.0  # E-08: E-07b protokolü (sıcak başlangıç, 6 epoch x 400)
 DENEME = "--deneme" in sys.argv
 
 
@@ -245,7 +247,7 @@ def step_train():
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
-        "--limit-per-class", str(PER_SPECIES), "--head-epochs", str(HEAD_EPOCHS), "--lr", str(LR),
+        "--limit-per-class", str(PER_SPECIES), "--head-epochs", str(HEAD_EPOCHS), "--lr", str(LR), "--danger-penalty", str(TEHLIKE_CEZA), "--danger-boost", TEHLIKE_TURLER,
         "--max-epochs", str(EPOCHS), "--patience", "3", "--hours", f"{hours:.2f}", "--per-epoch", str(PER_EPOCH),
         "--out", str(OUT), "--report", str(OUT / "rapor_fungi.md"), "--ckpt", str(ckpt),
         "--final", "--no-export",
