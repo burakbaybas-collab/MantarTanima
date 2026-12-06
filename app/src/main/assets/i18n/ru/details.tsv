@@ -1,0 +1,312 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	Крышка оливково-зеленая, желтовато-зелёная или бледная; тонко радиально волокнистые§Кисти белые, не прикрепленные к стеблю (свободные)§Висящее белое мембранное кольцо на верхнем стебле§База в виде лампочки, завернутая в белую волву§Под лиственничными деревьями, такими как дуб, бук и каштан	Agaricus campestris|В Agaricus the пластинки розовые, затем шоколадно-коричневые; нет вольвы у основания ножка§Russula virescens|Russula has без кольца и без вольвы; стебель лопнет как мел§Amanita caesarea|У гриба Цезаря пластинки и стебель жёлтые.; в смертельной шапке они белые	В молодости падает в обморок.; сладкий, гнилый запах картофеля с возрастом	Никогда не пробуйте	Не меняется	AMATOKSIN
+amanita_verna	Весь гриб белый (крышка, пластинки, стебель)§Кисти белые и свободные§Белое мембранное кольцо на стебле (может отпадать у старых экземпляров)§Белая вольва у основания ножка; Он может остаться в почве, так что выкопайте его.§Весной и ранним летом, под дубом	Agaricus campestris|Agaricus has розово-коричневые пластинки, без вольвы и растет на лугах§Calocybe gambosa|У гриба Святого Георгия нет кольца и волвы.; Кисти переполненные и сливочные.; сильный мукомольный запах§Leucoagaricus leucothites Леукогарик леукотиты|Никакой Волвы.; кольцо движется вдоль ножка; в основном на лугах осенью	Слабый, невыраженный	Никогда не пробуйте	Не меняется (не желтеет от гидроксида калия)	AMATOKSIN
+amanita_virosa	Полностью белый; Молодая шапка заостренная, колокольниковая§Поверхность ножка чешуйчатая, волокнистая§Разорванное, нерегулярное белое кольцо§Белая вольва у основания ножка§Деревья пихты, сосны и бука на кислых почвах	Agaricus arvensis|У лошадиного гриба розово-коричневые пластинки, нет вольвы и пахнет анисом.§Agaricus silvicola|Гильзы превращаются из белых в коричневые, нет вольвы, пахнет анисом	Слабый, неприятный	Никогда не пробуйте	Шляпка желтеет от гидроксида калия	AMATOKSIN
+amanita_muscaria	Красная или оранжевая шапка с белыми бородавками (дождь может смыть их)§Белые пластинки и ножка§Белое кольцо на стебле§База луковистого ножка с кольцами белых бородавок	Amanita caesarea|У гриба Цезаря желтые пластинки и стебель, вся белая вольва у основания и без бородавок на крышке	Невыраженный	Никогда не пробуйте	Не меняется	PANTERIN
+amanita_pantherina	Капочка коричневая с белыми бородавками§Линейная граница верхней границы§Белое кольцо на стебле, не полосатое§База луковистого ствола с отличительным обрамленным ошейником	Amanita rubescens|В красном цвете кожа и раны становятся розово-красными .; Кольцо полосатое.; бородавки серые§Macrolepiota procera|Зонтик имеет стебель в форме кожи змеи, подвижное кольцо и без вольвы у основания	Запах редьки	Никогда не пробуйте	Не меняется (не краснеет)	PANTERIN
+amanita_caesarea	Покрышка оранжево-красная, без бородавок, полосатый край§Кисти и стебель жёлтые§Желтое кольцо на стебле§Большая белая вольва у основания§Лето–осень; Под дубом и каштаном	Amanita muscaria|Белые бородавки на крышке, белых пластинки и стебле; ядовитый§Amanita phalloides|Похожие на яйцеклетку; белый и зеленоватый внутри, когда разрезан; смертельно опасный	Приятный	Слегка сладкий	Не меняется	
+amanita_rubescens	Крышка розово-коричневая с сероватыми бородавками§Плоть и раны становятся розово-красными .§Верхняя сторона кольцевой полоски§Основание ножка луковичное, вольва невыраженная	Amanita pantherina|Не краснеет, бородавки чисто белые, кольцо не полосатое; ядовитый	Слабый	Ядовитые сырые; должны быть приготовлены	Срезы и повреждения розовеют–краснеют	
+amanita_proxima						PROXIMA
+agaricus_campestris	Покрышка белая, шелковистая§Рыжие пластинки в молодости, позже шоколадно-коричневые§Тонкое кольцо на стебле§Никакой Волвы на базе.§В лугах и пастбищах	Amanita verna / вирусоза|Гильзы всегда остаются белыми .; volva на базе; смертельно опасный§Agaricus xanthodermus|Основа ножка становится хром-желтой при резке, пахнет чернилом/фенолом; ядовитый	Приятный, грибной	Мягкий	Не меняется или слегка розовеет	
+agaricus_arvensis	Покрышка белая, желтоватая при прикосновении§Жалюзи серовато-розовые, позже темно-коричневые§Двойное кольцо на стебле, похожее на зубчатое колесо§Запах аниса	Agaricus xanthodermus|Основание ножка становится хром-желтым при резке, запах чернил; ядовитый§Amanita virosa|Белые пластинки, вольва у основания; смертельно опасный	Анис / миндаль	Приятный	При касании слегка желтеет (кроме основания)	
+agaricus_xanthodermus	Покрышка белая, сразу желтеет при прикосновении§Основание ножка становится ярко-хромовым желтым при резке§Запах чернил или фенола	Agaricus arvensis|Запах аниса; основание ножка не желтеет при резке	Чернила, фенол (сильнее при нагревании)	Никогда не пробуйте	Основание ножки становится хромово-жёлтым	GI
+macrolepiota_procera	Большая шапка (1030 см) с темной центральной выпуклостью и коричневыми чешуями§Длинный стебель с коричневым рисунком змеиной кожи§Толстое двойное кольцо, которое можно перемещать вдоль ножка§Никакой Волвы на базе.	Lepiota brunneoincarnata|Маленький (25 см), без кольца; смертельно опасный§Chlorophyllum molybdites|Зеленоватый отпечаток споры, старые пластинки становятся зеленоватыми; ядовитый§Amanita pantherina|Ожерелье с луковичной оболочкой у основания, белые бородавки на крышке, фиксированное кольцо; ядовитый	Ореховый	Ореховый	Не меняется	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	Небольшая шапка (25 см), покрытая розово-коричневыми чешуями§Нет четкого кольца на стебле.; Вместо этого - чешуйчатая полоска.§Кисти белые и свободные§Нет вольвы у основания ножка.§газоны, парки, сады и края лесов	Macrolepiota procera|Зонтик очень большой (1030 см), с толстым подвижным кольцом и узором змеиной кожи на стебле§Marasmius oreades|У этого гриба нет чешуи, отдалённые пластинки и жесткий, гибкий стебель.	Фруктовый, приятный	Никогда не пробуйте	Не меняется	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	Капочка коричневая, как хлебная корочка.§Поры вместо пластинки внизу; белый, когда молодой, позже желтовато-зеленый§Толстый стебель с белой сеткой в верхней части§Мясо остается белым, когда разрезают.	Tylopilus felleus|Поры становятся розовыми, тёмно-коричневая сетка на стебле; очень горько§Rubroboletus satanas|Красные поры, красная сетка на стебле, превращается в синий, когда резать; ядовитый	Приятный, грибной	Ореховый, сладковатый	Не меняется	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	Яичный желток желтого до оранжевого цвета§Толстые, раздвоенные хребты, идущие вниз по стеблю вместо пластинки§Мясо беловатое, волокнистое, твердое§Запах абрикосов .§На почве, под дубом, буком или сосной	Hygrophoropsis aurantiaca|Больше оранжевого.; тонкие, переполненные настоящие пластинки; Без запаха, мягкая плоть.§Omphalotus olearius|В скоплениях на дереве или корнях; настоящие острые пластинки; ядовитый§Cortinarius orellanus|Истинные пластинки ржавого цвета; смертельно опасный	Абрикос	Мягкий, с лёгким перечным послевкусием	Не меняется	
+craterellus_tubaeformis	Капочка коричневая, тонкая, с углубленным центром§Внизу нет пластинки, а неглубокие, раздвоенные серо-желтые хребты.§Стебель желтый, полый§Осень; среди моха в хвойных лесах	Cortinarius rubellus|Смертоносно .; настоящие ржавые оранжевые пластинки, твердый стебель, пахнет редисом	Слабый, приятный	Мягкий	Не меняется	
+omphalotus_olearius	Ярко-оранжевый цвет§Правда, острые пластинки бегут по стволу.§В скоплениях на корнях или древесине деревьев, таких как оливковые и дубовые.	Cantharellus cibarius|Толстые хребты вместо пластинки; растет в одиночку на почве; запах абрикосов	Приятный, невыраженный	Никогда не пробуйте	Не меняется	GI_AGIR
+lactarius_deliciosus	Оранжевый цвет с темными концентрическими зонами§Морковно-оранжевое молоко течет при разрезе§С течением времени порезы и раны становятся зелеными .§Маленькие ямы на стебле§Под сосновыми деревьями	Lactarius torminosus|Белое молоко; длинный рубеж волосатой крышки; кислый и ядовитый§Lactarius sanguifluus|Молоко из красного вина; также съедобные§Paxillus involutus|Без молока.; Гильзы становятся коричневыми при прикосновении; может быть смертельным	Слегка фруктовый	Сладковатый, слегка горький	Млечный сок и повреждения зеленеют	
+lactarius_sanguifluus	Оранжево-розовая шапка с слабыми зонами§Винокрасное до бургундского цвета молоко течет при резке§С течением времени раны становятся зелеными .§Под сосной, на мелкой почве	Lactarius deliciosus|Молоко морковь-оранжевое; также съедобные§Lactarius torminosus|Белое молоко, волосатая оболочка крышки; ядовитый	Слегка фруктовый	Мягкий	Млечный сок и повреждения зеленеют	
+lactarius_torminosus						GI
+russula_virescens	Крышка зеленая, поверхность разбита на мелкие пятна (расколота)§Гильзы белоснежные, хрупкие§Ни кольца , ни вольвы .§Стебель белый, трещит как мел.	Amanita phalloides|Кольцо на стебле и вольва у основания; крышка гладкая, не треснувшая; смертельно опасный	Слабый	Приятный, ореховый	Не меняется	
+russula_emetica						GI
+pleurotus_eryngii	Капочка коричневая, мясистая§Гильзы вниз по стеблю§На земле, на корнях растений, таких как Eryngium	Omphalotus olearius|Оранжевый, в скоплениях на дереве; ядовитый	Приятный	Приятный	Не меняется	
+armillaria_mellea	Крышка медово-желтая с темными чешуями в центре§В больших скоплениях на дереве или корнях§Бело-желтое кольцо на стебле§Белый отпечаток споры	Galerina marginata|Отпечатки спор ржаво-коричневого цвета, одиночные или в небольших группах; смертельно опасный§Hypholoma fasciculare|Сера-желтый, зеленоватые пластинки, очень горький; ядовитый	Слабый	Горький сырой; Он должен быть хорошо приготовлен.	Не меняется	
+kuehneromyces_mutabilis	Двухтонная крышка: бледное сердце, темный край (при влажности)§Стебель темный и чешуйчатый под кольцом§В больших скоплениях на стеблях лиственных деревьев	Galerina marginata|Стебель с серебристыми волокнами под кольцом, не чешуйчатый; смертельно опасный	Приятный	Мягкий	Не меняется	
+galerina_marginata	Маленькая шапка (15 см), медово-коричневая; исчезает по мере высыхания.§Тонкое мембранное кольцо на стебле (скоро потеряно); серебристые волокна ниже кольца§Рыже-коричневый отпечаток споры§На мертвой древесине, в основном хвойных§В одиночку или в небольших группах	Kuehneromyces mutabilis|Нижняя часть ножка темная и чешуйчатая; в больших скоплениях на лиственных деревьях,§Armillaria mellea|Медовый гриб имеет белый отпечаток споры, темно-черепичную крышку и растет в больших скоплениях	Мучнистый запах	Никогда не пробуйте	Не меняется	AMATOKSIN
+hypholoma_fasciculare	Сера-желтая капсула§Жалюзи зеленовато-желтые, позже фиолетово-черные§Большие кластеры на древесине	Armillaria mellea|Белый отпечаток споры, чешуйчатая шапка, беловатые пластинки§Kuehneromyces mutabilis|Чешуйчатый стебель, двутонная крышка, мягкий вкус	Слабый	Очень горький (не пробуйте)	Не меняется	GI
+morchella_esculenta	Капочка в ямах и в виде сетки, как пчелиный рог.§При длинном разрезе крышка и стебель образуют одну полость§Крышка присоединена к стеблю на нижнем краю§Весна	Gyromitra esculenta|Капочка сложена как мозг.; Внутренние камеры; смертельно опасный§Verpa bohemica|Крышка прикреплена только к верхней части ножка, висит свободно, как юбка; стебель, наполненный хлопчатобумажной тканью	Слабый, приятный	В сыром виде не едят	Не меняется	
+morchella_elata	Темная крышка, с ямами в вертикальных рядах§Когда резать вдоль, одна полость внутри§Весна; сгоревшая земля, хвойная древесина	Gyromitra esculenta|Капочка сложена как мозг.; Внутренние камеры; смертельно опасный§Verpa bohemica|Крышка, прикрепленная только к верхней части ножка; стебель, наполненный хлопчатобумажной тканью	Слабый, приятный	В сыром виде не едят	Не меняется	
+gyromitra_esculenta	Капочка сложена как мозг, красновато-коричневая.§Когда режут вдоль, крышка и стебель помещены в камеру, а внутри - хлопчатобумажная§Стебель короткий, толстый, беловатый§Весна; Под сосной, на песчаной почве	Morchella esculenta|В мореле крышка вскрыта как соломинка.; вырезаны вдоль, крышка и стебель образуют одну полость	Слабый	Никогда не пробуйте	Не меняется	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	Капочка высокая и цилиндрическая, белая с пушистыми чешуями§Гильзы превращаются из белого в розовый, затем растворяются в черное чернило§Стебель полый, с тонким кольцом§Пастбища, обочины дорог	Coprinopsis atramentaria|Серая шапка без чешуи; отравленный алкоголем	Слабый	Мягкий	Пластинки чернеют и расплываются в «чернила»	
+coprinopsis_atramentaria	Капочка серовато-коричневая, яйцеобразная или колокольчиковая, без чешуи§Пластинки чернеют и расплываются в «чернила»§В скоплениях, на зарытом дереве	Coprinus comatus|Белая, высокая шляпа с пушистыми чешуями; не вызывает проблем с алкоголем	Слабый	Никогда не пробуйте	Пластинки превращаются в чёрные «чернила»	KOPRIN
+calocybe_gambosa	Белоснежная, кремовая, мясистая§Гильзы очень переполненные, белоснежные§Ни кольца , ни вольвы .§Отличительный запах муки (свежего теста)§Весна; в кольцах в лугах и лесных краях	Inosperma erubescens|Волокнистая шляпка, которая краснеет с возрастом и при повреждении; пластинки становятся коричневыми.; может быть смертельным§Entoloma sinuatum|Гильзы становятся розовыми, розовый отпечаток споры; вызывает тяжелое отравление§Amanita verna|Кольцо на стебле и вольва у основания; смертельно опасный	Мука (свежее тесто)	Мучнистый	Не меняется	
+clitocybe_dealbata	Небольшая шапка с белым, мукомольным покрытием§Гильзы переполнены, слегка тянутся вниз по стеблю§На лужайках, в кольцах	Marasmius oreades|Удаленные, толстые пластинки; жесткий, гибкий стебель	Мучнистый запах	Никогда не пробуйте	Не меняется	MUSKARIN
+tricholoma_equestre	Крышка жёлто-зеленоватая с коричневыми чешуями в центре§Гильзы ярко-серный желтый§Песчаные сосновые леса	Tricholoma sulphureum|Полностью серный жёлтый, пахнет угольным газом.; ядовитый	Мучнистый запах	Никогда не пробуйте	Не меняется	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	Крышка серовато-кремовая, мясистая, большая§Сначала желтоватые, потом розовые пластинки.§Розовый отпечаток споры§Мучнистый запах	Calocybe gambosa|Гильзы остаются белыми, белый отпечаток споры; появляется весной	Мука (свежее тесто)	Никогда не пробуйте	Не меняется	GI_AGIR
+inosperma_erubescens	Крышка коническая, радиально волокнистая, с разделением границ§Краснеет с возрастом и при повреждении§Гильзы становятся коричневыми .§Весна–лето; под буком и лаймом	Calocybe gambosa|Покрышка гладкая, не краснеет, пластинки белоснежные, сливочный запах	Фруктовый	Никогда не пробуйте	Мякоть и повреждения краснеют	MUSKARIN
+cortinarius_orellanus	Оранжевый до ржавого цвета, сухой, тонкофелтовый§Кисти толстые, далекие, ржавый оранжевый§Следы паутинообразной завесы (кортины) на стебле§Рыже-коричневый отпечаток споры§Под дубом и буком	Cantharellus cibarius|У панциря нет настоящих пластинки.; Он имеет толстые хребты , идущие вниз по стеблю , и пахнет абрикосами .	Запах редьки	Никогда не пробуйте	Не меняется	ORELLANIN
+cortinarius_rubellus	Шапка оранжево-коричневая с заостренным центральным выпуклостью§Гильзы ржавый оранжевый§Желтоватые полосы на стебле§В хвойных лесах, в мохистых влажных местах	Craterellus tubaeformis|У зимней кантераль есть мелкие, раздвоенные хребты вместо пластинки; полые серо-желтые ножка	Запах редьки	Никогда не пробуйте	Не меняется	ORELLANIN
+paxillus_involutus	Капмаржинальный коэффициент вкрученный и волосатый§Гильзы спускаются вниз по стеблю и легко очищаются .§Гильзы становятся коричневыми при прикосновении§Без молока.; Нет кольца на стебле.	Lactarius deliciosus|При резке шафрановая крышка излучает оранжевое молоко, которое позже становится зеленым; Paxillus has без молока	Кисловатый	Никогда не пробуйте	Пластинки и мякоть при касании темнеют до тёмно-коричневого	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	Небольшая шляпка, светло-коричневый или кремовый цвет, с центральной выпуклостью§Отдалённые и толстые пластинки§Стебель тонкий, жесткий и гибкий; не ломается при скручивании§В кольцах на лужайках	Clitocybe dealbata|Белая, мясообразная шапка; переполненные пластинки слегка бегущие по стеблю; содержит мускарин§Lepiota brunneoincarnata|Кожура чешуйчатая, стебель с чешуистыми полосками; смертельно опасный	Горький миндаль / свежие опилки	Приятный	Не меняется	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	Капочка коричневая, тонкая, с волнистыми краями§Нижняя часть оранжево-розовая, почти гладкая или слегка морщинистая§Стебель ярко-оранжево-желтый, полый§Увлажненные моховые хвойные леса	Cortinarius rubellus|Смертоносно .; настоящие ржавые оранжевые пластинки, твердый стебель, пахнет редисом	Фруктовый	Мягкий	Не меняется	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	Капочка седлообразная, с 23 лопатами, коричневая§Стебель полый с полостями§Осень; гнилая древесина и хвойные деревья	Morchella|Морель появляется весной; его шапочка как соломинка.	Слабый	Никогда не пробуйте	Не меняется	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	Маленькая шапка (24 см) с маленькими розово-коричневыми чешуями§Никакого кольца .; чешуйчатый стебель§Кисти белые, свободные§Лесные и лесные края	Marasmius oreades|У этого гриба нет чешуи, удалённые толстые пластинки и жесткий, гибкий стебель.	Фруктовый	Никогда не пробуйте	Не меняется	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	Оранжевый цвет, зонированный§Сначала молочно-оранжевый, в течение нескольких минут становится винно-красным.§Раны становятся зелеными .§Под сосновыми деревьями	Lactarius torminosus|Белое молоко, волосатая оболочка крышки; ядовитый	Слабый	Мягкий	Млечный сок из оранжевого становится красным, повреждения зеленеют	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Небольшая шапка (14 см) с каштаново-коричневыми чешуями§Основа ножка с коричневыми чешуями, без кольца§Жалюзи белые, желтоватые с возрастом§Среди листьев	Lepiota cristata|Еще более ядовитый.; красновато-коричневые чешуи на белой шапке, с кольцом и острым запахом	Слегка фруктовый	Никогда не пробуйте	Не меняется	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	Маленькая беловатая шапка с кольцеобразными мучными пятнами по мере высыхания§Гильзы переполнены, слегка тянутся вниз по стеблю§На лужайках, часто вместе с фейри-рингом шампиньоном	Marasmius oreades|Удаленные, толстые пластинки; жесткий, гибкий стебель	Мучнистый запах	Никогда не пробуйте	Не меняется	MUSKARIN
+aureonarius_limonius						CORTINARIUS_SUPHE
+calonarius_citrinus						CORTINARIUS_SUPHE
+calonarius_cupreorufus						CORTINARIUS_SUPHE
+calonarius_elegantissimus						CORTINARIUS_SUPHE
+calonarius_odorifer						CORTINARIUS_SUPHE
+clitocybe_barbularum						MUSKARIN
+clitocybe_phaeophthalma						MUSKARIN
+cortinarius_acutus						CORTINARIUS_SUPHE
+cortinarius_armeniacus						CORTINARIUS_SUPHE
+cortinarius_caninus						CORTINARIUS_SUPHE
+cortinarius_elatior						CORTINARIUS_SUPHE
+cortinarius_gentilis						CORTINARIUS_SUPHE
+cortinarius_laniger						CORTINARIUS_SUPHE
+cortinarius_lucorum						CORTINARIUS_SUPHE
+cortinarius_purpureus						CORTINARIUS_SUPHE
+cortinarius_quarciticus						CORTINARIUS_SUPHE
+cortinarius_raphanoides						CORTINARIUS_SUPHE
+cortinarius_salor						CORTINARIUS_SUPHE
+cortinarius_saturninus						CORTINARIUS_SUPHE
+cortinarius_spilomeus						CORTINARIUS_SUPHE
+cortinarius_umbrinolens						CORTINARIUS_SUPHE
+cortinarius_variecolor						CORTINARIUS_SUPHE
+cortinarius_venetus						CORTINARIUS_SUPHE
+entocybe_nitida						GI
+entoloma_araneosum						GI
+entoloma_atrocoeruleum						GI
+entoloma_exile						GI
+entoloma_griseocyaneum						GI
+entoloma_infula						GI
+entoloma_jubatum						GI
+entoloma_pleopodium						GI
+entoloma_porphyrophaeum						GI
+galerina_sideroides						AMATOKSIN_SUPHE
+galerina_uncialis						AMATOKSIN_SUPHE
+inocybe_lanuginosa						MUSKARIN
+lactarius_repraesentaneus						GI
+lactarius_trivialis						GI
+lepiota_brunneolilacea						AMATOKSIN
+lepiota_felina						AMATOKSIN_SUPHE
+panaeolus_fimicola						PSIKOAKTIF
+phlegmacium_balteatocumatile						CORTINARIUS_SUPHE
+phlegmacium_balteatum						CORTINARIUS_SUPHE
+phlegmacium_vulpinum						CORTINARIUS_SUPHE
+psilocybe_fimetaria						PSIKOAKTIF
+ramaria_pallida						GI
+ramaria_testaceoflava						GI
+russula_aquosa						GI
+russula_badia						GI
+russula_laccata						GI
+russula_nana						GI
+russula_olivacea						CIG_ZEHIRLI
+russula_persicina						GI
+russula_rhodopus						GI
+russula_versicolor						GI
+thaxterogaster_croceocoeruleus						CORTINARIUS_SUPHE
+thaxterogaster_multiformis						CORTINARIUS_SUPHE
+thaxterogaster_sphagnophilus						CORTINARIUS_SUPHE
+thaxterogaster_talus						CORTINARIUS_SUPHE
+thaxterogaster_turmalis						CORTINARIUS_SUPHE
+thaxterogaster_vibratilis						CORTINARIUS_SUPHE
+amanita_bisporigera						AMATOKSIN
+amanita_brunnescens						GI
+amanita_flavoconia						GI
+omphalotus_illudens						GI_AGIR
+psilocybe_serbica						PSIKOAKTIF
+russula_silvestris						GI
+turbinellus_floccosus						GI
