@@ -7,6 +7,7 @@ on:
       diller: {description: "opus-mt ile çevrilecek diller (JSON)", type: string, default: '["de","fr","it","es"]'}
       zh: {description: "Çince makine çevirisi (DİKKAT: elle düzeltilen yaşam alanı ve ayrıntıların üzerine yazar)", type: boolean, default: false}
       en_hazir: {description: "İngilizce elle hazır (yalnızca en -> de/fr/it/es)", type: boolean, default: true}
+      nllb_diller: {description: "NLLB ile parçalı çevrilecek diller (JSON)", type: string, default: '[]'}
 permissions: {contents: write}
 jobs:
   adlar:
@@ -90,8 +91,38 @@ jobs:
           python training/i18n_cevir.py --hedef ${{ matrix.dil }} --birlestir
       - uses: actions/upload-artifact@v4
         with: {name: "ceviri-${{ matrix.dil }}", path: "app/src/main/assets/i18n/${{ matrix.dil }}"}
+  nllb:
+    if: ${{ inputs.ceviri && inputs.nllb_diller != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: {dil: "${{ fromJSON(inputs.nllb_diller) }}", shard: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers sentencepiece sacremoses
+      - run: python training/i18n_cevir.py --hedef ${{ matrix.dil }} --shard ${{ matrix.shard }} --shards 6
+      - uses: actions/upload-artifact@v4
+        with: {name: "ham-${{ matrix.dil }}-${{ matrix.shard }}", path: "ceviri_${{ matrix.dil }}_${{ matrix.shard }}.json"}
+  nllb_birlestir:
+    needs: nllb
+    if: ${{ always() && inputs.ceviri && inputs.nllb_diller != '[]' }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: {dil: "${{ fromJSON(inputs.nllb_diller) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "ham-${{ matrix.dil }}-*", path: ham, merge-multiple: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: cp ham/*.json . && python training/i18n_cevir.py --hedef ${{ matrix.dil }} --birlestir
+      - uses: actions/upload-artifact@v4
+        with: {name: "ceviri-${{ matrix.dil }}", path: "app/src/main/assets/i18n/${{ matrix.dil }}"}
   kaydet:
-    needs: [adlar, en_birlestir, diger, zh_birlestir]
+    needs: [adlar, en_birlestir, diger, zh_birlestir, nllb_birlestir]
     if: always()
     runs-on: ubuntu-latest
     steps:

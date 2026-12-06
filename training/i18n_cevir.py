@@ -3,7 +3,7 @@
 --parcala HEDEF --shard i --shards n : benzersiz metin parçalarını çevirir -> ceviri_HEDEF_i.json
 --birlestir HEDEF                    : parçaları birleştirip assets/i18n/HEDEF/species.tsv, details.tsv yazar
 Türkçe -> İngilizce: NLLB-200 (opus-mt-tr-en mantar terimlerinde zayıf kaldı: "lamel" -> "mascara").
-İngilizce -> de/fr/it/es/zh: opus-mt-en-xx. Latince adlar maskelenir. Zehirlenme metinleri elle çevrilir (burada değil).
+İngilizce -> de/fr/it/es: opus-mt-en-xx; zh: m2m100; ru/pl/uk: NLLB-200. Latince adlar maskelenir. Zehirlenme metinleri elle çevrilir (burada değil).
 """
 import argparse, csv, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,7 +13,7 @@ SP_RE = re.compile(r"^([A-Z][a-z]+) species$")
 A = "app/src/main/assets"
 SP_COLS = ["description", "lookalikes", "season", "habitat", "spore_print", "note"]
 LIST_COLS = {"lookalikes"}  # ; ile ayrılmış listeler
-NLLB = {"tr": "tur_Latn", "en": "eng_Latn", "zh": "zho_Hans"}
+NLLB = {"tr": "tur_Latn", "en": "eng_Latn", "zh": "zho_Hans", "ru": "rus_Cyrl", "pl": "pol_Latn", "uk": "ukr_Cyrl"}
 
 # Türkçe kaynakta terimleri sabitle (çeviri öncesi), İngilizce çıktıda düzelt
 EN_FIX = [(r"\b[Mm]ascaras?\b", "gills"), (r"\b[Ll]amell(a|ae|as)\b", "gills"), (r"\b[Bb]lades\b", "gills"),
@@ -80,7 +80,7 @@ def translate(a):
         name = "facebook/m2m100_1.2B"
         tok = AutoTokenizer.from_pretrained(name, src_lang="en")
         gen_kw = {"forced_bos_token_id": tok.get_lang_id("zh")}
-    elif a.hedef == "en":
+    elif a.hedef in ("en", "ru", "pl", "uk"):  # opus-mt'de en-pl yok; Slav dillerinde NLLB daha iyi
         name = "facebook/nllb-200-distilled-1.3B"
         tok = AutoTokenizer.from_pretrained(name, src_lang=NLLB["tr" if a.hedef == "en" else "en"])
         gen_kw = {"forced_bos_token_id": tok.convert_tokens_to_ids(NLLB[a.hedef])}

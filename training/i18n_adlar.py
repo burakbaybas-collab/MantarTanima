@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from fetch_inat import api_get  # noqa: E402
 
 A = "app/src/main/assets"
-LANGS = ["en", "de", "fr", "it", "es", "zh"]
+LANGS = ["en", "de", "fr", "it", "es", "zh", "ru", "pl", "uk"]
 LOCALE = {"zh": "zh-CN"}
 # Var olan names.tsv korunur; yalnızca içinde sütunu olmayan diller çekilir
 OLD = {}

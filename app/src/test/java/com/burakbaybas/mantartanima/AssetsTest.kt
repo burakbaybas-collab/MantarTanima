@@ -11,7 +11,7 @@ import java.io.File
  */
 class AssetsTest {
     private val assets = File("src/main/assets")
-    private val langs = listOf("en", "de", "fr", "it", "es", "zh")
+    private val langs = listOf("en", "de", "fr", "it", "es", "zh", "ru", "pl", "uk")
 
     private fun tsv(path: String): List<List<String>> =
         File(assets, path).readLines(Charsets.UTF_8).filter { it.isNotEmpty() }.map { it.split('\t') }
@@ -57,7 +57,7 @@ class AssetsTest {
     @Test fun uiTranslationsAreComplete() {
         val rows = tsv("i18n/ui.tsv")
         assertEquals(listOf("tr") + langs, rows[0])
-        val incomplete = rows.drop(1).filter { r -> r.size != 7 || r.any { it.isBlank() } }.map { it[0] }
+        val incomplete = rows.drop(1).filter { r -> r.size != 1 + langs.size || r.any { it.isBlank() } }.map { it[0] }
         assertTrue("Eksik arayüz çevirileri: $incomplete", incomplete.isEmpty())
         val ph = Regex("\\{\\d}")
         val broken = rows.drop(1).filter { r -> r.map { c -> ph.findAll(c).map { it.value }.sorted().toList() }.toSet().size > 1 }.map { it[0] }
