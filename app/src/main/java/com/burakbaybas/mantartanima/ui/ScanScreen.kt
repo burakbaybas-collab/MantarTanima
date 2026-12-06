@@ -109,7 +109,18 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
                     runCatching { context.assets.open("examples/$name").use { BitmapFactory.decodeStream(it) } }.getOrNull()
                 }
             }
-            frame = bmp?.asImageBitmap()?.let { it to (SpeciesCatalog.find(found)?.latinName ?: "") } ?: frame
+            // Bulunan türün örnek fotoğrafı yoksa kullanıcının kendi fotoğrafı gösterilir; aksi halde akan
+            // örneklerden son kalan (başka türe ait) fotoğraf ve adı ekranda kalıyordu.
+            val img = bmp ?: (photos[PhotoAngle.TOP] ?: photos.values.firstOrNull())?.let { uri ->
+                withContext(Dispatchers.IO) {
+                    runCatching {
+                        val o = BitmapFactory.Options().apply { inSampleSize = 4 }
+                        context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, o) }
+                    }.getOrNull()
+                }
+            }
+            val name = SpeciesCatalog.find(found)?.latinName ?: found
+            frame = img?.asImageBitmap()?.let { it to name } ?: frame?.copy(second = name)
             return@LaunchedEffect
         }
         var k = 0
