@@ -35,6 +35,8 @@ echo "CPU: $(nproc), disk: $(df -h /work | tail -1)"
 RELEASE_ID=$(curl -sS -H "$AUTH" "$API/releases/tags/$RUN_TAG" | python -c "import sys,json; print(json.load(sys.stdin)['id'])")
 
 python -c "import torch,sys; sys.exit(0 if torch.cuda.is_available() else 1)" || finish gpuyok
+# Kapsayıcı başladı: iş akışının "sunucu başlamadı" denetimi bunu bekler (ilk ilerleme.log 10 dk sonra gelir)
+date -u > /work/basladi.txt; upload /work/basladi.txt basladi.txt
 
 ( while true; do sleep 600
     tail -n 60 "$LOG" | tr '\r' '\n' | tail -n 40 > /work/ilerleme.log

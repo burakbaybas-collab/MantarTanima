@@ -87,9 +87,10 @@ jobs:
               echo "$E dk | $A"
               case "$A" in *ilerleme.log*) gh release download "$RUN_TAG" -R "$GITHUB_REPOSITORY" -p ilerleme.log -D /tmp --clobber >/dev/null 2>&1 && tail -n 2 /tmp/ilerleme.log | sed 's/^/    > /';; esac
               case "$A" in *basarili.txt*) RESULT=ok; break;; *hata.txt*) RESULT=hata; break;; *gpuyok.txt*) RESULT=gpuyok; break;; esac
-              # Sunucu açıldı ama kapsayıcı başlamadıysa (ör. "not enough GPUs free") 20 dk içinde hiç dosya gelmez: başka sunucu dene
-              if [ -z "$(echo $A | tr -d ' ')" ] && [ $(( ($(date +%s) - POD_START) / 60 )) -ge 20 ]; then
-                echo "Sunucu 20 dk içinde başlamadı; kapatılıp başka sunucu deneniyor"; RESULT=gpuyok; break; fi
+              # Sunucu açıldı ama kapsayıcı başlamadıysa (ör. "not enough GPUs free") hiç dosya gelmez: 30 dk sonra başka sunucu dene
+              # (kapsayıcı açılınca hemen basladi.txt yüklenir; imaj indirme yavaş sunucularda 10-15 dk sürebilir)
+              if [ -z "$(echo $A | tr -d ' ')" ] && [ $(( ($(date +%s) - POD_START) / 60 )) -ge 30 ]; then
+                echo "Sunucu 30 dk içinde başlamadı; kapatılıp başka sunucu deneniyor"; RESULT=gpuyok; break; fi
               [ $E -gt 345 ] && { RESULT=sure; break; }
             done
             [ "$RESULT" != gpuyok ] && break
