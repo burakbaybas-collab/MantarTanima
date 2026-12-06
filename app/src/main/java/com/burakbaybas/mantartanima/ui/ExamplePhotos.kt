@@ -234,35 +234,38 @@ fun PhotoCreditsDialog(onDismiss: () -> Unit) {
         Column(Modifier.clip(RoundedCornerShape(18.dp)).background(Color.White).padding(16.dp)) {
             Text(t("Kaynaklar ve lisanslar"), fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Color(0xFF17502A))
             Spacer(Modifier.height(8.dp))
-            if (com.burakbaybas.mantartanima.data.I18n.lang == "tr") {  // Türkçe adların kaynağı yalnızca Türkçede gösterilir
-                Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp)) {
-                    Text("Türkçe adlar", fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Color(0xFF17502A))
+            // Başlıktaki açıklamalar da listeyle birlikte kayar; böylece fotoğraf listesi dar bir alana sıkışmaz
+            LazyColumn(Modifier.weight(1f, fill = false)) {
+                item { Column {
+                    if (com.burakbaybas.mantartanima.data.I18n.lang == "tr") {  // Türkçe adların kaynağı yalnızca Türkçede gösterilir
+                        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFFEAF3E4)).padding(10.dp)) {
+                            Text("Türkçe adlar", fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Color(0xFF17502A))
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                "Mantarların Türkçe bilimsel adları esas olarak aşağıdaki eserden alınmıştır:",
+                                fontSize = 13.sp, color = Color(0xFF33373D), lineHeight = 18.sp,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                "Sesli, E., Asan, A., Selçuk, F. (ed.), Abacı Günyar, Ö., Akata, I., Akgül, H. ve diğ. (2020). Türkiye Mantarları Listesi (The Checklist of Fungi of Turkey). Ali Nihat Gökyiğit Vakfı Yayını, İstanbul.",
+                                fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF33373D), lineHeight = 17.sp,
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Text(
+                                "Kitapta yer almayan türlerde ve halk arasında yerleşmiş adlarda mantarliyasam.com adresinden yararlanılmıştır. Halk arasında bilinen bazı adlar (ör. Sinek Mantarı) ana ad olarak korunmuş, kitaptaki ad \"diğer adlar\" bölümünde verilmiştir.",
+                                fontSize = 12.sp, color = Color(0xFF33373D), lineHeight = 17.sp,
+                            )
+                        }
+                        Spacer(Modifier.height(10.dp))
+                    }
+                    Text(t("Fotoğraflar"), fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF17502A))
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        "Mantarların Türkçe bilimsel adları esas olarak aşağıdaki eserden alınmıştır:",
+                        t("Türlerin örnek fotoğrafları iNaturalist kullanıcılarına aittir ve Creative Commons lisanslarıyla kullanılmaktadır: CC0 (kamu malı), CC BY 4.0 (atıf) ve CC BY-NC 4.0 (atıf, ticari olmayan kullanım). Fotoğraflar uygulamaya sığması için mantarın çevresinden kırpılmış, küçültülmüş ve sıkıştırılmıştır; başka bir değişiklik yapılmamıştır. Lisans metinleri: creativecommons.org/licenses/by/4.0, creativecommons.org/licenses/by-nc/4.0, creativecommons.org/publicdomain/zero/1.0. Kaynak: inaturalist.org"),
                         fontSize = 13.sp, color = Color(0xFF33373D), lineHeight = 18.sp,
                     )
-                    Spacer(Modifier.height(4.dp))
-                    Text(
-                        "Sesli, E., Asan, A., Selçuk, F. (ed.), Abacı Günyar, Ö., Akata, I., Akgül, H. ve diğ. (2020). Türkiye Mantarları Listesi (The Checklist of Fungi of Turkey). Ali Nihat Gökyiğit Vakfı Yayını, İstanbul.",
-                        fontSize = 12.sp, fontStyle = FontStyle.Italic, color = Color(0xFF33373D), lineHeight = 17.sp,
-                    )
-                    Spacer(Modifier.height(6.dp))
-                    Text(
-                        "Kitapta yer almayan türlerde ve halk arasında yerleşmiş adlarda mantarliyasam.com adresinden yararlanılmıştır. Halk arasında bilinen bazı adlar (ör. Sinek Mantarı) ana ad olarak korunmuş, kitaptaki ad \"diğer adlar\" bölümünde verilmiştir.",
-                        fontSize = 12.sp, color = Color(0xFF33373D), lineHeight = 17.sp,
-                    )
-                }
-                Spacer(Modifier.height(10.dp))
-            }
-            Text(t("Fotoğraflar"), fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color(0xFF17502A))
-            Spacer(Modifier.height(4.dp))
-            Text(
-                t("Türlerin örnek fotoğrafları iNaturalist kullanıcılarına aittir ve Creative Commons lisanslarıyla kullanılmaktadır: CC0 (kamu malı), CC BY 4.0 (atıf) ve CC BY-NC 4.0 (atıf, ticari olmayan kullanım). Fotoğraflar uygulamaya sığması için mantarın çevresinden kırpılmış, küçültülmüş ve sıkıştırılmıştır; başka bir değişiklik yapılmamıştır. Lisans metinleri: creativecommons.org/licenses/by/4.0, creativecommons.org/licenses/by-nc/4.0, creativecommons.org/publicdomain/zero/1.0. Kaynak: inaturalist.org"),
-                fontSize = 13.sp, color = Color(0xFF33373D), lineHeight = 18.sp,
-            )
-            Spacer(Modifier.height(10.dp))
-            LazyColumn(Modifier.weight(1f, fill = false).heightIn(max = 420.dp)) {
+                    Spacer(Modifier.height(10.dp))
+                } }
                 items(rows.size) { i ->
                     val (name, c) = rows[i]
                     Column(Modifier.padding(vertical = 4.dp)) {
