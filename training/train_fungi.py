@@ -434,7 +434,7 @@ def main():
     if NGPU > 1:
         args.batch *= NGPU
         print(f"{NGPU} GPU kullanılıyor (DataParallel), yığın: {args.batch}", flush=True)
-    workers = max(1, min(ncpu - 1, 12 * max(1, NGPU)))
+    workers = max(1, min(ncpu - 1, 16))
     pin = DEVICE.type == "cuda"
     sampler = PerClassSampler(train_ds.targets, args.per_epoch, SEED) if args.per_epoch > 0 else None
     train_dl = DataLoader(train_ds, batch_size=args.batch, shuffle=sampler is None, sampler=sampler,
@@ -510,7 +510,7 @@ def main():
             sched.step()
             seen += len(y)
             run_loss += loss.item() * len(y)
-            if step % 200 == 0 or step == args.bench:
+            if step in (1, 10, 50) or step % 200 == 0 or step == args.bench:
                 el = time.time() - t0
                 speed = seen / el
                 left = (len(train_dl) - step) * args.batch / speed

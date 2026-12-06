@@ -8,6 +8,8 @@ exec > >(tee -a "$LOG") 2>&1
 API="https://api.github.com/repos/$REPO"
 AUTH="Authorization: Bearer $GH_TOKEN"
 export FUNGILENS_KOK=/work/FungiLens PYTHONUTF8=1
+export NCCL_P2P_DISABLE=1 NCCL_IB_DISABLE=1  # 2 GPU: bazı sunucularda P2P iletişimi takılıyor
+nvidia-smi topo -m 2>/dev/null | head -5 || true
 OUT=$FUNGILENS_KOK/egitim/out_E08
 
 upload() {
