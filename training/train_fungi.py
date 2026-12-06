@@ -578,7 +578,8 @@ def main():
         "# Model doğrulama raporu (mantar modeli temelli)", "",
         f"Temel model: `{args.model.replace('hf-hub:', '')}` (Danish Fungi 2020, CC-BY-NC-4.0), {IMG} piksel  ",
         f"Genel doğruluk (tek fotoğraf): **%{acc * 100:.1f}**  ",
-        f"Doğrulama fotoğrafı: {len(y_true)}, tür sayısı: {len(classes)}", "",
+        f"Doğrulama fotoğrafı: {len(y_true)}, tür sayısı: {len(classes)}  ",
+        f"Toplam fotoğraf (eğitim + doğrulama): {sum(counts.values())}", "",
         "| Tür | Fotoğraf (toplam) | Doğruluk | En çok karıştığı tür |", "|---|---|---|---|",
     ]
     for i, c in enumerate(classes):

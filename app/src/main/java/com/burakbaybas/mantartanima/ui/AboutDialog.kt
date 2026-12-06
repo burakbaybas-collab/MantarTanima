@@ -66,6 +66,8 @@ private val OutlineGreen = Color(0xFFCFE2C3)
 @Composable
 fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
     val uriHandler = LocalUriHandler.current
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val stats = remember(com.burakbaybas.mantartanima.data.I18n.lang) { modelStats(context) }
     val cardShape = RoundedCornerShape(30.dp)
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         Box(
@@ -154,7 +156,7 @@ fun AboutDialog(onDismiss: () -> Unit, onOpenTutorial: (() -> Unit)? = null) {
 
                 Paragraph(t("T.C. Tarım ve Orman Bakanlığı'na bağlı Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü'nün bünyesinde bulunan Atatürk Bahçe Kültürleri Merkez Araştırma Enstitüsü'nde mantar yetiştiriciliği, misel teknolojileri ve mantar genetik kaynakları üzerine araştırmalar yürütüyorum."))
                 Spacer(Modifier.height(6.dp))
-                Paragraph(t("FungiLens'i, tamamen ücretsiz olarak mantar türlerinin yapay zekâ destekli tanımlanmasını kolaylaştırmak ve mikolojik bilgiyi daha erişilebilir kılmak amacıyla geliştiriyorum.") + " " + t("Uygulama şu anda 1.373 mantar türünü tanımlayabilmektedir; ilerleyen dönemde yapılacak çalışmalarla bu sayının artırılması planlanmaktadır. Uygulamanın yapay zekâ modelinin eğitiminde 750.000'den fazla fotoğraftan yararlanılmıştır."))
+                Paragraph(t("FungiLens'i, tamamen ücretsiz olarak mantar türlerinin yapay zekâ destekli tanımlanmasını kolaylaştırmak ve mikolojik bilgiyi daha erişilebilir kılmak amacıyla geliştiriyorum.") + " " + t("Uygulama şu anda {0} mantar türünü tanımlayabilmektedir; ilerleyen dönemde yapılacak çalışmalarla bu sayının artırılması planlanmaktadır. Uygulamanın yapay zekâ modelinin eğitiminde {1}'den fazla fotoğraftan yararlanılmıştır.", stats.first, stats.second))
 
                 Spacer(Modifier.height(8.dp))
                 Box(Modifier.fillMaxWidth().height(1.dp).background(GreenLine))
@@ -247,4 +249,22 @@ private fun LinkBox(icon: ImageVector, text: String, onClick: () -> Unit) {
         )
         Icon(Icons.AutoMirrored.Filled.OpenInNew, null, tint = Green, modifier = Modifier.size(20.dp))
     }
+}
+
+/**
+ * Hakkında sayfasındaki sayılar her model güncellemesinde kendiliğinden değişir: tür sayısı modelin
+ * etiketlerinden (labels.txt), fotoğraf sayısı eğitim raporundan üretilen assets/model_bilgi.tsv'den
+ * (training/model_bilgi.py) okunur. Fotoğraf sayısı aşağı yuvarlanır ("... 'den fazla").
+ */
+internal fun modelStats(context: android.content.Context): Pair<String, String> {
+    val nf = java.text.NumberFormat.getIntegerInstance(java.util.Locale.forLanguageTag(com.burakbaybas.mantartanima.data.I18n.lang))
+    val tur = runCatching {
+        context.assets.open("labels.txt").bufferedReader().useLines { l -> l.count { it.isNotBlank() } }
+    }.getOrDefault(0)
+    val foto = runCatching {
+        context.assets.open("model_bilgi.tsv").bufferedReader().readLines()
+            .map { it.split('\t') }.firstOrNull { it[0] == "foto" }?.getOrNull(1)?.trim()?.toLong()
+    }.getOrNull() ?: 0L
+    val step = if (foto >= 100_000) 50_000L else 1_000L
+    return nf.format(tur) to nf.format((foto / step) * step)
 }

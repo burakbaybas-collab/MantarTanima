@@ -59,9 +59,10 @@ jobs:
           cp training/out/model.tflite training/out/labels.txt app/src/main/assets/
           [ -f training/out/temperature.txt ] && cp training/out/temperature.txt app/src/main/assets/ || true
           cp training/rapor_fungi.md training/rapor.md
+          python3 training/model_bilgi.py training/rapor_fungi.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add training/rapor_fungi.md training/rapor.md app/src/main/assets/model.tflite app/src/main/assets/labels.txt
+          git add training/rapor_fungi.md training/rapor.md app/src/main/assets/model_bilgi.tsv app/src/main/assets/model.tflite app/src/main/assets/labels.txt
           git add app/src/main/assets/temperature.txt 2>/dev/null || true
           git commit -m "Bilgisayarda eğitilen model uygulamaya alındı"
           git pull --rebase
@@ -73,10 +74,11 @@ jobs:
           cp training/out/model.tflite training/out/labels.txt app/src/main/assets/
           [ -f training/out/temperature.txt ] && cp training/out/temperature.txt app/src/main/assets/ || true
           cp training/rapor_fungi.md training/rapor.md
+          python3 training/model_bilgi.py training/rapor_fungi.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "${{ inputs.dal }}"
-          git add -A training/rapor_fungi.md training/rapor.md app/src/main/assets/model.tflite app/src/main/assets/labels.txt app/src/main/assets/temperature.txt
+          git add -A training/rapor_fungi.md training/rapor.md app/src/main/assets/model_bilgi.tsv app/src/main/assets/model.tflite app/src/main/assets/labels.txt app/src/main/assets/temperature.txt
           git commit -m "Aday model (${{ inputs.dal }})"
           git push -f origin "${{ inputs.dal }}"
       - name: Yedekle (son-egitim)
