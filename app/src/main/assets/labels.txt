@@ -49,7 +49,6 @@ amanita_flavoconia
 amanita_franchetii
 amanita_fulva
 amanita_gemmata
-amanita_junquillea
 amanita_mairei
 amanita_muscaria
 amanita_nivalis
@@ -491,7 +490,6 @@ exidia_recisa
 exidia_repanda
 exidia_saccharina
 exidia_thuretiana
-exidia_truncata
 exidiopsis_effusa
 favolaschia_claudopus
 fistulina_hepatica
@@ -576,7 +574,6 @@ gymnopilus_luteofolius
 gymnopilus_penetrans
 gymnopilus_picreus
 gymnopilus_sapineus
-gymnopilus_spectabilis
 gymnopilus_suberis
 gymnopus_androsaceus
 gymnopus_aquosus
@@ -816,7 +813,6 @@ lactarius_lignyotus
 lactarius_lilacinus
 lactarius_mammosus
 lactarius_musteus
-lactarius_necator
 lactarius_obscuratus
 lactarius_pallidus
 lactarius_picinus
@@ -897,7 +893,6 @@ lepiota_subincarnata
 lepista_glaucocana
 lepista_irina
 lepista_nuda
-lepista_personata
 lepista_saeva
 lepista_sordida
 lepista_tarda
