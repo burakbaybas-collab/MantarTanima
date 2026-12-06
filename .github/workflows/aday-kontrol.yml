@@ -1,0 +1,23 @@
+name: Aday tür denetimi (eş anlamlı / çakışma / fotoğraf)
+on:
+  workflow_dispatch:
+    inputs:
+      list: {default: "training/e09_aday.txt"}
+      out: {default: "e09_kontrol.csv"}
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests
+      - run: python training/e09_kontrol.py "${{ inputs.list }}" "${{ inputs.out }}"
+      - run: |
+          gh release view denetim >/dev/null 2>&1 || gh release create denetim --title "Veri denetimi" --notes "-" --prerelease
+          gh release upload denetim "${{ inputs.out }}" --clobber
