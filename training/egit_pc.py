@@ -33,9 +33,9 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-08c"
+EGITIM = "E-08d"
 OUT = WORK / "out_E08"
-TURLER = "training/turler_E08.txt"      # E-07c'deki 1373 tür + E-08 yeni türler (eş anlamlılar ve mikrofunguslar çıkarıldı: e08_cikarilan.txt)
+TURLER = "training/turler_E08d.txt"      # E-08d: E-08c listesinden 5 eş anlamlı çıkarıldı (A. junquillea=gemmata, L. necator=turpis, L. personata=saeva, G. spectabilis=junonius, E. truncata~glandulosa)
 TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
 TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum"  # regresyonda yenebilir sanılan zehirliler
 INIT = ("pc-egitim", "best_model.pt")   # E-08: kabul edilen E-07c modelinden sıcak başlangıç
