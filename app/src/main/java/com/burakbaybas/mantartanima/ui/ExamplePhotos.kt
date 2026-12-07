@@ -339,4 +339,5 @@ private fun SpeciesInfo(species: Species) {
             }
         }
     }
+    MycologyCard(species)
 }

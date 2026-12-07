@@ -410,6 +410,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                     }
                 }
             }
+            MycologyCard(species)
             }
         }
     }
