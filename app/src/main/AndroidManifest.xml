@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Kamera uygulaması dışarıdan çağrıldığı için CAMERA izni gerekmez;
-         kamerası olmayan cihazlarda da galeri ile çalışır. -->
+    <!-- Uygulama içi kamera (CameraX). Kamerası olmayan ya da izin vermeyen cihazlarda galeri ile çalışır. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
     <!-- Geçmiş kayıtlarına tanımanın yapıldığı yeri eklemek için (isteğe bağlı) -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
