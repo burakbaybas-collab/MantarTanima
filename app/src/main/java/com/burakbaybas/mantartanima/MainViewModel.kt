@@ -163,8 +163,11 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince
                     // eminse sonucu yine gösteririz; ikisi de emin değilse "mantar algılanamadı" deriz.
+                    // Hiçbir fotoğrafta mantar görülmediyse tür modeline güvenilmez: aynı sahnenin üç fotoğrafı
+                    // (ör. bacak, halı) birleşince tür modeli %70'in üstüne çıkabiliyor. Kullanıcı
+                    // "yine de göster" ile tahmini açabilir.
                     val classifierSure = (predictions.firstOrNull()?.confidence ?: 0f) >= CLASSIFIER_OVERRIDE
-                    if (mushroomPhotos != null && mushroomPhotos < MIN_MUSHROOM_PHOTOS && !classifierSure) {
+                    if (mushroomPhotos != null && (mushroomPhotos == 0 || (mushroomPhotos < MIN_MUSHROOM_PHOTOS && !classifierSure))) {
                         UiState.NoMushroom(mushroomPhotos, bitmaps.size, predictions)
                     } else if (classifier.photosDisagree) {
                         UiState.Mismatch(classifier.lastPhotoGuesses)
