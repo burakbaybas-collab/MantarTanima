@@ -151,8 +151,6 @@ fun HomeScreen(
     var pendingAngle by rememberSaveable { mutableStateOf<PhotoAngle?>(null) }
     var pendingCameraUri by rememberSaveable { mutableStateOf<Uri?>(null) }
     var sheetFor by remember { mutableStateOf<PhotoAngle?>(null) }
-    // Uygulama içi kamera hangi açıdan açıldı (null = kapalı)
-    var cameraFor by rememberSaveable { mutableStateOf<PhotoAngle?>(null) }
     var showTips by remember { mutableStateOf(false) }
     var showAbout by remember { mutableStateOf(false) }
 
@@ -235,7 +233,7 @@ fun HomeScreen(
                     AngleCard(
                         angle = angle,
                         uri = photos[angle],
-                        onPick = { cameraFor = angle },
+                        onPick = { sheetFor = angle },
                         onRemove = { onPhotoRemoved(angle) },
                         modifier = Modifier.weight(1f),
                     )
@@ -314,16 +312,6 @@ fun HomeScreen(
             )
             Spacer(Modifier.height(24.dp))
         }
-    }
-
-    cameraFor?.let { start ->
-        CaptureDialog(
-            photos = photos,
-            startAngle = start,
-            onPhoto = onPhotoSelected,
-            onRemove = onPhotoRemoved,
-            onClose = { cameraFor = null },
-        )
     }
 
     if (showAbout) {
@@ -461,24 +449,29 @@ private fun AngleCard(
             minLines = 2,
         )
         Spacer(Modifier.height(6.dp))
-        // Büyük kamera düğmesi: uygulama içi kamerayı bu açıdan açar
-        Box(
+        // Kesik çizgili yükleme alanı
+        Column(
             Modifier
-                .size(54.dp)
-                .shadow(4.dp, CircleShape)
-                .clip(CircleShape)
-                .background(if (uri == null) DeepGreen else FreshGreen)
-                .clickable(onClick = onPick),
-            contentAlignment = Alignment.Center,
+                .fillMaxWidth()
+                .drawBehind {
+                    drawRoundRect(
+                        color = DeepGreen.copy(alpha = 0.35f),
+                        style = Stroke(width = 1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(14f, 10f))),
+                        cornerRadius = CornerRadius(12.dp.toPx()),
+                    )
+                }
+                .padding(vertical = 10.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Icon(
-                Icons.Filled.PhotoCamera,
-                contentDescription = if (uri == null) t("Fotoğraf çek") else t("Yeniden çek"),
-                tint = Color.White,
-                modifier = Modifier.size(30.dp),
+            Icon(Icons.Outlined.AddAPhoto, null, tint = DeepGreen, modifier = Modifier.size(24.dp))
+            Spacer(Modifier.height(2.dp))
+            Text(
+                if (uri == null) t("Fotoğraf Yükle") else t("Değiştir"),
+                fontSize = 11.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = DeepGreen,
             )
         }
-        Spacer(Modifier.height(4.dp))
     }
 }
 
