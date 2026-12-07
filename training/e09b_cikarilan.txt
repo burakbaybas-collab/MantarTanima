@@ -1,0 +1,91 @@
+didymium_melanospermum	39	zayıf (<%55)
+arrhenia_epichysium	62	eski türü bozuyor
+melanoleuca_polioleuca	52	zayıf (<%55)
+cudoniella_clavus	49	zayıf (<%55)
+chaetosphaerella_phaeostroma	53	zayıf (<%55)
+sistotrema_brinkmannii	37	zayıf (<%55)
+punctularia_strigosozonata	39	zayıf (<%55)
+mycena_cinerella	54	zayıf (<%55)
+oligonema_persimile	27	eski türü bozuyor
+lyomyces_crustosus	29	zayıf (<%55)
+paragalactinia_succosa	53	zayıf (<%55)
+xylobolus_subpileatus	51	zayıf (<%55)
+heterotrichia_ferruginea	50	zayıf (<%55)
+adelphella_babingtonii	30	zayıf (<%55)
+ruzenia_spermoides	55	zayıf (<%55)
+ceriporia_purpurea	33	zayıf (<%55)
+tarzetta_cupularis	46	eski türü bozuyor
+lasiosphaeris_hirsuta	30	zayıf (<%55)
+paxillus_obscurisporus	43	zayıf (<%55)
+amylostereum_chailletii	43	zayıf (<%55)
+melogramma_campylosporum	39	zayıf (<%55)
+irpex_latemarginatus	43	zayıf (<%55)
+peniophorella_pubera	19	zayıf (<%55)
+hygrocybe_nigrescens	82	eski türü bozuyor
+flammulaster_carpophilus	46	zayıf (<%55)
+protocrea_pallida	53	zayıf (<%55)
+galerina_clavata	46	eski türü bozuyor
+gloiothele_lactescens	26	zayıf (<%55)
+typhula_setipes	47	zayıf (<%55)
+ripartites_tricholoma	48	zayıf (<%55)
+athelia_epiphylla	43	zayıf (<%55)
+merismodes_fasciculata	33	eski türü bozuyor
+mycena_flavescens	28	zayıf (<%55)
+xylodon_raduloides	27	zayıf (<%55)
+lactarius_romagnesii	30	zayıf (<%55)
+phaeoclavulina_flaccida	51	zayıf (<%55)
+aurantiporus_fissilis	41	zayıf (<%55)
+hygrophoropsis_rufa	81	eski türü bozuyor
+hemileucoglossum_elongatum	50	zayıf (<%55)
+entoloma_turbidum	33	zayıf (<%55)
+lachnellula_subtilissima	45	zayıf (<%55)
+bogbodia_uda	46	zayıf (<%55)
+russula_pseudointegra	48	zayıf (<%55)
+agaricus_dulcidulus	36	zayıf (<%55)
+gloeoporus_pannocinctus	47	zayıf (<%55)
+rhizomarasmius_setosus	35	zayıf (<%55)
+lachnum_impudicum	50	zayıf (<%55)
+parasola_lactea	42	zayıf (<%55)
+phlegmacium_foetens	0	zayıf (<%55)
+neogyromitra_grandis	96	eski türü bozuyor
+rhizopogon_obtextus	68	eski türü bozuyor
+laetiporus_montanus	85	eski türü bozuyor
+leucocoprinus_straminellus	41	zayıf (<%55)
+aporhytisma_urticae	42	zayıf (<%55)
+thaxterogaster_leucoluteolus	41	eski türü bozuyor
+lactarius_ruginosus	32	eski türü bozuyor
+hygrocybe_calciphila	53	zayıf (<%55)
+ceriporia_excelsa	41	eski türü bozuyor
+ulocolla_grisea	0	zayıf (<%55)
+crepidotus_luteolus	77	eski türü bozuyor
+russula_faginea	32	zayıf (<%55)
+russula_illota	63	eski türü bozuyor
+suillellus_mendax	61	eski türü bozuyor
+hymenoscyphus_serotinus	23	eski türü bozuyor
+parasola_schroeteri	68	eski türü bozuyor
+galerina_hybrida	59	eski türü bozuyor
+coprinopsis_pseudonivea	78	eski türü bozuyor
+scopuloides_rimosa	40	zayıf (<%55)
+russula_viscida	41	zayıf (<%55)
+echinosphaeria_canescens	48	zayıf (<%55)
+mycena_luteovariegata	55	zayıf (<%55)
+bolbitius_coprophilus	78	eski türü bozuyor
+oligoporus_wakefieldiae	41	zayıf (<%55)
+pluteus_podospileus	28	eski türü bozuyor
+xerocomellus_ripariellus	48	zayıf (<%55)
+phlegmacium_cliduchus	50	eski türü bozuyor
+hemimycena_cucullata	24	zayıf (<%55)
+psathyrella_microrhiza	51	eski türü bozuyor
+entoloma_vindobonense	46	eski türü bozuyor
+narcissea_ephemeroides	59	eski türü bozuyor
+hemileccinum_depilatum	64	eski türü bozuyor
+russula_cuprea	36	eski türü bozuyor
+ascocoryne_albida	37	zayıf (<%55)
+mollisia_ligni	28	zayıf (<%55)
+calonarius_calochrous	0	zayıf (<%55)
+hyphodontia_alutaria	24	zayıf (<%55)
+agaricus_cupreobrunneus	34	zayıf (<%55)
+russula_sororia	27	zayıf (<%55)
+xylodon_nesporii	47	eski türü bozuyor
+lachnellula_occidentalis	42	zayıf (<%55)
+capronia_nigerrima	55	zayıf (<%55)

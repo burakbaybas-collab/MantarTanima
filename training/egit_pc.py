@@ -33,12 +33,12 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-09"
+EGITIM = "E-09b"
 OUT = WORK / "out_E08"
-TURLER = "training/turler_E09.txt"      # E-09: E-08d (1594) - S. cyanea + 180 yeni tür = 1773
+TURLER = "training/turler_E09b.txt"      # E-09b: E-09 yeni türlerinden yalnız iyi öğrenilen (>=%55) ve eski türleri bozmayanlar
 TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
 TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum"  # regresyonda yenebilir sanılan zehirliler
-INIT = ("pc-egitim", "best_model.pt")   # E-08: kabul edilen E-07c modelinden sıcak başlangıç
+INIT = ("pc-egitim", "best_model_2026-12-06T1602.pt")   # E-09b: kabul edilen E-08d modelinden sıcak başlangıç
 HEAD_EPOCHS, LR = 1, 3e-5              # E-09: yeni sınıflar için 1 sınıflandırıcı turu, sonra düşük hızla ince ayar (1.5e-4 E-08'de doğruluğu düşürmüştü)
 TUR_TABLOSU = "training/species_E09.tsv"  # E-08 tablosu + E-09 yeni türler
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
