@@ -76,8 +76,10 @@ if [ "$DENEME" = "1" ]; then python egit_pc.py --deneme && finish basarili || fi
 else
   # Hız bekçisi: sunucu yavaşsa (ör. disk/CPU darboğazı) eğitimi bırakıp başka sunucu istenir
   ( while sleep 120; do
-      N=$(grep -c "foto/sn" "$LOG"); [ "$N" -ge 8 ] || continue
-      H=$(grep -o "[0-9]* foto/sn" "$LOG" | tail -n 5 | awk '{s+=$1} END {print int(s/NR)}')
+      # Yalnız 400. adımdan sonraki hız satırları sayılır (adım 1/10/50 satırları ısınma nedeniyle yavaştır)
+      tr '\r' '\n' < "$LOG" | grep -oE "adım [0-9]+/[0-9]+ +[0-9]+ foto/sn" | awk '{split($2,a,"/"); if (a[1]>=400) print $3}' > /work/hiz.txt
+      N=$(wc -l < /work/hiz.txt); [ "$N" -ge 8 ] || continue
+      H=$(tail -n 5 /work/hiz.txt | awk '{s+=$1} END {print int(s/NR)}')
       if [ "$H" -lt 150 ]; then echo "Sunucu yavaş ($H foto/sn), başka sunucu isteniyor"; pkill -f train_fungi.py; pkill -f egit_pc.py; finish gpuyok; fi
     done ) &
   python egit_pc.py && finish basarili || { grep -q "Sunucu yavaş" "$LOG" && sleep 900; finish hata; }
