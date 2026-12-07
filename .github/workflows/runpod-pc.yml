@@ -11,7 +11,7 @@ on:
       dal: {description: "Aday dalı", default: "aday-E08"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
       gpu_count: {description: "GPU sayısı (2 = DataParallel; bulunamazsa 1)", default: "2"}
-      islem: {description: "egitim | temizlik (son modelle şüpheli etiket taraması)", default: "egitim"}
+      islem: {description: "egitim | temizlik (şüpheli etiket) | mikroskop (CLIP ile mikroskop görüntüsü taraması)", default: "egitim"}
 
 permissions:
   contents: write
@@ -114,10 +114,10 @@ jobs:
           R=$GITHUB_REPOSITORY; mkdir s && gh release download "$RUN_TAG" -R $R -D s || true
           ls -la s; echo "----- günlük -----"; tail -n 80 s/egitim.log | tr '\r' '\n' | tail -n 60 || true
           tail -n 40 s/egitim.log | tr '\r' '\n' | tail -n 25 | sed 's/^/    /' >> $GITHUB_STEP_SUMMARY || true
-          if [ "${{ inputs.islem }}" = "temizlik" ]; then
+          if [ "${{ inputs.islem }}" != "egitim" ]; then
             # Temizlik sonuçları "denetim" sürümüne konur; model sürümlerine dokunulmaz
             [ -f s/basarili.txt ] || { echo "Temizlik tamamlanmadı ($RESULT)"; exit 1; }
-            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
+            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
             cat s/ozet.txt >> $GITHUB_STEP_SUMMARY || true
             gh release delete "$RUN_TAG" -R $R --yes --cleanup-tag || true
             exit 0

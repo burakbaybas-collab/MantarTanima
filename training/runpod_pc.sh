@@ -69,18 +69,19 @@ done
 echo "İndirme bitti: $(( ($(date +%s) - t0) / 60 )) dk, $(du -sh . | cut -f1)"
 
 cd /work
-if [ "$ISLEM" = "temizlik" ]; then
+if [ "$ISLEM" = "temizlik" ] || [ "$ISLEM" = "mikroskop" ]; then
   # Veri temizliği: son modeli (pc-egitim/best_model.pt) bütün eğitim fotoğraflarından geçirir,
   # etiketiyle çelişen fotoğrafları listeler (temizlik_sonuc.csv.gz, ozet.txt, inceleme.html)
   mkdir -p /work/kod && cd /work/kod
-  for f in temizlik.py haric.csv; do curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/$f" -o $f || finish hata; done
-  pip install -q timm pillow numpy requests || finish hata
+  for f in temizlik.py mikroskop_tara.py haric.csv; do curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/$f" -o $f || finish hata; done
+  pip install -q timm pillow numpy requests open_clip_torch || finish hata
   mkdir -p $FUNGILENS_KOK/model_temizlik
   MID=$(curl -sS -H "$AUTH" "$API/releases/tags/pc-egitim" | python -c "import sys,json; print([a['url'] for a in json.load(sys.stdin)['assets'] if a['name']=='best_model.pt'][0])")
   curl -sSL -H "$AUTH" -H "Accept: application/octet-stream" "$MID" -o $FUNGILENS_KOK/model_temizlik/best_model.pt || finish hata
   export TEMIZLIK_IS=48
-  if python temizlik.py; then
-    for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html; do upload "$FUNGILENS_KOK/temizlik/$f" "$f"; done
+  BETIK=temizlik.py; [ "$ISLEM" = "mikroskop" ] && BETIK=mikroskop_tara.py
+  if python $BETIK; then
+    for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html; do upload "$FUNGILENS_KOK/temizlik/$f" "$f"; done
     finish basarili
   else finish hata; fi
   exit 0
