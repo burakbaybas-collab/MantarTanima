@@ -697,6 +697,8 @@ import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mikoloji_parti2  # noqa: E402
 mikoloji_parti2.ekle(kart)
+import mikoloji_parti3  # noqa: E402
+mikoloji_parti3.ekle(kart)
 
 
 def turkiye_kaydi():
