@@ -142,9 +142,9 @@ private fun CaptureScreen(
     }
     LaunchedEffect(Unit) { if (!granted) permLauncher.launch(Manifest.permission.CAMERA) }
 
-    // Galeri: eksik açılar kadar fotoğraf tek seferde seçilir (seçim sırası = Üstten, Yandan, Alttan),
-    // kırpma adımı yok. Telefonun Google Fotoğraflar / Galeri uygulaması açılır; "Her zaman" seçilirse
-    // bir daha sorulmaz. Uygulama yoksa Android fotoğraf seçicisi yedek olarak açılır.
+    // Galeri: her seferinde tek fotoğraf seçilir ve o anki açıya yerleşir; kırpma adımı yok.
+    // Telefonun Google Fotoğraflar / Galeri uygulaması açılır; "Her zaman" seçilirse bir daha sorulmaz.
+    // Uygulama yoksa Android fotoğraf seçicisi yedek olarak açılır.
     fun takePicked(uris: List<Uri>) {
         if (uris.isEmpty()) return
         val order = PhotoAngle.entries
@@ -152,7 +152,7 @@ private fun CaptureScreen(
         busy = true
         scope.launch {
             val saved = withContext(Dispatchers.IO) {
-                uris.take(targets.size).mapNotNull { u -> loadUpright(context, u)?.let { writeJpeg(context, downscale(it, 1600), "galeri") } }
+                uris.take(1).mapNotNull { u -> loadUpright(context, u)?.let { writeJpeg(context, downscale(it, 1600), "galeri") } }
             }
             busy = false
             if (saved.isEmpty()) {
@@ -168,11 +168,10 @@ private fun CaptureScreen(
         val clip = d.clipData
         takePicked(if (clip != null) (0 until clip.itemCount).map { clip.getItemAt(it).uri } else listOfNotNull(d.data))
     }
-    val pickerLauncher = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(3)) { takePicked(it) }
+    val pickerLauncher = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { takePicked(listOfNotNull(it)) }
     val openGallery: () -> Unit = {
         val intent = android.content.Intent(android.content.Intent.ACTION_GET_CONTENT).setType("image/*")
             .addCategory(android.content.Intent.CATEGORY_OPENABLE)
-            .putExtra(android.content.Intent.EXTRA_ALLOW_MULTIPLE, true)
         runCatching { pickLauncher.launch(intent) }.onFailure {
             pickerLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
         }
