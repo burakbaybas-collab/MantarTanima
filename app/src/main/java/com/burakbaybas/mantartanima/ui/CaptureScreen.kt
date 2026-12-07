@@ -422,16 +422,39 @@ private fun DrawScope.drawSilhouette(angle: PhotoAngle) {
     }
 }
 
-/** Çekilen kareyi dik konuma çevirip (en uzun kenar 1600 px) uygulama önbelleğine JPEG olarak yazar. */
+/**
+ * Çekilen kareyi dik konuma çevirir; tam çözünürlüklü kopyasını telefon galerisine (Resimler/FungiLens)
+ * kaydeder, tanıma için en uzun kenarı 1600 px olan kopyasını uygulama önbelleğine yazar.
+ */
 private fun saveCaptured(context: Context, image: ImageProxy): Uri? = try {
     val rot = image.imageInfo.rotationDegrees
     var bmp = image.toBitmap()
     image.close()
     if (rot != 0) bmp = Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, Matrix().apply { postRotate(rot.toFloat()) }, true)
+    saveToGallery(context, bmp)
     writeJpeg(context, downscale(bmp, 1600), "kamera")
 } catch (e: Exception) {
     runCatching { image.close() }
     null
+}
+
+/** Android 10 ve üstünde izin gerekmeden galeriye yazar; eski sürümlerde (izin gerektirdiği için) atlanır. */
+private fun saveToGallery(context: Context, b: Bitmap) {
+    if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.Q) return
+    runCatching {
+        val r = context.contentResolver
+        val name = "FungiLens_" + java.text.SimpleDateFormat("yyyyMMdd_HHmmss", java.util.Locale.US).format(java.util.Date()) + ".jpg"
+        val v = android.content.ContentValues().apply {
+            put(android.provider.MediaStore.Images.Media.DISPLAY_NAME, name)
+            put(android.provider.MediaStore.Images.Media.MIME_TYPE, "image/jpeg")
+            put(android.provider.MediaStore.Images.Media.RELATIVE_PATH, android.os.Environment.DIRECTORY_PICTURES + "/FungiLens")
+            put(android.provider.MediaStore.Images.Media.IS_PENDING, 1)
+        }
+        val uri = r.insert(android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v) ?: return
+        r.openOutputStream(uri)?.use { b.compress(Bitmap.CompressFormat.JPEG, 95, it) }
+        v.clear(); v.put(android.provider.MediaStore.Images.Media.IS_PENDING, 0)
+        r.update(uri, v, null, null)
+    }
 }
 
 private fun downscale(b: Bitmap, maxSide: Int): Bitmap {
