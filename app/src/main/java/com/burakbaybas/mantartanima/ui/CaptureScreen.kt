@@ -102,7 +102,7 @@ private val LeafDark = Color(0xFF17502A)
 
 /**
  * Uygulama içi kamera (CameraX): canlı görüntü, açıya göre çizgi siluet, üç açı adımı, galeri,
- * deklanşör ve Tanımla. Tanımla yalnızca üç açı da çekilince açılır; basınca mevcut tarama ekranına gidilir.
+ * deklanşör. Üç açı da tamamlanınca ana sayfaya kendiliğinden dönülür; tanımlama orada başlatılır.
  * Tam ekran pencere olarak açılır; geri tuşu kapatır.
  */
 @Composable
@@ -111,14 +111,13 @@ fun CaptureDialog(
     startAngle: PhotoAngle,
     onPhoto: (PhotoAngle, Uri) -> Unit,
     onRemove: (PhotoAngle) -> Unit,
-    onAnalyze: () -> Unit,
     onClose: () -> Unit,
 ) {
     Dialog(
         onDismissRequest = onClose,
         properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
     ) {
-        CaptureScreen(photos, startAngle, onPhoto, onRemove, onAnalyze, onClose)
+        CaptureScreen(photos, startAngle, onPhoto, onRemove, onClose)
     }
 }
 
@@ -128,7 +127,6 @@ private fun CaptureScreen(
     startAngle: PhotoAngle,
     onPhoto: (PhotoAngle, Uri) -> Unit,
     onRemove: (PhotoAngle) -> Unit,
-    onAnalyze: () -> Unit,
     onClose: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -148,9 +146,10 @@ private fun CaptureScreen(
         if (uri != null) cropSource = uri
     }
 
-    val allReady = PhotoAngle.entries.all { it in photos }
+    // Çekimden sonra: üç açı tamamsa ana sayfaya dön, değilse eksik kalan sıradaki açıya geç
     fun advance(after: PhotoAngle) {
         val order = PhotoAngle.entries
+        if (order.all { it == after || it in photos }) { onClose(); return }
         val next = (order.drop(order.indexOf(after) + 1) + order).firstOrNull { it != after && it !in photos }
         if (next != null) angle = next
     }
@@ -262,7 +261,7 @@ private fun CaptureScreen(
             }
         }
 
-        // Alt şerit: Galeri · deklanşör · Tanımla
+        // Alt şerit: Galeri · deklanşör
         Row(
             Modifier.fillMaxWidth().background(Color.White).navigationBarsPadding()
                 .padding(horizontal = 20.dp, vertical = 14.dp),
@@ -299,17 +298,7 @@ private fun CaptureScreen(
                         })
                     },
             )
-            Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                Text(
-                    if (allReady) t("Tanımla") else t("Tanımla ({0}/3)", photos.size),
-                    color = if (allReady) Color.White else Color(0xFF888780),
-                    fontWeight = FontWeight.Bold, fontSize = 14.sp,
-                    modifier = Modifier.clip(RoundedCornerShape(20.dp))
-                        .background(if (allReady) Leaf else Color(0xFFF1EFE8))
-                        .clickable(enabled = allReady) { onAnalyze() }
-                        .padding(horizontal = 16.dp, vertical = 10.dp),
-                )
-            }
+            Spacer(Modifier.weight(1f))
         }
     }
 

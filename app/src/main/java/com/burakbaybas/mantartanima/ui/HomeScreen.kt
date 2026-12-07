@@ -322,7 +322,6 @@ fun HomeScreen(
             startAngle = start,
             onPhoto = onPhotoSelected,
             onRemove = onPhotoRemoved,
-            onAnalyze = { cameraFor = null; analyzeWithLocation() },
             onClose = { cameraFor = null },
         )
     }
