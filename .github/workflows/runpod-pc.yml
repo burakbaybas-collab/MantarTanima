@@ -11,6 +11,7 @@ on:
       dal: {description: "Aday dalı", default: "aday-E08"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
       gpu_count: {description: "GPU sayısı (2 = DataParallel; bulunamazsa 1)", default: "2"}
+      islem: {description: "egitim | temizlik (son modelle şüpheli etiket taraması)", default: "egitim"}
 
 permissions:
   contents: write
@@ -49,13 +50,14 @@ jobs:
           export DEADLINE=$(( $(date +%s) + 335 * 60 ))
           export DENEME=${{ inputs.deneme && '1' || '0' }}
           export GPU_COUNT=${{ inputs.gpu_count }}
+          export ISLEM=${{ inputs.islem }}
           body() { python3 - "$1" "$2" "${3:-1}" <<'PY'
           import json, os, sys
           print(json.dumps({"name": "fungilens-" + os.environ["GITHUB_RUN_ID"],
             "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404", "cloud": sys.argv[2],
             "gpu": {"id": sys.argv[1], "count": int(sys.argv[3]), "minRamPerGpu": 32, "minVcpuCountPerGpu": 16, "minCudaVersion": "12.8"},
             "disk": 220, "entrypoint": ["bash", "-c"], "cmd": [os.environ["START_CMD"]],
-            "env": {k: os.environ[k] for k in ("RUN_TAG", "GH_TOKEN", "RP_KEY", "DEADLINE", "DENEME")} | {"REPO": os.environ["GITHUB_REPOSITORY"]}}))
+            "env": {k: os.environ[k] for k in ("RUN_TAG", "GH_TOKEN", "RP_KEY", "DEADLINE", "DENEME", "ISLEM")} | {"REPO": os.environ["GITHUB_REPOSITORY"]}}))
           PY
           }
           GPUS=("NVIDIA GeForce RTX 4090" "NVIDIA GeForce RTX 5090" "NVIDIA L40S" "NVIDIA RTX 6000 Ada Generation" "NVIDIA RTX A6000" "NVIDIA A40")
@@ -112,6 +114,14 @@ jobs:
           R=$GITHUB_REPOSITORY; mkdir s && gh release download "$RUN_TAG" -R $R -D s || true
           ls -la s; echo "----- günlük -----"; tail -n 80 s/egitim.log | tr '\r' '\n' | tail -n 60 || true
           tail -n 40 s/egitim.log | tr '\r' '\n' | tail -n 25 | sed 's/^/    /' >> $GITHUB_STEP_SUMMARY || true
+          if [ "${{ inputs.islem }}" = "temizlik" ]; then
+            # Temizlik sonuçları "denetim" sürümüne konur; model sürümlerine dokunulmaz
+            [ -f s/basarili.txt ] || { echo "Temizlik tamamlanmadı ($RESULT)"; exit 1; }
+            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
+            cat s/ozet.txt >> $GITHUB_STEP_SUMMARY || true
+            gh release delete "$RUN_TAG" -R $R --yes --cleanup-tag || true
+            exit 0
+          fi
           [ -f s/basarili.txt ] && [ "${{ inputs.deneme }}" != true ] || { echo "Tam sonuç yok ($RESULT)"; [ -f s/basarili.txt ]; exit $?; }
           # Önceki eğitimin modeli silinmeden tarihli adla saklanır (sıcak başlangıç / geri dönüş için)
           ESKI=$(gh api repos/$R/releases/tags/pc-egitim --jq '.assets[]|select(.name=="best_model.pt")|.updated_at[0:16]|gsub(":";"")' || true)

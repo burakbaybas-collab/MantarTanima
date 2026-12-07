@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # RunPod'da bilgisayardaki eğitimin (egit_pc.py) aynısını çalıştırır.
-# runpod-pc.yml başlatır. Ortam: REPO, RUN_TAG, GH_TOKEN, RP_KEY, RUNPOD_POD_ID, DEADLINE, DENEME
+# runpod-pc.yml başlatır. Ortam: REPO, RUN_TAG, GH_TOKEN, RP_KEY, RUNPOD_POD_ID, DEADLINE, DENEME, ISLEM (egitim|temizlik)
 # Sonuç dosyaları "$RUN_TAG" sürümüne yüklenir; iş bitince sunucu kendini kapatır.
 LOG=/work/egitim.log
 mkdir -p /work
@@ -69,6 +69,22 @@ done
 echo "İndirme bitti: $(( ($(date +%s) - t0) / 60 )) dk, $(du -sh . | cut -f1)"
 
 cd /work
+if [ "$ISLEM" = "temizlik" ]; then
+  # Veri temizliği: son modeli (pc-egitim/best_model.pt) bütün eğitim fotoğraflarından geçirir,
+  # etiketiyle çelişen fotoğrafları listeler (temizlik_sonuc.csv.gz, ozet.txt, inceleme.html)
+  mkdir -p /work/kod && cd /work/kod
+  for f in temizlik.py haric.csv; do curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/$f" -o $f || finish hata; done
+  pip install -q timm pillow numpy requests || finish hata
+  mkdir -p $FUNGILENS_KOK/model_temizlik
+  MID=$(curl -sS -H "$AUTH" "$API/releases/tags/pc-egitim" | python -c "import sys,json; print([a['url'] for a in json.load(sys.stdin)['assets'] if a['name']=='best_model.pt'][0])")
+  curl -sSL -H "$AUTH" -H "Accept: application/octet-stream" "$MID" -o $FUNGILENS_KOK/model_temizlik/best_model.pt || finish hata
+  export TEMIZLIK_IS=48
+  if python temizlik.py; then
+    for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html; do upload "$FUNGILENS_KOK/temizlik/$f" "$f"; done
+    finish basarili
+  else finish hata; fi
+  exit 0
+fi
 curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/egit_pc.py" -o egit_pc.py || finish hata
 # Eğitim, GitHub işinin süresi dolmadan bitsin (sonuçların yüklenmesi için 25 dk pay)
 export EGITIM_BITIS=$(( DEADLINE - 30 * 60 ))  # sonuçların yüklenmesi için 30 dk pay

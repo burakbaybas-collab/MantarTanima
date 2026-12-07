@@ -38,12 +38,13 @@ ImageFile.LOAD_TRUNCATED_IMAGES = True
 
 REPO = "burakbaybas-collab/MantarTanima"
 DATA_TAG = "egitim-verisi"
-MODEL_URL = f"https://github.com/{REPO}/releases/download/son-egitim/best_model.pt"
+MODEL_URL = os.environ.get("TEMIZLIK_MODEL_URL", f"https://github.com/{REPO}/releases/download/pc-egitim/best_model.pt")
 ROOT = Path(os.environ.get("FUNGILENS_KOK", r"C:\FungiLens"))
 DATA_DIR = ROOT / "veri"
 OUT_DIR = ROOT / "temizlik"
 BATCH = 64
-THREADS = max(4, min(12, (os.cpu_count() or 8) - 2))
+THREADS = max(4, min(int(os.environ.get("TEMIZLIK_IS", "12")), (os.cpu_count() or 8) - 2))
+HTML_N = 400   # inceleme sayfasındaki en şüpheli fotoğraf sayısı
 
 # Şüphe eşikleri
 OWN_MAX = 0.05      # kendi etiketine verilen olasılık bundan düşük
@@ -169,11 +170,11 @@ def iter_tar(fileobj):
             if not m.isfile():
                 continue
             parts = m.name.replace("\\", "/").split("/")
-            if len(parts) < 3 or parts[0] not in ("data", "data_ft"):
+            if len(parts) < 3 or parts[0] not in ("data", "data_ft", "data_gbif"):
                 continue
             if not parts[-1].lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
                 continue
-            src = "inat" if parts[0] == "data" else "ft"
+            src = {"data": "inat", "data_ft": "ft", "data_gbif": "gbif"}[parts[0]]
             yield src, parts[1], parts[-1], tf.extractfile(m).read()
 
 
@@ -190,7 +191,9 @@ def main():
     assets = release_assets()
     inat = sorted([a for a in assets if a[0].startswith("veri-inat-")], key=lambda a: int(a[0].split("-")[2].split(".")[0]))
     ft = sorted([a for a in assets if a[0].startswith("veri-ft.tar.part-")])
-    for name, url, size in inat + ft:
+    # Sonradan eklenen türlerin paketleri (yama) ve GBIF fotoğrafları
+    extra = sorted([a for a in assets if a[0].startswith(("veri-yama", "gbif-veri-")) and a[2] > 0])
+    for name, url, size in inat + ft + extra:
         p = DATA_DIR / name
         if p.exists() and p.stat().st_size == size:
             print(f"  {name}: zaten var", flush=True)
@@ -204,6 +207,18 @@ def main():
     sources = [(n, lambda n=n: open(DATA_DIR / n, "rb")) for n, _, _ in inat]
     if ft:
         sources.append(("FungiTastic", lambda: io.BufferedReader(ConcatReader([DATA_DIR / n for n, _, _ in ft]), 1 << 20)))
+    sources += [(n, lambda n=n: open(DATA_DIR / n, "rb")) for n, _, _ in extra]
+    # Daha önce elenen fotoğraflar (training/haric.csv) yeniden listelenmez
+    haric = set()
+    hp = Path(__file__).with_name("haric.csv")
+    if hp.exists():
+        with open(hp, encoding="utf-8") as f:
+            for r in csv.reader(f):
+                if len(r) >= 3 and r[0] != "kaynak" and not r[0].startswith("#"):
+                    haric.add((r[0], r[1], r[2]))
+    print(f"  Daha önce elenmiş: {len(haric)} fotoğraf", flush=True)
+    seen = set()
+    small = {}                      # (kaynak, tür, dosya) -> inceleme sayfası için küçük JPEG
 
     rows = []                       # şüpheli fotoğraflar
     per_species = defaultdict(lambda: [0, 0])   # tür -> [toplam, doğru]
@@ -224,6 +239,10 @@ def main():
         probs = predict([a for _, a in keep])
         for ((src, sid, fname, data), a), p in zip(keep, probs):
             n_total += 1
+            if (src, sid, fname) in haric or (src, sid, fname) in seen:
+                skipped["elenmiş ya da tekrar"] += 1
+                continue
+            seen.add((src, sid, fname))
             own = cls_index.get(sid)
             if own is None:
                 skipped["modelde olmayan tür"] += 1
@@ -233,6 +252,9 @@ def main():
             per_species[sid][1] += int(top == own)
             if p[own] < OWN_MAX and top != own and p[top] >= OTHER_MIN:
                 rows.append([src, sid, fname, classes[top], f"{p[top]:.3f}", f"{p[own]:.3f}", "baska_tur"])
+                buf = io.BytesIO()
+                Image.fromarray(a).resize((220, 220)).save(buf, "JPEG", quality=70)
+                small[(src, sid, fname)] = buf.getvalue()
                 if len(thumbs[sid]) < 40:
                     t = Image.fromarray(a).resize((150, 150))
                     thumbs[sid].append((t, f"{classes[top][:20]} {p[top]:.2f}"))
@@ -301,9 +323,53 @@ def main():
             d.text((x + 2, y + 152), cap, fill="black")
         sheet.save(OUT_DIR / "ornekler" / f"{sid}.jpg", quality=85)
 
+    write_review_page(rows, small, per_species)
     print(f"\nBitti. Şu dosyayı sohbete gönderin: {OUT_DIR / 'temizlik_sonuc.csv.gz'}", flush=True)
     print(f"Örnek sayfalar: {OUT_DIR / 'ornekler'}", flush=True)
     print("İndirilen paketleri (C:\\FungiLens\\veri) bir sonraki taramaya kadar saklayabilir ya da silebilirsiniz.")
+
+
+def write_review_page(rows, small, per_species):
+    """En şüpheli HTML_N fotoğraf için telefonda incelenebilen sayfa (inceleme.html).
+    Her fotoğrafta "Etiket yanlış" işaretlenir; sonuç haric.csv satırları olarak kopyalanır."""
+    import base64
+    import html as H
+    top = sorted(rows, key=lambda r: float(r[4]) - float(r[5]), reverse=True)[:HTML_N]
+    top.sort(key=lambda r: (r[1], -float(r[4])))
+    cards = []
+    for i, r in enumerate(top):
+        b = small.get((r[0], r[1], r[2]))
+        if not b:
+            continue
+        img = "data:image/jpeg;base64," + base64.b64encode(b).decode()
+        line = ",".join([r[0], r[1], r[2], r[3], "baska_tur"])
+        cards.append(
+            f'<div class="c" data-l="{H.escape(line)}"><img src="{img}" loading="lazy" alt="">'
+            f'<div class="t"><b>{H.escape(r[1])}</b><br>model: {H.escape(r[3])} %{float(r[4]) * 100:.0f}'
+            f'<br><span class="m">{H.escape(r[0])} · {H.escape(r[2])}</span></div>'
+            f'<button onclick="tg(this)">Etiket yanlış</button></div>')
+    page = """<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>FungiLens şüpheli etiketler</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f4f7f2;color:#222}
+header{position:sticky;top:0;background:#17502a;color:#fff;padding:10px 12px;z-index:2}
+header button{margin-top:6px;padding:8px 12px;border:0;border-radius:16px;background:#fff;color:#17502a;font-weight:600}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;padding:8px}
+.c{background:#fff;border-radius:10px;overflow:hidden;border:2px solid transparent}
+.c img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.t{font-size:12px;padding:6px;line-height:1.35}
+.m{color:#777;font-size:11px}.c button{width:100%;border:0;padding:8px;background:#eef3ea;color:#17502a;font-weight:600}
+.c.x{border-color:#c0392b}.c.x button{background:#c0392b;color:#fff}</style></head><body>
+<header><b>Şüpheli etiketler</b> · """ + str(len(cards)) + """ fotoğraf · işaretli: <span id="n">0</span><br>
+<small>Kalın yazı klasördeki etiket, "model" modelin dediği tür. Etiketi yanlış olanlara dokunun.</small><br>
+<button onclick="cp()">İşaretlileri kopyala</button></header><div class="g">""" + "".join(cards) + """</div>
+<script>const K='fl_supheli';let s=new Set();try{s=new Set(JSON.parse(localStorage.getItem(K)||'[]'))}catch(e){}
+document.querySelectorAll('.c').forEach(c=>{if(s.has(c.dataset.l))c.classList.add('x')});up();
+function sv(){try{localStorage.setItem(K,JSON.stringify([...s]))}catch(e){}}
+function up(){document.getElementById('n').textContent=s.size}
+function tg(b){const c=b.parentElement,l=c.dataset.l;if(s.has(l)){s.delete(l);c.classList.remove('x')}else{s.add(l);c.classList.add('x')}sv();up()}
+function cp(){const t=[...s].join('\n');if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>alert(s.size+' satır kopyalandı; sohbete yapıştırın'),()=>prompt('Kopyalayın:',t));else prompt('Kopyalayın:',t)}
+</script></body></html>"""
+    (OUT_DIR / "inceleme.html").write_text(page, encoding="utf-8")
+    print(f"İnceleme sayfası: {OUT_DIR / 'inceleme.html'} ({len(cards)} fotoğraf)", flush=True)
 
 
 if __name__ == "__main__":
