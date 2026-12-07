@@ -142,8 +142,21 @@ private fun CaptureScreen(
     LaunchedEffect(Unit) { if (!granted) permLauncher.launch(Manifest.permission.CAMERA) }
 
     var cropSource by remember { mutableStateOf<Uri?>(null) }
+    // Telefonun kendi Galeri uygulaması (ACTION_PICK): Android'in fotoğraf seçicisi bazı telefonlarda
+    // galerideki fotoğrafların çoğunu göstermiyor (bulut küçük resimleri gri kalıyor).
+    val pickLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { res ->
+        res.data?.data?.let { cropSource = it }
+    }
+    // Galeri uygulaması yoksa yedek: Android fotoğraf seçicisi
     val galleryLauncher = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         if (uri != null) cropSource = uri
+    }
+    val openGallery: () -> Unit = {
+        val pick = android.content.Intent(android.content.Intent.ACTION_PICK, android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI)
+            .setType("image/*")
+        if (pick.resolveActivity(context.packageManager) != null) runCatching { pickLauncher.launch(pick) }.onFailure {
+            galleryLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+        } else galleryLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
     }
 
     // Çekimden sonra: üç açı tamamsa ana sayfaya dön, değilse eksik kalan sıradaki açıya geç
@@ -268,9 +281,7 @@ private fun CaptureScreen(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Column(
-                Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).clickable {
-                    galleryLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
-                }.padding(6.dp),
+                Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).clickable(onClick = openGallery).padding(6.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Icon(Icons.Outlined.PhotoLibrary, null, tint = LeafDark, modifier = Modifier.size(26.dp))

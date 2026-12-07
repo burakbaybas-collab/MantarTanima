@@ -3,6 +3,13 @@
 
     <!-- Uygulama içi kamera (CameraX). Kamerası olmayan ya da izin vermeyen cihazlarda galeri ile çalışır. -->
     <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Android 11+: telefonun Galeri uygulamasını (ACTION_PICK) bulabilmek için -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PICK" />
+            <data android:mimeType="image/*" />
+        </intent>
+    </queries>
     <uses-feature
         android:name="android.hardware.camera"
         android:required="false" />
