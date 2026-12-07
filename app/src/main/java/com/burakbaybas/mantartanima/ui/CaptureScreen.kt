@@ -132,6 +132,7 @@ private fun CaptureScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var angle by remember { mutableStateOf(startAngle) }
+    var busy by remember { mutableStateOf(false) }
     var granted by remember {
         mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED)
     }
@@ -141,22 +142,40 @@ private fun CaptureScreen(
     }
     LaunchedEffect(Unit) { if (!granted) permLauncher.launch(Manifest.permission.CAMERA) }
 
-    var cropSource by remember { mutableStateOf<Uri?>(null) }
-    // Telefonun kendi Galeri uygulaması (ACTION_PICK): Android'in fotoğraf seçicisi bazı telefonlarda
-    // galerideki fotoğrafların çoğunu göstermiyor (bulut küçük resimleri gri kalıyor).
+    // Galeri: eksik açılar kadar fotoğraf tek seferde seçilir (seçim sırası = Üstten, Yandan, Alttan),
+    // kırpma adımı yok. Telefonun Google Fotoğraflar / Galeri uygulaması açılır; "Her zaman" seçilirse
+    // bir daha sorulmaz. Uygulama yoksa Android fotoğraf seçicisi yedek olarak açılır.
+    fun takePicked(uris: List<Uri>) {
+        if (uris.isEmpty()) return
+        val order = PhotoAngle.entries
+        val targets = (order.drop(order.indexOf(angle)) + order).distinct().filter { it == angle || it !in photos }
+        busy = true
+        scope.launch {
+            val saved = withContext(Dispatchers.IO) {
+                uris.take(targets.size).mapNotNull { u -> loadUpright(context, u)?.let { writeJpeg(context, downscale(it, 1600), "galeri") } }
+            }
+            busy = false
+            if (saved.isEmpty()) {
+                Toast.makeText(context, t("Fotoğraf açılamadı"), Toast.LENGTH_SHORT).show(); return@launch
+            }
+            saved.zip(targets).forEach { (u, a) -> onPhoto(a, u) }
+            val filled = photos.keys + targets.take(saved.size)
+            if (order.all { it in filled }) onClose() else angle = order.first { it !in filled }
+        }
+    }
     val pickLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { res ->
-        res.data?.data?.let { cropSource = it }
+        val d = res.data ?: return@rememberLauncherForActivityResult
+        val clip = d.clipData
+        takePicked(if (clip != null) (0 until clip.itemCount).map { clip.getItemAt(it).uri } else listOfNotNull(d.data))
     }
-    // Galeri uygulaması yoksa yedek: Android fotoğraf seçicisi
-    val galleryLauncher = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
-        if (uri != null) cropSource = uri
-    }
+    val pickerLauncher = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(3)) { takePicked(it) }
     val openGallery: () -> Unit = {
-        val pick = android.content.Intent(android.content.Intent.ACTION_PICK, android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI)
-            .setType("image/*")
-        if (pick.resolveActivity(context.packageManager) != null) runCatching { pickLauncher.launch(pick) }.onFailure {
-            galleryLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
-        } else galleryLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+        val intent = android.content.Intent(android.content.Intent.ACTION_GET_CONTENT).setType("image/*")
+            .addCategory(android.content.Intent.CATEGORY_OPENABLE)
+            .putExtra(android.content.Intent.EXTRA_ALLOW_MULTIPLE, true)
+        runCatching { pickLauncher.launch(intent) }.onFailure {
+            pickerLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+        }
     }
 
     // Çekimden sonra: üç açı tamamsa ana sayfaya dön, değilse eksik kalan sıradaki açıya geç
@@ -180,7 +199,6 @@ private fun CaptureScreen(
     }
     var flashOn by remember { mutableStateOf(false) }
     var zoom by remember { mutableFloatStateOf(0f) }
-    var busy by remember { mutableStateOf(false) }
     var blink by remember { mutableStateOf(false) }
 
     Column(Modifier.fillMaxSize().background(Color.Black)) {
@@ -311,19 +329,6 @@ private fun CaptureScreen(
             )
             Spacer(Modifier.weight(1f))
         }
-    }
-
-    cropSource?.let { src ->
-        CropDialog(
-            source = src,
-            onCancel = { cropSource = null },
-            onDone = { uri ->
-                cropSource = null
-                val target = angle
-                onPhoto(target, uri)
-                advance(target)
-            },
-        )
     }
 }
 
@@ -501,106 +506,3 @@ private fun loadUpright(context: Context, uri: Uri): Bitmap? = runCatching {
     } ?: 0f
     if (deg == 0f) bmp else Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, Matrix().apply { postRotate(deg) }, true)
 }.getOrNull()
-
-/**
- * Galeriden seçilen fotoğraf için kare çerçeve: iki parmakla yakınlaştırılıp kaydırılır,
- * onaylanınca yalnızca çerçevenin içi (1024 px kare) kaydedilir.
- */
-@Composable
-private fun CropDialog(source: Uri, onCancel: () -> Unit, onDone: (Uri) -> Unit) {
-    val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    var bmp by remember(source) { mutableStateOf<Bitmap?>(null) }
-    LaunchedEffect(source) {
-        bmp = withContext(Dispatchers.IO) { loadUpright(context, source) }
-        if (bmp == null) {
-            Toast.makeText(context, t("Fotoğraf çekilemedi. Tekrar deneyin."), Toast.LENGTH_SHORT).show()
-            onCancel()
-        }
-    }
-    var scale by remember(source) { mutableFloatStateOf(1f) }
-    var off by remember(source) { mutableStateOf(Offset.Zero) }
-    val frame = remember { floatArrayOf(1f) } // ekrandaki çerçeve kenarı (px), çizimde güncellenir
-    fun clamp(o: Offset, sc: Float, b: Bitmap): Offset {
-        val side = frame[0]
-        val k = max(side / b.width, side / b.height) * sc
-        val mx = (b.width * k - side) / 2; val my = (b.height * k - side) / 2
-        return Offset(o.x.coerceIn(-mx, mx), o.y.coerceIn(-my, my))
-    }
-
-    Dialog(onDismissRequest = onCancel, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
-        Column(Modifier.fillMaxSize().background(Color.Black)) {
-            Row(Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp)) {
-                IconButton(onClick = onCancel) { Icon(Icons.Filled.Close, t("Vazgeç"), tint = Color.White) }
-            }
-            BoxWithConstraints(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
-                val b = bmp ?: return@BoxWithConstraints
-                val img: ImageBitmap = remember(b) { b.asImageBitmap() }
-                Canvas(
-                    Modifier.fillMaxSize().pointerInput(b) {
-                        detectTransformGestures { _, pan, zoom, _ ->
-                            scale = (scale * zoom).coerceIn(1f, 6f)
-                            off = clamp(off + pan, scale, b)
-                        }
-                    },
-                ) {
-                    val side = size.width * 0.86f
-                    frame[0] = side
-                    val frameTopLeft = Offset((size.width - side) / 2, (size.height - side) / 2)
-                    val base = max(side / b.width, side / b.height)
-                    val k = base * scale
-                    val dw = b.width * k; val dh = b.height * k
-                    val left = size.width / 2 + off.x - dw / 2
-                    val top = size.height / 2 + off.y - dh / 2
-                    drawImage(img, dstOffset = IntOffset(left.toInt(), top.toInt()), dstSize = IntSize(dw.toInt(), dh.toInt()))
-                    val dim = Color.Black.copy(alpha = 0.55f)
-                    drawRect(dim, Offset.Zero, Size(size.width, frameTopLeft.y))
-                    drawRect(dim, Offset(0f, frameTopLeft.y + side), Size(size.width, size.height - frameTopLeft.y - side))
-                    drawRect(dim, Offset(0f, frameTopLeft.y), Size(frameTopLeft.x, side))
-                    drawRect(dim, Offset(frameTopLeft.x + side, frameTopLeft.y), Size(frameTopLeft.x, side))
-                    drawRect(Color.White, frameTopLeft, Size(side, side), style = Stroke(2.dp.toPx()))
-                }
-                Text(
-                    t("Mantarı çerçevenin ortasına getirin. İki parmakla yakınlaştırın."),
-                    color = Color.White, fontSize = 13.sp, textAlign = TextAlign.Center,
-                    modifier = Modifier.align(Alignment.BottomCenter).padding(24.dp),
-                )
-            }
-            Row(
-                Modifier.fillMaxWidth().background(Color.White).navigationBarsPadding().padding(16.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    t("Vazgeç"), color = LeafDark, fontWeight = FontWeight.Bold,
-                    modifier = Modifier.clip(RoundedCornerShape(20.dp)).clickable(onClick = onCancel).padding(12.dp),
-                )
-                Box(
-                    Modifier.size(64.dp).clip(CircleShape).background(Leaf).clickable(enabled = bmp != null) {
-                        val b = bmp ?: return@clickable
-                        val s = scale; val o = clamp(off, scale, b); val side = frame[0]
-                        scope.launch {
-                            val uri = withContext(Dispatchers.IO) { cropToFrame(context, b, s, o, side) }
-                            onDone(uri)
-                        }
-                    },
-                    contentAlignment = Alignment.Center,
-                ) { Icon(Icons.Filled.Check, t("Onayla"), tint = Color.White, modifier = Modifier.size(32.dp)) }
-                Spacer(Modifier.width(60.dp))
-            }
-        }
-    }
-}
-
-/** Ekrandaki çerçevenin (kenarı [side] px, ekran ortasında) resimde karşılık geldiği kareyi keser. */
-private fun cropToFrame(context: Context, b: Bitmap, scale: Float, off: Offset, side: Float): Uri {
-    val base = max(side / b.width, side / b.height)
-    val k = base * scale
-    val cropSide = side / k
-    val cx = b.width / 2f - off.x / k
-    val cy = b.height / 2f - off.y / k
-    val x0 = (cx - cropSide / 2).coerceIn(0f, b.width - cropSide)
-    val y0 = (cy - cropSide / 2).coerceIn(0f, b.height - cropSide)
-    val c = Bitmap.createBitmap(b, x0.toInt(), y0.toInt(), cropSide.toInt().coerceAtMost(b.width), cropSide.toInt().coerceAtMost(b.height))
-    return writeJpeg(context, downscale(c, 1024), "galeri")
-}
