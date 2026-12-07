@@ -692,6 +692,13 @@ kart("helvella_crispa", author="(Scop.) Fr.",
      tox_note="Çiğ ya da az pişmişken mide-bağırsak zehirlenmesi yapar; yenmesi önerilmez.")
 
 
+# ---------------- 2. PARTİ (50): ilk partideki zehirlilerle karıştırılan yenir türler ----------------
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mikoloji_parti2  # noqa: E402
+mikoloji_parti2.ekle(kart)
+
+
 def turkiye_kaydi():
     kayit = {}
     with open(os.path.join(ROOT, "training", "tr_adlari_kitap.tsv"), encoding="utf-8") as f:
