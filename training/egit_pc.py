@@ -33,20 +33,20 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-09b"
+EGITIM = "E-09c"
 OUT = WORK / "out_E08"
 TURLER = "training/turler_E09b.txt"      # E-09b: E-09 yeni türlerinden yalnız iyi öğrenilen (>=%55) ve eski türleri bozmayanlar
 TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
-TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum"  # regresyonda yenebilir sanılan zehirliler
-INIT = ("pc-egitim", "best_model_2026-12-06T1602.pt")   # E-09b: kabul edilen E-08d modelinden sıcak başlangıç
-HEAD_EPOCHS, LR = 1, 3e-5              # E-09: yeni sınıflar için 1 sınıflandırıcı turu, sonra düşük hızla ince ayar (1.5e-4 E-08'de doğruluğu düşürmüştü)
+TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum,inocybe_curvipes"  # regresyonda yenebilir sanılan zehirliler (E-09c: + Inocybe curvipes -> Russula cessans %73)
+INIT = ("pc-egitim", "best_model.pt")   # E-09c: E-09b modelinden (1.682 tür, 2026-12-07 09:56) kısa ek eğitim; eğitim bitince bu dosya best_model_2026-12-07T0956.pt adıyla saklanır
+HEAD_EPOCHS, LR = 0, 2e-5              # E-09: yeni sınıflar için 1 sınıflandırıcı turu, sonra düşük hızla ince ayar (1.5e-4 E-08'de doğruluğu düşürmüştü)
 TUR_TABLOSU = "training/species_E09.tsv"  # E-08 tablosu + E-09 yeni türler
 YENI = "training/yeni_ids_e05.txt"      # yeni türlerde GBIF yalnızca Avrupa
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 5, 60.0  # E-08: E-07b protokolü (sıcak başlangıç, 6 epoch x 400)
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 2, 60.0  # E-09c: 2 epoch kısa ek eğitim  # E-08: E-07b protokolü (sıcak başlangıç, 6 epoch x 400)
 DENEME = "--deneme" in sys.argv
 
 
