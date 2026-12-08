@@ -17,7 +17,7 @@ SINIF = {"Agaricales": ("Basidiomycota", "Agaricomycetes"), "Boletales": ("Basid
          "Hysterangiales": ("Basidiomycota", "Agaricomycetes"), "Amylocorticiales": ("Basidiomycota", "Agaricomycetes"),
          "Dacrymycetales": ("Basidiomycota", "Dacrymycetes"), "Tremellales": ("Basidiomycota", "Tremellomycetes"),
          "Pezizales": ("Ascomycota", "Pezizomycetes"), "Helotiales": ("Ascomycota", "Leotiomycetes"),
-         "Rhytismatales": ("Ascomycota", "Leotiomycetes"), "Xylariales": ("Ascomycota", "Sordariomycetes"),
+         "Rhytismatales": ("Ascomycota", "Leotiomycetes"), "Leotiales": ("Ascomycota", "Leotiomycetes"), "Xylariales": ("Ascomycota", "Sordariomycetes"),
          "Hypocreales": ("Ascomycota", "Sordariomycetes"), "Diaporthales": ("Ascomycota", "Sordariomycetes"),
          "Calosphaeriales": ("Ascomycota", "Sordariomycetes"), "Coronophorales": ("Ascomycota", "Sordariomycetes"),
          "Boliniales": ("Ascomycota", "Sordariomycetes"), "Geoglossales": ("Ascomycota", "Geoglossomycetes"),
