@@ -8,7 +8,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-UA = "FungiLensBot/1.0 (mantar tanıma uygulaması kaynak okuma; github.com/burakbaybas-collab/MantarTanima)"
+UA = "FungiLensBot/1.0 (mushroom identification app, source reading; github.com/burakbaybas-collab/MantarTanima)"
 S = requests.Session()
 S.headers["User-Agent"] = UA
 OUT = "kaynak_web"
