@@ -726,19 +726,25 @@ def main():
     eksik = [s for s in K if s not in sp]
     assert not eksik, f"species.tsv'de olmayan türler: {eksik}"
     kayit, mly = turkiye_kaydi()
+    import mikoloji_duzeltme
+    with open(os.path.join(ROOT, "training/mikoloji_kaynaklar.tsv"), encoding="utf-8") as f:
+        kaynaklar = {r["id"]: r["kaynaklar"].split(",") for r in csv.DictReader(f, delimiter="\t")}
+    tr_ek, kaynak = mikoloji_duzeltme.uygula(K, kaynaklar)
     out = os.path.join(ROOT, "app/src/main/assets/mikoloji.tsv")
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
-        w.writerow(["id", *COLS[:13], "turkiye", *COLS[13:], "status"])
+        w.writerow(["id", *COLS[:13], "turkiye", *COLS[13:], "kaynak", "status"])
         for sid, kw in K.items():
             tr = kayit.get(sid)
             if not tr and sp[sid]["taxon"].lower() in mly:
                 tr = "Türkiye'den gözlem kaydı var (Mantarlı Yaşam)"
+            if sid in tr_ek:
+                tr = (tr + ". " + tr_ek[sid]) if tr else tr_ek[sid]
             tr = tr or "Türkiye kaydı bulunamadı; uzman kontrolü bekliyor"
             row = [kw.get(c, "") for c in COLS]
             for v in row:
                 assert "\t" not in v and "\n" not in v
-            w.writerow([sid, *row[:13], tr, *row[13:], "taslak"])
+            w.writerow([sid, *row[:13], tr, *row[13:], kaynak.get(sid, ""), "taslak"])
     print(f"{len(K)} kart yazıldı: {out}")
 
 

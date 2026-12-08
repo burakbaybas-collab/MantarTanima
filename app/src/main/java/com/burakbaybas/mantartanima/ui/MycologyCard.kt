@@ -113,6 +113,13 @@ fun MycologyCard(species: Species, startOpen: Boolean = false) {
                     t("Dönem") to v("phenology"), t("Türkiye") to v("turkiye"),
                 ))
                 Section(t("Toksikoloji"), listOf(t("Toksinler") to v("toxins"), t("Not") to v("tox_note")), danger = true)
+                if (v("kaynak").isNotBlank()) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        t("Karşılaştırılan kaynaklar") + ": " + v("kaynak"),
+                        fontSize = 11.sp, color = Color(0xFF5F6B5F), lineHeight = 15.sp,
+                    )
+                }
                 if (v("status") == "taslak") {
                     Spacer(Modifier.height(6.dp))
                     Text(
