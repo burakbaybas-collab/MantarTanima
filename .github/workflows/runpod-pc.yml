@@ -11,7 +11,7 @@ on:
       dal: {description: "Aday dalı", default: "aday-E08"}
       min_balance: {description: "Bu bakiyenin (USD) altındaysa başlatma", default: "5"}
       gpu_count: {description: "GPU sayısı (2 = DataParallel; bulunamazsa 1)", default: "2"}
-      islem: {description: "egitim | temizlik (şüpheli etiket) | mikroskop (CLIP ile mikroskop görüntüsü taraması) | mantaryok (CLIP ile mantar olmayan görüntü taraması)", default: "egitim"}
+      islem: {description: "egitim | temizlik (şüpheli etiket) | mikroskop (CLIP ile mikroskop görüntüsü taraması) | mantaryok (CLIP ile mantar olmayan görüntü taraması) | mantarfiltre (işaretlemelerden öğrenen filtre)", default: "egitim"}
 
 permissions:
   contents: write
@@ -117,8 +117,8 @@ jobs:
           if [ "${{ inputs.islem }}" != "egitim" ]; then
             # Temizlik sonuçları "denetim" sürümüne konur; model sürümlerine dokunulmaz
             [ -f s/basarili.txt ] || { echo "Temizlik tamamlanmadı ($RESULT)"; exit 1; }
-            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html mikroskop2_sonuc.csv.gz mikroskop2_ozet.txt mikroskop2_ornek.html mantardegil_sonuc.csv.gz mantardegil_ozet.txt mantardegil_inceleme.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
-            cat s/ozet.txt s/mantardegil_ozet.txt >> $GITHUB_STEP_SUMMARY 2>/dev/null || true
+            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html mikroskop2_sonuc.csv.gz mikroskop2_ozet.txt mikroskop2_ornek.html mantardegil_sonuc.csv.gz mantardegil_ozet.txt mantardegil_inceleme.html mantarfiltre_sonuc.csv.gz mantarfiltre_ozet.txt mantarfiltre_kontrol.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
+            cat s/ozet.txt s/mantardegil_ozet.txt s/mantarfiltre_ozet.txt >> $GITHUB_STEP_SUMMARY 2>/dev/null || true
             gh release delete "$RUN_TAG" -R $R --yes --cleanup-tag || true
             exit 0
           fi
