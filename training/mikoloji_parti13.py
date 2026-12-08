@@ -113,7 +113,8 @@ def ekle(kart):
           "Spor izi beyaz – soluk leylak.", "Saprotrof (odun)", hosts, phen, PLE + extra)
     k(kart, "pluteus_cervinus", "(Schaeff.) P. Kumm.", "4–12 cm; dışbükey-düz. Kahverengi, ince radyal lifli.", "Serbest; beyaz, sonra pembe.",
       "6–12 × 0,8–1,5 cm; beyaz, kahve lifli.", YOK, YOK, "Beyaz, yumuşak; turp kokusu.", "Spor izi pembe.", "Saprotrof (odun)",
-      "Çürüyen yapraklı ağaç odunu", "Nisan–Kasım", "Geyik mantarı. Dikkatle yenir; lezzeti düşüktür.")
+      "Çürüyen yapraklı ağaç odunu", "Nisan–Kasım",
+      "Geyik mantarı. Zehirsiz olduğu söylense de NAMA kayıtlarında rahatsızlık bildirimleri vardır ve lezzetsizdir; tüketilmesi önerilmez.")
     k(kart, "polyporus_tuberaster", "(Jacq. ex Pers.) Fr.", "5–15 cm; huni. Okr-kahve pullu.", "Gözenekli; beyaz, iri köşeli, sapa iner.",
       "Merkezi, toprak altındaki sklerot (mantar taşı) ya da odundan çıkar.", YOK, YOK, "Beyaz, sert.", "Spor izi beyaz.", "Saprotrof (odun)",
       "Yapraklı orman", "Mayıs–Ekim", "Yalnızca genç örnekler yenir.")
