@@ -1,0 +1,22 @@
+name: Tür adı yazarları (GBIF)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  yazar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pillow
+      - run: python training/yazar_getir.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add training/yazarlar.tsv
+          git commit -m "Tür adı yazarları (GBIF)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 10; done
