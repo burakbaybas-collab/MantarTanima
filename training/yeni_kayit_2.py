@@ -200,7 +200,7 @@ def ekle_hepsi():
        "Piccolo coprino solcato bruno-giallastro con granuli lucenti; su legno.", "Pequeño coprino surcado pardo amarillento con gránulos brillantes; sobre madera.",
        "小型黄褐色有沟纹的鬼伞，表面有闪亮颗粒，生于木上。", "Маленький желтовато-бурый бороздчатый навозник с блестящими крупинками; на древесине.",
        "Mały żółtobrązowy prążkowany czernidłak z błyszczącymi drobinkami; na drewnie.", "Маленький жовто-бурий борозенчастий гнойовик із блискучими крупинками; на деревині."])
-    t("coprinopsis_variegata", "", "P", ["odun_yaprak", "dogu_kn_amerika"], "IY", "siyah", "Coprinopsis atramentaria", "Agaricales", "Psathyrellaceae",
+    t("coprinopsis_variegata", "", "P", ["odun_yaprak", "park", "dogu_kn_amerika"], "IS", "siyah", "Coprinopsis atramentaria", "Agaricales", "Psathyrellaceae",
       ["Gri-kahve şapkada beyaz-krem yamalı pullar; öbek hâlinde, odun üzerinde mürekkep mantarı.", "Clustered inkcap on wood, grey-brown cap with whitish scaly patches.",
        "Büscheliger Tintling auf Holz, graubrauner Hut mit weißlichen Schuppenflecken.", "Coprin en touffes sur bois, chapeau gris-brun à plaques blanchâtres.",
        "Coprino cespitoso su legno, cappello grigio-bruno con placche biancastre.", "Coprino en grupos sobre madera, sombrero gris pardo con placas blanquecinas.",
