@@ -117,7 +117,7 @@ jobs:
           if [ "${{ inputs.islem }}" != "egitim" ]; then
             # Temizlik sonuçları "denetim" sürümüne konur; model sürümlerine dokunulmaz
             [ -f s/basarili.txt ] || { echo "Temizlik tamamlanmadı ($RESULT)"; exit 1; }
-            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
+            for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html mikroskop2_sonuc.csv.gz mikroskop2_ozet.txt mikroskop2_ornek.html; do [ -f s/$f ] && gh release upload denetim s/$f -R $R --clobber; done
             cat s/ozet.txt >> $GITHUB_STEP_SUMMARY || true
             gh release delete "$RUN_TAG" -R $R --yes --cleanup-tag || true
             exit 0

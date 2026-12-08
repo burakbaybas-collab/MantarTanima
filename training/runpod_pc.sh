@@ -69,19 +69,24 @@ done
 echo "İndirme bitti: $(( ($(date +%s) - t0) / 60 )) dk, $(du -sh . | cut -f1)"
 
 cd /work
-if [ "$ISLEM" = "temizlik" ] || [ "$ISLEM" = "mikroskop" ]; then
+if [ "$ISLEM" = "temizlik" ] || [ "$ISLEM" = "mikroskop" ] || [ "$ISLEM" = "mikroskop2" ]; then
   # Veri temizliği: son modeli (pc-egitim/best_model.pt) bütün eğitim fotoğraflarından geçirir,
   # etiketiyle çelişen fotoğrafları listeler (temizlik_sonuc.csv.gz, ozet.txt, inceleme.html)
   mkdir -p /work/kod && cd /work/kod
-  for f in temizlik.py mikroskop_tara.py haric.csv; do curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/$f" -o $f || finish hata; done
+  for f in temizlik.py mikroskop_tara.py mikroskop2.py haric.csv; do curl -sSL "https://raw.githubusercontent.com/$REPO/main/training/$f" -o $f || finish hata; done
   pip install -q timm pillow numpy requests open_clip_torch || finish hata
   mkdir -p $FUNGILENS_KOK/model_temizlik
   MID=$(curl -sS -H "$AUTH" "$API/releases/tags/pc-egitim" | python -c "import sys,json; print([a['url'] for a in json.load(sys.stdin)['assets'] if a['name']=='best_model.pt'][0])")
   curl -sSL -H "$AUTH" -H "Accept: application/octet-stream" "$MID" -o $FUNGILENS_KOK/model_temizlik/best_model.pt || finish hata
   export TEMIZLIK_IS=48
   BETIK=temizlik.py; [ "$ISLEM" = "mikroskop" ] && BETIK=mikroskop_tara.py
+  if [ "$ISLEM" = "mikroskop2" ]; then
+    BETIK=mikroskop2.py; mkdir -p $FUNGILENS_KOK/temizlik
+    CID=$(curl -sS -H "$AUTH" "$API/releases/tags/denetim" | python -c "import sys,json; print([a['url'] for a in json.load(sys.stdin)['assets'] if a['name']=='mikroskop_sonuc.csv.gz'][0])")
+    curl -sSL -H "$AUTH" -H "Accept: application/octet-stream" "$CID" -o $FUNGILENS_KOK/temizlik/mikroskop_sonuc.csv.gz || finish hata
+  fi
   if python $BETIK; then
-    for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html; do upload "$FUNGILENS_KOK/temizlik/$f" "$f"; done
+    for f in temizlik_sonuc.csv.gz ozet.txt inceleme.html mikroskop_sonuc.csv.gz mikroskop_ozet.txt mikroskop_inceleme.html mikroskop2_sonuc.csv.gz mikroskop2_ozet.txt mikroskop2_ornek.html; do upload "$FUNGILENS_KOK/temizlik/$f" "$f"; done
     finish basarili
   else finish hata; fi
   exit 0
