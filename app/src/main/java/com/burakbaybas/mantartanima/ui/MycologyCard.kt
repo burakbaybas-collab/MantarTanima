@@ -104,7 +104,7 @@ fun MycologyCard(species: Species, startOpen: Boolean = false) {
         if (open) {
             Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
                 Section(t("Makroskobik"), listOf(
-                    t("Şapka") to v("cap"), t("Lameller") to v("gills"), t("Sap") to v("stem"),
+                    t("Genel görünüm") to v("genel"), t("Şapka") to v("cap"), t("Lameller") to v("gills"), t("Sap") to v("stem"),
                     t("Halka") to v("ring"), t("Volva") to v("volva"), t("Et") to v("flesh"),
                 ))
                 Section(t("Mikroskobik"), listOf(t("Sporlar") to v("spores"), t("Tepkimeler") to v("reactions")))
@@ -118,6 +118,13 @@ fun MycologyCard(species: Species, startOpen: Boolean = false) {
                     Text(
                         t("Karşılaştırılan kaynaklar") + ": " + v("kaynak"),
                         fontSize = 11.sp, color = Color(0xFF5F6B5F), lineHeight = 15.sp,
+                    )
+                }
+                if (v("status") == "ozet") {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        t("Özet kart: tür tablosundan derlendi; ayrıntılı kart hazırlanıyor."),
+                        fontSize = 11.sp, color = Color(0xFF8A5A00), lineHeight = 15.sp,
                     )
                 }
                 if (v("status") == "taslak") {

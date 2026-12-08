@@ -11,7 +11,7 @@ import csv
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COLS = ["author", "cap", "gills", "stem", "ring", "volva", "flesh", "spores", "reactions",
+COLS = ["author", "genel", "cap", "gills", "stem", "ring", "volva", "flesh", "spores", "reactions",
         "lifestyle", "hosts", "phenology", "toxins", "tox_note"]
 
 AMATOKSIN = "Amatoksinler (α-, β-amanitin)"
@@ -27,7 +27,7 @@ K = {}
 
 def kart(sid, **kw):
     assert sid not in K, sid
-    assert set(kw) <= set(COLS), set(kw) - set(COLS)
+    assert set(kw) <= set(COLS) | {"_durum"}, set(kw) - set(COLS)
     K[sid] = kw
 
 
@@ -732,10 +732,12 @@ def main():
     with open(os.path.join(ROOT, "training/mikoloji_kaynaklar.tsv"), encoding="utf-8") as f:
         kaynaklar = {r["id"]: r["kaynaklar"].split(",") for r in csv.DictReader(f, delimiter="\t")}
     tr_ek, kaynak = mikoloji_duzeltme.uygula(K, kaynaklar)
+    import mikoloji_otomatik
+    n_ozet = mikoloji_otomatik.ekle(K)
     out = os.path.join(ROOT, "app/src/main/assets/mikoloji.tsv")
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
-        w.writerow(["id", *COLS[:13], "turkiye", *COLS[13:], "kaynak", "status"])
+        w.writerow(["id", *COLS[:14], "turkiye", *COLS[14:], "kaynak", "status"])
         for sid, kw in K.items():
             tr = kayit.get(sid)
             if not tr and sp[sid]["taxon"].lower() in mly:
@@ -746,8 +748,8 @@ def main():
             row = [kw.get(c, "") for c in COLS]
             for v in row:
                 assert "\t" not in v and "\n" not in v
-            w.writerow([sid, *row[:13], tr, *row[13:], kaynak.get(sid, ""), "taslak"])
-    print(f"{len(K)} kart yazıldı: {out}")
+            w.writerow([sid, *row[:14], tr, *row[14:], kaynak.get(sid, ""), kw.get("_durum", "taslak")])
+    print(f"{len(K)} kart yazıldı ({n_ozet} özet): {out}")
 
 
 if __name__ == "__main__":
