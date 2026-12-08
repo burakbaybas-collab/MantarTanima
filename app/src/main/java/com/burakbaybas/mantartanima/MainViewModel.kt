@@ -159,7 +159,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             try {
                 val result = withContext(Dispatchers.Default) {
                     val bitmaps = uris.map { decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
-                    val predictions = withSeason(classifier.classify(bitmaps, topK = Int.MAX_VALUE)).take(3)
+                    val hidden = com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(getApplication())
+                    val predictions = withSeason(classifier.classify(bitmaps, topK = Int.MAX_VALUE)).filterNot { it.label in hidden }.take(3)
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince
                     // eminse sonucu yine gösteririz; ikisi de emin değilse "mantar algılanamadı" deriz.

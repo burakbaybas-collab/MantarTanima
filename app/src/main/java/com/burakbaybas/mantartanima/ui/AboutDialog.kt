@@ -259,7 +259,7 @@ private fun LinkBox(icon: ImageVector, text: String, onClick: () -> Unit) {
 internal fun modelStats(context: android.content.Context): Pair<String, String> {
     val nf = java.text.NumberFormat.getIntegerInstance(java.util.Locale.forLanguageTag(com.burakbaybas.mantartanima.data.I18n.lang))
     val tur = runCatching {
-        context.assets.open("labels.txt").bufferedReader().useLines { l -> l.count { it.isNotBlank() } }
+        context.assets.open("labels.txt").bufferedReader().useLines { l -> l.count { it.isNotBlank() } } - com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(context).size
     }.getOrDefault(0)
     val foto = runCatching {
         context.assets.open("model_bilgi.tsv").bufferedReader().readLines()

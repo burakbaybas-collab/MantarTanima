@@ -79,7 +79,7 @@ internal object ModelSpecies {
     @Volatile private var n = 0
     fun count(context: android.content.Context): Int {
         if (n == 0) n = runCatching {
-            context.assets.open("labels.txt").bufferedReader().useLines { l -> l.count { it.isNotBlank() } }
+            context.assets.open("labels.txt").bufferedReader().useLines { l -> l.count { it.isNotBlank() } } - com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(context).size
         }.getOrDefault(1000)
         return n
     }
