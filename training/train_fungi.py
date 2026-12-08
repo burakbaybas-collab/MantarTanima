@@ -70,6 +70,21 @@ SEED = 42
 MIN_PHOTOS = 40
 
 
+def load_synonyms():
+    """training/esanlam.tsv: aynı türün iki adı (eski -> kalan). Eski adın fotoğrafları kalan sınıfa katılır."""
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "esanlam.tsv")
+    m = {}
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            for r in csv.reader(f, delimiter="\t"):
+                if len(r) >= 2 and r[0] != "eski" and r[0].strip():
+                    m[r[0].strip()] = r[1].strip()
+    return m
+
+
+SYNONYMS = load_synonyms()
+
+
 def link(src, dst):
     """Sembolik bağ; Windows'ta yetki yoksa sabit bağ, o da olmazsa kopya."""
     try:
@@ -159,19 +174,28 @@ def merge_sources(species_ids, data_dir, own_dir, tmp, val_frac=0.15, limit=None
     exclude = exclude or set()
     dup_inat = cross_class_duplicates(data_dir, set(species_ids))
     n_excl = n_dup = 0
+    # Eş anlamlılar: eski adın sınıfı kaldırılır, fotoğrafları kalan ada katılır
+    merged_into = {}
+    for old, new in SYNONYMS.items():
+        if new in species_ids or old in species_ids:
+            merged_into.setdefault(new, []).append(old)
+    species_ids = sorted({SYNONYMS.get(c, c) for c in species_ids})
+    if merged_into:
+        print(f"Eş anlamlı birleştirme: {sum(len(v) for v in merged_into.values())} ad -> {len(merged_into)} tür", flush=True)
     for c in sorted(species_ids):
         by_src = {"inat": [], "df20": [], "own": [], "gbif": []}
-        for src_root, prefix in ((data_dir, "inat"), (df20_dir, "df20"), (own_dir, "own"), (gbif_dir, "gbif")):
-            src = os.path.join(src_root, c) if src_root else None
+        for (src_root, prefix), folder in [(sp, fo) for fo in [c] + merged_into.get(c, [])
+                                           for sp in ((data_dir, "inat"), (df20_dir, "df20"), (own_dir, "own"), (gbif_dir, "gbif"))]:
+            src = os.path.join(src_root, folder) if src_root else None
             if not src or not os.path.isdir(src):
                 continue
-            cmap = gbif_countries(src) if prefix == "gbif" and c in EU_ONLY else None
+            cmap = gbif_countries(src) if prefix == "gbif" and folder in EU_ONLY else None
             for f in sorted(os.listdir(src)):
                 if f.lower().endswith((".jpg", ".jpeg", ".png")):
                     if cmap is not None and not f.startswith("kultur_") and cmap.get(f, "") not in EUROPE:
                         n_excl += 1
                         continue
-                    if (prefix, c, f) in exclude:
+                    if (prefix, folder, f) in exclude:
                         n_excl += 1
                         continue
                     if prefix == "inat" and f in dup_inat:
