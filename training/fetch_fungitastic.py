@@ -30,6 +30,28 @@ def fetch(url, dst, tries=6):
     raise RuntimeError(url)
 
 
+def name_map(species):
+    """FungiTastic tür adı (küçük harf) -> bizim tür kimliğimiz; eski adlar dahil."""
+    by_name = {s["taxon"].strip().lower(): s["id"] for s in species}
+    # Eski adlar (FungiTastic eski adları kullanır): training/isim_inat.tsv ve Synonyms.kt
+    ids = {s["id"] for s in species}
+    try:
+        for row in csv.DictReader(open("training/isim_inat.tsv", encoding="utf-8"), delimiter="\t"):
+            if row["id"] in ids:
+                by_name.setdefault(row["taxon"].strip().lower(), row["id"])
+    except FileNotFoundError:
+        pass
+    import re as _re
+    try:
+        kt = open("app/src/main/java/com/burakbaybas/mantartanima/data/Synonyms.kt", encoding="utf-8").read()
+        for i, n in _re.findall(r'"([a-z_]+)" to "([^"(]+)', kt):
+            if i in ids:
+                by_name.setdefault(n.strip().lower(), i)
+    except FileNotFoundError:
+        pass
+    return by_name
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--species", default="app/src/main/assets/species.tsv")
@@ -49,23 +71,7 @@ def main():
     if args.only:
         keep = set(open(args.only).read().split()) if os.path.exists(args.only) else set(args.only.split(","))
         species = [s for s in species if s["id"] in keep]
-    by_name = {s["taxon"].strip().lower(): s["id"] for s in species}
-    # Eski adlar (FungiTastic eski adları kullanır): training/isim_inat.tsv ve Synonyms.kt
-    ids = {s["id"] for s in species}
-    try:
-        for row in csv.DictReader(open("training/isim_inat.tsv", encoding="utf-8"), delimiter="\t"):
-            if row["id"] in ids:
-                by_name.setdefault(row["taxon"].strip().lower(), row["id"])
-    except FileNotFoundError:
-        pass
-    import re as _re
-    try:
-        kt = open("app/src/main/java/com/burakbaybas/mantartanima/data/Synonyms.kt", encoding="utf-8").read()
-        for i, n in _re.findall(r'"([a-z_]+)" to "([^"(]+)', kt):
-            if i in ids:
-                by_name.setdefault(n.strip().lower(), i)
-    except FileNotFoundError:
-        pass
+    by_name = name_map(species)
 
     meta_zip = fetch(f"{ROOT}/metadata.zip", os.path.join(args.tmp, "metadata.zip"))
     z = zipfile.ZipFile(meta_zip)

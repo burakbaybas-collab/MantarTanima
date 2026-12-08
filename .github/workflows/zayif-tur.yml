@@ -1,0 +1,43 @@
+name: Zayıf türler (FungiTastic gözlem eşlemesi + ek kaynak sayımı)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ft-gozlem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python training/ft_gozlem.py
+      - run: |
+          gh release view denetim >/dev/null 2>&1 || gh release create denetim --title "Veri denetimi" --notes "-" --prerelease
+          gh release upload denetim ft_sizinti.csv --clobber
+      - name: Eşlemeyi depoya ekle
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add training/ft_gozlem.csv.gz
+          git commit -m "FungiTastic gözlem eşlemesi (bölmede aynı gözlem aynı tarafta)" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+  sayim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pillow
+      - run: python training/zayif_kaynak_say.py
+      - if: always()
+        run: |
+          gh release view denetim >/dev/null 2>&1 || gh release create denetim --title "Veri denetimi" --notes "-" --prerelease
+          [ -f zayif_kaynak.csv ] && gh release upload denetim zayif_kaynak.csv --clobber

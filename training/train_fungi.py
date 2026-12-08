@@ -124,6 +124,24 @@ def cross_class_duplicates(data_dir, only=None):
     return dup
 
 
+_FT_OBS = None
+
+
+def ft_observations(path="training/ft_gozlem.csv.gz"):
+    """FungiTastic dosya adı -> gözlem kimliği (training/ft_gozlem.py üretir). Yoksa boş."""
+    global _FT_OBS
+    if _FT_OBS is None:
+        _FT_OBS = {}
+        if os.path.exists(path):
+            import gzip
+            with gzip.open(path, "rt", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    if r.get("gozlem"):
+                        _FT_OBS[r["dosya"]] = r["gozlem"]
+            print(f"FungiTastic gözlem eşlemesi: {len(_FT_OBS)} fotoğraf", flush=True)
+    return _FT_OBS
+
+
 def observation_map(c, data_dir, gbif_dir):
     """Dosya adı -> gözlem kimliği (iNaturalist, GBIF kaydı, kültür gözlemi). Bilinmiyorsa dosyanın kendisi."""
     photo_obs = {}
@@ -145,6 +163,13 @@ def observation_map(c, data_dir, gbif_dir):
             return photo_obs.get(base[12:]) or name
         if base.startswith("gbif_gbif_"):
             return "gbif:" + base[10:].rsplit("_", 1)[0]
+        if name.startswith("df20_"):
+            # FungiTastic/DF20: aynı gözlemin fotoğrafları da aynı tarafta kalmalı (önceden gruplanmıyordu)
+            fn = name[5:]
+            fn = fn[3:] if fn.startswith("ft_") else fn
+            obs = ft_observations().get(fn)
+            if obs:
+                return "ft:" + obs
         return name
     return obs_of
 
