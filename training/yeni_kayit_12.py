@@ -21,7 +21,7 @@ def ekle_hepsi():
     y("Cyanoboletus cyaneitinctus", "C", "bolet", ["kahve", "zeytin"], ["mavilesir"], ["mese", DKA], "YS", "zeytin", n=YENIR_NOT)
     y("Inonotus rickii", "I", "raf", ["kahve"], ["sert", "toz"], ["canli_agac", TR, "park"], "YB", "kahve")
     y("Amanita smithiana", "P", "lamel", ["beyaz"], ["pul", "sogan", "iri"], ["igne", BKA], "S", "beyaz", "Tricholoma murrillianum",
-      "GI_AGIR", AMANITA_NOT)
+      "PROXIMA", AMANITA_NOT)
     y("Crepidotus nephrodes", "I", "lamel", ["kahve", "krem"], ["sapsiz", "kucuk"], ["odun", KNA], "YS", "kahve")
     y("Pholiota granulosa", "I", "lamel", ["kahve", "sari"], ["pul"], ["odun", AU, NZ], "SK", "kahve")
     y("Marasmiellus alliiodorus", "I", "lamel", ["kahve", "krem"], ["sarimsak", "kucuk"], ["yaprak_cop", GA, OA], "YG", "beyaz")
