@@ -1,1019 +1,653 @@
-id	takson	durum	yenebilirlik
-amanita_amerivirosa	Amanita amerivirosa	E-11	DEADLY
-amanita_ocreata	Amanita ocreata	model	DEADLY
-lepiota_felina	Lepiota felina	model	DEADLY
-agaricus_deardorffensis	Agaricus deardorffensis	E-11	POISONOUS
-amanita_aprica	Amanita aprica	E-11	POISONOUS
-amanita_canescens	Amanita canescens	E-11	POISONOUS
-amanita_egregia	Amanita egregia	E-11	POISONOUS
-amanita_farinacea	Amanita farinacea	E-11	POISONOUS
-amanita_flavella	Amanita flavella	E-11	POISONOUS
-amanita_lavendula	Amanita lavendula	E-11	POISONOUS
-amanita_luteolovelata	Amanita luteolovelata	E-11	POISONOUS
-amanita_magniverrucata	Amanita magniverrucata	E-11	POISONOUS
-amanita_marmorata	Amanita marmorata	E-11	POISONOUS
-amanita_ochrophylla	Amanita ochrophylla	E-11	POISONOUS
-amanita_pantherinoides	Amanita pantherinoides	E-11	POISONOUS
-amanita_pyramidifera	Amanita pyramidifera	E-11	POISONOUS
-amanita_rhacopus	Amanita rhacopus	E-11	POISONOUS
-amanita_roseotincta	Amanita roseotincta	E-11	POISONOUS
-amanita_vernicoccora	Amanita vernicoccora	E-11	POISONOUS
-amanita_wellsii	Amanita wellsii	E-11	POISONOUS
-amanita_xylinivolva	Amanita xylinivolva	E-11	POISONOUS
-boletus_subluridellus	Boletus subluridellus	E-11	POISONOUS
-cortinarius_fibrillosus	Cortinarius fibrillosus	E-11	POISONOUS
-cortinarius_glutinosoarmillatus	Cortinarius glutinosoarmillatus	E-11	POISONOUS
-cortinarius_sinapicolor	Cortinarius sinapicolor	E-11	POISONOUS
-cortinarius_smithii	Cortinarius smithii	E-11	POISONOUS
-cortinarius_thiersii	Cortinarius thiersii	E-11	POISONOUS
-entoloma_ferruginans	Entoloma ferruginans	E-11	POISONOUS
-entoloma_holoconiotum	Entoloma holoconiotum	E-11	POISONOUS
-entoloma_luteum	Entoloma luteum	E-11	POISONOUS
-entoloma_medianox	Entoloma medianox	E-11	POISONOUS
-entoloma_strictius	Entoloma strictius	E-11	POISONOUS
-galerina_badipes	Galerina badipes	E-11	POISONOUS
-galerina_clavata	Galerina clavata	E-11	POISONOUS
-galerina_semilanceata	Galerina semilanceata	E-11	POISONOUS
-helvella_dryophila	Helvella dryophila	E-11	POISONOUS
-helvella_maculata	Helvella maculata	E-11	POISONOUS
-hypholoma_australianum	Hypholoma australianum	E-11	POISONOUS
-inocybe_pallidicremea	Inocybe pallidicremea	E-11	POISONOUS
-inocybe_tahquamenonensis	Inocybe tahquamenonensis	E-11	POISONOUS
-lactarius_vinaceorufescens	Lactarius vinaceorufescens	E-11	POISONOUS
-leucocoprinus_brunneoluteus	Leucocoprinus brunneoluteus	E-11	POISONOUS
-mallocybe_unicolor	Mallocybe unicolor	E-11	POISONOUS
-neogyromitra_caroliniana	Neogyromitra caroliniana	E-11	POISONOUS
-omphalotus_subilludens	Omphalotus subilludens	E-11	POISONOUS
-psilocybe_alutacea	Psilocybe alutacea	E-11	POISONOUS
-psilocybe_aztecorum	Psilocybe aztecorum	E-11	POISONOUS
-psilocybe_azurescens	Psilocybe azurescens	E-11	POISONOUS
-psilocybe_hoogshagenii	Psilocybe hoogshagenii	E-11	POISONOUS
-psilocybe_ovoideocystidiata	Psilocybe ovoideocystidiata	E-11	POISONOUS
-psilocybe_weraroa	Psilocybe weraroa	E-11	POISONOUS
-thaxterogaster_magellanicus	Thaxterogaster magellanicus	E-11	POISONOUS
-tricholoma_subsejunctum	Tricholoma subsejunctum	E-11	POISONOUS
-agaricus_californicus	Agaricus californicus	model	POISONOUS
-agaricus_iodosmus	Agaricus iodosmus	model	POISONOUS
-amanita_multisquamosa	Amanita multisquamosa	model	POISONOUS
-amanita_persicina	Amanita persicina	model	POISONOUS
-aureonarius_limonius	Aureonarius limonius	model	POISONOUS
-calonarius_alcalinophilus	Calonarius alcalinophilus	model	POISONOUS
-calonarius_callochrous	Calonarius callochrous	model	POISONOUS
-calonarius_citrinus	Calonarius citrinus	model	POISONOUS
-calonarius_cupreorufus	Calonarius cupreorufus	model	POISONOUS
-calonarius_elegantissimus	Calonarius elegantissimus	model	POISONOUS
-calonarius_odorifer	Calonarius odorifer	model	POISONOUS
-clitocybe_agrestis	Clitocybe agrestis	model	POISONOUS
-clitocybe_barbularum	Clitocybe barbularum	model	POISONOUS
-clitocybe_diatreta	Clitocybe diatreta	model	POISONOUS
-clitocybe_mediterranea	Infundibulicybe mediterranea	model	POISONOUS
-conocybe_aporos	Pholiotina aporos	model	POISONOUS
-conocybe_arrhenii	Pholiotina arrhenii	model	POISONOUS
-conocybe_subpubescens	Conocybe subpubescens	model	POISONOUS
-cortinarius_acutus	Cortinarius acutus	model	POISONOUS
-cortinarius_archeri	Cortinarius archeri	model	POISONOUS
-cortinarius_camphoratus	Cortinarius camphoratus	model	POISONOUS
-cortinarius_casimirii	Cortinarius casimirii	model	POISONOUS
-cortinarius_cinnabarinus	Cortinarius cinnabarinus	model	POISONOUS
-cortinarius_corrugatus	Cortinarius corrugatus	model	POISONOUS
-cortinarius_croceus	Cortinarius croceus	model	POISONOUS
-cortinarius_decipiens	Cortinarius decipiens	model	POISONOUS
-cortinarius_flexipes	Cortinarius flexipes	model	POISONOUS
-cortinarius_foetens	Cortinarius foetens	model	POISONOUS
-cortinarius_hinnuleus	Cortinarius hinnuleus	model	POISONOUS
-cortinarius_kauffmanianus	Cortinarius kauffmanianus	model	POISONOUS
-cortinarius_lucorum	Cortinarius lucorum	model	POISONOUS
-cortinarius_malachius	Cortinarius malachius	model	POISONOUS
-cortinarius_malicorius	Cortinarius malicorius	model	POISONOUS
-cortinarius_purpureus	Cortinarius purpureus	model	POISONOUS
-cortinarius_raphanoides	Cortinarius raphanoides	model	POISONOUS
-cortinarius_saniosus	Cortinarius saniosus	model	POISONOUS
-cortinarius_saturninus	Cortinarius saturninus	model	POISONOUS
-cortinarius_spilomeus	Cortinarius spilomeus	model	POISONOUS
-cortinarius_subtortus	Cortinarius subtortus	model	POISONOUS
-cortinarius_uliginosus	Cortinarius uliginosus	model	POISONOUS
-cortinarius_umbrinolens	Cortinarius umbrinolens	model	POISONOUS
-cortinarius_variecolor	Cortinarius variecolor	model	POISONOUS
-cortinarius_venetus	Cortinarius venetus	model	POISONOUS
-cortinarius_vernus	Cortinarius vernus	model	POISONOUS
-cystinarius_rubicundulus	Cystinarius rubicundulus	model	POISONOUS
-discina_brunnea	Neogyromitra brunnea	model	POISONOUS
-entoloma_araneosum	Entoloma araneosum	model	POISONOUS
-entoloma_cetratum	Entoloma cetratum	model	POISONOUS
-entoloma_clandestinum	Entoloma clandestinum	model	POISONOUS
-entoloma_exile	Entoloma exile	model	POISONOUS
-entoloma_griseocyaneum	Entoloma griseocyaneum	model	POISONOUS
-entoloma_hebes	Entoloma hebes	model	POISONOUS
-entoloma_hirtipes	Entoloma hirtipes	model	POISONOUS
-entoloma_incanum	Entoloma incanum	model	POISONOUS
-entoloma_incarnatofuscescens	Entoloma incarnatofuscescens	model	POISONOUS
-entoloma_infula	Entoloma infula	model	POISONOUS
-entoloma_jubatum	Entoloma jubatum	model	POISONOUS
-entoloma_mougeotii	Entoloma mougeotii	model	POISONOUS
-entoloma_murrayi	Entoloma murrayi	model	POISONOUS
-entoloma_pleopodium	Entoloma pleopodium	model	POISONOUS
-entoloma_porphyrophaeum	Entoloma porphyrophaeum	model	POISONOUS
-entoloma_prunuloides	Entoloma prunuloides	model	POISONOUS
-entoloma_quadratum	Entoloma quadratum	model	POISONOUS
-entoloma_sericeum	Entoloma sericeum	model	POISONOUS
-entoloma_serrulatum	Entoloma serrulatum	model	POISONOUS
-entoloma_undatum	Entoloma undatum	model	POISONOUS
-galerina_atkinsoniana	Galerina atkinsoniana	model	POISONOUS
-galerina_graminea	Galerina graminea	model	POISONOUS
-galerina_hypnorum	Galerina hypnorum	model	POISONOUS
-galerina_mniophila	Galerina mniophila	model	POISONOUS
-galerina_paludosa	Galerina paludosa	model	POISONOUS
-galerina_sideroides	Galerina sideroides	model	POISONOUS
-galerina_triscopa	Galerina triscopa	model	POISONOUS
-galerina_uncialis	Galerina uncialis	model	POISONOUS
-galerina_vittiformis	Galerina vittiformis	model	POISONOUS
-gymnopilus_luteus	Gymnopilus luteus	model	POISONOUS
-hebeloma_cavipes	Hebeloma cavipes	model	POISONOUS
-hebeloma_hiemale	Hebeloma hiemale	model	POISONOUS
-hebeloma_laterinum	Hebeloma laterinum	model	POISONOUS
-hebeloma_limbatum	Hebeloma limbatum	model	POISONOUS
-hebeloma_theobrominum	Hebeloma theobrominum	model	POISONOUS
-hebeloma_velutipes	Hebeloma velutipes	model	POISONOUS
-helvella_fibrosa	Helvella fibrosa	model	POISONOUS
-helvella_fusca	Helvella fusca	model	POISONOUS
-helvella_vespertina	Helvella vespertina	model	POISONOUS
-hypholoma_dispersum	Hypholoma dispersum	model	POISONOUS
-hypholoma_radicosum	Hypholoma radicosum	model	POISONOUS
-inocybe_calospora	Inocybe calospora	model	POISONOUS
-inocybe_cincinnata	Inocybe cincinnata	model	POISONOUS
-inocybe_curvipes	Inocybe curvipes	model	POISONOUS
-inocybe_flocculosa	Inocybe flocculosa	model	POISONOUS
-inocybe_fraudans	Inocybe fraudans	model	POISONOUS
-inocybe_fuscidula	Inocybe fuscidula	model	POISONOUS
-inocybe_grammata	Inocybe grammata	model	POISONOUS
-inocybe_insinuata	Inocybe insinuata	model	POISONOUS
-inocybe_lanuginosa	Inocybe lanuginosa	model	POISONOUS
-inocybe_mixtilis	Inocybe mixtilis	model	POISONOUS
-inocybe_nemorosa	Inocybe nemorosa	model	POISONOUS
-inocybe_nitidiuscula	Inocybe nitidiuscula	model	POISONOUS
-inocybe_petiginosa	Inocybe petiginosa	model	POISONOUS
-inocybe_sindonia	Inocybe sindonia	model	POISONOUS
-inocybe_stellatospora	Inocybe stellatospora	model	POISONOUS
-inocybe_whitei	Inocybe pudica	model	POISONOUS
-inosperma_bongardii	Inosperma bongardii	model	POISONOUS
-inosperma_calamistratum	Inosperma calamistratum	model	POISONOUS
-inosperma_lanatodiscum	Inosperma lanatodiscum	model	POISONOUS
-inosperma_maculatum	Inosperma maculatum	model	POISONOUS
-lactarius_evosmus	Lactarius evosmus	model	POISONOUS
-lactarius_xanthogalactus	Lactarius xanthogalactus	model	POISONOUS
-lepiota_grangei	Lepiota grangei	model	POISONOUS
-lepiota_ignivolvata	Lepiota ignivolvata	model	POISONOUS
-lepiota_oreadiformis	Lepiota oreadiformis	model	POISONOUS
-leucocoprinus_brebissonii	Leucocoprinus brebissonii	model	POISONOUS
-leucocoprinus_cretaceus	Leucocoprinus cretaceus	model	POISONOUS
-leucocoprinus_ianthinus	Leucocoprinus ianthinus	model	POISONOUS
-leucocybe_candicans	Leucocybe candicans	model	POISONOUS
-mycena_pelianthina	Mycena pelianthina	model	POISONOUS
-panaeolus_acuminatus	Panaeolus acuminatus	model	POISONOUS
-phlegmacium_balteatocumatile	Phlegmacium balteatocumatile	model	POISONOUS
-phlegmacium_balteatum	Phlegmacium balteatum	model	POISONOUS
-phlegmacium_vulpinum	Phlegmacium vulpinum	model	POISONOUS
-prunulus_diosmus	Prunulus diosmus	model	POISONOUS
-pseudorhizina_californica	Pseudorhizina californica	model	POISONOUS
-pseudosperma_rimosum	Pseudosperma rimosum	model	POISONOUS
-pseudosperma_sororium	Pseudosperma sororium	model	POISONOUS
-psilocybe_allenii	Psilocybe allenii	model	POISONOUS
-psilocybe_fimetaria	Psilocybe fimetaria	model	POISONOUS
-psilocybe_pelliculosa	Psilocybe pelliculosa	model	POISONOUS
-psilocybe_serbica	Psilocybe serbica	model	POISONOUS
-rubroboletus_rhodoxanthus	Rubroboletus rhodoxanthus	model	POISONOUS
-russula_aquosa	Russula aquosa	model	POISONOUS
-russula_atrorubens	Russula atrorubens	model	POISONOUS
-russula_betularum	Russula betularum	model	POISONOUS
-russula_cremoricolor	Russula cremoricolor	model	POISONOUS
-russula_laccata	Russula laccata	model	POISONOUS
-russula_nana	Russula nana	model	POISONOUS
-russula_persicina	Russula persicina	model	POISONOUS
-russula_rhodopus	Russula rhodopus	model	POISONOUS
-russula_silvestris	Russula silvestris	model	POISONOUS
-russula_versicolor	Russula versicolor	model	POISONOUS
-suillellus_amygdalinus	Suillellus amygdalinus	model	POISONOUS
-thaxterogaster_croceocoeruleus	Thaxterogaster croceocoeruleus	model	POISONOUS
-thaxterogaster_multiformis	Thaxterogaster multiformis	model	POISONOUS
-thaxterogaster_sphagnophilus	Thaxterogaster sphagnophilus	model	POISONOUS
-thaxterogaster_talus	Thaxterogaster talus	model	POISONOUS
-thaxterogaster_turmalis	Thaxterogaster turmalis	model	POISONOUS
-thaxterogaster_vibratilis	Thaxterogaster vibratilis	model	POISONOUS
-aureoboletus_flaviporus	Aureoboletus flaviporus	E-11	EDIBLE_WITH_CAUTION
-auricularia_angiospermarum	Auricularia angiospermarum	E-11	EDIBLE_WITH_CAUTION
-boletus_chippewaensis	Boletus chippewaensis	E-11	EDIBLE_WITH_CAUTION
-boletus_fibrillosus	Boletus fibrillosus	E-11	EDIBLE_WITH_CAUTION
-boletus_rubriceps	Boletus rubriceps	E-11	EDIBLE_WITH_CAUTION
-bondarzewia_occidentalis	Bondarzewia occidentalis	E-11	EDIBLE_WITH_CAUTION
-cantharellus_cascadensis	Cantharellus cascadensis	E-11	EDIBLE_WITH_CAUTION
-cantharellus_coccolobae	Cantharellus coccolobae	E-11	EDIBLE_WITH_CAUTION
-cantharellus_corallinus	Cantharellus corallinus	E-11	EDIBLE_WITH_CAUTION
-cantharellus_enelensis	Cantharellus enelensis	E-11	EDIBLE_WITH_CAUTION
-cantharellus_flavolateritius	Cantharellus flavolateritius	E-11	EDIBLE_WITH_CAUTION
-cantharellus_phasmatis	Cantharellus phasmatis	E-11	EDIBLE_WITH_CAUTION
-chroogomphus_ochraceus	Chroogomphus ochraceus	E-11	EDIBLE_WITH_CAUTION
-cyanoboletus_cyaneitinctus	Cyanoboletus cyaneitinctus	E-11	EDIBLE_WITH_CAUTION
-exsudoporus_frostii	Exsudoporus frostii	E-11	EDIBLE_WITH_CAUTION
-gyroporus_borealis	Gyroporus borealis	E-11	EDIBLE_WITH_CAUTION
-hemileccinum_rubropunctum	Hemileccinum rubropunctum	E-11	EDIBLE_WITH_CAUTION
-hydnum_oregonense	Hydnum oregonense	E-11	EDIBLE_WITH_CAUTION
-lactarius_paradoxus	Lactarius paradoxus	E-11	EDIBLE_WITH_CAUTION
-lactifluus_hygrophoroides	Lactifluus hygrophoroides	E-11	EDIBLE_WITH_CAUTION
-laetiporus_conifericola	Laetiporus conifericola	E-11	EDIBLE_WITH_CAUTION
-leccinellum_rugosiceps	Leccinellum rugosiceps	E-11	EDIBLE_WITH_CAUTION
-macrolepiota_capelariae	Macrolepiota capelariae	E-11	EDIBLE_WITH_CAUTION
-macrolepiota_fuliginosa	Macrolepiota fuliginosa	E-11	EDIBLE_WITH_CAUTION
-morchella_australiana	Morchella australiana	E-11	EDIBLE_WITH_CAUTION
-phylloporus_arenicola	Phylloporus arenicola	E-11	EDIBLE_WITH_CAUTION
-phylloporus_leucomycelinus	Phylloporus leucomycelinus	E-11	EDIBLE_WITH_CAUTION
-sparassis_americana	Sparassis americana	E-11	EDIBLE_WITH_CAUTION
-suillus_ampliporus	Suillus ampliporus	E-11	EDIBLE_WITH_CAUTION
-suillus_fuscotomentosus	Suillus fuscotomentosus	E-11	EDIBLE_WITH_CAUTION
-suillus_kaibabensis	Suillus kaibabensis	E-11	EDIBLE_WITH_CAUTION
-suillus_paluster	Suillus paluster	E-11	EDIBLE_WITH_CAUTION
-suillus_spectabilis	Suillus spectabilis	E-11	EDIBLE_WITH_CAUTION
-suillus_weaverae	Suillus weaverae	E-11	EDIBLE_WITH_CAUTION
-tricholoma_murrillianum	Tricholoma murrillianum	E-11	EDIBLE_WITH_CAUTION
-xanthoconium_purpureum	Xanthoconium purpureum	E-11	EDIBLE_WITH_CAUTION
-xerocomellus_atropurpureus	Xerocomellus atropurpureus	E-11	EDIBLE_WITH_CAUTION
-xerocomellus_diffractus	Xerocomellus diffractus	E-11	EDIBLE_WITH_CAUTION
-xerocomellus_mendocinensis	Xerocomellus mendocinensis	E-11	EDIBLE_WITH_CAUTION
-agaricus_brunneolus	Agaricus brunneolus	model	EDIBLE_WITH_CAUTION
-agaricus_butyreburneus	Agaricus butyreburneus	model	EDIBLE_WITH_CAUTION
-aureoboletus_betula	Aureoboletus betula	model	EDIBLE_WITH_CAUTION
-cantharellus_appalachiensis	Cantharellus appalachiensis	model	EDIBLE_WITH_CAUTION
-craterellus_odoratus	Craterellus odoratus	model	EDIBLE_WITH_CAUTION
-flammulina_elastica	Flammulina elastica	model	EDIBLE_WITH_CAUTION
-gomphidius_oregonensis	Gomphidius oregonensis	model	EDIBLE_WITH_CAUTION
-imleria_pallida	Imleria pallida	model	EDIBLE_WITH_CAUTION
-laccaria_macrocystidiata	Laccaria affinis	model	EDIBLE_WITH_CAUTION
-lactarius_fennoscandicus	Lactarius fennoscandicus	model	EDIBLE_WITH_CAUTION
-leccinum_longicurvipes	Leccinum longicurvipes	model	EDIBLE_WITH_CAUTION
-leccinum_melaneum	Leccinum melaneum	model	EDIBLE_WITH_CAUTION
-macrolepiota_rhodosperma	Macrolepiota rhodosperma	model	EDIBLE_WITH_CAUTION
-rhodocollybia_asema	Rhodocollybia asema	model	EDIBLE_WITH_CAUTION
-russula_cessans	Russula cessans	model	EDIBLE_WITH_CAUTION
-sparassis_spathulata	Sparassis spathulata	model	EDIBLE_WITH_CAUTION
-boletus_rex-veris	Boletus rex-veris	model	EDIBLE
-cantharellus_pallens	Cantharellus pallens	model	EDIBLE
-craterellus_calicornucopioides	Craterellus calicornucopioides	model	EDIBLE
-craterellus_undulatus	Craterellus undulatus	model	EDIBLE
-hortiboletus_bubalinus	Hortiboletus bubalinus	model	EDIBLE
-lactarius_vinosus	Lactarius vinosus	model	EDIBLE
-adelphella_babingtonii	Adelphella babingtonii	E-11	INEDIBLE
-agaricus_deserticola	Agaricus deserticola	E-11	INEDIBLE
-agrocybe_retigera	Agrocybe retigera	E-11	INEDIBLE
-aleurodiscus_oakesii	Aleurodiscus oakesii	E-11	INEDIBLE
-amylostereum_chailletii	Amylostereum chailletii	E-11	INEDIBLE
-annulohypoxylon_annulatum	Annulohypoxylon annulatum	E-11	INEDIBLE
-annulohypoxylon_bovei	Annulohypoxylon bovei	E-11	INEDIBLE
-annulohypoxylon_thouarsianum	Annulohypoxylon thouarsianum	E-11	INEDIBLE
-anthracophyllum_discolor	Anthracophyllum discolor	E-11	INEDIBLE
-astraeus_morganii	Astraeus morganii	E-11	INEDIBLE
-astraeus_smithii	Astraeus smithii	E-11	INEDIBLE
-athelia_epiphylla	Athelia epiphylla	E-11	INEDIBLE
-atheniella_aurantiidisca	Atheniella aurantiidisca	E-11	INEDIBLE
-aurantiporus_fissilis	Aurantiporus fissilis	E-11	INEDIBLE
-aurantiporus_pulcherrimus	Aurantiporus pulcherrimus	E-11	INEDIBLE
-austroboletus_lacunosus	Austroboletus lacunosus	E-11	INEDIBLE
-austroboletus_novae-zelandiae	Austroboletus novae-zelandiae	E-11	INEDIBLE
-austroboletus_subflavidus	Austroboletus subflavidus	E-11	INEDIBLE
-austropaxillus_infundibuliformis	Austropaxillus infundibuliformis	E-11	INEDIBLE
-berkcurtia_persicina	Berkcurtia persicina	E-11	INEDIBLE
-biscogniauxia_atropunctata	Biscogniauxia atropunctata	E-11	INEDIBLE
-biscogniauxia_mediterranea	Biscogniauxia mediterranea	E-11	INEDIBLE
-bogbodia_uda	Bogbodia uda	E-11	INEDIBLE
-callistosporium_purpureomarginatum	Callistosporium purpureomarginatum	E-11	INEDIBLE
-caloboletus_conifericola	Caloboletus conifericola	E-11	INEDIBLE
-caloboletus_inedulis	Caloboletus inedulis	E-11	INEDIBLE
-calostoma_fuscum	Calostoma fuscum	E-11	INEDIBLE
-ceriporia_purpurea	Ceriporia purpurea	E-11	INEDIBLE
-ceriporia_spissa	Ceriporia spissa	E-11	INEDIBLE
-chlorosplenium_chlora	Chlorosplenium chlora	E-11	INEDIBLE
-chorioactis_geaster	Chorioactis geaster	E-11	INEDIBLE
-chromelosporiopsis_coerulescens	Chromelosporiopsis coerulescens	E-11	INEDIBLE
-chrysomphalina_aurantiaca	Chrysomphalina aurantiaca	E-11	INEDIBLE
-clavaria_rosea	Clavaria rosea	E-11	INEDIBLE
-clavaria_schaefferi	Clavaria schaefferi	E-11	INEDIBLE
-clavariadelphus_occidentalis	Clavariadelphus occidentalis	E-11	INEDIBLE
-clavicorona_taxophila	Clavicorona taxophila	E-11	INEDIBLE
-clavulinopsis_aurantiocinnabarina	Clavulinopsis aurantiocinnabarina	E-11	INEDIBLE
-clavulinopsis_corallinorosacea	Clavulinopsis corallinorosacea	E-11	INEDIBLE
-clitocybula_azurea	Clitocybula azurea	E-11	INEDIBLE
-clitocybula_oculus	Clitocybula oculus	E-11	INEDIBLE
-collybia_kurara	Collybia kurara	E-11	INEDIBLE
-collybiopsis_subnuda	Collybiopsis subnuda	E-11	INEDIBLE
-collybiopsis_subpruinosa	Collybiopsis subpruinosa	E-11	INEDIBLE
-collybiopsis_villosipes	Collybiopsis villosipes	E-11	INEDIBLE
-coltricia_dependens	Coltricia dependens	E-11	INEDIBLE
-colus_pusillus	Colus pusillus	E-11	INEDIBLE
-coprinellus_bipellis	Coprinellus bipellis	E-11	INEDIBLE
-coprinus_calyptratus	Coprinus calyptratus	E-11	INEDIBLE
-crepidotus_nephrodes	Crepidotus nephrodes	E-11	INEDIBLE
-cyanosporus_livens	Cyanosporus livens	E-11	INEDIBLE
-daldinia_childiae	Daldinia childiae	E-11	INEDIBLE
-descolea_recedens	Descolea recedens	E-11	INEDIBLE
-donkia_pulcherrima	Donkia pulcherrima	E-11	INEDIBLE
-echinodontium_tinctorium	Echinodontium tinctorium	E-11	INEDIBLE
-entonaema_liquescens	Entonaema liquescens	E-11	INEDIBLE
-exsudoporus_floridanus	Exsudoporus floridanus	E-11	INEDIBLE
-favolus_brasiliensis	Favolus brasiliensis	E-11	INEDIBLE
-favolus_reniformis	Favolus reniformis	E-11	INEDIBLE
-favolus_tessellatus	Favolus tessellatus	E-11	INEDIBLE
-fibroporia_radiculosa	Fibroporia radiculosa	E-11	INEDIBLE
-fistulina_spiculifera	Fistulina spiculifera	E-11	INEDIBLE
-fistulinella_mollis	Fistulinella mollis	E-11	INEDIBLE
-flabellophora_obovata	Flabellophora obovata	E-11	INEDIBLE
-flammulaster_carpophilus	Flammulaster carpophilus	E-11	INEDIBLE
-fomes_fasciatus	Fomes fasciatus	E-11	INEDIBLE
-fomitopsis_mounceae	Fomitopsis mounceae	E-11	INEDIBLE
-fomitopsis_schrenkii	Fomitopsis schrenkii	E-11	INEDIBLE
-ganoderma_brownii	Ganoderma brownii	E-11	INEDIBLE
-ganoderma_oregonense	Ganoderma oregonense	E-11	INEDIBLE
-ganoderma_polychromum	Ganoderma polychromum	E-11	INEDIBLE
-gerronema_atrialbum	Gerronema atrialbum	E-11	INEDIBLE
-gloeosoma_vitellinum	Gloeosoma vitellinum	E-11	INEDIBLE
-gloiothele_lactescens	Gloiothele lactescens	E-11	INEDIBLE
-gymnopilus_aurantiophyllus	Gymnopilus aurantiophyllus	E-11	INEDIBLE
-gymnopilus_eucalyptorum	Gymnopilus eucalyptorum	E-11	INEDIBLE
-gymnopilus_ferruginosus	Gymnopilus ferruginosus	E-11	INEDIBLE
-gymnopilus_hybridus	Gymnopilus hybridus	E-11	INEDIBLE
-gymnopilus_subspectabilis	Gymnopilus subspectabilis	E-11	INEDIBLE
-gymnopus_spongiosus	Gymnopus spongiosus	E-11	INEDIBLE
-heimiomyces_fulvipes	Heimiomyces fulvipes	E-11	INEDIBLE
-heimiomyces_tenuipes	Heimiomyces tenuipes	E-11	INEDIBLE
-heliocybe_sulcata	Heliocybe sulcata	E-11	INEDIBLE
-hexagonia_papyracea	Hexagonia papyracea	E-11	INEDIBLE
-hexagonia_tenuis	Hexagonia tenuis	E-11	INEDIBLE
-hexagonia_vesparia	Hexagonia vesparia	E-11	INEDIBLE
-hydnellum_cyanopodium	Hydnellum cyanopodium	E-11	INEDIBLE
-hydnellum_fuscoindicum	Hydnellum fuscoindicum	E-11	INEDIBLE
-hydnellum_stereosarcinon	Hydnellum stereosarcinon	E-11	INEDIBLE
-hydnoporia_diffissa	Hydnoporia diffissa	E-11	INEDIBLE
-hygrocybe_caespitosa	Hygrocybe caespitosa	E-11	INEDIBLE
-hygrocybe_constans	Hygrocybe constans	E-11	INEDIBLE
-hygrocybe_laetissima	Hygrocybe laetissima	E-11	INEDIBLE
-hygrocybe_parvula	Hygrocybe parvula	E-11	INEDIBLE
-hygrocybe_singeri	Hygrocybe singeri	E-11	INEDIBLE
-hygrophoropsis_rufa	Hygrophoropsis rufa	E-11	INEDIBLE
-hygrophorus_roseobrunneus	Hygrophorus roseobrunneus	E-11	INEDIBLE
-hygrophorus_siccipes	Hygrophorus siccipes	E-11	INEDIBLE
-hymenochaete_microcycla	Hymenochaete microcycla	E-11	INEDIBLE
-hymenoscyphus_berggrenii	Hymenoscyphus berggrenii	E-11	INEDIBLE
-hymenotorrendiella_clelandii	Hymenotorrendiella clelandii	E-11	INEDIBLE
-hymenotorrendiella_eucalypti	Hymenotorrendiella eucalypti	E-11	INEDIBLE
-inonotus_rickii	Inonotus rickii	E-11	INEDIBLE
-irpex_latemarginatus	Irpex latemarginatus	E-11	INEDIBLE
-irpex_rosettiformis	Irpex rosettiformis	E-11	INEDIBLE
-itajahya_galericulata	Itajahya galericulata	E-11	INEDIBLE
-lachnellula_arida	Lachnellula arida	E-11	INEDIBLE
-lachnellula_subtilissima	Lachnellula subtilissima	E-11	INEDIBLE
-lactarius_eucalypti	Lactarius eucalypti	E-11	INEDIBLE
-lactarius_luculentus	Lactarius luculentus	E-11	INEDIBLE
-laternea_pusilla	Laternea pusilla	E-11	INEDIBLE
-lentinus_flexipes	Lentinus flexipes	E-11	INEDIBLE
-lepista_sublilacina	Lepista sublilacina	E-11	INEDIBLE
-lichenomphalia_chromacea	Lichenomphalia chromacea	E-11	INEDIBLE
-loweomyces_fractipes	Loweomyces fractipes	E-11	INEDIBLE
-lyomyces_crustosus	Lyomyces crustosus	E-11	INEDIBLE
-lysurus_sphaerocephalus	Lysurus sphaerocephalus	E-11	INEDIBLE
-marasmiellus_alliiodorus	Marasmiellus alliiodorus	E-11	INEDIBLE
-marasmius_calhouniae	Marasmius calhouniae	E-11	INEDIBLE
-marasmius_elegans	Marasmius elegans	E-11	INEDIBLE
-marasmius_nigrodiscus	Marasmius nigrodiscus	E-11	INEDIBLE
-marasmius_sullivantii	Marasmius sullivantii	E-11	INEDIBLE
-marasmius_vagus	Marasmius vagus	E-11	INEDIBLE
-merismodes_fasciculata	Merismodes fasciculata	E-11	INEDIBLE
-mucronella_flava	Mucronella flava	E-11	INEDIBLE
-mucronella_pendula	Mucronella pendula	E-11	INEDIBLE
-mycena_austrofilopes	Mycena austrofilopes	E-11	INEDIBLE
-mycena_carmeliana	Mycena carmeliana	E-11	INEDIBLE
-mycena_cinerella	Mycena cinerella	E-11	INEDIBLE
-mycena_cyanocephala	Mycena cyanocephala	E-11	INEDIBLE
-mycena_kuurkacea	Mycena kuurkacea	E-11	INEDIBLE
-mycena_lazulina	Mycena lazulina	E-11	INEDIBLE
-mycena_mulawaestris	Mycena mulawaestris	E-11	INEDIBLE
-mycena_nargan	Mycena nargan	E-11	INEDIBLE
-mycena_nivicola	Mycena nivicola	E-11	INEDIBLE
-mycena_oregonensis	Mycena oregonensis	E-11	INEDIBLE
-mycena_robusta	Mycena robusta	E-11	INEDIBLE
-mycena_roseilignicola	Mycena roseilignicola	E-11	INEDIBLE
-mycena_strobilinoidea	Mycena strobilinoidea	E-11	INEDIBLE
-mycena_subgalericulata	Mycena subgalericulata	E-11	INEDIBLE
-mycena_vinacea	Mycena vinacea	E-11	INEDIBLE
-mycoacia_gilvescens	Mycoacia gilvescens	E-11	INEDIBLE
-neofavolus_americanus	Neofavolus americanus	E-11	INEDIBLE
-ophiocordyceps_camponoti-floridani	Ophiocordyceps camponoti-floridani	E-11	INEDIBLE
-ophiocordyceps_humbertii	Ophiocordyceps humbertii	E-11	INEDIBLE
-ophiocordyceps_kimflemingiae	Ophiocordyceps kimflemingiae	E-11	INEDIBLE
-ophiocordyceps_variabilis	Ophiocordyceps variabilis	E-11	INEDIBLE
-panellus_luxfilamentus	Panellus luxfilamentus	E-11	INEDIBLE
-panus_fasciatus	Panus fasciatus	E-11	INEDIBLE
-pappia_fissilis	Pappia fissilis	E-11	INEDIBLE
-paragyrodon_sphaerosporus	Paragyrodon sphaerosporus	E-11	INEDIBLE
-parasola_lactea	Parasola lactea	E-11	INEDIBLE
-peniophorella_pubera	Peniophorella pubera	E-11	INEDIBLE
-perenniporia_ohiensis	Perenniporia ohiensis	E-11	INEDIBLE
-phaeohelotium_baileyanum	Phaeohelotium baileyanum	E-11	INEDIBLE
-phaeolus_tabulaeformis	Phaeolus tabulaeformis	E-11	INEDIBLE
-phaeotrametes_decipiens	Phaeotrametes decipiens	E-11	INEDIBLE
-phallus_duplicatus	Phallus duplicatus	E-11	INEDIBLE
-phallus_haitangensis	Phallus haitangensis	E-11	INEDIBLE
-phallus_lutescens	Phallus lutescens	E-11	INEDIBLE
-phallus_merulinus	Phallus merulinus	E-11	INEDIBLE
-phallus_multicolor	Phallus multicolor	E-11	INEDIBLE
-phlebia_subceracea	Phlebia subceracea	E-11	INEDIBLE
-pholiota_communis	Pholiota communis	E-11	INEDIBLE
-pholiota_granulosa	Pholiota granulosa	E-11	INEDIBLE
-pholiota_nubigena	Pholiota nubigena	E-11	INEDIBLE
-pholiota_polychroa	Pholiota polychroa	E-11	INEDIBLE
-pholiota_velaglutinosa	Pholiota velaglutinosa	E-11	INEDIBLE
-physalacria_inflata	Physalacria inflata	E-11	INEDIBLE
-piptoporus_australiensis	Piptoporus australiensis	E-11	INEDIBLE
-pisolithus_albus	Pisolithus albus	E-11	INEDIBLE
-pisolithus_arenarius	Pisolithus arenarius	E-11	INEDIBLE
-pluteus_americanus	Pluteus americanus	E-11	INEDIBLE
-pluteus_exilis	Pluteus exilis	E-11	INEDIBLE
-poronia_erici	Poronia erici	E-11	INEDIBLE
-porpolomopsis_lewelliniae	Porpolomopsis lewelliniae	E-11	INEDIBLE
-postia_pelliculosa	Postia pelliculosa	E-11	INEDIBLE
-psathyrella_echinata	Psathyrella echinata	E-11	INEDIBLE
-psathyrella_longistriata	Psathyrella longistriata	E-11	INEDIBLE
-psathyrella_microrhiza	Psathyrella microrhiza	E-11	INEDIBLE
-pulchroboletus_rubricitrinus	Pulchroboletus rubricitrinus	E-11	INEDIBLE
-pulveroboletus_curtisii	Pulveroboletus curtisii	E-11	INEDIBLE
-punctularia_atropurpurascens	Punctularia atropurpurascens	E-11	INEDIBLE
-pyrofomes_juniperinus	Pyrofomes juniperinus	E-11	INEDIBLE
-ramaria_capitata	Ramaria capitata	E-11	INEDIBLE
-ramaria_filicicola	Ramaria filicicola	E-11	INEDIBLE
-ramaria_lorithamnus	Ramaria lorithamnus	E-11	INEDIBLE
-rhizomarasmius_pyrrhocephalus	Rhizomarasmius pyrrhocephalus	E-11	INEDIBLE
-rimbachia_bryophila	Rimbachia bryophila	E-11	INEDIBLE
-rosellinia_subiculata	Rosellinia subiculata	E-11	INEDIBLE
-russula_clelandii	Russula clelandii	E-11	INEDIBLE
-russula_lenkunya	Russula lenkunya	E-11	INEDIBLE
-russula_persanguinea	Russula persanguinea	E-11	INEDIBLE
-russula_rhodocephala	Russula rhodocephala	E-11	INEDIBLE
-ryvardenia_campyla	Ryvardenia campyla	E-11	INEDIBLE
-sphaerosporium_lignatile	Sphaerosporium lignatile	E-11	INEDIBLE
-spongiporus_leucospongia	Spongiporus leucospongia	E-11	INEDIBLE
-staheliomyces_cinctus	Staheliomyces cinctus	E-11	INEDIBLE
-syzygospora_mycetophila	Syzygospora mycetophila	E-11	INEDIBLE
-tetrapyrgos_nigripes	Tetrapyrgos nigripes	E-11	INEDIBLE
-trametes_menziesii	Trametes menziesii	E-11	INEDIBLE
-tricholoma_dryophilum	Tricholoma dryophilum	E-11	INEDIBLE
-tricholomopsis_sulfureoides	Tricholomopsis sulfureoides	E-11	INEDIBLE
-truncospora_ochroleuca	Truncospora ochroleuca	E-11	INEDIBLE
-tulasnella_aurantiaca	Tulasnella aurantiaca	E-11	INEDIBLE
-tylopilus_badiceps	Tylopilus badiceps	E-11	INEDIBLE
-tylopilus_rhoadsiae	Tylopilus rhoadsiae	E-11	INEDIBLE
-typhula_setipes	Typhula setipes	E-11	INEDIBLE
-urnula_padeniana	Urnula padeniana	E-11	INEDIBLE
-xylaria_liquidambaris	Xylaria liquidambaris	E-11	INEDIBLE
-xylaria_magnoliae	Xylaria magnoliae	E-11	INEDIBLE
-xylaria_tentaculata	Xylaria tentaculata	E-11	INEDIBLE
-xylodon_raduloides	Xylodon raduloides	E-11	INEDIBLE
-adustoporia_sinuosa	Adustoporia sinuosa	model	INEDIBLE
-agrocybe_firma	Agrocybe firma	model	INEDIBLE
-agrocybe_putaminum	Agrocybe putaminum	model	INEDIBLE
-agrocybe_rivulosa	Agrocybe rivulosa	model	INEDIBLE
-aleurodiscus_disciformis	Aleurodiscus disciformis	model	INEDIBLE
-amanita_augusta	Amanita augusta	model	INEDIBLE
-amanita_eliae	Amanita eliae	model	INEDIBLE
-amanita_mairei	Amanita mairei	model	INEDIBLE
-amanita_simulans	Amanita simulans	model	INEDIBLE
-amanita_xanthocephala	Amanita xanthocephala	model	INEDIBLE
-amylocystis_lapponica	Amylocystis lapponica	model	INEDIBLE
-angelina_rufescens	Angelina rufescens	model	INEDIBLE
-annulohypoxylon_truncatum	Annulohypoxylon truncatum	model	INEDIBLE
-anthina_flammea	Anthina flammea	model	INEDIBLE
-anthracobia_melaloma	Anthracobia melaloma	model	INEDIBLE
-antrodiella_serpula	Antrodiella serpula	model	INEDIBLE
-arachnopeziza_aurelia	Arachnopeziza aurelia	model	INEDIBLE
-arcyria_cinerea	Arcyria cinerea	model	INEDIBLE
-arcyria_denudata	Arcyria denudata	model	INEDIBLE
-arcyria_obvelata	Arcyria obvelata	model	INEDIBLE
-arrhenia_acerosa	Arrhenia acerosa	model	INEDIBLE
-arrhenia_chlorocyanea	Arrhenia chlorocyanea	model	INEDIBLE
-arrhenia_gerardiana	Arrhenia gerardiana	model	INEDIBLE
-arrhenia_peltigerina	Arrhenia peltigerina	model	INEDIBLE
-arrhenia_retiruga	Arrhenia retiruga	model	INEDIBLE
-arrhenia_rickenii	Arrhenia rickenii	model	INEDIBLE
-arrhenia_spathulata	Arrhenia spathulata	model	INEDIBLE
-artomyces_microsporus	Artomyces microsporus	model	INEDIBLE
-ascobolus_furfuraceus	Ascobolus furfuraceus	model	INEDIBLE
-asterodon_ferruginosus	Asterodon ferruginosus	model	INEDIBLE
-atheniella_flavoalba	Atheniella flavoalba	model	INEDIBLE
-aurantiporus_croceus	Aurantiporus croceus	model	INEDIBLE
-aureoboletus_innixus	Aureoboletus innixus	model	INEDIBLE
-aureoboletus_roxanae	Aureoboletus roxanae	model	INEDIBLE
-bactridium_flavum	Bactridium flavum	model	INEDIBLE
-baeospora_myriadophylla	Baeospora myriadophylla	model	INEDIBLE
-basidioradulum_radula	Basidioradulum radula	model	INEDIBLE
-battarrea_phalloides	Battarrea phalloides	model	INEDIBLE
-bertia_moriformis	Bertia moriformis	model	INEDIBLE
-biscogniauxia_marginata	Biscogniauxia marginata	model	INEDIBLE
-biscogniauxia_nummularia	Biscogniauxia nummularia	model	INEDIBLE
-biscogniauxia_repanda	Biscogniauxia repanda	model	INEDIBLE
-bjerkandera_fumosa	Bjerkandera fumosa	model	INEDIBLE
-botryobasidium_aureum	Botryobasidium aureum	model	INEDIBLE
-botryobasidium_subcoronatum	Botryobasidium subcoronatum	model	INEDIBLE
-brefeldia_maxima	Brefeldia maxima	model	INEDIBLE
-brevicellicium_olivascens	Brevicellicium olivascens	model	INEDIBLE
-britzelmayria_multipedata	Britzelmayria multipedata	model	INEDIBLE
-buchwaldoboletus_lignicola	Buchwaldoboletus lignicola	model	INEDIBLE
-byssocorticium_atrovirens	Byssocorticium atrovirens	model	INEDIBLE
-byssonectria_fusispora	Byssonectria fusispora	model	INEDIBLE
-byssonectria_terrestris	Byssonectria terrestris	model	INEDIBLE
-calocera_furcata	Calocera furcata	model	INEDIBLE
-calosphaeria_pulchella	Calosphaeria pulchella	model	INEDIBLE
-calycina_claroflava	Calycina claroflava	model	INEDIBLE
-camarops_petersii	Camarops petersii	model	INEDIBLE
-camarops_polysperma	Camarops polysperma	model	INEDIBLE
-camillea_punctulata	Camillea punctulata	model	INEDIBLE
-camillea_tinctor	Camillea tinctor	model	INEDIBLE
-candolleomyces_typhae	Candolleomyces typhae	model	INEDIBLE
-capitotricha_bicolor	Capitotricha bicolor	model	INEDIBLE
-caulorhiza_umbonata	Caulorhiza umbonata	model	INEDIBLE
-cellulariella_warnieri	Cellulariella warnieri	model	INEDIBLE
-cerioporus_leptocephalus	Cerioporus leptocephalus	model	INEDIBLE
-chalciporus_piperatoides	Chalciporus piperatoides	model	INEDIBLE
-cheilymenia_granulata	Cheilymenia granulata	model	INEDIBLE
-cheilymenia_stercorea	Cheilymenia stercorea	model	INEDIBLE
-chondrostereum_purpureum	Chondrostereum purpureum	model	INEDIBLE
-chromocyphella_muscicola	Chromocyphella muscicola	model	INEDIBLE
-chrysomphalina_chrysophylla	Chrysomphalina chrysophylla	model	INEDIBLE
-chrysomphalina_grossula	Chrysomphalina grossula	model	INEDIBLE
-ciboria_amentacea	Ciboria amentacea	model	INEDIBLE
-ciboria_rufofusca	Ciboria rufofusca	model	INEDIBLE
-cinereomyces_lindbladii	Cinereomyces lindbladii	model	INEDIBLE
-clavaria_falcata	Clavaria falcata	model	INEDIBLE
-clavaria_tenuipes	Clavaria tenuipes	model	INEDIBLE
-clavulinopsis_umbrinella	Clavulinopsis umbrinella	model	INEDIBLE
-clitocella_mundula	Lulesia mundula	model	INEDIBLE
-clitocybe_glacialis	Clitocybe glacialis	model	INEDIBLE
-clitocybe_metachroa	Pseudolyophyllum metachroum	model	INEDIBLE
-clitocybe_vibecina	Clitocybe vibecina	model	INEDIBLE
-clitopilus_cystidiatus	Clitopilus cystidiatus	model	INEDIBLE
-clitopilus_hobsonii	Clitopilus hobsonii	model	INEDIBLE
-collybiopsis_biformis	Collybiopsis biformis	model	INEDIBLE
-collybiopsis_confluens	Collybiopsis confluens	model	INEDIBLE
-collybiopsis_dichroa	Collybiopsis dichroa	model	INEDIBLE
-collybiopsis_peronata	Collybiopsis peronata	model	INEDIBLE
-collybiopsis_quercophila	Collybiopsis quercophila	model	INEDIBLE
-collybiopsis_ramealis	Collybiopsis ramealis	model	INEDIBLE
-collybiopsis_vaillantii	Collybiopsis vaillantii	model	INEDIBLE
-coltricia_perennis	Coltricia perennis	model	INEDIBLE
-colus_hirudinosus	Colus hirudinosus	model	INEDIBLE
-comatricha_nigra	Comatricha nigra	model	INEDIBLE
-conocybe_aurea	Conocybe aurea	model	INEDIBLE
-contumyces_rosellus	Contumyces rosellus	model	INEDIBLE
-cookeina_speciosa	Cookeina speciosa	model	INEDIBLE
-coprinellus_flocculosus	Coprinellus flocculosus	model	INEDIBLE
-coprinellus_xanthothrix	Coprinellus xanthothrix	model	INEDIBLE
-coprinopsis_melanthina	Coprinopsis melanthina	model	INEDIBLE
-coprinopsis_romagnesiana	Coprinopsis romagnesiana	model	INEDIBLE
-cora_glabrata	Cora glabrata	model	INEDIBLE
-coriolopsis_caperata	Coriolopsis caperata	model	INEDIBLE
-coriolopsis_gallica	Coriolopsis gallica	model	INEDIBLE
-corticium_roseum	Corticium roseum	model	INEDIBLE
-cortinarius_anserinus	Phlegmacium anserinum	model	INEDIBLE
-cortinarius_brunneus	Cortinarius brunneus	model	INEDIBLE
-cortinarius_evernius	Cortinarius evernius	model	INEDIBLE
-cortinarius_humicola	Cortinarius humicola	model	INEDIBLE
-cortinarius_infractus	Cortinarius infractus	model	INEDIBLE
-cortinarius_olivaceofuscus	Cortinarius olivaceofuscus	model	INEDIBLE
-cortinarius_renidens	Hygronarius renidens	model	INEDIBLE
-cortinarius_torvus	Cortinarius torvus	model	INEDIBLE
-cosmospora_arxii	Cosmospora arxii	model	INEDIBLE
-craterium_minutum	Craterium minutum	model	INEDIBLE
-crepidotus_calolepis	Crepidotus calolepis	model	INEDIBLE
-crepidotus_caspari	Crepidotus caspari	model	INEDIBLE
-crepidotus_epibryus	Crepidotus epibryus	model	INEDIBLE
-crinipellis_zonata	Crinipellis zonata	model	INEDIBLE
-cudoniella_acicularis	Cudoniella acicularis	model	INEDIBLE
-cyanosporus_alni	Cyanosporus alni	model	INEDIBLE
-cyanosporus_caesius	Cyanosporus caesius	model	INEDIBLE
-cyanosporus_subcaesius	Cyanosporus subcaesius	model	INEDIBLE
-cyathicula_cyathoidea	Cyathicula cyathoidea	model	INEDIBLE
-cylindrobasidium_evolvens	Cylindrobasidium evolvens	model	INEDIBLE
-cylindrobasidium_laeve	Cylindrobasidium laeve	model	INEDIBLE
-cymatoderma_caperatum	Cymatoderma caperatum	model	INEDIBLE
-cystolepiota_bucknallii	Cystolepiota bucknallii	model	INEDIBLE
-cystolepiota_seminuda	Cystolepiota seminuda	model	INEDIBLE
-dacrymyces_spathularia	Dacrymyces spathularia	model	INEDIBLE
-dacryobolus_karstenii	Dacryobolus karstenii	model	INEDIBLE
-daedalea_xantha	Amyloporia xantha	model	INEDIBLE
-daedaleopsis_nitida	Daedaleopsis nitida	model	INEDIBLE
-daedaleopsis_tricolor	Daedaleopsis tricolor	model	INEDIBLE
-deconica_horizontalis	Deconica horizontalis	model	INEDIBLE
-deconica_inquilina	Deconica inquilina	model	INEDIBLE
-deconica_montana	Deconica montana	model	INEDIBLE
-delicatula_integrella	Delicatula integrella	model	INEDIBLE
-dendrocollybia_racemosa	Dendrocollybia racemosa	model	INEDIBLE
-dendrostilbella_smaragdina	Dendrostilbella smaragdina	model	INEDIBLE
-dendrothele_acerina	Dendrothele acerina	model	INEDIBLE
-dendrothele_nivosa	Dendrothele nivosa	model	INEDIBLE
-dialonectria_episphaeria	Dialonectria episphaeria	model	INEDIBLE
-diatrype_bullata	Diatrype bullata	model	INEDIBLE
-diatrype_decorticata	Diatrype decorticata	model	INEDIBLE
-diatrype_disciformis	Diatrype disciformis	model	INEDIBLE
-diatrype_stigma	Diatrype stigma	model	INEDIBLE
-diatrype_virescens	Diatrype virescens	model	INEDIBLE
-diatrypella_favacea	Diatrypella favacea	model	INEDIBLE
-diatrypella_quercina	Diatrypella quercina	model	INEDIBLE
-dictydiaethalium_plumbeum	Dictydiaethalium plumbeum	model	INEDIBLE
-didymium_squamulosum	Didymium squamulosum	model	INEDIBLE
-diplocarpa_irregularis	Diplocarpa irregularis	model	INEDIBLE
-diplomitoporus_flavescens	Diplomitoporus flavescens	model	INEDIBLE
-ditiola_radicata	Ditiola radicata	model	INEDIBLE
-durella_connivens	Durella connivens	model	INEDIBLE
-encoelia_furfuracea	Encoelia furfuracea	model	INEDIBLE
-endothia_gyrosa	Endothia gyrosa	model	INEDIBLE
-entoloma_asprellum	Entoloma asprellum	model	INEDIBLE
-entoloma_byssisedum	Entoloma byssisedum	model	INEDIBLE
-entoloma_chalybeum	Entoloma chalybeum	model	INEDIBLE
-entoloma_euchroum	Entoloma euchroum	model	INEDIBLE
-entoloma_formosum	Entoloma formosum	model	INEDIBLE
-entoloma_neglectum	Entoloma neglectum	model	INEDIBLE
-entoloma_rhodocylix	Entoloma rhodocylix	model	INEDIBLE
-entoloma_sericatum	Entoloma sericatum	model	INEDIBLE
-entoloma_sordidulum	Entoloma subradiatum	model	INEDIBLE
-entoloma_subserrulatum	Entoloma subserrulatum	model	INEDIBLE
-eriopezia_caesia	Eriopezia caesia	model	INEDIBLE
-etheirodon_fimbriatum	Etheirodon fimbriatum	model	INEDIBLE
-eutypa_spinosa	Eutypa spinosa	model	INEDIBLE
-eutypella_prunastri	Eutypella prunastri	model	INEDIBLE
-eutypella_quaternata	Eutypella quaternata	model	INEDIBLE
-eutypella_sorbi	Eutypella sorbi	model	INEDIBLE
-exidia_nigricans	Exidia nigricans	model	INEDIBLE
-exidia_pithya	Exidia pithya	model	INEDIBLE
-exidia_repanda	Exidia repanda	model	INEDIBLE
-exidia_thuretiana	Exidia thuretiana	model	INEDIBLE
-exidiopsis_effusa	Exidiopsis effusa	model	INEDIBLE
-favolaschia_claudopus	Favolaschia claudopus	model	INEDIBLE
-femsjonia_peziziformis	Femsjonia peziziformis	model	INEDIBLE
-flammulaster_limulatus	Flammulaster limulatus	model	INEDIBLE
-flammulaster_muricatus	Flammulaster muricatus	model	INEDIBLE
-flavodon_flavus	Flavodon flavus	model	INEDIBLE
-fomes_graveolens	Fomes graveolens	model	INEDIBLE
-fomitiporia_hartigii	Fomitiporia hartigii	model	INEDIBLE
-fomitiporia_hippophaeicola	Fomitiporia hippophaeicola	model	INEDIBLE
-fomitiporia_robusta	Fomitiporia robusta	model	INEDIBLE
-fomitopsis_cajanderi	Fomitopsis cajanderi	model	INEDIBLE
-fomitopsis_lilacinogilva	Fomitopsis lilacinogilva	model	INEDIBLE
-fomitopsis_ochracea	Fomitopsis ochracea	model	INEDIBLE
-fomitopsis_pulvina	Fomitopsis pulvina	model	INEDIBLE
-fuscoporia_ferrea	Fuscoporia ferrea	model	INEDIBLE
-fuscoporia_ferruginosa	Fuscoporia ferruginosa	model	INEDIBLE
-fuscoporia_torulosa	Fuscoporia torulosa	model	INEDIBLE
-fusicolla_merismoides	Fusicolla merismoides	model	INEDIBLE
-gamundia_xerophila	Gamundia xerophila	model	INEDIBLE
-ganoderma_adspersum	Ganoderma adspersum	model	INEDIBLE
-ganoderma_carnosum	Ganoderma carnosum	model	INEDIBLE
-ganoderma_pfeifferi	Ganoderma pfeifferi	model	INEDIBLE
-ganoderma_zonatum	Ganoderma zonatum	model	INEDIBLE
-geoglossum_cookeanum	Geoglossum cookeanum	model	INEDIBLE
-geoglossum_umbratile	Geoglossum umbratile	model	INEDIBLE
-geopora_sumneriana	Geopora sumneriana	model	INEDIBLE
-geoscypha_violacea	Geoscypha violacea	model	INEDIBLE
-gloeophyllum_odoratum	Osmoporus odoratus	model	INEDIBLE
-gloiodon_strigosus	Gloiodon strigosus	model	INEDIBLE
-gloiothele_citrina	Gloiothele citrina	model	INEDIBLE
-glutinoglossum_glutinosum	Glutinoglossum glutinosum	model	INEDIBLE
-guepiniopsis_buccina	Guepiniopsis buccina	model	INEDIBLE
-gymnopilus_luteofolius	Gymnopilus luteofolius	model	INEDIBLE
-gymnopilus_picreus	Gymnopilus picreus	model	INEDIBLE
-gymnopilus_suberis	Gymnopilus suberis	model	INEDIBLE
-gymnopus_aquosus	Gymnopus aquosus	model	INEDIBLE
-gymnopus_brassicolens	Gymnopus brassicolens	model	INEDIBLE
-gymnopus_foetidus	Gymnopus foetidus	model	INEDIBLE
-gymnopus_montagnei	Gymnopus montagnei	model	INEDIBLE
-gymnopus_semihirtipes	Gymnopus semihirtipes	model	INEDIBLE
-gymnopus_subsulphureus	Gymnopus subsulphureus	model	INEDIBLE
-helminthosphaeria_clavariarum	Helminthosphaeria clavariarum	model	INEDIBLE
-hemileccinum_hortonii	Hemileccinum hortonii	model	INEDIBLE
-hemimycena_candida	Hemimycena candida	model	INEDIBLE
-hemimycena_lactea	Hemimycena lactea	model	INEDIBLE
-hemitrichia_clavata	Hemitrichia clavata	model	INEDIBLE
-hemitrichia_decipiens	Hemitrichia decipiens	model	INEDIBLE
-henningsomyces_candidus	Henningsomyces candidus	model	INEDIBLE
-heterobasidion_parviporum	Heterobasidion parviporum	model	INEDIBLE
-hexagonia_hydnoides	Hexagonia hydnoides	model	INEDIBLE
-heyderia_abietis	Heyderia abietis	model	INEDIBLE
-hohenbuehelia_angustata	Hohenbuehelia angustata	model	INEDIBLE
-hohenbuehelia_mastrucata	Hohenbuehelia mastrucata	model	INEDIBLE
-hydnoporia_corrugata	Hydnoporia corrugata	model	INEDIBLE
-hydnoporia_olivacea	Hydnoporia olivacea	model	INEDIBLE
-hydnoporia_tabacina	Hydnoporia tabacina	model	INEDIBLE
-hydropisphaera_peziza	Hydropisphaera peziza	model	INEDIBLE
-hydropodia_subalpina	Hydropodia subalpina	model	INEDIBLE
-hygrocybe_ingrata	Hygrocybe ingrata	model	INEDIBLE
-hygrophoropsis_pallida	Hygrophoropsis pallida	model	INEDIBLE
-hymenochaete_cruenta	Hymenochaete cruenta	model	INEDIBLE
-hymenoscyphus_calyculus	Hymenoscyphus calyculus	model	INEDIBLE
-hymenoscyphus_fructigenus	Hymenoscyphus fructigenus	model	INEDIBLE
-hymenoscyphus_scutula	Hymenoscyphus scutula	model	INEDIBLE
-hyphoderma_setigerum	Hyphoderma setigerum	model	INEDIBLE
-hypholoma_elongatum	Hypholoma elongatum	model	INEDIBLE
-hypholoma_myosotis	Hypholoma myosotis	model	INEDIBLE
-hypocreopsis_lichenoides	Hypocreopsis lichenoides	model	INEDIBLE
-hypocreopsis_rhododendri	Hypocreopsis rhododendri	model	INEDIBLE
-hypomyces_armeniacus	Hypomyces armeniacus	model	INEDIBLE
-hypomyces_aurantius	Hypomyces aurantius	model	INEDIBLE
-hypomyces_cervinigenus	Hypomyces cervinigenus	model	INEDIBLE
-hypomyces_hyalinus	Hypomyces hyalinus	model	INEDIBLE
-hypomyces_microspermus	Hypomyces microspermus	model	INEDIBLE
-hypomyces_papulasporae	Hypomyces papulasporae	model	INEDIBLE
-hypomyces_rosellus	Hypomyces rosellus	model	INEDIBLE
-hypomyces_tremellicola	Hypomyces tremellicola	model	INEDIBLE
-hypoxylon_fragiforme	Hypoxylon fragiforme	model	INEDIBLE
-hypoxylon_fuscum	Hypoxylon fuscum	model	INEDIBLE
-hypoxylon_macrocarpum	Hypoxylon macrocarpum	model	INEDIBLE
-hypoxylon_petriniae	Hypoxylon petriniae	model	INEDIBLE
-hypoxylon_rubiginosum	Hypoxylon rubiginosum	model	INEDIBLE
-infundibulicybe_squamulosa	Infundibulicybe squamulosa	model	INEDIBLE
-inocutis_rheades	Inocutis rheades	model	INEDIBLE
-inocutis_tamaricis	Inocutis tamaricis	model	INEDIBLE
-inonotus_glomeratus	Inonotus glomeratus	model	INEDIBLE
-inonotus_leporinus	Inonotus leporinus	model	INEDIBLE
-irpiciporus_pachyodon	Irpiciporus pachyodon	model	INEDIBLE
-ischnoderma_benzoinum	Ischnoderma benzoinum	model	INEDIBLE
-jackrogersella_cohaerens	Jackrogersella cohaerens	model	INEDIBLE
-jackrogersella_multiformis	Jackrogersella multiformis	model	INEDIBLE
-lachnum_virgineum	Lachnum virgineum	model	INEDIBLE
-lacrymaria_pyrotricha	Lacrymaria pyrotricha	model	INEDIBLE
-lactarius_albocarneus	Lactarius albocarneus	model	INEDIBLE
-lactarius_atlanticus	Lactarius atlanticus	model	INEDIBLE
-lactarius_badiosanguineus	Lactarius badiosanguineus	model	INEDIBLE
-lactarius_cinereus	Lactarius cinereus	model	INEDIBLE
-lactarius_fluens	Lactarius fluens	model	INEDIBLE
-lactarius_griseus	Lactarius griseus	model	INEDIBLE
-lactarius_hepaticus	Lactarius hepaticus	model	INEDIBLE
-lactarius_lacunarum	Lactarius lacunarum	model	INEDIBLE
-lactarius_lilacinus	Lactarius lilacinus	model	INEDIBLE
-lactarius_mammosus	Lactarius mammosus	model	INEDIBLE
-lactarius_porniniae	Lactarius porniniae	model	INEDIBLE
-lactarius_psammicola	Lactarius psammicola	model	INEDIBLE
-lactarius_rubrocinctus	Lactarius rubrocinctus	model	INEDIBLE
-lactarius_scoticus	Lactarius scoticus	model	INEDIBLE
-lactarius_spinosulus	Lactarius spinosulus	model	INEDIBLE
-lactarius_zonarioides	Lactarius zonarioides	model	INEDIBLE
-lactifluus_gerardii	Lactifluus gerardii	model	INEDIBLE
-lactifluus_vellereus	Lactifluus vellereus	model	INEDIBLE
-laxitextum_bicolor	Laxitextum bicolor	model	INEDIBLE
-legaliana_badia	Legaliana badia	model	INEDIBLE
-lentinellus_castoreus	Lentinellus castoreus	model	INEDIBLE
-lentinellus_micheneri	Lentinellus micheneri	model	INEDIBLE
-lentinus_substrictus	Lentinus substrictus	model	INEDIBLE
-leocarpus_fragilis	Leocarpus fragilis	model	INEDIBLE
-lepista_subconnexa	Lepista subconnexa	model	INEDIBLE
-leptoporus_mollis	Leptoporus mollis	model	INEDIBLE
-leratiomyces_percevalii	Leratiomyces percevalii	model	INEDIBLE
-leucocoprinus_barssii	Leucocoprinus barssii	model	INEDIBLE
-leucogyrophana_mollusca	Leucogyrophana mollusca	model	INEDIBLE
-lichenomphalia_hudsoniana	Lichenomphalia hudsoniana	model	INEDIBLE
-loreleia_marchantiae	Loreleia marchantiae	model	INEDIBLE
-lycogala_epidendrum	Lycogala epidendrum	model	INEDIBLE
-lyomyces_sambuci	Lyomyces sambuci	model	INEDIBLE
-macrotyphula_juncea	Macrotyphula juncea	model	INEDIBLE
-marasmius_bulliardii	Marasmius bulliardii	model	INEDIBLE
-marasmius_curreyi	Marasmius curreyi	model	INEDIBLE
-marasmius_epiphylloides	Marasmius epiphylloides	model	INEDIBLE
-marasmius_epiphyllus	Marasmius epiphyllus	model	INEDIBLE
-marasmius_hudsonii	Marasmius hudsonii	model	INEDIBLE
-marasmius_strictipes	Marasmius strictipes	model	INEDIBLE
-marasmius_torquescens	Marasmius torquescens	model	INEDIBLE
-marasmius_wettsteinii	Marasmius wettsteinii	model	INEDIBLE
-megacollybia_rodmanii	Megacollybia rodmanii	model	INEDIBLE
-melastiza_cornubiensis	Melastiza cornubiensis	model	INEDIBLE
-melogramma_spiniferum	Melogramma spiniferum	model	INEDIBLE
-mensularia_nodulosa	Mensularia nodulosa	model	INEDIBLE
-meottomyces_dissimulans	Meottomyces dissimulans	model	INEDIBLE
-merismodes_anomala	Merismodes anomala	model	INEDIBLE
-meruliopsis_taxicola	Meruliopsis taxicola	model	INEDIBLE
-metatrichia_floriformis	Metatrichia floriformis	model	INEDIBLE
-metatrichia_vesparia	Metatrichia vesparia	model	INEDIBLE
-microstoma_protractum	Microstoma protractum	model	INEDIBLE
-mniaecia_jungermanniae	Mniaecia jungermanniae	model	INEDIBLE
-mollisia_cinerea	Mollisia cinerea	model	INEDIBLE
-mucronella_calva	Mucronella calva	model	INEDIBLE
-mycena_abramsii	Mycena abramsii	model	INEDIBLE
-mycena_aetites	Mycena aetites	model	INEDIBLE
-mycena_amicta	Mycena amicta	model	INEDIBLE
-mycena_aurantiomarginata	Mycena aurantiomarginata	model	INEDIBLE
-mycena_belliae	Mycena belliae	model	INEDIBLE
-mycena_capillaripes	Mycena capillaripes	model	INEDIBLE
-mycena_capillaris	Mycena capillaris	model	INEDIBLE
-mycena_chlorantha	Mycena chlorantha	model	INEDIBLE
-mycena_citrinomarginata	Mycena citrinomarginata	model	INEDIBLE
-mycena_clavicularis	Mycena clavicularis	model	INEDIBLE
-mycena_clavularis	Mycena clavularis	model	INEDIBLE
-mycena_corticola	Mycena corticola	model	INEDIBLE
-mycena_crocea	Mycena crocea	model	INEDIBLE
-mycena_erubescens	Mycena erubescens	model	INEDIBLE
-mycena_juniperina	Mycena juniperina	model	INEDIBLE
-mycena_megaspora	Mycena megaspora	model	INEDIBLE
-mycena_meliigena	Mycena meliigena	model	INEDIBLE
-mycena_metata	Mycena metata	model	INEDIBLE
-mycena_niveipes	Mycena niveipes	model	INEDIBLE
-mycena_olivaceomarginata	Mycena olivaceomarginata	model	INEDIBLE
-mycena_overholtsii	Mycena overholtsii	model	INEDIBLE
-mycena_plumipes	Mycena plumipes	model	INEDIBLE
-mycena_pseudocorticola	Mycena pseudocorticola	model	INEDIBLE
-mycena_renati	Mycena renati	model	INEDIBLE
-mycena_rubromarginata	Mycena rubromarginata	model	INEDIBLE
-mycena_seynii	Mycena seynii	model	INEDIBLE
-mycena_stipata	Mycena stipata	model	INEDIBLE
-mycena_stylobates	Mycena stylobates	model	INEDIBLE
-mycena_subcaerulea	Mycena subcaerulea	model	INEDIBLE
-mycena_tenerrima	Mycena tenerrima	model	INEDIBLE
-mycena_tintinnabulum	Mycena tintinnabulum	model	INEDIBLE
-mycena_viridimarginata	Mycena viridimarginata	model	INEDIBLE
-mycena_vitilis	Mycena vitilis	model	INEDIBLE
-mycena_vulgaris	Mycena vulgaris	model	INEDIBLE
-mycena_zephirus	Mycena zephirus	model	INEDIBLE
-mycetinis_opacus	Mycetinis opacus	model	INEDIBLE
-mycogone_rosea	Mycogone rosea	model	INEDIBLE
-mycorrhaphium_adustum	Mycorrhaphium adustum	model	INEDIBLE
-myxarium_nucleatum	Myxarium nucleatum	model	INEDIBLE
-myxomphalia_maura	Myxomphalia maura	model	INEDIBLE
-naematelia_encephala	Naematelia encephala	model	INEDIBLE
-naucoria_escharioides	Naucoria escharioides	model	INEDIBLE
-naucoria_scolecina	Naucoria scolecina	model	INEDIBLE
-nectria_cinnabarina	Nectria cinnabarina	model	INEDIBLE
-nemania_serpens	Nemania serpens	model	INEDIBLE
-neoantrodia_serialis	Fomitopsis serialis	model	INEDIBLE
-neodasyscypha_cerina	Neodasyscypha cerina	model	INEDIBLE
-neonectria_coccinea	Neonectria coccinea	model	INEDIBLE
-neottiella_rutilans	Neottiella rutilans	model	INEDIBLE
-nidularia_deformis	Nidularia deformis	model	INEDIBLE
-nodulisporium_cecidiogenes	Nodulisporium cecidiogenes	model	INEDIBLE
-omphalina_pyxidata	Omphalina pyxidata	model	INEDIBLE
-otidea_alutacea	Otidea alutacea	model	INEDIBLE
-otidea_bufonia	Otidea bufonia	model	INEDIBLE
-oudemansiella_gigaspora	Oudemansiella gigaspora	model	INEDIBLE
-oxyporus_corticola	Rigidoporus corticola	model	INEDIBLE
-panellus_mitis	Panellus mitis	model	INEDIBLE
-paragalactinia_michelii	Paragalactinia michelii	model	INEDIBLE
-paragymnopus_perforans	Paragymnopus perforans	model	INEDIBLE
-paralepista_gilva	Paralepista gilva	model	INEDIBLE
-parasola_auricoma	Parasola auricoma	model	INEDIBLE
-parasola_kuehneri	Parasola kuehneri	model	INEDIBLE
-parasola_misera	Parasola misera	model	INEDIBLE
-peniophora_albobadia	Peniophora albobadia	model	INEDIBLE
-peniophora_cinerea	Peniophora cinerea	model	INEDIBLE
-peniophora_incarnata	Peniophora incarnata	model	INEDIBLE
-peniophora_limitata	Peniophora limitata	model	INEDIBLE
-peniophora_lycii	Peniophora lycii	model	INEDIBLE
-peniophora_polygonia	Peniophora polygonia	model	INEDIBLE
-peniophora_rufa	Peniophora rufa	model	INEDIBLE
-peroneutypa_scoparia	Peroneutypa scoparia	model	INEDIBLE
-peziza_fimeti	Peziza fimeti	model	INEDIBLE
-phaeoclavulina_eumorpha	Phaeoclavulina eumorpha	model	INEDIBLE
-phaeomarasmius_erinaceus	Phaeomarasmius erinaceus	model	INEDIBLE
-phanerochaete_sanguinea	Phanerochaete sanguinea	model	INEDIBLE
-phanerochaete_velutina	Phanerochaete velutina	model	INEDIBLE
-phellinidium_ferrugineofuscum	Phellinidium ferrugineofuscum	model	INEDIBLE
-phellinus_alni	Phellinus alni	model	INEDIBLE
-phellinus_chrysoloma	Phellinus chrysoloma	model	INEDIBLE
-phellinus_lundellii	Phellinus lundellii	model	INEDIBLE
-phellinus_nigricans	Phellinus nigricans	model	INEDIBLE
-phellinus_pomaceus	Phellinus pomaceus	model	INEDIBLE
-phellinus_populicola	Phellinus populicola	model	INEDIBLE
-phellinus_tremulae	Phellinus tremulae	model	INEDIBLE
-phellopilus_nigrolimitatus	Phellopilus nigrolimitatus	model	INEDIBLE
-phlebia_centrifuga	Phlebia centrifuga	model	INEDIBLE
-phlebia_incarnata	Phlebia incarnata	model	INEDIBLE
-phlebia_rufa	Phlebia rufa	model	INEDIBLE
-phlebiodontia_subochracea	Phlebiodontia subochracea	model	INEDIBLE
-phlebiopsis_gigantea	Phlebiopsis gigantea	model	INEDIBLE
-phlegmacium_olidum	Phlegmacium olidum	model	INEDIBLE
-phloeomana_hiemalis	Phloeomana hiemalis	model	INEDIBLE
-phloeomana_minutula	Phloeomana minutula	model	INEDIBLE
-pholiota_conissans	Pholiota conissans	model	INEDIBLE
-pholiota_jahnii	Pholiota jahnii	model	INEDIBLE
-pholiota_lignicola	Pholiota lignicola	model	INEDIBLE
-pholiota_lucifera	Pholiota lucifera	model	INEDIBLE
-pholiota_tuberculosa	Pholiota tuberculosa	model	INEDIBLE
-phylloporia_ribis	Phylloporia ribis	model	INEDIBLE
-phylloscypha_phyllogena	Phylloscypha phyllogena	model	INEDIBLE
-physarum_album	Physarum album	model	INEDIBLE
-physisporinus_vitreus	Physisporinus vitreus	model	INEDIBLE
-picipes_tubaeformis	Picipes tubaeformis	model	INEDIBLE
-pithya_cupressina	Pithya cupressina	model	INEDIBLE
-pithya_vulgaris	Pithya vulgaris	model	INEDIBLE
-plectania_melastoma	Plectania melastoma	model	INEDIBLE
-pluteus_chrysophlebius	Pluteus chrysophlebius	model	INEDIBLE
-pluteus_hongoi	Pluteus hongoi	model	INEDIBLE
-pluteus_phlebophorus	Pluteus phlebophorus	model	INEDIBLE
-pluteus_pouzarianus	Pluteus pouzarianus	model	INEDIBLE
-pluteus_romellii	Pluteus romellii	model	INEDIBLE
-pluteus_semibulbosus	Pluteus semibulbosus	model	INEDIBLE
-podofomes_mollis	Datronia mollis	model	INEDIBLE
-polycephalomyces_tomentosus	Polycephalomyces tomentosus	model	INEDIBLE
-polydesmia_pruinosa	Polydesmia pruinosa	model	INEDIBLE
-polyporus_radicatus	Polyporus radicatus	model	INEDIBLE
-poriella_subacida	Poriella subacida	model	INEDIBLE
-porodaedalea_abietis	Porodaedalea abietis	model	INEDIBLE
-porodaedalea_pini	Porodaedalea pini	model	INEDIBLE
-poronia_punctata	Poronia punctata	model	INEDIBLE
-porotheleum_fimbriatum	Porotheleum fimbriatum	model	INEDIBLE
-postia_tephroleuca	Postia tephroleuca	model	INEDIBLE
-protostropharia_alcis	Protostropharia alcis	model	INEDIBLE
-psathyrella_ammophila	Psathyrella ammophila	model	INEDIBLE
-psathyrella_cotonea	Psathyrella cotonea	model	INEDIBLE
-psathyrella_uliginicola	Coprinopsis uliginicola	model	INEDIBLE
-pseudoarmillariella_ectypoides	Pseudoarmillariella ectypoides	model	INEDIBLE
-pseudombrophila_guldeniae	Pseudombrophila guldeniae	model	INEDIBLE
-pterula_multifida	Pterula multifida	model	INEDIBLE
-pycnoporellus_alboluteus	Pycnoporellus alboluteus	model	INEDIBLE
-pyronema_omphalodes	Pyronema omphalodes	model	INEDIBLE
-pyrrhulomyces_astragalinus	Pyrrhulomyces astragalinus	model	INEDIBLE
-radulomyces_confluens	Radulomyces confluens	model	INEDIBLE
-radulomyces_copelandii	Radulomyces copelandii	model	INEDIBLE
-radulomyces_molaris	Radulomyces molaris	model	INEDIBLE
-ramaria_fagetorum	Ramaria fagetorum	model	INEDIBLE
-resinicium_bicolor	Resinicium bicolor	model	INEDIBLE
-resiniporus_resinascens	Resiniporus resinascens	model	INEDIBLE
-resupinatus_applicatus	Resupinatus applicatus	model	INEDIBLE
-rhizochaete_filamentosa	Rhizochaete filamentosa	model	INEDIBLE
-rhodonia_placenta	Rhodonia placenta	model	INEDIBLE
-rhodophana_nitellina	Rhodophana nitellina	model	INEDIBLE
-rigidoporus_sanguinolentus	Rigidoporus sanguinolentus	model	INEDIBLE
-rosellinia_corticium	Rosellinia corticium	model	INEDIBLE
-roseodiscus_formosus	Roseodiscus formosus	model	INEDIBLE
-russula_acrifolia	Russula acrifolia	model	INEDIBLE
-russula_parvovirescens	Russula parvovirescens	model	INEDIBLE
-russula_recondita	Russula recondita	model	INEDIBLE
-russula_solaris	Russula solaris	model	INEDIBLE
-russula_subrubens	Russula subrubens	model	INEDIBLE
-russula_torulosa	Russula torulosa	model	INEDIBLE
-rutstroemia_firma	Rutstroemia firma	model	INEDIBLE
-sabuloglossum_arenarium	Sabuloglossum arenarium	model	INEDIBLE
-sanguinoderma_rude	Sanguinoderma rude	model	INEDIBLE
-sanguinoderma_rugosum	Sanguinoderma rugosum	model	INEDIBLE
-sarcodontia_setosa	Sarcodontia setosa	model	INEDIBLE
-sarcodontia_uda	Sarcodontia uda	model	INEDIBLE
-sarcoscypha_austriaca	Sarcoscypha austriaca	model	INEDIBLE
-satyrus_rubicundus	Satyrus rubicundus	model	INEDIBLE
-schizopora_paradoxa	Xylodon paradoxus	model	INEDIBLE
-sclerencoelia_fascicularis	Sclerencoelia fascicularis	model	INEDIBLE
-scutellinia_crinita	Scutellinia crinita	model	INEDIBLE
-scutellinia_setosa	Scutellinia setosa	model	INEDIBLE
-scytinostroma_hemidichophyticum	Scytinostroma hemidichophyticum	model	INEDIBLE
-sebacina_grisea	Sebacina grisea	model	INEDIBLE
-serpula_himantioides	Serpula himantioides	model	INEDIBLE
-sidera_vulgaris	Sidera vulgaris	model	INEDIBLE
-simocybe_centunculus	Simocybe centunculus	model	INEDIBLE
-skeletocutis_amorpha	Skeletocutis amorpha	model	INEDIBLE
-skeletocutis_carneogrisea	Skeletocutis carneogrisea	model	INEDIBLE
-skeletocutis_nemoralis	Skeletocutis nemoralis	model	INEDIBLE
-sphagnurus_paluster	Sphagnurus paluster	model	INEDIBLE
-spodocybe_trulliformis	Spodocybe trulliformis	model	INEDIBLE
-spongiporus_floriformis	Spongiporus floriformis	model	INEDIBLE
-sporophagomyces_chrysostomus	Sporophagomyces chrysostomus	model	INEDIBLE
-steccherinum_bourdotii	Steccherinum bourdotii	model	INEDIBLE
-steccherinum_nitidum	Steccherinum nitidum	model	INEDIBLE
-stemonitis_axifera	Stemonitis axifera	model	INEDIBLE
-stemonitis_fusca	Stemonitis fusca	model	INEDIBLE
-stemonitopsis_typhina	Stemonitopsis typhina	model	INEDIBLE
-stereum_illudens	Stereum illudens	model	INEDIBLE
-stereum_insignitum	Stereum insignitum	model	INEDIBLE
-stereum_ochraceoflavum	Stereum ochraceoflavum	model	INEDIBLE
-stropharia_inuncta	Stropharia inuncta	model	INEDIBLE
-stropharia_pseudocyanea	Stropharia pseudocyanea	model	INEDIBLE
-szczepkamyces_campestris	Szczepkamyces campestris	model	INEDIBLE
-tephrocybe_rancida	Tephrocybe rancida	model	INEDIBLE
-thaxterogaster_barbatus	Thaxterogaster barbatus	model	INEDIBLE
-thaxterogaster_scaurus	Thaxterogaster scaurus	model	INEDIBLE
-thelephora_penicillata	Thelephora penicillata	model	INEDIBLE
-trametes_conchifer	Trametes conchifer	model	INEDIBLE
-trametes_villosa	Trametes villosa	model	INEDIBLE
-trichia_crateriformis	Trichia crateriformis	model	INEDIBLE
-trichia_scabra	Trichia scabra	model	INEDIBLE
-trichia_varia	Trichia varia	model	INEDIBLE
-tricholoma_cedretorum	Tricholoma cedretorum	model	INEDIBLE
-tricholoma_guldeniae	Tricholoma guldeniae	model	INEDIBLE
-truncospora_atlantica	Truncospora atlantica	model	INEDIBLE
-tubaria_confragosa	Tubaria confragosa	model	INEDIBLE
-tubaria_conspersa	Tubaria conspersa	model	INEDIBLE
-tubaria_dispersa	Tubaria dispersa	model	INEDIBLE
-tubifera_ferruginosa	Tubifera ferruginosa	model	INEDIBLE
-tulasnella_violea	Tulasnella violea	model	INEDIBLE
-tylopilus_balloui	Tylopilus balloui	model	INEDIBLE
-typhrasa_gossypina	Typhrasa gossypina	model	INEDIBLE
-typhula_erythropus	Typhula erythropus	model	INEDIBLE
-tyromyces_lacteus	Tyromyces lacteus	model	INEDIBLE
-vanderbylia_fraxinea	Vanderbylia fraxinea	model	INEDIBLE
-volvariella_murinella	Volvariella murinella	model	INEDIBLE
-vuilleminia_comedens	Vuilleminia comedens	model	INEDIBLE
-vuilleminia_coryli	Vuilleminia coryli	model	INEDIBLE
-whalleya_microplaca	Whalleya microplaca	model	INEDIBLE
-xenasmatella_vaga	Xenasmatella vaga	model	INEDIBLE
-xeromphalina_kauffmanii	Xeromphalina kauffmanii	model	INEDIBLE
-xylaria_cornu-damae	Xylaria cornu-damae	model	INEDIBLE
-xylaria_filiformis	Xylaria filiformis	model	INEDIBLE
-xylaria_longipes	Xylaria longipes	model	INEDIBLE
-xylaria_telfairii	Xylaria telfairii	model	INEDIBLE
-xylodon_subtropicus	Xylodon subtropicus	model	INEDIBLE
+id	durum	yenebilirlik
+amanita_amerivirosa	E-11	DEADLY
+amanita_canescens	E-11	POISONOUS
+amanita_egregia	E-11	POISONOUS
+amanita_farinacea	E-11	POISONOUS
+amanita_flavella	E-11	POISONOUS
+amanita_lavendula	E-11	POISONOUS
+amanita_luteolovelata	E-11	POISONOUS
+amanita_marmorata	E-11	POISONOUS
+amanita_ochrophylla	E-11	POISONOUS
+amanita_pyramidifera	E-11	POISONOUS
+amanita_rhacopus	E-11	POISONOUS
+amanita_roseotincta	E-11	POISONOUS
+amanita_wellsii	E-11	POISONOUS
+amanita_xylinivolva	E-11	POISONOUS
+boletus_subluridellus	E-11	POISONOUS
+cortinarius_fibrillosus	E-11	POISONOUS
+cortinarius_sinapicolor	E-11	POISONOUS
+entoloma_ferruginans	E-11	POISONOUS
+entoloma_luteum	E-11	POISONOUS
+galerina_clavata	E-11	POISONOUS
+hypholoma_australianum	E-11	POISONOUS
+leucocoprinus_brunneoluteus	E-11	POISONOUS
+mallocybe_unicolor	E-11	POISONOUS
+neogyromitra_caroliniana	E-11	POISONOUS
+omphalotus_subilludens	E-11	POISONOUS
+psilocybe_alutacea	E-11	POISONOUS
+psilocybe_aztecorum	E-11	POISONOUS
+psilocybe_hoogshagenii	E-11	POISONOUS
+psilocybe_weraroa	E-11	POISONOUS
+thaxterogaster_magellanicus	E-11	POISONOUS
+boletus_chippewaensis	E-11	EDIBLE_WITH_CAUTION
+boletus_rubriceps	E-11	EDIBLE_WITH_CAUTION
+cantharellus_coccolobae	E-11	EDIBLE_WITH_CAUTION
+cantharellus_corallinus	E-11	EDIBLE_WITH_CAUTION
+cantharellus_enelensis	E-11	EDIBLE_WITH_CAUTION
+cantharellus_flavolateritius	E-11	EDIBLE_WITH_CAUTION
+cantharellus_phasmatis	E-11	EDIBLE_WITH_CAUTION
+cyanoboletus_cyaneitinctus	E-11	EDIBLE_WITH_CAUTION
+exsudoporus_frostii	E-11	EDIBLE_WITH_CAUTION
+gyroporus_borealis	E-11	EDIBLE_WITH_CAUTION
+hemileccinum_rubropunctum	E-11	EDIBLE_WITH_CAUTION
+lactarius_paradoxus	E-11	EDIBLE_WITH_CAUTION
+lactifluus_hygrophoroides	E-11	EDIBLE_WITH_CAUTION
+leccinellum_rugosiceps	E-11	EDIBLE_WITH_CAUTION
+macrolepiota_capelariae	E-11	EDIBLE_WITH_CAUTION
+macrolepiota_fuliginosa	E-11	EDIBLE_WITH_CAUTION
+morchella_australiana	E-11	EDIBLE_WITH_CAUTION
+phylloporus_leucomycelinus	E-11	EDIBLE_WITH_CAUTION
+sparassis_americana	E-11	EDIBLE_WITH_CAUTION
+suillus_kaibabensis	E-11	EDIBLE_WITH_CAUTION
+suillus_paluster	E-11	EDIBLE_WITH_CAUTION
+suillus_spectabilis	E-11	EDIBLE_WITH_CAUTION
+xanthoconium_purpureum	E-11	EDIBLE_WITH_CAUTION
+agrocybe_retigera	E-11	INEDIBLE
+aleurodiscus_oakesii	E-11	INEDIBLE
+annulohypoxylon_annulatum	E-11	INEDIBLE
+annulohypoxylon_bovei	E-11	INEDIBLE
+anthracophyllum_discolor	E-11	INEDIBLE
+astraeus_morganii	E-11	INEDIBLE
+astraeus_smithii	E-11	INEDIBLE
+atheniella_aurantiidisca	E-11	INEDIBLE
+aurantiporus_fissilis	E-11	INEDIBLE
+aurantiporus_pulcherrimus	E-11	INEDIBLE
+austroboletus_lacunosus	E-11	INEDIBLE
+austroboletus_novae-zelandiae	E-11	INEDIBLE
+austroboletus_subflavidus	E-11	INEDIBLE
+austropaxillus_infundibuliformis	E-11	INEDIBLE
+berkcurtia_persicina	E-11	INEDIBLE
+biscogniauxia_atropunctata	E-11	INEDIBLE
+bogbodia_uda	E-11	INEDIBLE
+callistosporium_purpureomarginatum	E-11	INEDIBLE
+caloboletus_inedulis	E-11	INEDIBLE
+calostoma_fuscum	E-11	INEDIBLE
+chlorosplenium_chlora	E-11	INEDIBLE
+chorioactis_geaster	E-11	INEDIBLE
+chromelosporiopsis_coerulescens	E-11	INEDIBLE
+clavaria_schaefferi	E-11	INEDIBLE
+clavulinopsis_aurantiocinnabarina	E-11	INEDIBLE
+clavulinopsis_corallinorosacea	E-11	INEDIBLE
+clitocybula_azurea	E-11	INEDIBLE
+clitocybula_oculus	E-11	INEDIBLE
+collybia_kurara	E-11	INEDIBLE
+collybiopsis_subnuda	E-11	INEDIBLE
+coltricia_dependens	E-11	INEDIBLE
+colus_pusillus	E-11	INEDIBLE
+crepidotus_nephrodes	E-11	INEDIBLE
+cyanosporus_livens	E-11	INEDIBLE
+descolea_recedens	E-11	INEDIBLE
+donkia_pulcherrima	E-11	INEDIBLE
+entonaema_liquescens	E-11	INEDIBLE
+exsudoporus_floridanus	E-11	INEDIBLE
+favolus_brasiliensis	E-11	INEDIBLE
+favolus_reniformis	E-11	INEDIBLE
+favolus_tessellatus	E-11	INEDIBLE
+fibroporia_radiculosa	E-11	INEDIBLE
+fistulina_spiculifera	E-11	INEDIBLE
+fistulinella_mollis	E-11	INEDIBLE
+flabellophora_obovata	E-11	INEDIBLE
+flammulaster_carpophilus	E-11	INEDIBLE
+fomes_fasciatus	E-11	INEDIBLE
+ganoderma_polychromum	E-11	INEDIBLE
+gloeosoma_vitellinum	E-11	INEDIBLE
+gymnopilus_eucalyptorum	E-11	INEDIBLE
+gymnopilus_ferruginosus	E-11	INEDIBLE
+heimiomyces_fulvipes	E-11	INEDIBLE
+heimiomyces_tenuipes	E-11	INEDIBLE
+hexagonia_papyracea	E-11	INEDIBLE
+hexagonia_tenuis	E-11	INEDIBLE
+hexagonia_vesparia	E-11	INEDIBLE
+hydnellum_stereosarcinon	E-11	INEDIBLE
+hydnoporia_diffissa	E-11	INEDIBLE
+hygrocybe_caespitosa	E-11	INEDIBLE
+hygrocybe_laetissima	E-11	INEDIBLE
+hygrophoropsis_rufa	E-11	INEDIBLE
+hymenochaete_microcycla	E-11	INEDIBLE
+hymenoscyphus_berggrenii	E-11	INEDIBLE
+hymenotorrendiella_clelandii	E-11	INEDIBLE
+hymenotorrendiella_eucalypti	E-11	INEDIBLE
+inonotus_rickii	E-11	INEDIBLE
+irpex_latemarginatus	E-11	INEDIBLE
+irpex_rosettiformis	E-11	INEDIBLE
+lachnellula_subtilissima	E-11	INEDIBLE
+lactarius_eucalypti	E-11	INEDIBLE
+laternea_pusilla	E-11	INEDIBLE
+lentinus_flexipes	E-11	INEDIBLE
+lepista_sublilacina	E-11	INEDIBLE
+lichenomphalia_chromacea	E-11	INEDIBLE
+loweomyces_fractipes	E-11	INEDIBLE
+lyomyces_crustosus	E-11	INEDIBLE
+lysurus_sphaerocephalus	E-11	INEDIBLE
+marasmiellus_alliiodorus	E-11	INEDIBLE
+marasmius_elegans	E-11	INEDIBLE
+marasmius_nigrodiscus	E-11	INEDIBLE
+marasmius_sullivantii	E-11	INEDIBLE
+marasmius_vagus	E-11	INEDIBLE
+mycena_austrofilopes	E-11	INEDIBLE
+mycena_carmeliana	E-11	INEDIBLE
+mycena_cyanocephala	E-11	INEDIBLE
+mycena_kuurkacea	E-11	INEDIBLE
+mycena_lazulina	E-11	INEDIBLE
+mycena_mulawaestris	E-11	INEDIBLE
+mycena_nargan	E-11	INEDIBLE
+mycena_roseilignicola	E-11	INEDIBLE
+mycena_strobilinoidea	E-11	INEDIBLE
+mycena_subgalericulata	E-11	INEDIBLE
+mycena_vinacea	E-11	INEDIBLE
+mycoacia_gilvescens	E-11	INEDIBLE
+neofavolus_americanus	E-11	INEDIBLE
+ophiocordyceps_camponoti-floridani	E-11	INEDIBLE
+ophiocordyceps_humbertii	E-11	INEDIBLE
+ophiocordyceps_kimflemingiae	E-11	INEDIBLE
+ophiocordyceps_variabilis	E-11	INEDIBLE
+panellus_luxfilamentus	E-11	INEDIBLE
+panus_fasciatus	E-11	INEDIBLE
+pappia_fissilis	E-11	INEDIBLE
+paragyrodon_sphaerosporus	E-11	INEDIBLE
+perenniporia_ohiensis	E-11	INEDIBLE
+phaeohelotium_baileyanum	E-11	INEDIBLE
+phaeolus_tabulaeformis	E-11	INEDIBLE
+phaeotrametes_decipiens	E-11	INEDIBLE
+phallus_duplicatus	E-11	INEDIBLE
+phallus_haitangensis	E-11	INEDIBLE
+phallus_lutescens	E-11	INEDIBLE
+phallus_merulinus	E-11	INEDIBLE
+phallus_multicolor	E-11	INEDIBLE
+pholiota_communis	E-11	INEDIBLE
+pholiota_granulosa	E-11	INEDIBLE
+physalacria_inflata	E-11	INEDIBLE
+piptoporus_australiensis	E-11	INEDIBLE
+pisolithus_albus	E-11	INEDIBLE
+pisolithus_arenarius	E-11	INEDIBLE
+pluteus_americanus	E-11	INEDIBLE
+poronia_erici	E-11	INEDIBLE
+porpolomopsis_lewelliniae	E-11	INEDIBLE
+postia_pelliculosa	E-11	INEDIBLE
+psathyrella_echinata	E-11	INEDIBLE
+psathyrella_microrhiza	E-11	INEDIBLE
+pulchroboletus_rubricitrinus	E-11	INEDIBLE
+pulveroboletus_curtisii	E-11	INEDIBLE
+pyrofomes_juniperinus	E-11	INEDIBLE
+ramaria_capitata	E-11	INEDIBLE
+ramaria_filicicola	E-11	INEDIBLE
+ramaria_lorithamnus	E-11	INEDIBLE
+rhizomarasmius_pyrrhocephalus	E-11	INEDIBLE
+rosellinia_subiculata	E-11	INEDIBLE
+russula_clelandii	E-11	INEDIBLE
+russula_lenkunya	E-11	INEDIBLE
+russula_persanguinea	E-11	INEDIBLE
+ryvardenia_campyla	E-11	INEDIBLE
+sphaerosporium_lignatile	E-11	INEDIBLE
+staheliomyces_cinctus	E-11	INEDIBLE
+tetrapyrgos_nigripes	E-11	INEDIBLE
+trametes_menziesii	E-11	INEDIBLE
+truncospora_ochroleuca	E-11	INEDIBLE
+tulasnella_aurantiaca	E-11	INEDIBLE
+tylopilus_badiceps	E-11	INEDIBLE
+tylopilus_rhoadsiae	E-11	INEDIBLE
+xylaria_liquidambaris	E-11	INEDIBLE
+xylaria_magnoliae	E-11	INEDIBLE
+xylaria_tentaculata	E-11	INEDIBLE
+xylodon_raduloides	E-11	INEDIBLE
+cytospora_chrysosperma	gizli	INEDIBLE
+diaporthopsis_urticae	gizli	INEDIBLE
+erythricium_aurantiacum	gizli	INEDIBLE
+hymenoscyphus_fraxineus	gizli	INEDIBLE
+laetisaria_lichenicola	gizli	INEDIBLE
+marchandiomyces_corallinus	gizli	INEDIBLE
+pestalotiopsis_funerea	gizli	INEDIBLE
+phacidium_lauri	gizli	INEDIBLE
+thedgonia_ligustrina	gizli	INEDIBLE
+cortinarius_quarciticus	kayit	POISONOUS
+entoloma_atrocoeruleum	kayit	POISONOUS
+hygrophorus_pinophilus	kayit	EDIBLE_WITH_CAUTION
+infundibulicybe_costata	kayit	EDIBLE_WITH_CAUTION
+amylostereum_laevigatum	kayit	INEDIBLE
+paragalactinia_succosa	kayit	INEDIBLE
+phellinus_viticola	kayit	INEDIBLE
+postia_ptychogaster	kayit	INEDIBLE
+rhodofomes_roseus	kayit	INEDIBLE
+stropharia_cyanea	kayit	INEDIBLE
+thelephora_wakefieldiae	kayit	INEDIBLE
+typhula_contorta	kayit	INEDIBLE
+typhula_fistulosa	kayit	INEDIBLE
+xylodon_radula	kayit	INEDIBLE
+agaricus_iodosmus	model	POISONOUS
+amanita_multisquamosa	model	POISONOUS
+amanita_persicina	model	POISONOUS
+aureonarius_limonius	model	POISONOUS
+calonarius_alcalinophilus	model	POISONOUS
+calonarius_callochrous	model	POISONOUS
+calonarius_citrinus	model	POISONOUS
+calonarius_cupreorufus	model	POISONOUS
+calonarius_elegantissimus	model	POISONOUS
+calonarius_odorifer	model	POISONOUS
+clitocybe_agrestis	model	POISONOUS
+clitocybe_barbularum	model	POISONOUS
+clitocybe_mediterranea	model	POISONOUS
+conocybe_aporos	model	POISONOUS
+conocybe_subpubescens	model	POISONOUS
+cortinarius_archeri	model	POISONOUS
+cortinarius_casimirii	model	POISONOUS
+cortinarius_cinnabarinus	model	POISONOUS
+cortinarius_corrugatus	model	POISONOUS
+cortinarius_flexipes	model	POISONOUS
+cortinarius_foetens	model	POISONOUS
+cortinarius_kauffmanianus	model	POISONOUS
+cortinarius_purpureus	model	POISONOUS
+cortinarius_raphanoides	model	POISONOUS
+cortinarius_umbrinolens	model	POISONOUS
+cortinarius_variecolor	model	POISONOUS
+cystinarius_rubicundulus	model	POISONOUS
+discina_brunnea	model	POISONOUS
+entoloma_araneosum	model	POISONOUS
+entoloma_clandestinum	model	POISONOUS
+entoloma_exile	model	POISONOUS
+entoloma_griseocyaneum	model	POISONOUS
+entoloma_hebes	model	POISONOUS
+entoloma_hirtipes	model	POISONOUS
+entoloma_incanum	model	POISONOUS
+entoloma_incarnatofuscescens	model	POISONOUS
+entoloma_infula	model	POISONOUS
+entoloma_mougeotii	model	POISONOUS
+entoloma_murrayi	model	POISONOUS
+entoloma_pleopodium	model	POISONOUS
+entoloma_porphyrophaeum	model	POISONOUS
+entoloma_prunuloides	model	POISONOUS
+entoloma_quadratum	model	POISONOUS
+entoloma_serrulatum	model	POISONOUS
+entoloma_undatum	model	POISONOUS
+galerina_graminea	model	POISONOUS
+galerina_hypnorum	model	POISONOUS
+galerina_uncialis	model	POISONOUS
+gymnopilus_luteus	model	POISONOUS
+hebeloma_cavipes	model	POISONOUS
+hebeloma_hiemale	model	POISONOUS
+hebeloma_laterinum	model	POISONOUS
+hebeloma_limbatum	model	POISONOUS
+hebeloma_theobrominum	model	POISONOUS
+helvella_fusca	model	POISONOUS
+hypholoma_radicosum	model	POISONOUS
+inocybe_calospora	model	POISONOUS
+inocybe_nemorosa	model	POISONOUS
+inosperma_bongardii	model	POISONOUS
+inosperma_lanatodiscum	model	POISONOUS
+inosperma_maculatum	model	POISONOUS
+lactarius_evosmus	model	POISONOUS
+lepiota_grangei	model	POISONOUS
+lepiota_ignivolvata	model	POISONOUS
+lepiota_oreadiformis	model	POISONOUS
+phlegmacium_balteatocumatile	model	POISONOUS
+phlegmacium_balteatum	model	POISONOUS
+phlegmacium_vulpinum	model	POISONOUS
+prunulus_diosmus	model	POISONOUS
+pseudorhizina_californica	model	POISONOUS
+pseudosperma_rimosum	model	POISONOUS
+psilocybe_serbica	model	POISONOUS
+rubroboletus_rhodoxanthus	model	POISONOUS
+russula_atrorubens	model	POISONOUS
+russula_betularum	model	POISONOUS
+russula_nana	model	POISONOUS
+russula_persicina	model	POISONOUS
+russula_rhodopus	model	POISONOUS
+russula_silvestris	model	POISONOUS
+thaxterogaster_croceocoeruleus	model	POISONOUS
+thaxterogaster_multiformis	model	POISONOUS
+thaxterogaster_sphagnophilus	model	POISONOUS
+thaxterogaster_talus	model	POISONOUS
+thaxterogaster_turmalis	model	POISONOUS
+thaxterogaster_vibratilis	model	POISONOUS
+craterellus_undulatus	model	EDIBLE
+hortiboletus_bubalinus	model	EDIBLE
+lactarius_vinosus	model	EDIBLE
+agaricus_brunneolus	model	EDIBLE_WITH_CAUTION
+agaricus_butyreburneus	model	EDIBLE_WITH_CAUTION
+aureoboletus_betula	model	EDIBLE_WITH_CAUTION
+cantharellus_appalachiensis	model	EDIBLE_WITH_CAUTION
+craterellus_odoratus	model	EDIBLE_WITH_CAUTION
+flammulina_elastica	model	EDIBLE_WITH_CAUTION
+imleria_pallida	model	EDIBLE_WITH_CAUTION
+laccaria_macrocystidiata	model	EDIBLE_WITH_CAUTION
+lactarius_fennoscandicus	model	EDIBLE_WITH_CAUTION
+leccinum_longicurvipes	model	EDIBLE_WITH_CAUTION
+leccinum_melaneum	model	EDIBLE_WITH_CAUTION
+macrolepiota_rhodosperma	model	EDIBLE_WITH_CAUTION
+sparassis_spathulata	model	EDIBLE_WITH_CAUTION
+adustoporia_sinuosa	model	INEDIBLE
+agrocybe_firma	model	INEDIBLE
+agrocybe_rivulosa	model	INEDIBLE
+aleurodiscus_disciformis	model	INEDIBLE
+amanita_eliae	model	INEDIBLE
+amanita_mairei	model	INEDIBLE
+amanita_simulans	model	INEDIBLE
+amanita_xanthocephala	model	INEDIBLE
+angelina_rufescens	model	INEDIBLE
+annulohypoxylon_truncatum	model	INEDIBLE
+anthina_flammea	model	INEDIBLE
+antrodiella_serpula	model	INEDIBLE
+arcyria_cinerea	model	INEDIBLE
+arcyria_denudata	model	INEDIBLE
+arcyria_obvelata	model	INEDIBLE
+arrhenia_gerardiana	model	INEDIBLE
+arrhenia_peltigerina	model	INEDIBLE
+arrhenia_rickenii	model	INEDIBLE
+artomyces_microsporus	model	INEDIBLE
+atheniella_flavoalba	model	INEDIBLE
+aurantiporus_croceus	model	INEDIBLE
+aureoboletus_innixus	model	INEDIBLE
+aureoboletus_roxanae	model	INEDIBLE
+bactridium_flavum	model	INEDIBLE
+biscogniauxia_marginata	model	INEDIBLE
+biscogniauxia_nummularia	model	INEDIBLE
+biscogniauxia_repanda	model	INEDIBLE
+botryobasidium_aureum	model	INEDIBLE
+brefeldia_maxima	model	INEDIBLE
+brevicellicium_olivascens	model	INEDIBLE
+britzelmayria_multipedata	model	INEDIBLE
+byssonectria_fusispora	model	INEDIBLE
+calosphaeria_pulchella	model	INEDIBLE
+calycina_claroflava	model	INEDIBLE
+camarops_petersii	model	INEDIBLE
+camarops_polysperma	model	INEDIBLE
+camillea_punctulata	model	INEDIBLE
+camillea_tinctor	model	INEDIBLE
+candolleomyces_typhae	model	INEDIBLE
+cellulariella_warnieri	model	INEDIBLE
+cerioporus_leptocephalus	model	INEDIBLE
+chromocyphella_muscicola	model	INEDIBLE
+clavaria_falcata	model	INEDIBLE
+clavaria_tenuipes	model	INEDIBLE
+clavulinopsis_umbrinella	model	INEDIBLE
+clitocella_mundula	model	INEDIBLE
+collybiopsis_biformis	model	INEDIBLE
+collybiopsis_dichroa	model	INEDIBLE
+collybiopsis_ramealis	model	INEDIBLE
+collybiopsis_vaillantii	model	INEDIBLE
+colus_hirudinosus	model	INEDIBLE
+comatricha_nigra	model	INEDIBLE
+cookeina_speciosa	model	INEDIBLE
+coprinellus_xanthothrix	model	INEDIBLE
+coprinopsis_melanthina	model	INEDIBLE
+coprinopsis_romagnesiana	model	INEDIBLE
+cora_glabrata	model	INEDIBLE
+coriolopsis_caperata	model	INEDIBLE
+cortinarius_anserinus	model	INEDIBLE
+cortinarius_humicola	model	INEDIBLE
+cortinarius_torvus	model	INEDIBLE
+cosmospora_arxii	model	INEDIBLE
+craterium_minutum	model	INEDIBLE
+crinipellis_zonata	model	INEDIBLE
+cudoniella_acicularis	model	INEDIBLE
+cyanosporus_alni	model	INEDIBLE
+cyanosporus_caesius	model	INEDIBLE
+cyanosporus_subcaesius	model	INEDIBLE
+cyathicula_cyathoidea	model	INEDIBLE
+cylindrobasidium_evolvens	model	INEDIBLE
+cymatoderma_caperatum	model	INEDIBLE
+dacrymyces_spathularia	model	INEDIBLE
+daedalea_xantha	model	INEDIBLE
+daedaleopsis_nitida	model	INEDIBLE
+daedaleopsis_tricolor	model	INEDIBLE
+deconica_horizontalis	model	INEDIBLE
+delicatula_integrella	model	INEDIBLE
+dendrostilbella_smaragdina	model	INEDIBLE
+dendrothele_acerina	model	INEDIBLE
+dialonectria_episphaeria	model	INEDIBLE
+diatrype_decorticata	model	INEDIBLE
+diatrype_disciformis	model	INEDIBLE
+diatrype_stigma	model	INEDIBLE
+diatrype_virescens	model	INEDIBLE
+diatrypella_favacea	model	INEDIBLE
+diatrypella_quercina	model	INEDIBLE
+dictydiaethalium_plumbeum	model	INEDIBLE
+didymium_squamulosum	model	INEDIBLE
+diplocarpa_irregularis	model	INEDIBLE
+diplomitoporus_flavescens	model	INEDIBLE
+durella_connivens	model	INEDIBLE
+endothia_gyrosa	model	INEDIBLE
+entoloma_asprellum	model	INEDIBLE
+entoloma_byssisedum	model	INEDIBLE
+entoloma_euchroum	model	INEDIBLE
+entoloma_formosum	model	INEDIBLE
+entoloma_neglectum	model	INEDIBLE
+entoloma_rhodocylix	model	INEDIBLE
+entoloma_sordidulum	model	INEDIBLE
+entoloma_subserrulatum	model	INEDIBLE
+eriopezia_caesia	model	INEDIBLE
+etheirodon_fimbriatum	model	INEDIBLE
+eutypa_spinosa	model	INEDIBLE
+eutypella_prunastri	model	INEDIBLE
+eutypella_quaternata	model	INEDIBLE
+eutypella_sorbi	model	INEDIBLE
+exidia_pithya	model	INEDIBLE
+exidiopsis_effusa	model	INEDIBLE
+favolaschia_claudopus	model	INEDIBLE
+flammulaster_limulatus	model	INEDIBLE
+flavodon_flavus	model	INEDIBLE
+fomes_graveolens	model	INEDIBLE
+fomitiporia_hippophaeicola	model	INEDIBLE
+fomitopsis_lilacinogilva	model	INEDIBLE
+fomitopsis_pulvina	model	INEDIBLE
+fuscoporia_torulosa	model	INEDIBLE
+fusicolla_merismoides	model	INEDIBLE
+gamundia_xerophila	model	INEDIBLE
+ganoderma_adspersum	model	INEDIBLE
+ganoderma_carnosum	model	INEDIBLE
+ganoderma_pfeifferi	model	INEDIBLE
+ganoderma_zonatum	model	INEDIBLE
+geoglossum_cookeanum	model	INEDIBLE
+geopora_sumneriana	model	INEDIBLE
+gloiodon_strigosus	model	INEDIBLE
+gymnopilus_suberis	model	INEDIBLE
+gymnopus_foetidus	model	INEDIBLE
+gymnopus_montagnei	model	INEDIBLE
+gymnopus_semihirtipes	model	INEDIBLE
+hemileccinum_hortonii	model	INEDIBLE
+hemimycena_candida	model	INEDIBLE
+hemitrichia_clavata	model	INEDIBLE
+hemitrichia_decipiens	model	INEDIBLE
+heterobasidion_parviporum	model	INEDIBLE
+hexagonia_hydnoides	model	INEDIBLE
+hydnoporia_corrugata	model	INEDIBLE
+hydnoporia_olivacea	model	INEDIBLE
+hydnoporia_tabacina	model	INEDIBLE
+hydropisphaera_peziza	model	INEDIBLE
+hydropodia_subalpina	model	INEDIBLE
+hygrocybe_ingrata	model	INEDIBLE
+hygrophoropsis_pallida	model	INEDIBLE
+hymenochaete_cruenta	model	INEDIBLE
+hymenoscyphus_calyculus	model	INEDIBLE
+hymenoscyphus_fructigenus	model	INEDIBLE
+hypocreopsis_lichenoides	model	INEDIBLE
+hypocreopsis_rhododendri	model	INEDIBLE
+hypomyces_armeniacus	model	INEDIBLE
+hypomyces_papulasporae	model	INEDIBLE
+hypomyces_tremellicola	model	INEDIBLE
+hypoxylon_fragiforme	model	INEDIBLE
+hypoxylon_macrocarpum	model	INEDIBLE
+hypoxylon_petriniae	model	INEDIBLE
+infundibulicybe_squamulosa	model	INEDIBLE
+inocutis_tamaricis	model	INEDIBLE
+inonotus_leporinus	model	INEDIBLE
+irpiciporus_pachyodon	model	INEDIBLE
+ischnoderma_benzoinum	model	INEDIBLE
+jackrogersella_cohaerens	model	INEDIBLE
+jackrogersella_multiformis	model	INEDIBLE
+lacrymaria_pyrotricha	model	INEDIBLE
+lactarius_albocarneus	model	INEDIBLE
+lactarius_atlanticus	model	INEDIBLE
+lactarius_badiosanguineus	model	INEDIBLE
+lactarius_cinereus	model	INEDIBLE
+lactarius_fluens	model	INEDIBLE
+lactarius_griseus	model	INEDIBLE
+lactarius_lacunarum	model	INEDIBLE
+lactarius_lilacinus	model	INEDIBLE
+lactarius_mammosus	model	INEDIBLE
+lactarius_porniniae	model	INEDIBLE
+lactarius_psammicola	model	INEDIBLE
+lactarius_rubrocinctus	model	INEDIBLE
+lactarius_scoticus	model	INEDIBLE
+lactarius_spinosulus	model	INEDIBLE
+lactarius_zonarioides	model	INEDIBLE
+lactifluus_gerardii	model	INEDIBLE
+lactifluus_vellereus	model	INEDIBLE
+legaliana_badia	model	INEDIBLE
+lentinus_substrictus	model	INEDIBLE
+leocarpus_fragilis	model	INEDIBLE
+leucocoprinus_barssii	model	INEDIBLE
+lyomyces_sambuci	model	INEDIBLE
+marasmius_bulliardii	model	INEDIBLE
+marasmius_epiphylloides	model	INEDIBLE
+marasmius_hudsonii	model	INEDIBLE
+marasmius_strictipes	model	INEDIBLE
+marasmius_torquescens	model	INEDIBLE
+marasmius_wettsteinii	model	INEDIBLE
+megacollybia_rodmanii	model	INEDIBLE
+melastiza_cornubiensis	model	INEDIBLE
+melogramma_spiniferum	model	INEDIBLE
+mensularia_nodulosa	model	INEDIBLE
+meottomyces_dissimulans	model	INEDIBLE
+meruliopsis_taxicola	model	INEDIBLE
+metatrichia_floriformis	model	INEDIBLE
+metatrichia_vesparia	model	INEDIBLE
+mniaecia_jungermanniae	model	INEDIBLE
+mycena_aetites	model	INEDIBLE
+mycena_belliae	model	INEDIBLE
+mycena_chlorantha	model	INEDIBLE
+mycena_clavularis	model	INEDIBLE
+mycena_corticola	model	INEDIBLE
+mycena_crocea	model	INEDIBLE
+mycena_erubescens	model	INEDIBLE
+mycena_juniperina	model	INEDIBLE
+mycena_meliigena	model	INEDIBLE
+mycena_niveipes	model	INEDIBLE
+mycena_plumipes	model	INEDIBLE
+mycena_pseudocorticola	model	INEDIBLE
+mycena_renati	model	INEDIBLE
+mycena_seynii	model	INEDIBLE
+mycena_subcaerulea	model	INEDIBLE
+mycena_tintinnabulum	model	INEDIBLE
+mycena_zephirus	model	INEDIBLE
+mycetinis_opacus	model	INEDIBLE
+mycogone_rosea	model	INEDIBLE
+mycorrhaphium_adustum	model	INEDIBLE
+naucoria_scolecina	model	INEDIBLE
+neoantrodia_serialis	model	INEDIBLE
+neodasyscypha_cerina	model	INEDIBLE
+neonectria_coccinea	model	INEDIBLE
+nodulisporium_cecidiogenes	model	INEDIBLE
+otidea_bufonia	model	INEDIBLE
+oudemansiella_gigaspora	model	INEDIBLE
+paragalactinia_michelii	model	INEDIBLE
+paragymnopus_perforans	model	INEDIBLE
+paralepista_gilva	model	INEDIBLE
+parasola_kuehneri	model	INEDIBLE
+parasola_misera	model	INEDIBLE
+peniophora_albobadia	model	INEDIBLE
+peniophora_limitata	model	INEDIBLE
+peniophora_lycii	model	INEDIBLE
+peroneutypa_scoparia	model	INEDIBLE
+phaeoclavulina_eumorpha	model	INEDIBLE
+phellinus_alni	model	INEDIBLE
+phellinus_lundellii	model	INEDIBLE
+phellinus_nigricans	model	INEDIBLE
+phellinus_populicola	model	INEDIBLE
+phlebia_incarnata	model	INEDIBLE
+phlebiodontia_subochracea	model	INEDIBLE
+phlegmacium_olidum	model	INEDIBLE
+phloeomana_hiemalis	model	INEDIBLE
+phloeomana_minutula	model	INEDIBLE
+pholiota_conissans	model	INEDIBLE
+pholiota_jahnii	model	INEDIBLE
+pholiota_lucifera	model	INEDIBLE
+pholiota_tuberculosa	model	INEDIBLE
+phylloscypha_phyllogena	model	INEDIBLE
+physarum_album	model	INEDIBLE
+picipes_tubaeformis	model	INEDIBLE
+pluteus_phlebophorus	model	INEDIBLE
+pluteus_semibulbosus	model	INEDIBLE
+polycephalomyces_tomentosus	model	INEDIBLE
+polyporus_radicatus	model	INEDIBLE
+poriella_subacida	model	INEDIBLE
+porodaedalea_abietis	model	INEDIBLE
+poronia_punctata	model	INEDIBLE
+postia_tephroleuca	model	INEDIBLE
+protostropharia_alcis	model	INEDIBLE
+psathyrella_cotonea	model	INEDIBLE
+pseudombrophila_guldeniae	model	INEDIBLE
+pterula_multifida	model	INEDIBLE
+radulomyces_copelandii	model	INEDIBLE
+radulomyces_molaris	model	INEDIBLE
+ramaria_fagetorum	model	INEDIBLE
+resiniporus_resinascens	model	INEDIBLE
+rhizochaete_filamentosa	model	INEDIBLE
+rhodonia_placenta	model	INEDIBLE
+rigidoporus_sanguinolentus	model	INEDIBLE
+rosellinia_corticium	model	INEDIBLE
+roseodiscus_formosus	model	INEDIBLE
+russula_acrifolia	model	INEDIBLE
+russula_parvovirescens	model	INEDIBLE
+russula_recondita	model	INEDIBLE
+russula_solaris	model	INEDIBLE
+russula_subrubens	model	INEDIBLE
+rutstroemia_firma	model	INEDIBLE
+sabuloglossum_arenarium	model	INEDIBLE
+sanguinoderma_rude	model	INEDIBLE
+sanguinoderma_rugosum	model	INEDIBLE
+sarcodontia_setosa	model	INEDIBLE
+sarcodontia_uda	model	INEDIBLE
+sarcoscypha_austriaca	model	INEDIBLE
+satyrus_rubicundus	model	INEDIBLE
+sclerencoelia_fascicularis	model	INEDIBLE
+scutellinia_crinita	model	INEDIBLE
+scutellinia_setosa	model	INEDIBLE
+scytinostroma_hemidichophyticum	model	INEDIBLE
+sebacina_grisea	model	INEDIBLE
+sidera_vulgaris	model	INEDIBLE
+skeletocutis_carneogrisea	model	INEDIBLE
+skeletocutis_nemoralis	model	INEDIBLE
+spodocybe_trulliformis	model	INEDIBLE
+spongiporus_floriformis	model	INEDIBLE
+sporophagomyces_chrysostomus	model	INEDIBLE
+steccherinum_bourdotii	model	INEDIBLE
+steccherinum_nitidum	model	INEDIBLE
+stemonitis_axifera	model	INEDIBLE
+stemonitis_fusca	model	INEDIBLE
+stemonitopsis_typhina	model	INEDIBLE
+stereum_illudens	model	INEDIBLE
+stereum_insignitum	model	INEDIBLE
+szczepkamyces_campestris	model	INEDIBLE
+thaxterogaster_barbatus	model	INEDIBLE
+trametes_conchifer	model	INEDIBLE
+trametes_villosa	model	INEDIBLE
+trichia_crateriformis	model	INEDIBLE
+trichia_scabra	model	INEDIBLE
+trichia_varia	model	INEDIBLE
+tricholoma_cedretorum	model	INEDIBLE
+tricholoma_guldeniae	model	INEDIBLE
+truncospora_atlantica	model	INEDIBLE
+tubaria_conspersa	model	INEDIBLE
+tubaria_dispersa	model	INEDIBLE
+tubifera_ferruginosa	model	INEDIBLE
+tylopilus_balloui	model	INEDIBLE
+typhrasa_gossypina	model	INEDIBLE
+tyromyces_lacteus	model	INEDIBLE
+vanderbylia_fraxinea	model	INEDIBLE
+volvariella_murinella	model	INEDIBLE
+vuilleminia_comedens	model	INEDIBLE
+vuilleminia_coryli	model	INEDIBLE
+whalleya_microplaca	model	INEDIBLE
+xylaria_filiformis	model	INEDIBLE
+xylaria_telfairii	model	INEDIBLE
+xylodon_subtropicus	model	INEDIBLE

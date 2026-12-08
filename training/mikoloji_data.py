@@ -773,6 +773,15 @@ def main():
     tr_ek, kaynak = mikoloji_duzeltme.uygula(K, kaynaklar)
     import mikoloji_parti20
     n_kalip = mikoloji_parti20.ekle_eksik(K)
+    # MykoWeb (Kaliforniya mantarları) tür sayfalarından spor ölçüleri; yalnızca ölçüsü olmayan kartlara
+    mf = os.path.join(ROOT, "training/kaynak/mykoweb_ekleri.tsv")
+    for r in csv.DictReader(open(mf, encoding="utf-8"), delimiter="\t"):
+        kw = K.get(r["id"])
+        if kw is None or not r["sporlar"] or "µm" in kw.get("spores", ""):
+            continue
+        kw["spores"] = (kw.get("spores", "").rstrip() + " Sporlar " + r["sporlar"] + " (MykoWeb, Kaliforniya örnekleri).").strip()
+        onceki = kaynak.get(r["id"], "")
+        kaynak[r["id"]] = (onceki + ", " if onceki else "") + "MykoWeb – California Fungi (Wood & Stevens)"
     import mikoloji_otomatik
     n_ozet = mikoloji_otomatik.ekle(K)
     out = os.path.join(ROOT, "app/src/main/assets/mikoloji.tsv")
