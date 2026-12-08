@@ -756,6 +756,8 @@ def main():
     with open(os.path.join(ROOT, "training/mikoloji_kaynaklar.tsv"), encoding="utf-8") as f:
         kaynaklar = {r["id"]: r["kaynaklar"].split(",") for r in csv.DictReader(f, delimiter="\t")}
     tr_ek, kaynak = mikoloji_duzeltme.uygula(K, kaynaklar)
+    import mikoloji_parti20
+    n_kalip = mikoloji_parti20.ekle_eksik(K)
     import mikoloji_otomatik
     n_ozet = mikoloji_otomatik.ekle(K)
     out = os.path.join(ROOT, "app/src/main/assets/mikoloji.tsv")
@@ -773,7 +775,7 @@ def main():
             for v in row:
                 assert "\t" not in v and "\n" not in v
             w.writerow([sid, *row[:14], tr, *row[14:], kaynak.get(sid, ""), kw.get("_durum", "taslak")])
-    print(f"{len(K)} kart yazıldı ({n_ozet} özet): {out}")
+    print(f"{len(K)} kart yazıldı ({n_kalip} kalıp, {n_ozet} özet): {out}")
 
 
 if __name__ == "__main__":

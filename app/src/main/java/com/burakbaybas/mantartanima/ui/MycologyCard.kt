@@ -127,6 +127,13 @@ fun MycologyCard(species: Species, startOpen: Boolean = false) {
                         fontSize = 11.sp, color = Color(0xFF8A5A00), lineHeight = 15.sp,
                     )
                 }
+                if (v("status") == "kalip") {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        t("Kalıp kart: cins ve biçim bilgisiyle tür tablosundan derlendi; türe özgü ölçüler eklenecek."),
+                        fontSize = 11.sp, color = Color(0xFF8A5A00), lineHeight = 15.sp,
+                    )
+                }
                 if (v("status") == "taslak") {
                     Spacer(Modifier.height(6.dp))
                     Text(
