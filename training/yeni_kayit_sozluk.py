@@ -19,6 +19,12 @@ MEVSIM = {
 }
 
 YER = {
+    "guney_amerika": ["Güney Amerika", "South America", "Südamerika", "Amérique du Sud", "Sud America", "Sudamérica", "南美洲", "Южная Америка", "Ameryka Południowa", "Південна Америка"],
+    "orta_amerika": ["Meksika ve Orta Amerika", "Mexico and Central America", "Mexiko und Mittelamerika", "Mexique et Amérique centrale", "Messico e America centrale", "México y Centroamérica", "墨西哥和中美洲", "Мексика и Центральная Америка", "Meksyk i Ameryka Środkowa", "Мексика і Центральна Америка"],
+    "yeni_zelanda": ["Yeni Zelanda", "New Zealand", "Neuseeland", "Nouvelle-Zélande", "Nuova Zelanda", "Nueva Zelanda", "新西兰", "Новая Зеландия", "Nowa Zelandia", "Нова Зеландія"],
+    "afrika": ["Afrika", "Africa", "Afrika", "Afrique", "Africa", "África", "非洲", "Африка", "Afryka", "Африка"],
+    "nothofagus": ["Güney kayını (Nothofagus) altında", "Under southern beech (Nothofagus)", "Unter Südbuchen (Nothofagus)", "Sous les hêtres austraux (Nothofagus)", "Sotto i faggi australi (Nothofagus)", "Bajo hayas australes (Nothofagus)", "南方山毛榉（假山毛榉属）下", "Под нотофагусом (южным буком)", "Pod bukanem (Nothofagus)", "Під нотофагусом (південним буком)"],
+    "termit": ["Termit yuvaları üzerinde", "On termite nests", "Auf Termitenbauten", "Sur les termitières", "Sui termitai", "Sobre termiteros", "白蚁巢上", "На термитниках", "Na termitierach", "На термітниках"],
     "igne": ["İğne yapraklı orman", "Coniferous forest", "Nadelwald", "Forêt de conifères", "Bosco di conifere", "Bosque de coníferas", "针叶林", "Хвойный лес", "Las iglasty", "Хвойний ліс"],
     "yaprak": ["Yapraklı orman", "Broadleaf forest", "Laubwald", "Forêt de feuillus", "Bosco di latifoglie", "Bosque de frondosas", "阔叶林", "Лиственный лес", "Las liściasty", "Листяний ліс"],
     "karisik": ["Karışık orman", "Mixed forest", "Mischwald", "Forêt mixte", "Bosco misto", "Bosque mixto", "混交林", "Смешанный лес", "Las mieszany", "Мішаний ліс"],
