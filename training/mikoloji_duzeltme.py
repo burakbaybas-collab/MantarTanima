@@ -19,6 +19,7 @@ KAYNAK_ADI = {
     "Harris": "Harris 2014",
     "Jordan": "Jordan 2015",
     "FTE": "Læssøe vd. 2024–2025 (Keys to the fungi of temperate Europe)",
+    "Klofac": "Klofac & Krisai-Greilhuber 2018",
 }
 
 # Türkiye satırı: OGM 2023'teki "ticari kullanım" ve dağılım bilgisinden

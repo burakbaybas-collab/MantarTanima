@@ -755,6 +755,21 @@ def main():
     import mikoloji_duzeltme
     with open(os.path.join(ROOT, "training/mikoloji_kaynaklar.tsv"), encoding="utf-8") as f:
         kaynaklar = {r["id"]: r["kaynaklar"].split(",") for r in csv.DictReader(f, delimiter="\t")}
+    # Klofac & Krisai-Greilhuber 2018 (Avrupa gözenekli Boletales anahtarı): spor ölçüsü ve kimyasal tepkiler
+    kf = os.path.join(ROOT, "training/kaynak/klofac_ekleri.tsv")
+    for r in csv.DictReader(open(kf, encoding="utf-8"), delimiter="\t"):
+        kw = K.get(r["id"])
+        if kw is None:
+            continue
+        if r["sporlar"] and "µm" not in kw.get("spores", ""):
+            ek = "Sporlar " + r["sporlar"] + (", " + r["q"] if r["q"] else "") + " (Klofac 2018)."
+            kw["spores"] = (kw.get("spores", "").rstrip() + " " + ek).strip()
+        if r["tepkiler"]:
+            ek = "Kimyasal tepkiler (Klofac 2018): " + r["tepkiler"] + "."
+            kw["reactions"] = (kw.get("reactions", "").rstrip() + " " + ek).strip()
+        kaynaklar.setdefault(r["id"], [])
+        if "Klofac" not in kaynaklar[r["id"]]:
+            kaynaklar[r["id"]].append("Klofac")
     tr_ek, kaynak = mikoloji_duzeltme.uygula(K, kaynaklar)
     import mikoloji_parti20
     n_kalip = mikoloji_parti20.ekle_eksik(K)

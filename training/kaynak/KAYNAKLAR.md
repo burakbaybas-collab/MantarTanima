@@ -1,0 +1,41 @@
+# FungiLens – bilgi kaynakları ve kullanım ilkeleri
+
+Bu dosya, mikolojik kartlarda, yenebilirlik kararlarında ve tür ekleme seçiminde kullanılan kaynakları listeler.
+Kapsam matrisi: `training/kaynak/kapsam.tsv` (`python training/kaynak_kapsam.py <metin_klasörü>` ile yeniden üretilir).
+Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
+
+## Kaynaklar (kısa ad → künye, ne için kullanılır)
+
+### Yenebilirlik ve zehirlilik (öncelik sırası)
+1. **DGfM-zehirli / DGfM-yenir / DGfM-tartışmalı** – DGfM Fachausschuss Pilzverwertung und Toxikologie, Giftpilze nach Taxa (01.06.2026),
+   Positivliste der Speisepilze (01.05.2026), Pilze mit uneinheitlich beurteiltem Speisewert (01.05.2026). Zehirli listede olan tür uygulamada
+   asla yenir gösterilmez. Güvenli listede olup bizde yenmez olan türler temkin gereği yükseltilmez, karta not düşülür.
+2. **BfR2005** – Liebenow, Hahn & Michalak, *Risiko Pilze – Einschätzung und Hinweise*, BfR. Sendromlar, gecikme süreleri, ilk yardım.
+3. **Graeme2014** – Graeme, K.A. 2014, *Mycetism: a review of the recent literature*, J. Med. Toxicol. Yeni sendromlar (Proxima/A. smithiana, eritromelalji, Trogia, R. subnigricans).
+4. **Liu2021** – Liu vd., *Reviewing the World's Edible Mushroom Species* (Ek 1, küresel liste). YALNIZCA uyarı için: "P/U" sonucu yenir türü düşürmeye
+   yeter; "E1" sonucu bir türü yükseltmeye YETMEZ (listede Pleurocybella porrigens bile E1'dir).
+5. **Terzi2021** – Terzi, Â. 2021, *Kelimeler-Zehirler: Türkçede makro mantar adları*, Türk Dili 840. Yöre adları; çelişen yenebilirlik iddiaları alınmaz.
+6. Kullanıcı (uzman) bilgisi ve Mantarlı Yaşam notları – ör. Pluteus cervinus yenmez.
+
+### Tanım, ölçü ve ekoloji
+- **FTE / FTE-çark** – Læssøe, Petersen, Frøslev & Heilmann-Clausen, *Keys to the fungi of temperate Europe* (2024–2025): hygrocyboids, tricholomatoids,
+  gomphidioids, paxilloids, truffles, Geastrum, Tulostoma, saplı Thelephoraceae; ve tanı çarkları. Spor ölçüleri ve ayırt edici özellikler.
+- **Klofac2018** – Klofac & Krisai-Greilhuber 2018, *Revised key for … European Boletales with tubulate hymenophore*, Österr. Z. Pilzk. 27: 81–303.
+  Bolet spor ölçüleri, kimyasal tepkiler, güncel adlar.
+- **Hall2003** (Edible and Poisonous Mushrooms of the World), **Harris2014**, **Jordan2015**, **McKnight1987** (Peterson), **OGM2023** (Türkiye ve Akdeniz
+  yenen mantarları), **Ohio**, **Missouri**, **Mekong2014**, **Book1**, **CREAM**, **HealingMushrooms**, **Leacock**, **Cornell-eski**, **Cins-tablosu**.
+- Web (indirme: `.github/workflows/kaynak-indir.yml`, robots.txt'e uyarak): **PNW Key Council** (svims.ca/council), **MykoWeb** Kaliforniya anahtarları
+  (Thiers bolet anahtarı dahil), **MycoKey** cins tanımları. mycodb.fr robots.txt ile kapalı olduğundan kullanılmaz.
+
+## İlkeler
+- Metin kopyalanmaz; bilgi kendi cümlelerimizle ve kaynak adıyla karta yazılır. Fotoğraflar kullanılmaz.
+- Kaynaklar çelişirse temkinli olan seçilir (yenmez > dikkatle yenir > yenir) ve karta not düşülür.
+- Kartın "kaynak" satırına kullanılan kaynakların künyesi yazılır (`training/mikoloji_kaynaklar.tsv`, `mikoloji_duzeltme.KAYNAK_ADI`).
+
+## Yeni tür ekleme (E-11 ve sonrası)
+1. Aday türün kapsam matrisinde en az bir tanım/ölçü kaynağı ve yenebilirlik kararı için en az bir kaynak bulunmalı.
+   Kaynaksız adaylar ancak yeterli fotoğraf varsa ve "yenmez" olarak eklenebilir; yenir/dikkatle yenir işaretlenemez.
+2. Yenebilirlik sırası: DGfM zehirli listesi → DGfM tartışmalı → BfR/Graeme → bölgesel rehber (Avrupa: FTE/Jordan/Harris; K. Amerika: McKnight, PNW,
+   MykoWeb; Türkiye: OGM) → Liu (yalnızca uyarı).
+3. Ölü/ölümcül türlerle karışabilen cinsler (Amanita, Lepiota, Galerina, Conocybe, Cortinarius, Inocybe, Entoloma, Gyromitra) kaynak yoksa zehirli işaretlenir.
+4. Yeni kaynak geldikçe `kaynak_kapsam.py` yeniden çalıştırılır; kaynaksız listedeki zehirli ve yenir türlere öncelik verilir.
