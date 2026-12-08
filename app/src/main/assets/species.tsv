@@ -865,7 +865,7 @@ pholiota_limonella	Pholiota limonella	Limon Pullu Mantar	INEDIBLE	Limon sarısı
 galerina_paludosa	Galerina paludosa	Bataklık Çan Mantarı	POISONOUS	Küçük kahve şapka, sapta beyaz kuşaklar.		Yaz–sonbahar	Sfagnum bataklığı	Pas kahvesi		
 tricholoma_frondosae	Tricholoma frondosae	Ek karakızmantarı	POISONOUS	Sarı şapka, sarı lameller. Kükürt sarısı kurt mantarı grubundan; kas yıkımı yapabilir.		Sonbahar	Kavak ve huş	Beyaz		Sarı Şövalye Mantarı
 geastrum_minimum	Geastrum minimum	Minik Yıldız Mantarı	INEDIBLE	Çok küçük, yıldız gibi açılan dış kabuk.		Sonbahar	Kumlu-kireçli topraklar	Kahverengi		
-rhizopogon_roseolus	Rhizopogon roseolus	Al tavşanböbreği	INEDIBLE	Yumru şeklinde; dokununca pembeleşir.		Sonbahar	Çam altında kumlu toprak	Zeytin		Tavşan Böbreği (Sahte Trüf) Mantarı, Kızaran Yalancı Trüf, Tavşan Böbreği Mantarı, Sahte Trüf
+rhizopogon_roseolus	Rhizopogon roseolus	Al tavşanböbreği	EDIBLE_WITH_CAUTION	Yumru şeklinde; dokununca pembeleşir.	Scleroderma türleri (zehirli); Rhizopogon luteolus	Sonbahar, ilkbahar	Çam altında kumlu toprak	Zeytin	Yalnızca genç, içi beyaz-krem ve sıkı olanlar yenir; ortası kesilip kontrol edilmeli.	Tavşan Böbreği (Sahte Trüf) Mantarı, Kızaran Yalancı Trüf, Tavşan Böbreği Mantarı, Sahte Trüf
 tricholoma_arvernense	Tricholoma arvernense	İncekarakız	INEDIBLE	Yeşil-sarı lifli şapka.		Sonbahar	Çam ormanı	Beyaz		Yeşil Sarı Şövalye Mantarı
 inocybe_fraudans	Inocybe fraudans	Armut Kokulu Lif Mantarı	POISONOUS	Leylak tonlu, lifli şapka; armut kokusu.		Sonbahar	Orman	Kahverengi		
 geopyxis_carbonaria	Geopyxis carbonaria	Kömür kuşağzı	INEDIBLE	Küçük turuncu kadeh; yanık alanlarda.		İlkbahar–yaz	Yanmış orman zemini	Beyaz		Saplı Ateş Yeri Kadehi

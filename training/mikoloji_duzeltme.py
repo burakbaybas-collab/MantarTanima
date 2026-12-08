@@ -36,6 +36,7 @@ TURKIYE = {
     "morchella_esculenta": "Yerelde \"beyaz, sarı kuzugöbeği\" olarak bilinir; taze ve kurutulmuş tüketilir, Avrupa ülkelerine ihraç edilir (OGM 2023).",
     "pleurotus_eryngii": "Doğu Anadolu'da yaygın olarak yetişir ve tüketilir; çakşır (Ferula) ile ilişkili var. ferulae'si bilinir (OGM 2023).",
     "pleurotus_ostreatus": "Genellikle yerelde toplanıp satılır (OGM 2023).",
+    "rhizopogon_roseolus": "Karaçam ve kızılçam ormanlarında bol çıkar; genellikle iç pazarda tüketilir (OGM 2023).",
     "russula_cyanoxantha": "Ülkemizde pek tanınmaz ve toplanmaz; bazı yerel pazarlarda satılır (OGM 2023).",
     "sparassis_crispa": "Marmara ve Karadeniz bölgelerinde yaygındır; taze tüketilir (OGM 2023).",
     "suillus_luteus": "Yerel pazarlarda yaygın olarak satılır; taze tüketilir (OGM 2023).",
