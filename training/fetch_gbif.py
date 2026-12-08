@@ -179,7 +179,8 @@ def main():
 
     with open(args.species, encoding="utf-8") as f:
         species = list(csv.DictReader(f, delimiter="\t"))
-    only = {s.strip() for s in args.only.split(",") if s.strip()}
+    src = open(args.only[1:], encoding="utf-8").read().replace("\n", ",") if args.only.startswith("@") else args.only
+    only = {s.strip() for s in src.split(",") if s.strip()}  # "@dosya" = listeyi dosyadan oku
     skip = set()
     if args.skip_file and os.path.exists(args.skip_file):
         skip = {l.strip() for l in open(args.skip_file, encoding="utf-8") if l.strip()}

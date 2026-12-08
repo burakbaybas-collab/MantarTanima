@@ -17,6 +17,10 @@ on:
       species_file:
         description: "Tür tablosu (id, taxon)"
         default: "app/src/main/assets/species.tsv"
+      yeniden:
+        description: "Daha önce indirilmiş türleri de yeniden sorgula (eksik fotoğrafları tamamlar)"
+        type: boolean
+        default: false
       upload:
         description: "Sürüme yükle (deneme için kapatın)"
         type: boolean
@@ -49,6 +53,7 @@ jobs:
       - name: Zaten indirilmiş türler
         run: |
           : > mevcut.txt
+          if [ "${{ inputs.yeniden }}" = "true" ]; then echo "Yeniden sorgu: atlama listesi boş"; exit 0; fi
           for a in $(gh release view "$DATA_TAG" --json assets -q '.assets[].name' | grep '^gbif-veri-'); do
             gh release download "$DATA_TAG" -p "$a" -O - | tar -t 2>/dev/null | grep '\.jpg$' | cut -d/ -f2 | sort -u >> mevcut.txt || true
           done
