@@ -52,7 +52,7 @@ def ekle(kart):
         k(kart, sid, a, cap, "Serbest; gençken pembe-gri, sonra çikolata kahvesi.", stem, ring, YOK, flesh, spores, SAP, hosts, phen, note)
     k(kart, "agrocybe_praecox", "(Pers.) Fayod", "3–7 cm; dışbükey. Krem – açık kahve, kuruyunca çatlar.", "Sapa bağlı; krem, sonra kahve.",
       "4–8 × 0,5–1 cm; beyazımsı, tabanında beyaz miselyum kordonları.", "Zarsı, beyaz halka; düşebilir.", YOK, "Beyaz; un kokusu, acımsı tat.",
-      "Spor izi kahve.", SAP, "Park, malç, çayır, orman kenarı", "Nisan–Temmuz (ilkbahar)", "Dikkatle yenir; bazı örnekleri acıdır.")
+      "Spor izi kahve.", SAP, "Park, malç, çayır, orman kenarı", "Nisan–Temmuz (ilkbahar)", "Dikkatle yenir; ara sıra mide-bağırsak rahatsızlığı yapar (DGfM 2026). Acımsı örnekler atılmalıdır.")
     for sid, a, cap, hosts in [
         ("albatrellus_confluens", "(Alb. & Schwein.) Kotl. & Pouzar", "8–20 cm; birleşik şapkalar. Turuncu-pembe – krem, gözenekleri beyaz-krem.", "İğne yapraklılar (ladin, çam); kireçli toprak"),
         ("albatrellus_ovinus", "(Schaeff.) Kotl. & Pouzar", "5–15 cm; düzensiz. Beyaz-krem, yaşlıda çatlar; gözenekler beyaz, sararır.", "Ladin; asidik toprak"),

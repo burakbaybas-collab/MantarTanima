@@ -6,7 +6,7 @@ amanita_muscaria	White warts on a red cap, white gills and stem.	Amanita caesare
 amanita_pantherina	White warts on a brown cap, ring on the stem and a rimmed volva.	Amanita rubescens	Summer–autumn	Broadleaf and conifer woods	White	Contains the same toxins as the fly agaric at higher levels; causes serious nervous system poisoning.
 amanita_caesarea	Orange-red cap, yellow gills and stem, white volva.	Amanita muscaria	Summer–autumn	Under oak and chestnut in warm regions	White	A prized edible species, but at the egg stage it can be confused with deadly Amanitas. Do not pick it without cutting the egg open and seeing the yellow cap.
 amanita_rubescens	Reddish-brown cap; bruised areas turn red. Poisonous raw.	Amanita pantherina	Summer–autumn	Common in all kinds of woodland	White	Raw, it contains a substance that damages red blood cells; it must be cooked well. Not recommended because of the risk of confusion with the panther cap.
-amanita_citrina	Pale lemon-yellow cap, smell of raw potato, rimmed volva.	Amanita phalloides	Late summer–autumn	Woods on acid soil	White	Not poisonous but tastes bad. Needs care because it can be confused with the death cap.
+amanita_citrina	Pale lemon-yellow cap, smell of raw potato, rimmed volva.	Amanita phalloides	Late summer–autumn	Woods on acid soil	White	Contains bufotenine; causes gastrointestinal poisoning, especially raw (DGfM 2026). Can be confused with the deadly death cap.
 amanita_vaginata	Grey cap with a striate margin, no ring, with a volva. Poisonous raw.	Deadly Amanita species	Summer–autumn	Broadleaf and mixed woods	White	Poisonous raw. Because the risk of confusion with deadly Amanitas is high, it should only be collected by experts.
 amanita_proxima	White, with an orangish volva; causes kidney damage.	Amanita ovoidea	Autumn	Under oak and pine in a Mediterranean climate	White	Contains an amino acid that damages the kidneys; symptoms start 8–14 hours later.
 agaricus_bisporus	White or brown cap; gills turn from pink to dark brown, no volva.	Amanita phalloides (young); Agaricus xanthodermus	All year (cultivated); in the wild summer–autumn	Manured soil, compost; cultivated	Dark chocolate brown	In white mushrooms collected in the wild, always check whether there is a volva at the stem base; if there is, it may be a deadly Amanita.
@@ -33,7 +33,7 @@ rubroboletus_satanas	Whitish cap, red pores and a swollen red stem; turns blue w
 neoboletus_erythropus	Brown cap, red pores, instantly dark blue when cut. Must be cooked well.	Rubroboletus satanas	Summer–autumn	Woods on acid soil	Olive brown	Poisonous raw; must be cooked thoroughly. Can be confused with the devil's bolete.
 leccinum_scabrum	Brown cap, black scabers on a white stem; under birch.		Summer–autumn	Under birch	Brown	Must be cooked well; undercooked it can cause stomach upset.
 tylopilus_felleus	Looks like the cep; pores turn pink and it tastes very bitter.	Boletus edulis	Summer–autumn	Conifer woods on acid soil	Pinkish brown	Not poisonous but very bitter; a single piece makes a whole dish inedible.
-caloboletus_calopus	Grey cap, yellow pores, red net-patterned stem; bitter.		Summer–autumn	Woods on acid soil	Olive brown	Inedible because it is very bitter.
+caloboletus_calopus	Grey cap, yellow pores, red net-patterned stem; bitter.		Summer–autumn	Woods on acid soil	Olive brown	Very bitter and causes gastrointestinal poisoning (DGfM 2026).
 cantharellus_cibarius	Egg-yolk yellow, with ridges running down the stem instead of true gills.	Omphalotus olearius; Hygrophoropsis aurantiaca	Summer–autumn	Under oak, beech, chestnut and pine (mycorrhizal)	Pale cream	It has ridges running down the stem instead of true gills. Orange species with true gills (jack-o'-lantern, Omphalotus) are poisonous.
 craterellus_cornucopioides	Dark grey to black, trumpet-shaped and hollow.		Late summer–autumn	Under beech and oak, in damp places	White	Very good for drying.
 craterellus_tubaeformis	Brown cap, yellow-grey ridges, yellow hollow stem.		Autumn–early winter	Mossy, damp conifer woods	White–cream	Can grow in the same places as the deadly Cortinarius rubellus; pay attention to the stem and gill structure.
@@ -84,11 +84,11 @@ peziza_vesiculosa	Beige, cup-shaped.		Spring–autumn	Manure, compost and straw-
 aleuria_aurantia	Small bright orange cups.		Autumn	Roadsides, open and bare ground	No spore print (sac fungus)	Not poisonous but has no food value.
 coprinus_comatus	Tall cylindrical white scaly cap that turns into black liquid with age. Pick young and cook at once.		Autumn (sometimes spring)	Lawns, roadsides, manured places	Black	Turns black within a few hours of picking; cook immediately. The common ink cap is poisonous with alcohol; do not confuse them.
 coprinopsis_atramentaria	Grey bell-shaped cap; poisonous when eaten with alcohol.	Coprinus comatus	Spring–autumn	Buried wood, around stumps, gardens	Black	Contains coprine. If alcohol is drunk within 2–3 days before or after the meal, it causes facial flushing, palpitations and vomiting.
-coprinellus_micaceus	Small honey-coloured bell caps with glistening granules; at the base of stumps.		Spring–autumn	In clusters at the base of stumps	Black	Small and spoils quickly; cook young ones immediately.
+coprinellus_micaceus	Small honey-coloured bell caps with glistening granules; at the base of stumps.		Spring–autumn	In clusters at the base of stumps	Black	Contains small amounts of coprine: with alcohol in the days before or after the meal it may cause flushing and palpitations (DGfM 2026). Small and perishable; cook young ones at once.
 calocybe_gambosa	In spring: white to cream, thick-fleshed cap, mealy smell.	Inosperma erubescens; Entoloma sinuatum	Spring (April–May)	Meadows, woodland edges, hedges; forms rings	White	The mealy smell is typical. Can be confused with the poisonous Inosperma erubescens and Entoloma sinuatum appearing in the same season.
 lepista_nuda	Lilac-purple cap and gills, fruity smell. Must be cooked.	Cortinarius species	Autumn–early winter	Leaf litter, compost, woodland floor	Pale pink	Causes stomach upset raw; must be cooked. Can be confused with purple Cortinarius species (their spore print is rusty brown).
 lepista_saeva	Cream cap, purple stem; in meadows.		Autumn	Meadows and pastures; forms rings	Pale pink	Must be cooked; can cause allergy in some people.
-clitocybe_nebularis	Large grey cap, cream gills running down the stem; can cause stomach upset.	Entoloma sinuatum	Autumn	Broadleaf and conifer woods, leaf litter	Cream	Causes gastrointestinal upset in many people; eating it is not recommended.
+clitocybe_nebularis	Large grey cap, cream gills running down the stem; can cause stomach upset.	Entoloma sinuatum	Autumn	Broadleaf and conifer woods, leaf litter	Cream	Causes gastrointestinal upset in many people; eating it is not recommended. Contains cytotoxic nebularine; suspected carcinogen (DGfM 2026).
 clitocybe_dealbata	Small white meadow mushroom; contains muscarine.	Marasmius oreades	Summer–autumn	Meadows, lawns	White	Contains muscarine; within 15–30 minutes causes sweating, salivation, watery eyes and a slow pulse.
 infundibulicybe_geotropa	Large cream, funnel-shaped cap, long stem.		Autumn	Open woods and woodland edges; forms rings	White	Only young caps are eaten; the stem is tough.
 tricholoma_terreum	Grey felty cap, white gills; under pine.	Tricholoma pardinum	Autumn–early winter	Under pine	White	Can be confused with the grey-scaled Tricholoma pardinum.
@@ -177,7 +177,7 @@ pseudosperma_rimosum	Straw-yellow conical cap with radial cracks.		Summer–autu
 gymnopilus_junonius	Large golden-orange clusters; ring on the stem; bitter taste.	Armillaria mellea; Pholiota species	Autumn	Stumps and tree bases	Rusty orange	Bitter; some specimens may contain substances affecting the nervous system.
 hypholoma_lateritium	Brick-red cap with a yellow margin; clusters on stumps.	Hypholoma fasciculare	Autumn–winter	Broadleaf stumps	Purple-brown	Do not eat, because it is confused with the poisonous sulphur tuft.
 stropharia_aeruginosa	Blue-green, slimy cap; ring on the stem.		Summer–autumn	Leaf litter and wood debris in woods	Purple-brown	Reported as possibly poisonous; do not eat.
-agrocybe_praecox	Cream-brown cap, ring on the stem; appears in spring.		Spring–early summer	Meadows, gardens, wood chips	Brown	Discard bitter ones.
+agrocybe_praecox	Cream-brown cap, ring on the stem; appears in spring.		Spring–early summer	Meadows, gardens, wood chips	Brown	Occasionally causes gastrointestinal upset (DGfM 2026). Discard bitter ones.
 psathyrella_candolleana	Cream, thin, fragile cap; white veil fragments on the margin.		Spring–autumn	Around stumps and buried wood	Purple-brown	Very fragile and of no value.
 panaeolina_foenisecii	Small brown cap that lightens as it dries; mottled gills.		Summer	Mown lawns	Dark brown	Watch out for children eating it on lawns; do not eat.
 entoloma_clypeatum	Grey-brown cap; pink gills; in spring under trees of the rose family.	Entoloma sinuatum	Spring	Under trees such as plum, apple and hawthorn	Pink	High risk of confusion with poisonous Entoloma species; expert checking is needed.
@@ -274,7 +274,7 @@ amanita_franchetii	Yellowish-brown cap with yellow veil remnants, ring with a ye
 terana_coerulea	Velvety dark blue crust spreading over wood.		All year	Dead branches of broadleaf trees	White	Easily recognised by its colour.
 ramaria_stricta	Upright, densely branched yellowish-brown coral fungus; darkens when touched.	Ramaria species	Summer–autumn	On rotting wood	Ochre	Has a bitter taste.
 exidia_nigricans	Black, jelly-like crust with brain-like folds.	Exidia glandulosa	All year	Dead branches of broadleaf trees	White	
-chlorophyllum_brunneum	Thick cap with brown scales; stem base with a sharp-edged bulb; flesh turns orange-red when cut.	Chlorophyllum molybdites; Macrolepiota procera	Summer–autumn	Gardens, compost, manured places	White	Causes gastrointestinal upset in many people; can be confused with the poisonous green-spored parasol.
+chlorophyllum_brunneum	Thick cap with brown scales; stem base with a sharp-edged bulb; flesh turns orange-red when cut.	Chlorophyllum molybdites; Macrolepiota procera	Summer–autumn	Gardens, compost, manured places	White	Listed by the DGfM (2026) as poisonous: causes gastrointestinal poisoning; do not eat.
 hygrophorus_chrysodon	Golden-yellow granules on the white cap margin and stem; sticky.	Hygrophorus eburneus	Autumn	Broadleaf and conifer woods	White	
 mycena_epipterygia	Yellowish-green sticky cap and stem; slippery stem.	Mycena species	Autumn	Conifer woods, among moss	White	
 tulostoma_brumale	Small cream ball with a single hole at the top, on a thin stem.	Battarrea phalloides	Autumn–spring	Sandy, chalky soil, old walls	Brown	
@@ -407,7 +407,7 @@ amanita_ovoidea	Very large white cap with a creamy margin; creamy ring on the st
 amanita_crocea	Orange-saffron cap with a striate margin; stem with orange zigzag bands; white volva; no ring.	Amanita fulva; Amanita muscaria	Summer–autumn	Under birch and other broadleaf trees	White	Poisonous raw; do not eat, because of the risk of confusion among Amanita species.
 amanita_excelsa	Grey-brown cap with grey veil remnants; striate ring; bulbous stem base.	Amanita pantherina	Summer–autumn	Broadleaf and conifer woods	White	Easily confused with the poisonous panther cap; do not eat.
 geastrum_striatum	Earthstar with a cone-shaped, striate-mouthed spore ball on a short stalk.	Geastrum pectinatum	Autumn	Conifer litter	Brown	
-psilocybe_coronilla	Pale yellow-cream cap; ring on the stem; purple-brown gills.	Stropharia species	Summer–autumn	Meadows, pastures	Purple-brown	
+psilocybe_coronilla	Pale yellow-cream cap; ring on the stem; purple-brown gills.	Stropharia species	Summer–autumn	Meadows, pastures	Purple-brown	May cause intoxication; reports on its psilocybin content conflict (DGfM 2026).
 arrhenia_rickenii	Tiny grey-brown funnel among moss.		Autumn–winter	Mossy soil	White	
 armillaria_gallica	Brown cap, cottony fragile ring; swollen stem base; single or in small groups.	Armillaria mellea; Galerina marginata	Autumn	At the base of broadleaf trees and on their roots	White	Poisonous raw or undercooked; must be cooked well.
 gliophorus_psittacinus	Very slimy 'parrot' cap, green at first, turning yellow-orange.	Hygrocybe species	Autumn	Meadows	White	
@@ -741,7 +741,7 @@ pholiota_flammans	Bright yellow cap and stem with curly scales.		Autumn	Conifer 
 arrhenia_chlorocyanea	Very small blue-green funnel cap.		Spring	Mossy open areas	White	
 suillus_grevillei	Bright yellow-orange, slimy cap; ring on the stem.		Summer–autumn	Under larch (Larix)	Brown	
 pseudosperma_sororium	Yellow-brown conical cap with radial fibres.		Summer–autumn	Deciduous woodland	Brown	
-pholiota_squarrosoides	Erect brown scales on a cream cap; sticky background.		Autumn	Deciduous tree trunks	Brown	
+pholiota_squarrosoides	Erect brown scales on a cream cap; sticky background.		Autumn	Deciduous tree trunks	Brown	Although reported as edible, some compiled consumption records report poisoning (Liu et al. 2021); not recommended for eating.
 cortinarius_obtusus	Small, hygrophanous brown cap; smell of iodine.		Autumn	Conifer forest	Rusty brown	
 panus_neostrigosus	Purple-brown, hairy, leathery funnel cap.		Summer–autumn	Deciduous wood	White	
 dumontinia_tuberosa	Small brown-stalked cup; grows from anemone tubers.		Spring	Places with wood anemone	White	

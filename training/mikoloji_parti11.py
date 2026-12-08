@@ -29,12 +29,13 @@ def ekle(kart):
       "Eşanlam: Polyporus squamosus. Yalnızca genç ve yumuşak kenarları yenir.")
     for sid, a, cap, hosts, phen, note in [
         ("chlorophyllum_brunneum", "(Farl. & Burt) Vellinga", "8–15 cm; dışbükey-düz. Kahve kabuk iri pullara ayrılır, zemin beyaz-lifli.",
-         "Bahçe, kompost, gübreli yer", "Temmuz–Ekim", "Dikkatle yenir; bazı kişilerde mide rahatsızlığı yapar. Zehirli C. molybdites (yeşil spor izli) ile karıştırılmamalıdır."),
+         "Bahçe, kompost, gübreli yer", "Temmuz–Ekim", "DGfM (2026) zehirli mantarlar listesindedir; yenmemelidir. Yenir C. olivieri ve Macrolepiota türleriyle karışır."),
         ("chlorophyllum_olivieri", "(Barla) Vellinga", "8–15 cm; dışbükey-düz. Zeytin-kahve lifli pullu.",
          "Orman ve park", "Eylül–Kasım", "Dikkatle yenir; bazı kişilerde mide rahatsızlığı yapar. Zehirli C. molybdites (yeşil spor izli) ile karıştırılmamalıdır."),
     ]:
         k(kart, sid, a, cap, "Serbest; beyaz, sapı yakalı.", "10–20 × 1–2 cm; beyaz-kahve, düz, tabanı soğanlı.", "Çift katlı, hareket edebilen halka.", YOK,
-          "Beyaz, kesilince turuncu-kızıla döner.", "Spor izi beyaz.", SAP, hosts, phen, note)
+          "Beyaz, kesilince turuncu-kızıla döner.", "Spor izi beyaz.", SAP, hosts, phen, note,
+          toxins="Mide-bağırsak tahriş edici maddeler" if sid == "chlorophyllum_brunneum" else YOK)
     for sid, a, cap, hosts in [
         ("chroogomphus_helveticus", "(Singer) M.M. Moser", "2–6 cm; dışbükey, tümsekli. Turuncu-kahve, keçeli, kuru.", "Ladin, köknar ve çam; dağ ormanları"),
         ("chroogomphus_mediterraneus", "(Finschow) Vila, Pérez-De-Greg. & G. Mir", "3–8 cm; dışbükey. Turuncu-kızıl, yapışkan.", "Akdeniz çam ormanları (kızılçam, fıstık çamı)"),
@@ -55,7 +56,7 @@ def ekle(kart):
           hosts, "Temmuz–Kasım", "Dikkatle yenir; bazı örnekler parazit mantarla kararır. Zehirli Ramaria türleriyle karıştırılmamalıdır.")
     k(kart, "coprinellus_micaceus", "(Bull.) Vilgalys, Hopple & Jacq. Johnson", "1,5–4 cm; yumurta, sonra çan. Okr-bal sarısı, kenar çizgili; gençken mika gibi parlak tanecikli.",
       "Sapa bağlı; beyaz, sonra siyah ve kısmen mürekkebe döner.", "4–8 × 0,3–0,5 cm; beyaz, içi boş.", YOK, YOK, "İnce, kırılgan.", "Spor izi siyah-kahve.", SAP,
-      "Kütük diplerinde, gömülü odun üzerinde kalabalık öbekler", "Nisan–Kasım", "Yenir; gençken toplanmalı ve hemen pişirilmelidir. Alkolle tepki bildirilmemiştir.")
+      "Kütük diplerinde, gömülü odun üzerinde kalabalık öbekler", "Nisan–Kasım", "Az miktarda koprin içerir: yemekten önceki ve sonraki günlerde alkol alınırsa kızarma ve çarpıntı yapabilir (DGfM 2026). Gençken toplanmalı ve hemen pişirilmelidir.", toxins="Az miktarda koprin")
     k(kart, "cordyceps_militaris", "(L.) Fr.", "2–8 cm; turuncu, topuz biçimli stroma; üst kısmı pürtüklü.", "Yok; peritesyumlar topuz yüzeyinde.",
       "Topuzun alt kısmı; toprağa gömülü böcek pupasından çıkar.", YOK, YOK, "Turuncu, lifli.", "Askosporlar ipliksi, parçalanır.", "Parazit (kelebek pupaları)",
       "Orman tabanında gömülü pupalar; ticari olarak kültürü yapılır", "Eylül–Kasım", "Kültürü yapılan ürün gıda takviyesi ve yemek olarak kullanılır; yabanda nadirdir.")

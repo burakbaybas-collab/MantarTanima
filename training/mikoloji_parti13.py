@@ -101,7 +101,7 @@ def ekle(kart):
           "Spor izi zeytin-kahve.", EKTO, "Asidik topraklı yapraklı ve iğne yapraklı orman", "Mayıs–Ekim", NEO)
     k(kart, "pholiota_squarrosoides", "(Peck) Sacc.", "3–10 cm; dışbükey. Krem-sarı, kalkık kahve pullu, yapışkan zeminli.", "Sapa bağlı; beyaz, sonra kahve.",
       "5–10 × 0,8–1,5 cm; pullu.", "Lifli halka izi.", YOK, "Beyaz.", "Spor izi kahve.", "Saprotrof (odun)", "Yaprak döken ağaç gövdeleri", "Eylül–Kasım",
-      "Dikkatle yenir; zehirli Pholiota squarrosa ve ölümcül Galerina ile karıştırılmamalıdır.")
+      "Yenir diye bilinse de tüketim kayıtlarının bir kısmında zehirlenme bildirilmiştir (Liu vd. 2021); tüketilmesi önerilmez. Ölümcül Galerina ile karışabilir.")
     for sid, a, cap, hosts, phen, extra in [
         ("pleurotus_calyptratus", "(Lindblad ex Fr.) Sacc.", "4–10 cm; yelpaze. Gri-kahve; gençken lamelleri zarla örtülü.", "Kavak gövdeleri", "Mart–Mayıs", ""),
         ("pleurotus_citrinopileatus", "Singer", "2–6 cm; huni, öbek. Limon sarısı.", "Yapraklı ağaç odunu; Doğu Asya kökenli kültür türü", "Yaz", " Bazı bölgelerde yabana kaçarak yerleşmiştir."),

@@ -6,7 +6,7 @@ amanita_muscaria	红色菌盖上有白色疣，菌褶和菌柄白色。	Amanita 
 amanita_pantherina	褐色菌盖上有白色疣，菌柄上有菌环，菌托有领状边缘。	Amanita rubescens	夏季–秋季	阔叶林和针叶林	白色	含有与毒蝇鹅膏相同但含量更高的毒素；引起严重的神经系统中毒。
 amanita_caesarea	菌盖橙红色，菌褶和菌柄黄色，菌托白色。	Amanita muscaria	夏季–秋季	温暖地区的栎树和栗树下	白色	珍贵的可食物种，但在卵期可能与致命的鹅膏混淆。未切开菌蛋看到黄色菌盖前不要采摘。
 amanita_rubescens	菌盖红褐色；受伤处变红。生食有毒。	Amanita pantherina	夏季–秋季	各类林地中常见	白色	生时含有破坏红细胞的物质；必须彻底煮熟。因有与豹斑鹅膏混淆的风险，不建议采食。
-amanita_citrina	菌盖淡柠檬黄色，有生土豆味，菌托有领状边缘。	Amanita phalloides	夏末–秋季	酸性土壤上的林地	白色	无毒但味道差。因可能与毒鹅膏混淆，需要小心。
+amanita_citrina	菌盖淡柠檬黄色，有生土豆味，菌托有领状边缘。	Amanita phalloides	夏末–秋季	酸性土壤上的林地	白色	含蟾毒色胺，尤其生食可致胃肠道中毒（DGfM 2026）；易与致命的毒鹅膏混淆。
 amanita_vaginata	菌盖灰色，边缘有条纹，无菌环，有菌托。生食有毒。	致命的鹅膏属物种	夏季–秋季	阔叶林和混交林	白色	生食有毒。由于与致命鹅膏混淆的风险很高，只应由专家采集。
 amanita_proxima	白色，菌托带橙色；损害肾脏。	Amanita ovoidea	秋季	地中海气候下的栎树和松树下	白色	含有损害肾脏的氨基酸；症状在 8–14 小时后出现。
 agaricus_bisporus	菌盖白色或褐色；菌褶由粉红色变为深褐色，无菌托。	Amanita phalloides（幼体）; Agaricus xanthodermus	全年（栽培）；野生于夏–秋季	施肥土壤、堆肥；人工栽培	深巧克力褐色	野外采集白色蘑菇时，务必检查菌柄基部是否有菌托；如果有，可能是致命的鹅膏。
@@ -33,7 +33,7 @@ rubroboletus_satanas	菌盖近白色，菌孔红色，菌柄膨大呈红色；�
 neoboletus_erythropus	菌盖褐色，菌孔红色，切开后立即变深蓝色。必须彻底煮熟。	Rubroboletus satanas	夏季–秋季	酸性土壤上的林地	橄榄褐色	生食有毒；必须彻底煮熟。可能与魔牛肝菌混淆。
 leccinum_scabrum	菌盖褐色，白色菌柄上有黑色鳞屑；生于桦树下。		夏季–秋季	桦树下	褐色	必须彻底煮熟；未煮熟可能引起胃部不适。
 tylopilus_felleus	外形像美味牛肝菌；菌孔变粉红色，味道极苦。	Boletus edulis	夏季–秋季	酸性土壤上的针叶林	粉褐色	无毒但极苦；一块就能让整道菜无法食用。
-caloboletus_calopus	菌盖灰色，菌孔黄色，菌柄有红色网纹；味苦。		夏季–秋季	酸性土壤上的林地	橄榄褐色	因极苦而不可食。
+caloboletus_calopus	菌盖灰色，菌孔黄色，菌柄有红色网纹；味苦。		夏季–秋季	酸性土壤上的林地	橄榄褐色	味极苦，可引起胃肠道中毒（DGfM 2026）。
 cantharellus_cibarius	蛋黄色，有沿菌柄下延的棱脊，而非真正的菌褶。	Omphalotus olearius; Hygrophoropsis aurantiaca	夏季–秋季	栎树、山毛榉、栗树和松树下（菌根菌）	淡奶油色	它有沿菌柄下延的棱脊，而非真正的菌褶。有真正菌褶的橙色物种（类脐菇属 Omphalotus）有毒。
 craterellus_cornucopioides	深灰色至黑色，喇叭形，中空。		夏末–秋季	山毛榉和栎树下的潮湿处	白色	非常适合晒干。
 craterellus_tubaeformis	菌盖褐色，棱脊黄灰色，菌柄黄色中空。		秋季–初冬	多苔藓的潮湿针叶林	白色–奶油色	可能与致命的 Cortinarius rubellus 生于同处；注意菌柄和菌褶结构。
@@ -84,11 +84,11 @@ peziza_vesiculosa	米色，杯状。		春季–秋季	粪肥、堆肥和富含�
 aleuria_aurantia	小型鲜橙色杯状。		秋季	路边、开阔裸地	无孢子印（子囊菌）	无毒，但没有食用价值。
 coprinus_comatus	菌盖白色，高圆柱形，有鳞片，老后化为黑色液体。宜采幼嫩的并立即烹煮。		秋季（有时春季）	草坪、路边、施肥处	黑色	采摘后几小时内就会变黑；须立即烹煮。墨汁拟鬼伞与酒同食有毒；不要混淆。
 coprinopsis_atramentaria	菌盖灰色钟形；与酒同食有毒。	Coprinus comatus	春季–秋季	埋藏木、树桩周围、花园	黑色	含鬼伞素。如在进食前后 2–3 天内饮酒，会出现面部潮红、心悸和呕吐。
-coprinellus_micaceus	蜜色小钟形菌盖，有闪光颗粒；生于树桩基部。		春季–秋季	树桩基部成簇生长	黑色	体小且易坏；幼嫩时应立即烹煮。
+coprinellus_micaceus	蜜色小钟形菌盖，有闪光颗粒；生于树桩基部。		春季–秋季	树桩基部成簇生长	黑色	含少量鬼伞素：进食前后数日饮酒可致面红、心悸（DGfM 2026）。个体小、易变质，幼菇应立即烹调。
 calocybe_gambosa	春季：菌盖白色至奶油色，肉厚，有面粉味。	Inosperma erubescens; Entoloma sinuatum	春季（4–5 月）	草地、林缘、树篱；形成蘑菇圈	白色	面粉味是典型特征。可能与同季节出现的有毒物种 Inosperma erubescens 和 Entoloma sinuatum 混淆。
 lepista_nuda	菌盖和菌褶淡紫色，有果香。必须煮熟。	Cortinarius属物种	秋季–初冬	落叶层、堆肥、林地地面	淡粉色	生食引起胃部不适；必须煮熟。可能与紫色的丝膜菌混淆（其孢子印为锈褐色）。
 lepista_saeva	菌盖奶油色，菌柄紫色；生于草地。		秋季	草地和牧场；形成蘑菇圈	淡粉色	必须煮熟；少数人可能过敏。
-clitocybe_nebularis	菌盖大，灰色，菌褶奶油色沿菌柄下延；可能引起胃部不适。	Entoloma sinuatum	秋季	阔叶林和针叶林、落叶层	奶油色	许多人食用后会出现胃肠不适；不建议食用。
+clitocybe_nebularis	菌盖大，灰色，菌褶奶油色沿菌柄下延；可能引起胃部不适。	Entoloma sinuatum	秋季	阔叶林和针叶林、落叶层	奶油色	许多人食用后会出现胃肠不适；不建议食用。 含细胞毒性的水粉蕈素，疑有致癌性（DGfM 2026）。
 clitocybe_dealbata	草地上的白色小蘑菇；含毒蕈碱。	Marasmius oreades	夏季–秋季	草地、草坪	白色	含毒蕈碱；15–30 分钟内引起出汗、流涎、流泪和脉搏减慢。
 infundibulicybe_geotropa	菌盖大，奶油色，漏斗形，菌柄长。		秋季	疏林和林缘；形成蘑菇圈	白色	只食用幼嫩的菌盖；菌柄坚韧。
 tricholoma_terreum	菌盖灰色毡状，菌褶白色；生于松树下。	Tricholoma pardinum	秋季–初冬	松树下	白色	可能与有灰色鳞片的豹斑口蘑（Tricholoma pardinum）混淆。
@@ -177,7 +177,7 @@ pseudosperma_rimosum	菌盖草黄色圆锥形，有放射状裂纹。		夏季–
 gymnopilus_junonius	大簇金橙色；菌柄上有菌环；味苦。	Armillaria mellea; Pholiota属物种	秋季	树桩和树基部	锈橙色	味苦；部分子实体可能含有影响神经系统的物质。
 hypholoma_lateritium	菌盖砖红色，边缘黄色；在树桩上成簇生长。	Hypholoma fasciculare	秋季–冬季	阔叶树桩	紫褐色	因易与有毒的簇生垂幕菇混淆，不要食用。
 stropharia_aeruginosa	菌盖蓝绿色、黏滑；菌柄上有菌环。		夏季–秋季	林中落叶层和木屑	紫褐色	据报道可能有毒；不要食用。
-agrocybe_praecox	菌盖奶油褐色，菌柄上有菌环；春季出现。		春季–初夏	草地、花园、木屑	褐色	味苦的应丢弃。
+agrocybe_praecox	菌盖奶油褐色，菌柄上有菌环；春季出现。		春季–初夏	草地、花园、木屑	褐色	偶可引起胃肠不适（DGfM 2026）。 味苦的应丢弃。
 psathyrella_candolleana	菌盖奶油色，薄而易碎；边缘有白色菌幕残片。		春季–秋季	树桩和埋藏木周围	紫褐色	非常易碎，没有价值。
 panaeolina_foenisecii	菌盖小，褐色，干后变浅；菌褶有斑驳。		夏季	修剪过的草坪	深褐色	注意防止儿童在草坪上误食；不要食用。
 entoloma_clypeatum	菌盖灰褐色；菌褶粉红色；春季生于蔷薇科树木下。	Entoloma sinuatum	春季	李树、苹果树和山楂等树下	粉色	与有毒的粉褶蕈混淆的风险高；需要专家检查。
@@ -274,7 +274,7 @@ amanita_franchetii	菌盖黄褐色，有黄色菌幕残片，菌环边缘黄色�
 terana_coerulea	在木头上蔓延的天鹅绒状深蓝色壳状子实体。		全年	阔叶树的枯枝	白色	凭颜色很容易辨认。
 ramaria_stricta	直立、分枝密集的黄褐色珊瑚状真菌；触碰后变深。	Ramaria属物种	夏季–秋季	腐木上	赭色	味道苦。
 exidia_nigricans	黑色胶质壳状，有像大脑一样的褶皱。	Exidia glandulosa	全年	阔叶树的枯枝	白色	
-chlorophyllum_brunneum	菌盖厚，有褐色鳞片；菌柄基部有边缘锐利的球茎；切开后菌肉变橙红色。	Chlorophyllum molybdites; Macrolepiota procera	夏季–秋季	花园、堆肥、施肥处	白色	许多人食用后胃肠不适；可能与有毒的绿褶菇混淆。
+chlorophyllum_brunneum	菌盖厚，有褐色鳞片；菌柄基部有边缘锐利的球茎；切开后菌肉变橙红色。	Chlorophyllum molybdites; Macrolepiota procera	夏季–秋季	花园、堆肥、施肥处	白色	德国真菌学会（DGfM 2026）列为有毒：可引起胃肠道中毒，不可食用。
 hygrophorus_chrysodon	白色菌盖边缘和菌柄上有金黄色颗粒；发黏。	Hygrophorus eburneus	秋季	阔叶林和针叶林	白色	
 mycena_epipterygia	菌盖和菌柄黄绿色发黏；菌柄滑。	Mycena属物种	秋季	针叶林、苔藓间	白色	
 tulostoma_brumale	细菌柄上的奶油色小球，顶部只有一个孔。	Battarrea phalloides	秋季–春季	沙质钙质土壤、旧墙	褐色	
@@ -407,7 +407,7 @@ amanita_ovoidea	很大的白色菌盖，边缘奶油色；菌柄上有奶油色�
 amanita_crocea	菌盖橙藏红色，边缘有条纹；菌柄有橙色锯齿状环带；菌托白色；无菌环。	Amanita fulva; Amanita muscaria	夏季–秋季	桦树等阔叶树下	白色	生食有毒；因鹅膏属物种间有混淆风险，不要食用。
 amanita_excelsa	菌盖灰褐色，有灰色菌幕残片；菌环有条纹；菌柄基部球茎状。	Amanita pantherina	夏季–秋季	阔叶林和针叶林	白色	易与有毒的豹斑鹅膏混淆；不要食用。
 geastrum_striatum	孢子球位于短柄上，呈圆锥形，口部有条纹的地星。	Geastrum pectinatum	秋季	针叶落叶层	褐色	
-psilocybe_coronilla	菌盖淡黄奶油色；菌柄上有菌环；菌褶紫褐色。	Stropharia属物种	夏季–秋季	草地、牧场	紫褐色	
+psilocybe_coronilla	菌盖淡黄奶油色；菌柄上有菌环；菌褶紫褐色。	Stropharia属物种	夏季–秋季	草地、牧场	紫褐色	可致类醉状态；关于其裸盖菇素含量的报道不一（DGfM 2026）。
 arrhenia_rickenii	苔藓间极小的灰褐色漏斗。		秋季–冬季	多苔藓的土壤	白色	
 armillaria_gallica	菌盖褐色，菌环棉絮状易碎；菌柄基部膨大；单生或小群生长。	Armillaria mellea; Galerina marginata	秋季	阔叶树基部及其根上	白色	生食或未煮熟时有毒；必须彻底煮熟。
 gliophorus_psittacinus	非常黏滑的“鹦鹉”菌盖，起初绿色，后变黄橙色。	Hygrocybe属物种	秋季	草地	白色	
@@ -741,7 +741,7 @@ pholiota_flammans	菌盖和菌柄鲜黄色，有卷曲的鳞片。		秋季	针�
 arrhenia_chlorocyanea	非常小的蓝绿色漏斗形菌盖。		春季	多苔藓的开阔地	白色	
 suillus_grevillei	菌盖鲜黄橙色，黏滑；菌柄上有菌环。		夏季–秋季	落叶松（Larix）下	褐色	
 pseudosperma_sororium	菌盖黄褐色圆锥形，有放射状纤维。		夏季–秋季	落叶林	褐色	
-pholiota_squarrosoides	奶油色菌盖上有直立的褐色鳞片；底面发黏。		秋季	落叶树树干	褐色	
+pholiota_squarrosoides	奶油色菌盖上有直立的褐色鳞片；底面发黏。		秋季	落叶树树干	褐色	虽有可食记载，但部分食用记录报告中毒（Liu 等 2021），不建议食用。
 cortinarius_obtusus	菌盖小，水浸状，褐色；有碘味。		秋季	针叶林	锈褐色	
 panus_neostrigosus	紫褐色、有毛、革质的漏斗形菌盖。		夏季–秋季	落叶树木材	白色	
 dumontinia_tuberosa	有褐色柄的小杯；从银莲花块茎上长出。		春季	有林地银莲花的地方	白色	
