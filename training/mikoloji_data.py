@@ -721,6 +721,8 @@ import mikoloji_parti13  # noqa: E402
 mikoloji_parti13.ekle(kart)
 import mikoloji_parti14  # noqa: E402
 mikoloji_parti14.ekle(kart)
+import mikoloji_parti15  # noqa: E402
+mikoloji_parti15.ekle(kart)
 
 
 def turkiye_kaydi():
