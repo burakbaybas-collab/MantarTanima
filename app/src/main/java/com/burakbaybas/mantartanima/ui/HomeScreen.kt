@@ -201,8 +201,7 @@ fun HomeScreen(
         ) {
             Box(Modifier.fillMaxWidth()) {
                 Row(Modifier.align(Alignment.TopEnd), verticalAlignment = Alignment.CenterVertically) {
-                    LanguageButton()
-                    SoundToggle(DeepGreen.copy(alpha = 0.8f))
+                    SettingsButton(DeepGreen)
                 }
                 Header()
             }
@@ -526,22 +525,3 @@ private fun Pill(icon: androidx.compose.ui.graphics.vector.ImageVector, label: S
 }
 
 
-/** Ana sayfada ses düğmesinin solundaki küçük yuvarlak dil düğmesi: seçili dilin bayrağı; dokununca dil seçimi açılır. */
-@Composable
-private fun LanguageButton() {
-    var open by remember { mutableStateOf(false) }
-    val flag = com.burakbaybas.mantartanima.data.I18n.LANGS
-        .firstOrNull { it.first == com.burakbaybas.mantartanima.data.I18n.lang }?.third ?: "🌐"
-    androidx.compose.foundation.layout.Box(
-        Modifier
-            .size(34.dp)
-            .clip(CircleShape)
-            .background(Color.White.copy(alpha = 0.85f))
-            .border(1.dp, DeepGreen.copy(alpha = 0.35f), CircleShape)
-            .clickable(onClickLabel = t("Dili değiştir")) { open = true },
-        contentAlignment = Alignment.Center,
-    ) {
-        Text(flag, fontSize = 18.sp)
-    }
-    if (open) LanguageDialog { open = false }
-}

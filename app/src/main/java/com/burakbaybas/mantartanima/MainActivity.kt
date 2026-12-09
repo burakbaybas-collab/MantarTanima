@@ -92,8 +92,14 @@ class MainActivity : ComponentActivity() {
                     mutableStateOf(com.burakbaybas.mantartanima.data.I18n.isChosen(context))
                 }
                 var accepted by remember { mutableStateOf(Disclaimer.isAccepted(context)) }
+                var countryChosen by remember {
+                    com.burakbaybas.mantartanima.data.Region.load(context)
+                    mutableStateOf(com.burakbaybas.mantartanima.data.Region.isChosen(context))
+                }
                 if (!langChosen) {
                     com.burakbaybas.mantartanima.ui.LanguageScreen(onChosen = { langChosen = true })
+                } else if (!countryChosen) {
+                    com.burakbaybas.mantartanima.ui.CountryScreen(onChosen = { countryChosen = true })
                 } else if (!accepted) {
                     DisclaimerScreen(onAccept = {
                         Disclaimer.accept(context)
