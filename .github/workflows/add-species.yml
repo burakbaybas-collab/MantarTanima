@@ -53,13 +53,14 @@ jobs:
           rm -f training/data/*/_kaynaklar.csv.bak
           python training/shrink_images.py training/data
           for d in training/data/*/; do echo "$d: $(ls $d | wc -l)"; done
-          # GitHub sürüm dosyası sınırı 2 GB: türleri iki pakete böl
+          # GitHub sürüm dosyası sınırı 2 GB: türleri dört pakete böl (a-d)
           B=veri-yama-${{ inputs.prefix }}-${{ matrix.shard }}
           ls -d training/data/*/ | sed 's#training/##' > dirs.txt
-          N=$(wc -l < dirs.txt); H=$(( (N+1)/2 ))
-          head -n $H dirs.txt > d1.txt; tail -n +$((H+1)) dirs.txt > d2.txt
-          tar -cf ${B}a.tar -C training -T d1.txt
-          [ -s d2.txt ] && tar -cf ${B}b.tar -C training -T d2.txt
+          for k in 0 1 2 3; do
+            L=$(echo abcd | cut -c$((k+1)))
+            awk -v k=$k '(NR-1)%4==k' dirs.txt > d_$L.txt
+            [ -s d_$L.txt ] && tar -cf ${B}$L.tar -C training -T d_$L.txt
+          done
           ls -la ${B}*.tar
       - name: Yükle
         run: |
