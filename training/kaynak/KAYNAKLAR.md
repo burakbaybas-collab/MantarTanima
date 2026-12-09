@@ -10,6 +10,11 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
 1. **DGfM-zehirli / DGfM-yenir / DGfM-tartışmalı** – DGfM Fachausschuss Pilzverwertung und Toxikologie, Giftpilze nach Taxa (01.06.2026),
    Positivliste der Speisepilze (01.05.2026), Pilze mit uneinheitlich beurteiltem Speisewert (01.05.2026). Zehirli listede olan tür uygulamada
    asla yenir gösterilmez. Güvenli listede olup bizde yenmez olan türler temkin gereği yükseltilmez, karta not düşülür.
+   **VAPKO2024** – VAPKO (İsviçre resmî mantar kontrol organları birliği), *Giftpilzliste / Liste des champignons vénéneux* (sürüm 10.01.2024,
+   K. Schenk). Kontrolörlerin sınavında "eleyici" sayılan 15 tür + 3 grup (bütün Inocybe, Macrolepiota dışındaki Lepiota, küçük beyaz Clitocybe)
+   ve 5 puan düşüren 18 tür + 3 grup. DGfM ile aynı öncelikte kullanılır. Karşılaştırma (2026-12-09): listedeki 29 türün 28'i bizde zehirli/ölümcül;
+   tek fark Caloboletus radicans (bizde yenmez). Uygulamada olmayanlar: Inosperma erubescens, Inocybe fibrosa, Tricholoma filamentosum,
+   Imperator torosus, Paralepistopsis amoenolens.
 2. **BfR2005** – Liebenow, Hahn & Michalak, *Risiko Pilze – Einschätzung und Hinweise*, BfR. Sendromlar, gecikme süreleri, ilk yardım.
 3. **Graeme2014** – Graeme, K.A. 2014, *Mycetism: a review of the recent literature*, J. Med. Toxicol. Yeni sendromlar (Proxima/A. smithiana, eritromelalji, Trogia, R. subnigricans).
 4. **Liu2021** – Liu vd., *Reviewing the World's Edible Mushroom Species* (Ek 1, küresel liste). YALNIZCA uyarı için: "P/U" sonucu yenir türü düşürmeye
