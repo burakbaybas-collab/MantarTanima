@@ -1,0 +1,22 @@
+name: Saha fotoğrafı ölçümü (dalların modelleri)
+on:
+  workflow_dispatch:
+    inputs:
+      klasor: {default: "training/saha_ornek/hericium"}
+      dallar: {default: "aday-E10c aday-E11b"}
+      ulkeler: {default: "TR US"}
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          pip install -q ai-edge-litert pillow numpy
+          for d in ${{ inputs.dallar }}; do
+            git fetch -q --depth=1 origin $d; mkdir -p /tmp/$d
+            for f in model.tflite labels.txt temperature.txt; do git show FETCH_HEAD:app/src/main/assets/$f > /tmp/$d/$f; done
+            python training/saha_olc.py ${{ inputs.klasor }} /tmp/$d ${{ inputs.ulkeler }}
+          done
