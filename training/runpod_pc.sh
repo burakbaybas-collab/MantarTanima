@@ -56,8 +56,13 @@ for a in json.load(sys.stdin)['assets']:
     if n.startswith(('veri-inat-', 'veri-ft.tar.part-', 'veri-yama', 'gbif-veri-')): print(a['url'], n, a['size'])" > liste.txt
 echo "Paket sayısı (ana + yama + GBIF): $(wc -l < liste.txt)"
 t0=$(date +%s)
+# Yavaş internetli sunucu bekçisi (E-11 dersi: 157 GB bir sunucuda 3 saatte indi, eğitime 2 tur kaldı):
+# 6 dakikada 10 GB'ın altında kaldıysa (< ~28 MB/sn; normal sunucuda ~30 GB iner) başka sunucu istenir.
+( sleep 360; G=$(du -sm . | cut -f1); echo "İndirme hızı: 6 dakikada $G MB"
+  if [ "$G" -lt 10000 ]; then echo "Sunucunun interneti yavaş, başka sunucu isteniyor"; touch /work/yavas; pkill -f "xargs -P 8"; pkill -f "retry-all-errors"; fi ) &
 # Kopan bağlantılar kaldığı yerden sürdürülür; boyutu tutmayan paketler 6 tura kadar yeniden indirilir
 for TUR in 1 2 3 4 5 6; do
+  [ -f /work/yavas ] && break
   awk '{print $1, $2, $3}' liste.txt | while read -r U N S; do
     [ -f "$N" ] && [ "$(stat -c %s "$N")" = "$S" ] || echo "$U $N"; done > eksik.txt
   [ -s eksik.txt ] || break
@@ -65,6 +70,7 @@ for TUR in 1 2 3 4 5 6; do
   cat eksik.txt | xargs -P 8 -n 2 sh -c 'curl -sSL --http1.1 --retry 8 --retry-all-errors --retry-delay 5 -C - -H "$0" -H "Accept: application/octet-stream" "$1" -o "$2" || echo "kesildi: $2"' "$AUTH" || true
   # xargs ile parametre sırası: $0=AUTH, $1=url, $2=ad
 done
+[ -f /work/yavas ] && finish gpuyok
 [ -s eksik.txt ] && { echo "İndirilemeyen paketler:"; cat eksik.txt; finish hata; }
 echo "İndirme bitti: $(( ($(date +%s) - t0) / 60 )) dk, $(du -sh . | cut -f1)"
 
