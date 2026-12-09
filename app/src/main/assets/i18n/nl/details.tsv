@@ -1,0 +1,312 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	Kap olijfgroen, geelgroen of lichtgroen; fijngevoelige radiële vezels§Gillen wit, niet aan de stam vastgemaakt (vrij)§Hangende witte membraanvormige ring op de bovenste stam§Bolvormige basis in een witte volva gewikkeld§Onder bladverliezende bomen zoals eik, beuk en kastanje	Agaricus campestris|In Agaricus the zijn de kieuwen roze, dan chocoladebruin; geen volva aan de basis van de stam§Russula virescens|Russula has geen ring en geen volva; De stam scheurt als krijt .§Amanita caesarea|In de Caesar's Mushroom zijn de kieuwen en de steel geel.; In de doodskap zijn ze wit.	Bij jongere leeftijd flauwvallen; Zoete, rotte aardappel geur met de leeftijd	Proef het nooit.	Geen verandering.	AMATOKSIN
+amanita_verna	De hele paddestoel is wit (kap, kieuwen, stengel)§Gillen wit en vrij§Witte membraanvormige ring op de stam (kan afvallen bij oude exemplaren)§Witte volva aan de basis van de stam; Het kan in de grond blijven, dus graaf het uit.§Lente en vroege zomer, onder eik	Agaricus campestris|Agaricus has roze-bruine kieuwen, geen volva en groeit in weiden§Calocybe gambosa|De St. George-paddenstoel heeft geen ring en geen volva.; Gevulde kieuwen en room; sterke meelrijke geur§Leucoagaricus leucothites|Geen Volvo.; de ring beweegt langs de stam; meestal in de weiden in de herfst	Zwak, onduidelijk	Proef het nooit.	Geen verandering (wordt niet geel bij kaliumhydroxide)	AMATOKSIN
+amanita_virosa	Volledig wit; jonge, puntige, belvormige pet§Staboppervlak schilferig, vezelvormig§Gescheurde, onregelmatige witte ring§Witte volva aan de basis van de stam§Bossen van sparren, dennen en beuken op zure bodem	Agaricus arvensis|De paardenschimmel heeft roze-bruine kieuwen, geen volva en ruikt naar anijs.§Agaricus silvicola|Gillen veranderen van wit naar bruin, geen volva, ruikt naar anijs	Zwak, onaangenaam	Proef het nooit.	Kap wordt geel met kaliumhydroxide	AMATOKSIN
+amanita_muscaria	Kap rood of oranje met witte wratten (regen kan ze afwassen)§Gillen en stengelwit§Witte ring op de stam§Bolvormige stambasis met ringen van witte wratten	Amanita caesarea|De Caesar's Mushroom heeft gele kieuwen en stengel, een hele witte volva aan de basis en geen wratten op de dop	Onduidelijk	Proef het nooit.	Geen verandering.	PANTERIN
+amanita_pantherina	Kap bruin met witte wratten§Cap marge gestreept§Witte ring op de stam, niet gestreept§Bolvormige stambasis met bovenkant een duidelijke randkraag	Amanita rubescens|In de blusher worden vlees en wonden roze-rood .; De ring is gestreept.; de wratten zijn grijs§Macrolepiota procera|De parasol heeft een slangenhuid-achtige stam, een bewegende ring en geen volva aan de basis	Ruik naar radijs .	Proef het nooit.	Geen verandering (verroedt niet)	PANTERIN
+amanita_caesarea	Kap oranje-rood, zonder wratten, gestreepte rand§Gillen en stengel geel§Gele ring op de stam§Grote witte volva aan de basis§Zomerherfst; onder eiken en kastanjes	Amanita muscaria|Witte wratten op de hoed, witte kieuwen en stengel; giftig§Amanita phalloides|Vergelijkbaar in het ei-stadium; wit en groenachtig aan de binnenkant wanneer het wordt gesneden; dodelijk	Gezellig.	Een beetje zoet.	Geen verandering.	
+amanita_rubescens	Kap roze-bruin met grijsachtige wratten§Vlees en wonden worden roze-rood.§De bovenkant van de ringstrook§Bolvormige stambasis, onduidelijke volva	Amanita pantherina|Niet rood, pure witte wratten, ring niet gestreept; giftig	Bijna flauwgevallen.	Giftig, ruw; moet worden gekookt	Snijdingen en wonden worden roze-rood.	
+amanita_proxima						PROXIMA
+agaricus_campestris	Kap wit, zijdeachtig§Jonge kieuwen roze, later chocoladebruin§Dunne ring op de stam§Geen Volvo aan de basis.§In weiden en weiden	Amanita verna / virosa|De kieuwen blijven altijd wit.; volva aan de basis; dodelijk§Agaricus xanthodermus|De basis van de stam wordt bij het snijden chroomgeel, ruikt naar inkt/fenol; giftig	Gezellig, champignonachtig	Lichamelijk	Geen verandering of licht roze	
+agaricus_arvensis	Kap wit, geel aanraking§Gillen grijsroze, later donkerbruin§Dubbele tandwielvormige ring op de stam§Geur van anijs	Agaricus xanthodermus|Stengelbasis wordt bij snijden chroomgeel, inktgeur; giftig§Amanita virosa|Witte kieuwen, volva aan de basis; dodelijk	Anis / amandel	Gezellig.	licht geel bij aanraking (behalve de basis)	
+agaricus_xanthodermus	Kap wit, onmiddellijk geel bij aanraking§Bij het snijden wordt de basis helder chroomgeel§Geur van inkt of fenol	Agaricus arvensis|Geuren van anijs; de stambasis wordt niet geel bij het snijden	Inkt, fenol (sterker bij verhitting)	Proef het nooit.	De basis van de stam wordt chroomgeel.	GI
+macrolepiota_procera	Grote pet (10–30 cm) met een donkere centrale bult en bruine schubben§Lange stam met een bruin slangenschilpatroon§Dikke dubbele ring die langs de stam kan worden verplaatst§Geen Volvo aan de basis.	Lepiota brunneoincarnata|Kleine (2–5 cm), zonder ring; dodelijk§Chlorophyllum molybdites|Groenachtige sporen afdruk, oude kieuwen worden groenachtig; giftig§Amanita pantherina|Bolvormige kraag met rand aan de onderkant, witte wratten op de pet, vaste ring; giftig	Nootjes	Nootjes	Geen verandering.	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	Kleine dop (2–5 cm) bedekt met roze-bruine schubben§Geen duidelijke ring op de stam; een schilferige band in plaats daarvan§Gillen wit en vrij§Geen volva aan de basis van de stam§Gronden, parken, tuinen en bosranden	Macrolepiota procera|De parasol is zeer groot (10–30 cm), met een dikke bewegende ring en een slangenschilpatroon op de stam§Marasmius oreades|De fee ring champignon heeft geen schubben, afgelegen kieuwen en een harde, flexibele stam	Fruitig, aangenaam	Proef het nooit.	Geen verandering.	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	Kap bruin, als een broodkorst.§Poren in plaats van kieuwen onder.; wit als jong, later geelgroen§Dikke stam met een wit netpatroon aan de bovenkant§Het vlees blijft wit als het wordt gesneden.	Tylopilus felleus|De poriën worden roze, donkerbruin net op de stam; zeer bitter§Rubroboletus satanas|Rode poriën, rood net op de stengel, blauw wanneer gesneden; giftig	Gezellig, champignonachtig	Geweldig, schattig.	Geen verandering.	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	Eigeel van geel tot oranje kleur§In plaats van kieuwen lopen dikke, vertakte riemen langs de stam§Vlees wit, vezelrijk, stevig§De geur van abrikozen .§Op de grond, onder eiken, beuken of pijnbomen	Hygrophoropsis aurantiaca|Meer oranje.; dunne, overvolle echte kieuwen; Geen geur, zacht vlees.§Omphalotus olearius|In clusters op hout of wortels; echte scherpe kieuwen; giftig§Cortinarius orellanus|Rostkleurige echte kieuwen; dodelijk	Apricot	Milde, lichtpeperige na afloop	Geen verandering.	
+craterellus_tubaeformis	Kap bruin, dun, met een afgedrukt midden§Onderin geen kieuwen, maar ondiepe, gegroeide gele bergkammen.§Stengel geel, hol§Herfst; tussen mos in naaldbomen	Cortinarius rubellus|Doodsgevaarlijk .; echte roestig-oranje kieuwen, stevige steel, ruikt naar radijs	Zwak, aangenaam.	Lichamelijk	Geen verandering.	
+omphalotus_olearius	Lichte oranje kleur§Het is waar, scherpe kieuwen lopen langs de stam§In clusters op de wortels of het hout van bomen zoals olijfbomen en eikenbomen	Cantharellus cibarius|Dikke ruggen in plaats van kieuwen; groeit afzonderlijk op de bodem; geuren van abrikozen	Gezellig, onduidelijk.	Proef het nooit.	Geen verandering.	GI_AGIR
+lactarius_deliciosus	Kap oranje met donkere concentrische zones§Wortel-oranje melk vloeit wanneer het wordt gesneden§Snijdingen en wonden worden met de tijd groen.§Kleine putten op de stam§Onder dennenbomen	Lactarius torminosus|Witte melk; lange haarige cap marge; Zuur en giftig§Lactarius sanguifluus|Wijnrode melk; ook eetbaar§Paxillus involutus|Geen melk.; de kieuwen worden bruin als ze worden aangeraakt; kan dodelijk zijn	Een beetje fruitig	Zoet, een beetje bitter	Melk en wonden worden groen.	
+lactarius_sanguifluus	Kap oranje-roze met zwakke zones§Wijnrode tot bordeauxkleurige melk vloeien wanneer ze worden gesneden§Wonden worden groen met de tijd.§Onder dennenbomen, op kalkgrond	Lactarius deliciosus|Wortel-oranjesmelk; ook eetbaar§Lactarius torminosus|Witte melk, haarige cap marge; giftig	Een beetje fruitig	Lichamelijk	Melk en wonden worden groen.	
+lactarius_torminosus						GI
+russula_virescens	Kap groen, oppervlak in kleine vlekken gebroken (gescheurd)§Gillen wit-cremig, breekbaar§Geen ring en geen volva.§Stem wit, scheurt als krijt	Amanita phalloides|Ring op de stam en volva aan de basis; Kap glad, niet gebarsten; dodelijk	Bijna flauwgevallen.	Gezellig, gek.	Geen verandering.	
+russula_emetica						GI
+pleurotus_eryngii	Kap bruin, vlezig§Gillen die de stengel aflopen§Op de grond, op de wortels van planten zoals Eryngium	Omphalotus olearius|Oranje, in clusters op hout; giftig	Gezellig.	Gezellig.	Geen verandering.	
+armillaria_mellea	Kap honinggeel met donkere schubben in het midden§In grote clusters op hout of wortels§Witte-gele ring op de stam§Witte sporen afdruk	Galerina marginata|Roestbruine sporenafdrukken, afzonderlijk of in kleine groepen; dodelijk§Hypholoma fasciculare|Zwavelgeel, groenachtige kieuwen, zeer bitter; giftig	Bijna flauwgevallen.	Bittere rauwe; moet goed gekookt zijn	Geen verandering.	
+kuehneromyces_mutabilis	Tweekleurige kap: licht midden, donkere rand (bij vochtig)§Stem donker en schilferig onder de ring§In grote groepen op de stammen van bladverliezende bomen	Galerina marginata|Stengel met zilveren vezels onder de ring, niet schilferig; dodelijk	Gezellig.	Lichamelijk	Geen verandering.	
+galerina_marginata	Kleine dop (1–5 cm), honingbruin; Vervaagt als het droogt.§Dunne membraanvormige ring op de stam (spoedig verloren); zilveren vezels onder de ring§Roestbruine sporen afdruk§Op dood hout, voornamelijk naaldbomen§Afzonderlijk of in kleine groepen	Kuehneromyces mutabilis|Onderste stam donker en schilferig; in grote clusters op bladverliezende bomen§Armillaria mellea|Honingschimmel heeft een witte sporen afdruk, een donkere schubbelige dop en groeit in grote clusters	Meelige geur	Proef het nooit.	Geen verandering.	AMATOKSIN
+hypholoma_fasciculare	Zwavelgeel hoedje§Gillen groen-geel, later paars-zwart§Grote clusters op hout	Armillaria mellea|Witte sporen afdruk, schilferige dop, witte kieuwen§Kuehneromyces mutabilis|Schilferige stam, tweekleurige dop, milde smaak	Bijna flauwgevallen.	Zeer bitter (geen smaak)	Geen verandering.	GI
+morchella_esculenta	Hoed met gaten en netvormig, als een honingraat.§Wanneer het in de lengte wordt gesneden, vormen de dop en de stam één holte§Hoofdstuk verbonden aan de stam aan de onderrand§Lente	Gyromitra esculenta|Hoed gevouwen als een brein; binnenkamer; dodelijk§Verpa bohemica|De kap is alleen aan de bovenkant van de stam bevestigd en hangt vrij als een rok; stam gevuld met katoenen weefsel	Zwak, aangenaam.	Niet rauw gegeten	Geen verandering.	
+morchella_elata	Kap donker, met putten in verticale rijen§Wanneer langszij gesneden, een enkele holte in de binnenkant§Lente; Verbrandde grond, naaldbomen	Gyromitra esculenta|Hoed gevouwen als een brein; binnenkamer; dodelijk§Verpa bohemica|Hoofdstuk dat alleen aan de bovenkant van de stam is bevestigd; stam gevuld met katoenen weefsel	Zwak, aangenaam.	Niet rauw gegeten	Geen verandering.	
+gyromitra_esculenta	Kap gevouwen als een brein, roodbruin.§Wanneer het in de lengte wordt gesneden, zijn de dop en de steel ingekamerd en is er katoen in§Korte, dikke, witte stam§Lente; onder dennenbomen, op zandgrond	Morchella esculenta|In de morel is de pet als een honingraat.; langs de lengte gesneden, de dop en de stam vormen één holte	Bijna flauwgevallen.	Proef het nooit.	Geen verandering.	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	Hoed hoog en cilindrisch, wit met haarige schubben§De kieuwen veranderen van wit naar roze en dan in zwarte inkt§Stengel hol, met een dunne ring§Weiden, langs de weg	Coprinopsis atramentaria|Grijze pet zonder schubben; giftig met alcohol	Bijna flauwgevallen.	Lichamelijk	De kieuwen worden zwart en smelten op tot inkt.	
+coprinopsis_atramentaria	Kap grijs-bruin, ei- tot belvormig, zonder schubben§De kieuwen worden zwart en smelten op tot inkt.§In clusters, op begraven hout	Coprinus comatus|Witte, hoge pet met haarige schubben; veroorzaakt geen problemen met alcohol	Bijna flauwgevallen.	Proef het nooit.	De kieuwen veranderen in zwarte inkt.	KOPRIN
+calocybe_gambosa	Kap wit-room, vlezig§De kiezels zijn erg dicht, wit-cremig.§Geen ring en geen volva.§Een duidelijke geur van meel (vers deeg)§Lente; in ringen in weiden en bosranden	Inosperma erubescens|Een vezelkap die rood wordt met de leeftijd en wanneer deze beschadigd is; de kieuwen worden bruin; kan dodelijk zijn§Entoloma sinuatum|Gillen worden roze, roze sporen afdrukken; veroorzaakt ernstige vergiftiging§Amanita verna|Ring op de stam en volva aan de basis; dodelijk	Meel (vers deeg)	Meelachtig	Geen verandering.	
+clitocybe_dealbata	Kleine pet met een witte, meelvormige laag§Gillen vol, lichtelijk aflopend over de stam§In grasvelden, in ringen	Marasmius oreades|Afgelegen, dikke kieuwen; stevige, flexibele stam	Meelige geur	Proef het nooit.	Geen verandering.	MUSKARIN
+tricholoma_equestre	Kap geelgroen met bruine schubben in het midden§Gillen helder zwavelgeel§Zanderige dennenbossen	Tricholoma sulphureum|Volledig zwavelgeel, stinkt naar kolengas.; giftig	Meelige geur	Proef het nooit.	Geen verandering.	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	Kap grijs-cremige, vlezige, grote§De kieuwen zijn eerst geel, dan roze.§Roze sporen afdruk§Meelige geur	Calocybe gambosa|Gillen blijven wit, witte sporen afdruk; verschijnt in het voorjaar	Meel (vers deeg)	Proef het nooit.	Geen verandering.	GI_AGIR
+inosperma_erubescens	Hoofdconisch, radialvezelvormig, marge-splitsend§Verroedt met de leeftijd en wanneer het beschadigd is§De kieuwen worden bruin§Lente Zomer; onder beuk en kalk	Calocybe gambosa|Kap glad, niet rood, kieuwen wit cremig, meelrijke geur	Fruitige	Proef het nooit.	Vlees en wonden rood	MUSKARIN
+cortinarius_orellanus	Kap oranje tot roestkleurig, droog, fijngevoelig§Gillen dik, ver weg, roestig oranje§Sporen van een spinnenwebvormige sluier (cortina) op de stam§Roestbruine sporen afdruk§Onder eiken en beuken	Cantharellus cibarius|De chanterelle heeft geen echte kieuwen .; Het heeft dikke riemen die langs de stam lopen en ruikt naar abrikozen .	Ruik naar radijs .	Proef het nooit.	Geen verandering.	ORELLANIN
+cortinarius_rubellus	Kap oranje-bruin met een puntige middelste bult§Gillen roestig-oranje§Geelgekleurde banden op de stam§In naaldbomen, in moshoudende vochtige plaatsen	Craterellus tubaeformis|De winterchanterelle heeft ondiepe, vertakte riemen in plaats van kieuwen; holle grijs-gele stengel	Ruik naar radijs .	Proef het nooit.	Geen verandering.	ORELLANIN
+paxillus_involutus	Kapitaalmarge ingewikkeld en haarig§Gillen lopen langs de stam en schillen gemakkelijk af§De kieuwen worden bruin als ze worden aangeraakt .§Geen melk.; geen ring op de stam	Lactarius deliciosus|De saffraanmelkkap geeft bij het snijden oranje melk af, die later groen wordt; Paxillus has geen melk	Zuurrijke	Proef het nooit.	Gillen en vlees worden donkerbruin bij aanraking	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	Kleine pet, lichtbruin tot crème, met een middelste bult§Afgelegen en dikke kieuwen§De stam is dun, stevig en flexibel.; niet breekt bij draaien§In ringen in grasvelden	Clitocybe dealbata|Witte, meelachtige cap; overvolle kieuwen die licht de stengel aflopen; bevat muscarine§Lepiota brunneoincarnata|Schilferige dop, stam met schilfferige banden; dodelijk	Bittere amandel / vers zaagsel	Gezellig.	Geen verandering.	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	Kap bruin, dun, met een golvende rand§Onderkant oranje-roze, bijna glad of licht gerimpeld§Stengel helder oranje-geel, hol§Vochtige, moshoudende naaldbomen	Cortinarius rubellus|Doodsgevaarlijk .; echte roestig-oranje kieuwen, stevige steel, ruikt naar radijs	Fruitige	Lichamelijk	Geen verandering.	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	Kap in de vorm van een zadel, 2–3 met lobben, bruin§Stengel hol met holtes§Herfst; rothout en naaldbomen	Morchella|De morel verschijnt in het voorjaar; zijn pet is gegoten als een honingraat	Bijna flauwgevallen.	Proef het nooit.	Geen verandering.	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	Kleine pet (2–4 cm) met kleine roze-bruine schubben§Geen ring.; schilferige stam§Gillen wit, vrij§Gronden en bosranden	Marasmius oreades|De fee ring champignon heeft geen schubben, afgelegen dikke kieuwen en een stevige, flexibele stam	Fruitige	Proef het nooit.	Geen verandering.	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	Cap orange, in zones geplaatst§Aanvankelijk melkoranje, binnen een paar minuten wijnrood§De wonden worden groen.§Onder dennenbomen	Lactarius torminosus|Witte melk, haarige cap marge; giftig	Bijna flauwgevallen.	Lichamelijk	Melk verandert van oranje naar rood, wonden worden groen.	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Kleine kap (1–4 cm) met kastanjebruine schubben§Stengelbasis met bruine schubben, geen ring§Gillen wit, geel met de leeftijd§Onder de blaadjes	Lepiota cristata|Nog giftiger.; roodbruine schubben op een witte pet, met een ring en een scherpe geur	Een beetje fruitig	Proef het nooit.	Geen verandering.	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	Kleine witte hoed met ringvormige meelvlekken als het droogt§Gillen vol, lichtelijk aflopend over de stam§In grasvelden, vaak samen met de fee ring champignon	Marasmius oreades|Afgelegen, dikke kieuwen; stevige, flexibele stam	Meelige geur	Proef het nooit.	Geen verandering.	MUSKARIN
+aureonarius_limonius						CORTINARIUS_SUPHE
+calonarius_citrinus						CORTINARIUS_SUPHE
+calonarius_cupreorufus						CORTINARIUS_SUPHE
+calonarius_elegantissimus						CORTINARIUS_SUPHE
+calonarius_odorifer						CORTINARIUS_SUPHE
+clitocybe_barbularum						MUSKARIN
+clitocybe_phaeophthalma						MUSKARIN
+cortinarius_acutus						CORTINARIUS_SUPHE
+cortinarius_armeniacus						CORTINARIUS_SUPHE
+cortinarius_caninus						CORTINARIUS_SUPHE
+cortinarius_elatior						CORTINARIUS_SUPHE
+cortinarius_gentilis						CORTINARIUS_SUPHE
+cortinarius_laniger						CORTINARIUS_SUPHE
+cortinarius_lucorum						CORTINARIUS_SUPHE
+cortinarius_purpureus						CORTINARIUS_SUPHE
+cortinarius_quarciticus						CORTINARIUS_SUPHE
+cortinarius_raphanoides						CORTINARIUS_SUPHE
+cortinarius_salor						CORTINARIUS_SUPHE
+cortinarius_saturninus						CORTINARIUS_SUPHE
+cortinarius_spilomeus						CORTINARIUS_SUPHE
+cortinarius_umbrinolens						CORTINARIUS_SUPHE
+cortinarius_variecolor						CORTINARIUS_SUPHE
+cortinarius_venetus						CORTINARIUS_SUPHE
+entocybe_nitida						GI
+entoloma_araneosum						GI
+entoloma_atrocoeruleum						GI
+entoloma_exile						GI
+entoloma_griseocyaneum						GI
+entoloma_infula						GI
+entoloma_jubatum						GI
+entoloma_pleopodium						GI
+entoloma_porphyrophaeum						GI
+galerina_sideroides						AMATOKSIN_SUPHE
+galerina_uncialis						AMATOKSIN_SUPHE
+inocybe_lanuginosa						MUSKARIN
+lactarius_repraesentaneus						GI
+lactarius_trivialis						GI
+lepiota_brunneolilacea						AMATOKSIN
+lepiota_felina						AMATOKSIN_SUPHE
+panaeolus_fimicola						PSIKOAKTIF
+phlegmacium_balteatocumatile						CORTINARIUS_SUPHE
+phlegmacium_balteatum						CORTINARIUS_SUPHE
+phlegmacium_vulpinum						CORTINARIUS_SUPHE
+psilocybe_fimetaria						PSIKOAKTIF
+ramaria_pallida						GI
+ramaria_testaceoflava						GI
+russula_aquosa						GI
+russula_badia						GI
+russula_laccata						GI
+russula_nana						GI
+russula_olivacea						CIG_ZEHIRLI
+russula_persicina						GI
+russula_rhodopus						GI
+russula_versicolor						GI
+thaxterogaster_croceocoeruleus						CORTINARIUS_SUPHE
+thaxterogaster_multiformis						CORTINARIUS_SUPHE
+thaxterogaster_sphagnophilus						CORTINARIUS_SUPHE
+thaxterogaster_talus						CORTINARIUS_SUPHE
+thaxterogaster_turmalis						CORTINARIUS_SUPHE
+thaxterogaster_vibratilis						CORTINARIUS_SUPHE
+amanita_bisporigera						AMATOKSIN
+amanita_brunnescens						GI
+amanita_flavoconia						GI
+omphalotus_illudens						GI_AGIR
+psilocybe_serbica						PSIKOAKTIF
+russula_silvestris						GI
+turbinellus_floccosus						GI

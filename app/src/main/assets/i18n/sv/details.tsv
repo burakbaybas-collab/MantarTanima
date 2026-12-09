@@ -1,0 +1,312 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	Kappa olivgrön, gulgrön eller blekgrön; Fint radialt fibrerat§Gill, vita, inte fästa vid stammen (fria)§Hängande vita membranringar på den övre stammen§Ljusliknande bas insvept i en vit volva§Under lövträd som ek, buk och kastanjer	Agaricus campestris|I Agaricus the är gällorna rosa, sedan chokladbruna; Ingen volva vid stambasen§Russula virescens|Russula has ingen ring och ingen volva; stammen knäcker som krita§Amanita caesarea|I Cäsars svamp är gällorna och stammen gula.; I dödsmössan är de vita.	Svimmade när hon var ung.; söta, ruttna potatislukt med åldern	Aldrig smaka på det.	Ingen förändring.	AMATOKSIN
+amanita_verna	Hela svampen är vit (cap, gällor, stam)§Sköldar vita och fria§Vit membranformad ring på stammen (kan falla av hos gamla exemplar)§Vit volva vid stambasen; Den kan ligga kvar i jorden, så gräv ut den.§På våren och i början av sommaren, under ek	Agaricus campestris|Agaricus has rosabruna gälar, utan volva och växer på ängar§Calocybe gambosa|St George svamp har ingen ring och ingen volva; Gills fullsatt och grädde; stark mjölig lukt§Leucoagaricus leucothites|Ingen Volvo.; Ringen rör sig längs stammen; mestadels på ängar på hösten	Svagt, oklart	Aldrig smaka på det.	Ingen förändring (förvandlas inte till gult med kaliumhydroxid)	AMATOKSIN
+amanita_virosa	Helt vit; ung, spetsad och klockformad§Stjälkytan skallig, fibrös§Slitna, oregelbundna vita ringar§Vit volva vid stambasen§Skog av gran, tall och bök på sur jord	Agaricus arvensis|Hästsvampen har rosabruna gälar, ingen volva och luktar anis§Agaricus silvicola|Gillarna blir vita till bruna, ingen volva, luktar anis	Svagt, obehagligt	Aldrig smaka på det.	Kapslet blir gult med kaliumhydroxid	AMATOKSIN
+amanita_muscaria	Kappa röd eller orange med vita vårtor (regn kan skölja bort dem)§Gill och stjälkvit§Vit ring på stammen§Bulbig stambas med ringar av vita vårtor	Amanita caesarea|Cäsars svamp har gula gälar och stam, en hel vit volva vid botten och inga vårtor på locket	Självklart	Aldrig smaka på det.	Ingen förändring.	PANTERIN
+amanita_pantherina	Kappa brun med vita vårtor§Högsta marginalstrimla§Vit ring på stammen, inte strimlad§Bulbformad stambas med ett tydligt kantat halsband	Amanita rubescens|I blushern blir kött och sår rosa-röda.; Ringen är strimlad.; vårtorna är gråaktiga§Macrolepiota procera|Parasoln har en snakehudsmönstrad stam, en rörlig ring och ingen volva vid basen	Lukten av rädis.	Aldrig smaka på det.	Ingen förändring (ingen rodnad)	PANTERIN
+amanita_caesarea	Kappa orange-röd, utan vårtor, strimlad kant§Gill och stjälk gula§Gul ring på stammen§Stor vit volva vid basen§Sommarhöst; under ek och kastanjer	Amanita muscaria|Vita vårtor på huvudet, vita gällor och stjälk; giftig§Amanita phalloides|Liknande i äggstadiet; vit och grönaktig insidan när den skärs; dödlig	Trevligt.	Lite söt.	Ingen förändring.	
+amanita_rubescens	Kapslet är rosabrunt med gråaktiga vårtor.§Kött och sår blir rosa-röda.§Övre sidan av ringstriaten§Bulbformad stambas, obestämd volva	Amanita pantherina|Inte rodnad, rena vita vårtor, ring inte strimlad; giftig	Svimmigt.	Giftiga råvaror; måste kokas.	Skär och sår blir rosa-röda.	
+amanita_proxima						PROXIMA
+agaricus_campestris	Kapsel vit, silkesig§Gillor rosa när de är unga, senare chokladbruna§Den tunna ringen på stammen§Ingen Volvo vid basen.§På ängar och betesmarker	Amanita verna / virosa|Gillarna förblir alltid vita.; Volva vid basen; dödlig§Agaricus xanthodermus|Stjälkbasen blir kromgul när den skärs, luktar bläck/fenol; giftig	Trevlig, svampig.	Lätt	Ingen förändring eller något rosa	
+agaricus_arvensis	Kapseln är vit, gullig vid beröring.§Gillor grårosa, senare mörkbruna§Dubbel, tandhjulliknande ring på stammen§Lukt av anis	Agaricus xanthodermus|Stjälkbasen blir kromgul när den skärs, doft av bläck; giftig§Amanita virosa|Vita gälar, volva vid basen; dödlig	Anis / mandel	Trevligt.	Lätt gult vid beröring (förutom basen)	
+agaricus_xanthodermus	Kapseln är vit och blir gul omedelbart vid beröring.§Stjälkbasen blir lysande kromgul när den skärs§Lukt av bläck eller fenol	Agaricus arvensis|Lukter av anis; stambasen blir inte gul när den skärs	Bläck, fenol (starkare vid uppvärmning)	Aldrig smaka på det.	Stjälkbasen blir kromgul.	GI
+macrolepiota_procera	Stort lock (10–30 cm) med en mörk bult i mitten och bruna skalor§Lång stam med ett brunt ormsskinnmönster§Tjock dubbelring som kan flyttas längs stammen§Ingen Volvo vid basen.	Lepiota brunneoincarnata|Liten (2–5 cm), utan ring; dödlig§Chlorophyllum molybdites|Grönaktigt spordrag, gamla gällor blir grönaktiga; giftig§Amanita pantherina|Bulbigt kantat halsband vid basen, vita vårtor på locket, fast ring; giftig	Nötter	Nötter	Ingen förändring.	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	Liten kappa (2–5 cm) täckt av rosa-bruna skalor§Ingen tydlig ring på stammen.; ett skalbart band istället.§Sköldar vita och fria§Ingen volva vid stambasen§Gräsmattor, parker, trädgårdar och skogskanter	Macrolepiota procera|Parasoln är mycket stor (10–30 cm), med en tjock rörlig ring och ett ormsskinnmönster på stammen§Marasmius oreades|Den har inga skalor, avlägsna gällor och en tuff, flexibel stam.	Fruktsamma, trevliga	Aldrig smaka på det.	Ingen förändring.	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	Kappa brun, som en brödskorv§Porer istället för gälar under; vit när den är ung, senare gulgrön§Tjock stam med ett vitt nätmönster längst upp§Köttet förblir vitt när det skärs.	Tylopilus felleus|Porerna blir rosa, nätet mörkbrunt på stammen; mycket bitter§Rubroboletus satanas|Röda porer, rött nät på stammen, blir blått när de skärs; giftig	Trevlig, svampig.	Nöt, söt	Ingen förändring.	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	Äggula gul till orangefärgad§Tjocka, gafflande åsar som går nerför stammen i stället för gälar§Kött vitaktigt, fibröst, fast§Lukten av aprikoser.§På jord, under ek, bök eller talg	Hygrophoropsis aurantiaca|Mer orange.; Tunna, trånga äkta gällor; Ingen lukt, mjukt kött§Omphalotus olearius|I kluster på trä eller rötter; äkta skarpa gällor; giftig§Cortinarius orellanus|Rostfärgade äkta gälar; dödlig	Apricot	Mjukt, lite pepparigt efteråt	Ingen förändring.	
+craterellus_tubaeformis	Kapsel brun, tunn, med nedtryckt mitt§Underifrån finns inga gällor, utan grunda grågulna berggropar.§Stjälk gul, ihålig§Hösten; bland moss i barrträd	Cortinarius rubellus|Det är dödligt.; Äkta rostiga orangefärgade gällor, fast stam, luktar radisk	Svagt, trevligt.	Lätt	Ingen förändring.	
+omphalotus_olearius	Ljusorange färg§Visst, skarpa gälar löper nerför stammen§I kluster på rötter eller träd av träd som olivträd och ekar	Cantharellus cibarius|Tjocka kantar i stället för gälar; växer ensamt på marken; lukter av aprikoser	Trevligt, oklart.	Aldrig smaka på det.	Ingen förändring.	GI_AGIR
+lactarius_deliciosus	Oransch med mörka koncentriska zoner§Morot-orange mjölk flödar när den skärs§Skär och sår blir gröna med tiden.§Små hål på stammen§Under tall	Lactarius torminosus|Vit mjölk; lång, hårig marginal; bittert och giftigt§Lactarius sanguifluus|Vinröd mjölk; även ätbara§Paxillus involutus|Ingen mjölk.; Gillorna blir bruna vid beröring.; kan vara dödligt	Lätt fruktartad	Söt, lite bitter.	Mjölk och sår blir gröna.	
+lactarius_sanguifluus	Kappa orange-rosa med svaga zoner§Vinröd till burgundfärgad mjölk flödar när den skärs§Såren blir gröna med tiden.§Under tall, på kalkig jord	Lactarius deliciosus|Mjölk av morötter och apelsiner; även ätbara§Lactarius torminosus|Vit mjölk, hårig toppmarginal; giftig	Lätt fruktartad	Lätt	Mjölk och sår blir gröna.	
+lactarius_torminosus						GI
+russula_virescens	Kapseln är grön, ytan bruten i små fläckar (skuren)§Sköldar, vitkrämig, bräcklig§Ingen ring och ingen volva.§Stjälken är vit, knäcker som krita.	Amanita phalloides|Ring på stammen och volva vid basen; Kapslet är slät, inte sprucken.; dödlig	Svimmigt.	Trevlig, knäpp.	Ingen förändring.	
+russula_emetica						GI
+pleurotus_eryngii	Kappa brun, köttig§Gill som löper nerför stammen§På marken, på rötterna av växter som Eryngium	Omphalotus olearius|Orange, i kluster på trä; giftig	Trevligt.	Trevligt.	Ingen förändring.	
+armillaria_mellea	Kapslet är honungsgult med mörka fjäll i mitten.§I stora kluster på trä eller rötter§Vitgul ring på stammen§Vit sporavtryck	Galerina marginata|Rostbruna sporer, ensamma eller i små grupper; dödlig§Hypholoma fasciculare|Svavelgul, grönaktiga gällor, mycket bittra; giftig	Svimmigt.	Bitter rå; Måste vara välkokt.	Ingen förändring.	
+kuehneromyces_mutabilis	Tvåfärgad kappa: blek mitt, mörk kant (när det är fuktigt)§Stjälken är mörk och skallig under ringen.§I stora klumpar på lövträdets stammar	Galerina marginata|Stjälk med silverfärgade fibrer under ringen, inte skallig; dödlig	Trevligt.	Lätt	Ingen förändring.	
+galerina_marginata	Liten kappa (1–5 cm), honungsbrun; bleknar när den torkar.§Den tunna membranringen på stammen (förlorades snart); silverfärgade fibrer under ringen§Rostbrunt sporavtryck§På dött trä, främst barrträd§Ensam eller i små grupper	Kuehneromyces mutabilis|Den nedre delen av stammen är mörk och skallig.; i stora kluster på lövträd§Armillaria mellea|Honungsvampen har vita sporer, en mörkskallig kappa och växer i stora kluster	Mjuk lukt.	Aldrig smaka på det.	Ingen förändring.	AMATOKSIN
+hypholoma_fasciculare	Svavelgul kappa§Gillor grönglöna, senare lila-svarta§Stora kluster på trä	Armillaria mellea|Vita sporer, fjällfärgad kappa, vitaktiga gällor§Kuehneromyces mutabilis|Skallig stam, tvåtonad kappa, mild smak	Svimmigt.	Mycket bitter (ingen smak)	Ingen förändring.	GI
+morchella_esculenta	Kapslet är gropigt och nätliknande, som en honungskan.§När den skärs längsgående bildar täcket och stammen en enda hålighet§Hål ansluten till stammen vid den nedre kanten§Förår	Gyromitra esculenta|Capfold som en hjärna; inkapslade; dödlig§Verpa bohemica|Hattet fästs bara på toppen av stammen och hänger fritt som en kjol; Stjälk fylld med bomullsvävnad	Svagt, trevligt.	Inte ätit rått	Ingen förändring.	
+morchella_elata	Färggröna, med hål i vertikala rader§När den skärs längs, ett enda hål inuti§Förår; Bränd mark, barrträ	Gyromitra esculenta|Capfold som en hjärna; inkapslade; dödlig§Verpa bohemica|Kapseln fästs endast på toppen av stammen.; Stjälk fylld med bomullsvävnad	Svagt, trevligt.	Inte ätit rått	Ingen förändring.	
+gyromitra_esculenta	Cap folded som en hjärna, rödbrunt§När den skärs längs, är täcket och stammen kammerade och bomullsinne§Stjälk kort, tjock, vitaktig§Förår; Under tall, på sandlig jord	Morchella esculenta|I moreln är locket pittat som en honungskan.; skärs längs, skall och stam bildar en enda hålighet	Svimmigt.	Aldrig smaka på det.	Ingen förändring.	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	Hög och cylindrisk, vit med håriga fjäll§Gillarna förvandlas från vita till rosa och upplöses sedan till svart bläck.§Stjälk ihålig med tunn ring§Gräsmarker, vägbanor	Coprinopsis atramentaria|Grå mössa utan skalor; giftig med alkohol	Svimmigt.	Lätt	Gillorna blir svarta och löses upp i bläck.	
+coprinopsis_atramentaria	Kapsel gråbrun, ägg- till klockformad, utan skal§Gillorna blir svarta och löses upp i bläck.§I kluster, på begravt trä	Coprinus comatus|Vit, hög mössa med håriga fjäll; orsakar inga problem med alkohol	Svimmigt.	Aldrig smaka på det.	Gillarna förvandlas till svart bläck.	KOPRIN
+calocybe_gambosa	Kapsel vit-krämig, köttig§Sköldar mycket trånga, vitkrämig§Ingen ring och ingen volva.§En tydlig lukt av mjöl (färskt te)§Förår; i ringar i ängar och skogskanter	Inosperma erubescens|Fibrerad kappa som rodnar med åldern och när den skadas; Gillorna blir bruna; kan vara dödligt§Entoloma sinuatum|Gill blir rosa, rosa sporavtryck; orsakar allvarlig förgiftning§Amanita verna|Ring på stammen och volva vid basen; dödlig	Mål (färskt te)	Mealy	Ingen förändring.	
+clitocybe_dealbata	Liten mössa med vit mjöllig beläggning§Sköldar överfulla, som lätt rinner nerför stammen§På gräsmattor, i ringar	Marasmius oreades|Avlägsna, tjocka gälar; Hård, flexibel stam	Mjuk lukt.	Aldrig smaka på det.	Ingen förändring.	MUSKARIN
+tricholoma_equestre	Kapsel gulgröna med bruna skalor i mitten§Gill ljus svavelgul§Sandsandade tallskogar	Tricholoma sulphureum|Helt svavelgul, luktar kolgas.; giftig	Mjuk lukt.	Aldrig smaka på det.	Ingen förändring.	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	Kapsel grå-krämig, köttig, stor§Sköldar först gulfärgade, sen rosa§Rosa sporavtryck§Mjuk lukt.	Calocybe gambosa|Gill förblir vita, vita sporer; uppträder på våren	Mål (färskt te)	Aldrig smaka på det.	Ingen förändring.	GI_AGIR
+inosperma_erubescens	Kapsel konisk, radialt fibrerad, med marginalsplittring§Rödnar med åldern och när den skadas§Gillorna blir bruna.§Vår/sommar; under bäck och kalk	Calocybe gambosa|Kapsel är slät, inte röd, gällor vita, krämig, mjöllig lukt	Fruktfrukter	Aldrig smaka på det.	Kött och sår rödnar.	MUSKARIN
+cortinarius_orellanus	Kappa orange till rostfärgad, torr, finfettad§Tjocka, avlägsna, rostiga orangefärgade gälar§Spår av en spindelvägsliknande slöja (cortina) på stammen§Rostbrunt sporavtryck§Under ek och bök	Cantharellus cibarius|Chanterellen har inga riktiga gälar.; Den har tjocka kantar som går nerför stammen och luktar aprikoser.	Lukten av rädis.	Aldrig smaka på det.	Ingen förändring.	ORELLANIN
+cortinarius_rubellus	Kapseln är orange-brun med en spikat bult i mitten.§Gillor rostiga orange§Gula streck på stammen§I barrträdskogar, i mossiga fuktiga platser	Craterellus tubaeformis|Winter chanterelle har grunda, gafflande åsar i stället för gällor; Hull grågul stam	Lukten av rädis.	Aldrig smaka på det.	Ingen förändring.	ORELLANIN
+paxillus_involutus	Kapitalmarginal inrullad och hårig§Gill löper nerför stammen och skalar lätt av sig.§Gill blir bruna när man rör vid dem.§Ingen mjölk.; Ingen ring på stammen.	Lactarius deliciosus|Saffranmjölkkappan ger ut orange mjölk när den skärs, som senare blir grön; Paxillus has utan mjölk	Sourish (syrad)	Aldrig smaka på det.	Gill och kött blir mörkbruna vid beröring	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	Liten mössa, ljusbrun till gräddebrun, med en bult i mitten§Sköldar avlägsna och tjocka§Stjälken är tunn, tuff och flexibel.; inte bryts när den vrids§I ringar i gräsmattor	Clitocybe dealbata|Vit, mjölig mössa; överfulla gällor som löper nerför stammen; innehåller muskarin§Lepiota brunneoincarnata|Fjällfärgad kappa, stam med fjällfältade band; dödlig	Bitter mandel / färskt sågspån	Trevligt.	Ingen förändring.	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	Kapsel brun, tunn, med en vågformad kant§Underkant orange-rosa, nästan slät eller lätt rynkad§Stjälk ljus orange-gul, ihålig§Fukt, mosigt barrträ	Cortinarius rubellus|Det är dödligt.; Äkta rostiga orangefärgade gällor, fast stam, luktar radisk	Fruktfrukter	Lätt	Ingen förändring.	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	Kapselsattelformad, 2–3loberad, brun§Stjälken är ihålig med håligheter.§Hösten; Förfallet trä och barrträ	Morchella|Moreln dyker upp på våren.; Kappan är pittad som en honungsvav.	Svimmigt.	Aldrig smaka på det.	Ingen förändring.	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	Små huvuden (2–4 cm) med små rosa-bruna skalor§Ingen ring.; skallig stam§Sköldar vita, fria§Gräsmattor och skogskanter	Marasmius oreades|Färgringskampignon har inga skalor, avlägsna tjocka gällor och en tuff, flexibel stam	Fruktfrukter	Aldrig smaka på det.	Ingen förändring.	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	Cap orange, zoniserad§Milk orange först, blir vinröd efter några minuter§Såren blir gröna.§Under tall	Lactarius torminosus|Vit mjölk, hårig toppmarginal; giftig	Svimmigt.	Lätt	Mjölken blir orange till röd, sår blir gröna.	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Små huvuden (1–4 cm) med kastanjbruna skalor§Stjälkbas med bruna skalor, utan ring§Gillor vita, gulfärgade med åldern§Bland lövskräp	Lepiota cristata|Ännu mer giftigt.; rödbruna skalor på en vit mössa, med en ring och en skarp lukt	Lätt fruktartad	Aldrig smaka på det.	Ingen förändring.	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	Liten vitaktig mössa med ringlika mjölfläckar när den torkar§Sköldar överfulla, som lätt rinner nerför stammen§I gräsmattor, ofta tillsammans med den älvliga ringen champignon	Marasmius oreades|Avlägsna, tjocka gälar; Hård, flexibel stam	Mjuk lukt.	Aldrig smaka på det.	Ingen förändring.	MUSKARIN
+aureonarius_limonius						CORTINARIUS_SUPHE
+calonarius_citrinus						CORTINARIUS_SUPHE
+calonarius_cupreorufus						CORTINARIUS_SUPHE
+calonarius_elegantissimus						CORTINARIUS_SUPHE
+calonarius_odorifer						CORTINARIUS_SUPHE
+clitocybe_barbularum						MUSKARIN
+clitocybe_phaeophthalma						MUSKARIN
+cortinarius_acutus						CORTINARIUS_SUPHE
+cortinarius_armeniacus						CORTINARIUS_SUPHE
+cortinarius_caninus						CORTINARIUS_SUPHE
+cortinarius_elatior						CORTINARIUS_SUPHE
+cortinarius_gentilis						CORTINARIUS_SUPHE
+cortinarius_laniger						CORTINARIUS_SUPHE
+cortinarius_lucorum						CORTINARIUS_SUPHE
+cortinarius_purpureus						CORTINARIUS_SUPHE
+cortinarius_quarciticus						CORTINARIUS_SUPHE
+cortinarius_raphanoides						CORTINARIUS_SUPHE
+cortinarius_salor						CORTINARIUS_SUPHE
+cortinarius_saturninus						CORTINARIUS_SUPHE
+cortinarius_spilomeus						CORTINARIUS_SUPHE
+cortinarius_umbrinolens						CORTINARIUS_SUPHE
+cortinarius_variecolor						CORTINARIUS_SUPHE
+cortinarius_venetus						CORTINARIUS_SUPHE
+entocybe_nitida						GI
+entoloma_araneosum						GI
+entoloma_atrocoeruleum						GI
+entoloma_exile						GI
+entoloma_griseocyaneum						GI
+entoloma_infula						GI
+entoloma_jubatum						GI
+entoloma_pleopodium						GI
+entoloma_porphyrophaeum						GI
+galerina_sideroides						AMATOKSIN_SUPHE
+galerina_uncialis						AMATOKSIN_SUPHE
+inocybe_lanuginosa						MUSKARIN
+lactarius_repraesentaneus						GI
+lactarius_trivialis						GI
+lepiota_brunneolilacea						AMATOKSIN
+lepiota_felina						AMATOKSIN_SUPHE
+panaeolus_fimicola						PSIKOAKTIF
+phlegmacium_balteatocumatile						CORTINARIUS_SUPHE
+phlegmacium_balteatum						CORTINARIUS_SUPHE
+phlegmacium_vulpinum						CORTINARIUS_SUPHE
+psilocybe_fimetaria						PSIKOAKTIF
+ramaria_pallida						GI
+ramaria_testaceoflava						GI
+russula_aquosa						GI
+russula_badia						GI
+russula_laccata						GI
+russula_nana						GI
+russula_olivacea						CIG_ZEHIRLI
+russula_persicina						GI
+russula_rhodopus						GI
+russula_versicolor						GI
+thaxterogaster_croceocoeruleus						CORTINARIUS_SUPHE
+thaxterogaster_multiformis						CORTINARIUS_SUPHE
+thaxterogaster_sphagnophilus						CORTINARIUS_SUPHE
+thaxterogaster_talus						CORTINARIUS_SUPHE
+thaxterogaster_turmalis						CORTINARIUS_SUPHE
+thaxterogaster_vibratilis						CORTINARIUS_SUPHE
+amanita_bisporigera						AMATOKSIN
+amanita_brunnescens						GI
+amanita_flavoconia						GI
+omphalotus_illudens						GI_AGIR
+psilocybe_serbica						PSIKOAKTIF
+russula_silvestris						GI
+turbinellus_floccosus						GI

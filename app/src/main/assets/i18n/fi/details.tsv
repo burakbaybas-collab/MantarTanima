@@ -1,0 +1,312 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	Katto oliivivihreä, kellertävän vihreä tai vaalea; hienoja säteilykuituisia§Valkoiset kilvet, jotka eivät liity varalle (vapaat)§Ylävarressa ripustunut valkoinen kalvoinen rengas§Valkoiseen volvaan kääritty lampun kaltainen pohja§Lehtipuiden, kuten tammen, puun ja kastannien alla.	Agaricus campestris|Agaricus the:n kilvet ovat vaaleanpunaisia, sitten suklaapunaisia; ei volvaa varren pohjassa§Russula virescens|Russula has ei sormusta eikä volvaa; Varsi särkyy kuin vaahto .§Amanita caesarea|Caesarin sienien terät ja varret ovat keltaisia.; Kuolinkapissa ne ovat valkoisia .	Hän pyörtyi nuorena.; Vanhenemisen myötä tuoksuu makealta, mädäntyneeltä perunalta.	Älä koskaan maista sitä.	Ei muutosta .	AMATOKSIN
+amanita_verna	Koko sieni on valkoinen (pää, kilvet, varsi)§Hedelmät valkoiset ja vapaat§Valkoinen kalvoinen rengas varressa (vanhoissa yksilöissä voi pudota)§Valkoinen volva varressa; Se voi jäädä maahan, joten kaivaa se ulos.§Keväällä ja varhaisena kesänä tammen alla	Agaricus campestris|Agaricus has vaaleanpunaiset kilvet, ei volvaa ja kasvaa niityillä§Calocybe gambosa|Pyhän Georgen sienellä ei ole sormusta eikä volvaa.; Kärpäset täynnä ja kermaisia; vahva jauhoinen haju§Leucoagaricus leucothites|Ei mitään volvaa.; Sormus liikkuu varressa.; enimmäkseen niityillä syksyllä	Hämärä, epämääräinen	Älä koskaan maista sitä.	Ei muutosta (ei keltaistu kaliumhydroksidin vaikutuksesta)	AMATOKSIN
+amanita_virosa	Täysin valkoinen; nuori, terävä, kello-muotoinen§Varren pinta on kuoriva, kuituinen§Repeä, epäsäännöllinen valkoinen rengas§Valkoinen volva varressa§Kuusen-, männin- ja puunpuut happamassa maaperässä	Agaricus arvensis|Hevosen sienellä on vaaleanpunaiset kilvet, ei volvaa ja se tuoksuu anikselta.§Agaricus silvicola|Kilvet muuttuvat valkoisista ruskeiksi, ei volvaa, haisee anikselta.	Halvaantunut, epämiellyttävä	Älä koskaan maista sitä.	Kappale muuttuu keltaiseksi kaliumhydroksidin vaikutuksesta.	AMATOKSIN
+amanita_muscaria	Punainen tai oranssi päällys, jossa on valkoisia syyliä (sateet voivat pestä ne pois)§Kuoret ja varsivalkoiset§Valkoinen rengas varressa§Valkoisten syylien renkaat	Amanita caesarea|Caesar's Mushroomilla on keltaiset kilvet ja varsi, koko valkoinen volva pohjalla eikä syyliä kannen päällä	Epäselvä	Älä koskaan maista sitä.	Ei muutosta .	PANTERIN
+amanita_pantherina	Pöly ruskea, valkoiset syyliä§Päällimmäismarginaalin säikeä§Valkoinen sormus varressa, ei raitoinen§Pallomainen varrenpohja, jonka yläpuolella on erottuva reunainen kaulakoru	Amanita rubescens|Punaistessa iho ja haavat muuttuvat vaaleanpunaisiksi .; Sormus on raitoinen.; syyliä on harmaata§Macrolepiota procera|Sateenvarjossa on käärmeennahkainen varsi, liikkuva rengas, eikä pohjassa ole volvaa	Repuun tuoksu .	Älä koskaan maista sitä.	Ei muutosta (ei punastu)	PANTERIN
+amanita_caesarea	Korko oranssi-punainen, ilman syyliä, raitoinen reunus§Kuoret ja varret keltaiset§Keltainen rengas varressa§Iso valkoinen volva pohjalla§Kesäkesä; tammen ja kastannien alla	Amanita muscaria|Valkoiset syyliä päällään, valkoiset kilvet ja varsi; myrkyllinen§Amanita phalloides|Samankaltainen munasoluvaiheessa; Valkoinen ja vihreä sisäpuolella, kun leikattu; kuolettava	Miellyttävää .	Vähän makeaa.	Ei muutosta .	
+amanita_rubescens	Koru vaaleanpunainen ruskea, harmaatavärisiä syyliä§Liha ja haavat muuttuvat vaaleanpunaisiksi .§Sormuksen yläpuoli§Pallomainen varrenpohja, epämääräinen volva	Amanita pantherina|Ei punastu, syyliä puhtaasti valkoista, rengas ei ole raitoinen; myrkyllinen	- Taju häviää.	Myrkyllinen raaka-aine; Se on pakko olla keitettyä.	Leikkaukset ja haavat muuttuvat vaaleanpunaisiksi .	
+amanita_proxima						PROXIMA
+agaricus_campestris	Valkoinen, silkkinen§Nuorena vaaleanpunainen, myöhemmin suklaapunainen§Hieno sormus varressa§Ei Volvaa tukikohdassa.§Niillä niityillä ja laitumilla	Amanita verna / virosa|Kilvet pysyvät aina valkoisina .; Volva pohjalla; kuolettava§Agaricus xanthodermus|Varren pohja muuttuu kromi keltaiseksi leikkauksessa, tuoksuu musteelta/fenolilta; myrkyllinen	Miellyttävää, sieniä	Vähän	Ei muutosta tai hieman vaaleanpunaista	
+agaricus_arvensis	Päällys valkoinen, keltainen kosketuksessa§Kilvet harmaapunaiset, myöhemmin tummanruskeat§Kaksinkertainen, hammaspyörän kaltainen rengas varressa§Anissin tuoksu	Agaricus xanthodermus|Varren pohja muuttuu kromi keltaiseksi, kun sitä leikataan.; myrkyllinen§Amanita virosa|Valkoiset kilvet, volva pohjalla; kuolettava	Anis / manteli	Miellyttävää .	Vähän keltainen kosketuksessa (lukuun ottamatta pohjaa)	
+agaricus_xanthodermus	Valkoinen päällys, keltaistuu välittömästi kosketuksessa§Varren pohja muuttuu kirkaskromi keltaiseksi, kun se leikataan.§Musteen tai fenolin haju	Agaricus arvensis|Anissin tuoksu; varren pohja ei ole keltainen, kun se leikataan	Muste, fenoli (vahvempi lämmitettäessä)	Älä koskaan maista sitä.	Varren pohja muuttuu kruuminkeltaiseksi	GI
+macrolepiota_procera	Suuri koru (10–30 cm) tumman keskushöyryn ja ruskeanväristen kuormien kanssa§Pitkä varsi, jossa on ruskea käärmeennahka§Paksu kaksoisrenka, jota voidaan siirtää varressa§Ei Volvaa tukikohdassa.	Lepiota brunneoincarnata|Pieni (2–5 cm), ei renkaita; kuolettava§Chlorophyllum molybdites|Vihreä sporien jälki, vanhat kilvet muuttuvat vihreiksi.; myrkyllinen§Amanita pantherina|Valkoiset syylät päällään, kiinnitetty rengas; myrkyllinen	Pähkinäinen	Pähkinäinen	Ei muutosta .	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	Pieni päällystys (2–5 cm), jossa on vaaleanpunaisen ruskeat kuoret§Ei selkeää sormusta varressa.; sen sijaan kuoremainen nauha.§Hedelmät valkoiset ja vapaat§Ei volvaa varressa§Rasvat, puistot, puutarhat ja metsän reunat	Macrolepiota procera|Sateenvarjo on erittäin suuri (10–30 cm), jossa on paksu liikkuva rengas ja käärmeennahka-malli varressa.§Marasmius oreades|Tytön sormuksilla ei ole suolaa, ne ovat pitkät ja jäykkä ja joustava varsi.	hedelmällinen, miellyttävä	Älä koskaan maista sitä.	Ei muutosta .	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	Päällys ruskea, kuin leivänkuori.§Porot kiljen sijasta.; Nuorena valkoinen, myöhemmin keltaisenvihreä§Paksu varsi, jonka yläpuolella on valkoinen verkko§Liha pysyy valkoisena, kun se leikataan.	Tylopilus felleus|Porot muuttuvat vaaleanpunaisiksi, varhainen ruskea verkko varressa; Erittäin katkera§Rubroboletus satanas|Punaiset huokoset, punainen verkko varressa, muuttuu siniseksi leikattaessa; myrkyllinen	Miellyttävää, sieniä	Hassua, suloista.	Ei muutosta .	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	Munakylki keltainen-oranssiväri§Paksuja, haarautuvia hartioita, jotka juoksevat varresta alas kiljen sijasta§Liha valkoinen, kuituinen, kiinteä§Aprikoosien tuoksu .§Maaperällä, tammen, puun tai männyn alla	Hygrophoropsis aurantiaca|Lisää oranssia .; ohuet, tiheät oikeat kilvet; Ei hajua, pehmeä liha.§Omphalotus olearius|Puussa tai juurissa ryhmissä; oikeat terävät kilvet; myrkyllinen§Cortinarius orellanus|Ruostumattomat oikeat kilvet; kuolettava	Puuviljely	Lievä, hieman pippurinen jälkikäteen	Ei muutosta .	
+craterellus_tubaeformis	Päällysruskea, ohut, keskellä painettu§Alhaalla ei ole kilpiä, vaan matalia harmaata keltaisia hartioita.§Varsi keltainen, ontto§Syksyllä; piikkikasvien keskellä	Cortinarius rubellus|Kuolettava .; Todellinen ruosteinen-oranssi kilvet, kiinteä varsi, tuoksuu rapsuksi	Halvaantunut, miellyttävä	Vähän	Ei muutosta .	
+omphalotus_olearius	Kirkas oranssiväri§Totta, terävät kilvet juoksevat varressa.§Oliivi- ja tammipuiden kaltaisten puiden juurissa tai puussa	Cantharellus cibarius|Paksuja hartioita kilpien sijasta; kasvaa yksin maaperällä; Aprikoosien tuoksu	Miellyttävä, epämääräinen	Älä koskaan maista sitä.	Ei muutosta .	GI_AGIR
+lactarius_deliciosus	Korkeus oranssi, tummat konsentriset vyöhykkeet§Haurujen ja appelsiinien maito virtaa, kun sitä leikataan§Leikkaukset ja haavat muuttuvat vihreiksi ajan myötä .§Pienet kuopat varressa§Kynän alla	Lactarius torminosus|Valkoinen maito; pitkä karvainen päällysmarginaali; rasvainen ja myrkyllinen§Lactarius sanguifluus|Viinipunainen maito; myös syötäviä§Paxillus involutus|Ei maitoa.; Kilvet muuttuvat ruskeiksi kosketuksesta.; voi olla kuolettava	Vähän hedelmällinen	Makea, hieman katkera	Maito ja haavat muuttuvat vihreiksi .	
+lactarius_sanguifluus	Korko oranssi-punainen heikkoilla vyöhykkeillä§Maito virtaa viinipunaisesta burgundista, kun se leikataan§Ajan myötä haavat muuttuvat vihreiksi .§Kynän alla, kriitillisessä maaperässä	Lactarius deliciosus|Karkki-oranssi-maito; myös syötäviä§Lactarius torminosus|Valkoinen maito, karvainen päällysmarginaali; myrkyllinen	Vähän hedelmällinen	Vähän	Maito ja haavat muuttuvat vihreiksi .	
+lactarius_torminosus						GI
+russula_virescens	Katto on vihreä, pinta on murrettu pieniksi laastareiksi (repeänyt)§Kilvet, kermavalkoiset, hauraat§Ei sormusta eikä volvaa .§Varsi on valkoinen.	Amanita phalloides|Sormus varressa ja volva pohjassa; katto sileä, ei halkeama; kuolettava	- Taju häviää.	Miellyttävää, hullua.	Ei muutosta .	
+russula_emetica						GI
+pleurotus_eryngii	Päällysruskea, lihava§Varret, jotka juoksevat varresta alaspäin§Maassa, kasvien juurilla, kuten Eryngium	Omphalotus olearius|oranssi, puussa ryhmissä; myrkyllinen	Miellyttävää .	Miellyttävää .	Ei muutosta .	
+armillaria_mellea	Päällys hunajapunainen, keskellä tummat kuoret§Suurissa ryhmissä puussa tai juurissa§Valkois-keltainen rengas varressa§Valkoinen sporijälki	Galerina marginata|Ruosteinenruskeat sporijäljet, yksittäiset tai pienryhmissä; kuolettava§Hypholoma fasciculare|Kvehtiläisen keltaiset, vihreät kilvet, hyvin katkerat; myrkyllinen	- Taju häviää.	Kärmeä raaka; Sen on oltava hyvin keitettyä.	Ei muutosta .	
+kuehneromyces_mutabilis	Kaksi sävyinen päällys: vaalea keskellä, tumma reunus (vedessä)§Varsi on tumma ja harmaa renkaan alapuolella .§Suurissa ryhmissä lehtikuituisten puiden varastoissa	Galerina marginata|Varsi, jossa on hopeapintaisia kuituja renkaan alapuolella, ei harmaa; kuolettava	Miellyttävää .	Vähän	Ei muutosta .	
+galerina_marginata	Pieni päällys (1–5 cm), hunajapunainen; kuivuessa häviää.§Hieno kalvoinen rengas varressa (häviää pian); hopeiset kuituja renkaan alapuolella§Ruosteinenruskea sporijälki§Kuolleesta puusta, pääasiassa simpukoista§Yksittäiset tai pienryhmissä	Kuehneromyces mutabilis|Alhaisemmat varret tummat ja suolaiset; suurissa ryhmissä lehtipuiden pinnalla§Armillaria mellea|Hedelmäsieni on valkoinen, tummankaltainen ja kasvaa suurissa ryhmissä	Lihainen haju	Älä koskaan maista sitä.	Ei muutosta .	AMATOKSIN
+hypholoma_fasciculare	Vesi-keltainen päällys§Kilvet vihreäkeltaiset, myöhemmin violetti-mustavat§Suuret puuhistot puussa	Armillaria mellea|Valkoiset itioiden jäljet, kuoriva pää, valkoiset kilvet§Kuehneromyces mutabilis|Kuoriva varsi, kaksitoninen päällys, lievä maku	- Taju häviää.	Erittäin katkera (ei maistu)	Ei muutosta .	GI
+morchella_esculenta	Päällinen on kuoppinen ja verkkoinen, kuin mehiläisvaahto.§Kun se leikataan pituussuunnassa, pää ja varsi muodostavat yhden ontelon§Päällys kiinnitetty varalle sen alareunassa§Kevät	Gyromitra esculenta|Kääpiö taitettiin kuin aivot .; sisäkammioitu; kuolettava§Verpa bohemica|Päällys kiinnitetään vain varren yläosaan ja roikkuu vapaana kuin hame; puuvillan kudoksella täytetty varsi	Halvaantunut, miellyttävä	Ei syöty raakana	Ei muutosta .	
+morchella_elata	Pimeä päällys, vertikaalisissa riveissä olevilla kuiluilla§Kun leikattu pituussuunnassa, yksi ontto sisällä§Kevät; Poltetut maaperät, piikkikasvien metsät	Gyromitra esculenta|Kääpiö taitettiin kuin aivot .; sisäkammioitu; kuolettava§Verpa bohemica|Päällys kiinnitetty vain varren yläosaan; puuvillan kudoksella täytetty varsi	Halvaantunut, miellyttävä	Ei syöty raakana	Ei muutosta .	
+gyromitra_esculenta	Kääpiö taitettuna kuin aivot, punasävyinen ruskea.§Kun se leikataan pituussuunnassa, päällys ja varsi ovat kammioituja ja sisäpuolella puuvillaa§Varsi lyhyt, paksu, valkoinen§Kevät; männyn alla, hiekkaisella maaperällä	Morchella esculenta|Morelissa päällys on kuin hunajavaahto .; leikattu pituussuunnassa, päällys ja varsi muodostavat yhden ontelon	- Taju häviää.	Älä koskaan maista sitä.	Ei muutosta .	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	Korkea ja sylinterinen, valkoinen, karvaiset kuoret§Kilpikonnat muuttuvat valkoisista vaaleanpunaisiksi ja liukenevat sitten mustaan musteeseen§Varsi on ontto, ohut renkaalla§Niität, tienvarret	Coprinopsis atramentaria|Harmaa hattu ilman kuoretta; myrkyllinen alkoholin kanssa	- Taju häviää.	Vähän	Kilvet tummuvat ja liukenevat musteeksi	
+coprinopsis_atramentaria	Päällys harmaa-ruskea, kananmuniainen tai kellon muotoinen, ilman kuoretta§Kilvet tummuvat ja liukenevat musteeksi§Risteyksinä, haudattujen puiden päällä	Coprinus comatus|Valkoinen, korkea hattu, harmaat kuoret; ei aiheuta ongelmia alkoholin kanssa	- Taju häviää.	Älä koskaan maista sitä.	Kilvet muuttuvat mustaksi musteeksi .	KOPRIN
+calocybe_gambosa	Valkoinen kermainen, lihava§Hedelmät hyvin tiheät, kermavalkoiset§Ei sormusta eikä volvaa .§Hedelmän (tuoreen taikinan) erottuva haju§Kevät; Rinteissä niittyjen ja metsän reunoilla	Inosperma erubescens|Kuituinen koru, joka punastuu ikääntymisen ja vaurioitumisen myötä; Kilvet muuttuvat ruskeiksi; voi olla kuolettava§Entoloma sinuatum|Kilvet muuttuvat vaaleanpunaisiksi.; aiheuttaa vakavaa myrkytystä§Amanita verna|Sormus varressa ja volva pohjassa; kuolettava	Ruokaa (tuoretta taikaa)	Lihainen	Ei muutosta .	
+clitocybe_dealbata	Pieni hattu, jossa on valkoinen jauhoinen pinnoite§Kilpikonnat tiheästi, hieman juoksevat varresta alas§Puutarhoilla, kulmilla	Marasmius oreades|Etäiset, paksut kilvet; kova, joustava varsi	Lihainen haju	Älä koskaan maista sitä.	Ei muutosta .	MUSKARIN
+tricholoma_equestre	Päällys keltaisvihreä, keskipisteessä ruskeat kuoret§Kilpikonnat kirkkaan rikki keltaiset§Hiekkaiset männymetsät	Tricholoma sulphureum|Täysin rikki keltainen, haisee hiilikaasulta.; myrkyllinen	Lihainen haju	Älä koskaan maista sitä.	Ei muutosta .	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	Päällys harmaa-kermainen, lihava, suuri§Kilvet ensin keltaiset, sitten vaaleanpunaiset§Ruusuinen sporijälki§Lihainen haju	Calocybe gambosa|Kilvet pysyvät valkoisina, valkoiset itiöt; ilmestyy keväällä	Ruokaa (tuoretta taikaa)	Älä koskaan maista sitä.	Ei muutosta .	GI_AGIR
+inosperma_erubescens	Kaappi kooninen, radiaalisesti kuituinen, marginaalien jakautuminen§Punaistuu iän myötä ja vaurioituneena§Kilvet muuttuvat ruskeiksi§Kevätkesä; Puun ja kalkkunan alla	Calocybe gambosa|Päällys sileä, ei punastu, kilpiä valkoinen kermainen, jauhoinen tuoksu	hedelmällinen	Älä koskaan maista sitä.	Liha ja haavat punaistuvat .	MUSKARIN
+cortinarius_orellanus	Korkea oranssi-rustikkainen, kuiva, hiukan turkikas§Paksu, kaukainen, ruosteinen oranssi§Varressa on hämähäkinverkkoa muistuttavan verhouksen (cortinan) jälkiä§Ruosteinenruskea sporijälki§Puun ja puun alla	Cantharellus cibarius|Chanterellellä ei ole oikeita kilpiä .; sen varret juoksevat alas varresta ja tuoksuu aprikooseilta	Repuun tuoksu .	Älä koskaan maista sitä.	Ei muutosta .	ORELLANIN
+cortinarius_rubellus	Päällys oranssi-ruskea, keskellä terävä törmäys§Hillot ruosteinen oranssi§keltaiset nauhat varressa§Suonikasvien metsässä, mehuisissa kosteissa paikoissa	Craterellus tubaeformis|Talvihanterelilla on haarojen sijasta matalat, haarautuneet harjat; tyhjä harmaa-keltainen varsi	Repuun tuoksu .	Älä koskaan maista sitä.	Ei muutosta .	ORELLANIN
+paxillus_involutus	Pääomamarginaali kiertävä ja karvainen§Kilvet juoksevat varresta alas ja kuoriutuvat helposti§Se muuttuu ruskeaksi kosketuksesta.§Ei maitoa.; ei sormusta varressa	Lactarius deliciosus|Saffronin maitopäähän leikattaessa lähtee oranssia maitoa, joka muuttuu myöhemmin vihreäksi; Paxillus has ei maitoa	Hämmästyttävä	Älä koskaan maista sitä.	Kilvet ja liha muuttuvat tummanruskeiksi kosketuksesta	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	Pieni hattu, vaaleanruskea tai kermavaalea, keskellä iskuva§Kaukana olevat ja paksut kilvet§Varsi on ohut, kova ja joustava; ei hajoa, kun sitä väännetään§Rinteissä nurmikolla	Clitocybe dealbata|Valkoinen, jauheinen hattu; tiheät kilvet, jotka juoksevat hiukan varresta.; sisältää muskarinia§Lepiota brunneoincarnata|Kuorrutettu päällystys, varsi kuorrutetuilla nauhoilla; kuolettava	Kärmeä mantele / tuoretta sahaöljyä	Miellyttävää .	Ei muutosta .	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	Koru ruskea, ohut ja aaltoinen§Alapuolella oranssinpunainen, melkein sileä tai hieman ryppyinen§Varsi kirkkaan oranssi-keltainen, ontto§Väsymäiset, mykkäiset piikkikasvien metsät	Cortinarius rubellus|Kuolettava .; Todellinen ruosteinen-oranssi kilvet, kiinteä varsi, tuoksuu rapsuksi	hedelmällinen	Vähän	Ei muutosta .	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	Päällys satulakuvainen, 2–3loopalla varustettu, ruskea§Varsi on ontto, jossa on onttoja§Syksyllä; Mädäntynyt puu ja simpukkapuut	Morchella|Morel ilmestyy keväällä .; Sen koru on kuin hunajavaahto.	- Taju häviää.	Älä koskaan maista sitä.	Ei muutosta .	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	Pieni päällystys (2–4 cm) pienillä vaaleanpunais-ruskeilla kuiluilla§Ei sormusta .; kuorinen varsi§Hedelmät valkoiset, vapaat§Puutarhat ja metsän reunat	Marasmius oreades|Hämähäkin sormuksen sieniä ei ole, sillä ei ole kuoretta, vaan kaukaiset paksut kilvet ja luja, joustava varsi.	hedelmällinen	Älä koskaan maista sitä.	Ei muutosta .	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	Kappale oranssi, vyöhykkeellä§Aluksi maitooranssi, muutaman minuutin kuluttua viinipunainen§Haava muuttuu vihreäksi.§Kynän alla	Lactarius torminosus|Valkoinen maito, karvainen päällysmarginaali; myrkyllinen	- Taju häviää.	Vähän	Maito muuttuu oranssista punaiseksi, haavat vihreiksi.	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Pieni päällystys (1–4 cm) kastanjeenruskeilla kuiluilla§Varren pohja ruskealla kuorella, ei renkaita§Hedelmät valkoiset, ikääntymisen myötä keltaiset§Lehtijätteen joukossa	Lepiota cristata|Vielä myrkyllisempi.; punais-ruskeat suolakuoret valkoisella päällisellä, renkaalla ja kirkas tuoksu	Vähän hedelmällinen	Älä koskaan maista sitä.	Ei muutosta .	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	Pieni valkoinen hattu, jossa on sormuksen kaltaisia jauhoisia tahreja kuivumisen myötä§Kilpikonnat tiheästi, hieman juoksevat varresta alas§Rasvoilla, usein yhdessä keiju-sormuksen kanssa	Marasmius oreades|Etäiset, paksut kilvet; kova, joustava varsi	Lihainen haju	Älä koskaan maista sitä.	Ei muutosta .	MUSKARIN
+aureonarius_limonius						CORTINARIUS_SUPHE
+calonarius_citrinus						CORTINARIUS_SUPHE
+calonarius_cupreorufus						CORTINARIUS_SUPHE
+calonarius_elegantissimus						CORTINARIUS_SUPHE
+calonarius_odorifer						CORTINARIUS_SUPHE
+clitocybe_barbularum						MUSKARIN
+clitocybe_phaeophthalma						MUSKARIN
+cortinarius_acutus						CORTINARIUS_SUPHE
+cortinarius_armeniacus						CORTINARIUS_SUPHE
+cortinarius_caninus						CORTINARIUS_SUPHE
+cortinarius_elatior						CORTINARIUS_SUPHE
+cortinarius_gentilis						CORTINARIUS_SUPHE
+cortinarius_laniger						CORTINARIUS_SUPHE
+cortinarius_lucorum						CORTINARIUS_SUPHE
+cortinarius_purpureus						CORTINARIUS_SUPHE
+cortinarius_quarciticus						CORTINARIUS_SUPHE
+cortinarius_raphanoides						CORTINARIUS_SUPHE
+cortinarius_salor						CORTINARIUS_SUPHE
+cortinarius_saturninus						CORTINARIUS_SUPHE
+cortinarius_spilomeus						CORTINARIUS_SUPHE
+cortinarius_umbrinolens						CORTINARIUS_SUPHE
+cortinarius_variecolor						CORTINARIUS_SUPHE
+cortinarius_venetus						CORTINARIUS_SUPHE
+entocybe_nitida						GI
+entoloma_araneosum						GI
+entoloma_atrocoeruleum						GI
+entoloma_exile						GI
+entoloma_griseocyaneum						GI
+entoloma_infula						GI
+entoloma_jubatum						GI
+entoloma_pleopodium						GI
+entoloma_porphyrophaeum						GI
+galerina_sideroides						AMATOKSIN_SUPHE
+galerina_uncialis						AMATOKSIN_SUPHE
+inocybe_lanuginosa						MUSKARIN
+lactarius_repraesentaneus						GI
+lactarius_trivialis						GI
+lepiota_brunneolilacea						AMATOKSIN
+lepiota_felina						AMATOKSIN_SUPHE
+panaeolus_fimicola						PSIKOAKTIF
+phlegmacium_balteatocumatile						CORTINARIUS_SUPHE
+phlegmacium_balteatum						CORTINARIUS_SUPHE
+phlegmacium_vulpinum						CORTINARIUS_SUPHE
+psilocybe_fimetaria						PSIKOAKTIF
+ramaria_pallida						GI
+ramaria_testaceoflava						GI
+russula_aquosa						GI
+russula_badia						GI
+russula_laccata						GI
+russula_nana						GI
+russula_olivacea						CIG_ZEHIRLI
+russula_persicina						GI
+russula_rhodopus						GI
+russula_versicolor						GI
+thaxterogaster_croceocoeruleus						CORTINARIUS_SUPHE
+thaxterogaster_multiformis						CORTINARIUS_SUPHE
+thaxterogaster_sphagnophilus						CORTINARIUS_SUPHE
+thaxterogaster_talus						CORTINARIUS_SUPHE
+thaxterogaster_turmalis						CORTINARIUS_SUPHE
+thaxterogaster_vibratilis						CORTINARIUS_SUPHE
+amanita_bisporigera						AMATOKSIN
+amanita_brunnescens						GI
+amanita_flavoconia						GI
+omphalotus_illudens						GI_AGIR
+psilocybe_serbica						PSIKOAKTIF
+russula_silvestris						GI
+turbinellus_floccosus						GI

@@ -1,0 +1,312 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	Takaró olívazöld, sárgászöld vagy halványzöld; finom radiálisan rostos§Fehér kagylók, a szárhoz nem kötve (szabad)§Felső szárán lógó fehér membrános gyűrű§Golyó alakú, fehér volvával beburkolt§A leveses fák alatt, mint például a tölgy, a füve és a kastány.	Agaricus campestris|Agaricus the-ben a gerincek rózsaszínek, majd csokoládésbarnaak; nincs volva a szár alján§Russula virescens|Russula has gyűrű és volva nélkül; A szár tör, mint a kréta.§Amanita caesarea|A császárgombában a gerincek és a szár sárga.; A halotti sapkában fehérek.	Kicsi korában elájult.; Édes, rothadt burgonya illata az életkorral.	Soha ne kóstold meg.	Semmi változás.	AMATOKSIN
+amanita_verna	Az egész gomba fehér (fej, gerinc, szár)§Fehér és szabad csontok§Fehér, membrános gyűrű a száron (régi példányok esetében le is eshet)§Fehér volva a szár alján; Lehet, hogy a talajban marad, úgyhogy ásd ki.§Tavasz és kora nyár, tölgyfa alatt	Agaricus campestris|Agaricus has rózsaszín-barna csípő, volva nélkül, füveken növekszik§Calocybe gambosa|A Szent György gombának nincs gyűrűje és volvája.; Tömeges gerincek és krém; erős, lisztös szag§Leucoagaricus leucothites|Nincs volva.; A gyűrű a szár mentén mozog.; leginkább ősszel a réteken	Halvány, homályos	Soha ne kóstold meg.	Nincs változás (a kálium-hidroxidnál nem sárgává válik)	AMATOKSIN
+amanita_virosa	Teljesen fehér; fiatal sapka hegyes, harang alakú§A szár felszíne pikkelyes, rostos§Törött, szabálytalan fehér gyűrű§Fehér volva a szár alján§Fű-, fenyő- és tölgyfák savas talajon	Agaricus arvensis|A lógombának rózsaszínbarna szaknyái vannak, nincs volva, és anisz illata van.§Agaricus silvicola|A gerincek fehérről barnavá válnak, nincs volva, anisz illata van.	Halvány, kellemetlen	Soha ne kóstold meg.	A kapu sárgává válik a kálium-hidroxid miatt.	AMATOKSIN
+amanita_muscaria	Vörös vagy narancssárga csukló fehér szemölcsökkel (az eső elmoshatja őket)§Szaglás és szárfehér§Fehér gyűrű a száron§Gombás szár alapja fehér szemölcsök gyűrűjével	Amanita caesarea|A császárgomba sárga gerincekkel és szárral rendelkezik, az alján egy teljes fehér volva, és nincs szemölcs a sapkáján.	Nem világos	Soha ne kóstold meg.	Semmi változás.	PANTERIN
+amanita_pantherina	Fekete csukló fehér szemölcsökkel§A felső határ csíkos§Fehér gyűrű a száron, nem csíkos§Gombás szár alapja, amely tetején egy különös gerincű nyakörv található	Amanita rubescens|A vörösben a hús és a sebek rózsaszínűvé válnak.; A gyűrű csíkos.; a szemölcsök szürke színűek§Macrolepiota procera|Az esernyőnek kígyóbőr alakú szárja van, mozgó gyűrűje és nincs volva az alján	A rózsa illata.	Soha ne kóstold meg.	Nem változik (nem pirul)	PANTERIN
+amanita_caesarea	Takaró narancssárga-vörös, szemölcsök nélkül, csíkos határ§Gyöngy és szár sárga§Sárga gyűrű a száron§Nagy fehér volva az alján.§Nyár ősz; tölgy és kastány alatt	Amanita muscaria|Fehér szemölcsök a csuklóban, fehér gerincekben és szárban; mérgező§Amanita phalloides|Hasonló a tojásfázisban; fehér és zöldes belsejében, ha vágják; halálos	Kellemes.	Kicsit édes.	Semmi változás.	
+amanita_rubescens	rózsaszínbarna, szürkék szemölcsökkel§A hús és a sebek rózsaszínűvé válnak.§A gyűrűs csík felső oldala§Golyó alakú szár, homályos volva	Amanita pantherina|Nem piros, szemölcsök tiszta fehér, gyűrű nem csíkos; mérgező	Elájult.	Mérgező nyers; Főzni kell.	A vágások és sebek rózsaszínűek.	
+amanita_proxima						PROXIMA
+agaricus_campestris	Takaró fehér, selymes§Fiatal korában rózsaszín, később csokoládésbarna.§Sovány gyűrű a száron§Nincs volva az alapon.§A gyepen és a legelőkön	Amanita verna / virosa|A kagylók mindig fehérek maradnak.; volva az alapon; halálos§Agaricus xanthodermus|A szár alapja a vágás során króm sárgává válik, tintát / fenolt szagol.; mérgező	Kellemes, gombás.	Kicsit	Nincs változás vagy enyhén rózsaszín	
+agaricus_arvensis	A csukló fehér, sárgás, ha megérintjük.§Szürke rózsaszín, később sötétbarna csontok§Kettős, fogkerék alakú gyűrű a száron§Anisz illata.	Agaricus xanthodermus|A szár alapja a vágás során sárgává válik, tintaszag.; mérgező§Amanita virosa|Fehér csípő, volva az alján; halálos	Anisz / mandula	Kellemes.	Kicsit sárgás, ha megérintjük (kivéve az alapot)	
+agaricus_xanthodermus	Fehér csukló, érintésekor azonnal sárgás.§A szár alapja fényes króm sárgává válik, ha levágják.§Tinta- vagy fenolszag	Agaricus arvensis|Anisz illata; a szár alapja nem sárgává válik a vágás során	Tinta, fenol (megmelegítve erősebb)	Soha ne kóstold meg.	A szár alapja króm sárgává válik.	GI
+macrolepiota_procera	Nagy csukló (10–30 cm) sötét középső dugóval és barna pikkelyekkel§Hosszú szár, barna kígyóbőr alakú§vastag kettős gyűrű, amelyet a szár mentén mozgatni lehet§Nincs volva az alapon.	Lepiota brunneoincarnata|Kis (2–5 cm), gyűrű nélküli; halálos§Chlorophyllum molybdites|Zöldsárga spóraminták, a régi gerincek zöldsárgássá válnak.; mérgező§Amanita pantherina|Bolygós gerincű nyakörv az alján, fehér szemölcsök a sapkán, rögzített gyűrű; mérgező	Fekete	Fekete	Semmi változás.	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	Kis csukló (2–5 cm) rózsaszínbarna pikkelyekkel borítva§Nincs egyértelmű gyűrű a száron.; helyette egy pikkelyes sáv.§Fehér és szabad csontok§Nincs volva a szár alapján.§Mezőültetvények, parkok, kertek és erdőhatárok	Macrolepiota procera|Az esernyő nagyon nagy (10–30 cm), vastag mozgó gyűrűvel és kígyóbőr mintával a száron.§Marasmius oreades|A tündér gyűrűs gombának nincs pikkelye, távoli gerincje és kemény, rugalmas szárja van.	Gyümölcsös, kellemes	Soha ne kóstold meg.	Semmi változás.	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	A sapka barna, mint egy kenyérréteg.§Pórák a gerincek helyett.; fiatalkorában fehér, később sárga-zöld§Sűrű szár, tetején fehér hálózattal§A hús fehér marad, ha levágják.	Tylopilus felleus|A pórusok rózsaszínré válnak, sötétbarna hálózattal a száron; nagyon keserű§Rubroboletus satanas|Vörös pórusok, piros háló a száron, kék lesz, ha levágják; mérgező	Kellemes, gombás.	Édes, édes.	Semmi változás.	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	A tojássárga sárga-narancs színű§Sűrű, kétoldalú gerincek folynak le a száron, nem pedig a csípőn§Húsfehér, rostos, szilárd§Aprikók illata.§Szárazföldön, tölgy, füves vagy fenyő alatt	Hygrophoropsis aurantiaca|Több narancssárga.; vékony, zsúfolt igazi gerincek; Semmilyen szag, puha hús.§Omphalotus olearius|A fa vagy a gyökeren csoportosulva; igazi éles gerincek; mérgező§Cortinarius orellanus|Vörös színű, igazi gerincek; halálos	Édesmarha	Könnyű, utána kissé borsos.	Semmi változás.	
+craterellus_tubaeformis	Takaróbarna, vékony, lemerült középsővel§Az alján nem csontok, hanem sekély, szürke-sárga gerincek vannak.§A szár sárga, üreges§Ősz; a zsíros fák között.	Cortinarius rubellus|Halálos.; Igazi rozsdás narancssárga szár, szilárd szár, rágcsáló illata.	Halvány, kellemes.	Kicsit	Semmi változás.	
+omphalotus_olearius	Világos narancssárga§Igaz, éles gerincek futnak le a szárról.§A gyökereken vagy a fák, például az olajbogyó és a tölgyfa fáján lévő csoportokban	Cantharellus cibarius|Sűrű gerincek a gerinc helyett; Egyedül növekszik a talajon.; abrikószagok	Kellemes, homályos.	Soha ne kóstold meg.	Semmi változás.	GI_AGIR
+lactarius_deliciosus	Fekete narancssárga, sötét koncentrikus zónákkal§A sárgarépás-narancsos tej a vágás során áramlik§A vágások és a sebek zöldre változnak az idő múlásával.§Kis gödrök a száron§A fenyő alatt.	Lactarius torminosus|Fehér tej; hosszú szőrös burkolat; keserű és mérgező§Lactarius sanguifluus|Bor-vörös tej; Szintén ehető§Paxillus involutus|Nincs tej.; Az erszények barnavá válnak, ha megérintjük őket.; halálos is lehet.	Kicsit gyümölcsös	Édes, kissé keserű	A tej és a sebek zöldek lesznek.	
+lactarius_sanguifluus	Takaró narancssárga-rózsaszín halvány zónákkal§Borpiros és burgundiai színű tej áramlik a vágás során§Az idő múlásával a sebek zöldnek tűnnek.§A fenyő alatt, a krédes talajon.	Lactarius deliciosus|Mogyoró-narancs tej; Szintén ehető§Lactarius torminosus|Fehér tej, szőrös burkolat; mérgező	Kicsit gyümölcsös	Kicsit	A tej és a sebek zöldek lesznek.	
+lactarius_torminosus						GI
+russula_virescens	Zöld borító, a felület apró foltokra törve (repedt)§Gyöngyszem, krémfehér, törékeny§Sem gyűrű, sem volva.§Fehér a szár, mint a kréta.	Amanita phalloides|Gyűrű a száron és volva az alján; csukló sima, nem repedt; halálos	Elájult.	Kellemes, őrült.	Semmi változás.	
+russula_emetica						GI
+pleurotus_eryngii	Takaróbarna, húsos§A szár mentén folyó gerincek§A földön, olyan növények gyökerein, mint az Eryngium.	Omphalotus olearius|Narancssárga, facsarókban; mérgező	Kellemes.	Kellemes.	Semmi változás.	
+armillaria_mellea	A csukló mézes sárga, sötét pikkelyekkel a közepén§Nagy csoportokban a fa vagy a gyökereken§Fehér-sárga gyűrű a száron§Fehér spóramutató	Galerina marginata|Rózsdásbarna spóramutató, egyedülálló vagy kis csoportokban; halálos§Hypholoma fasciculare|kénsárga, zöldegbolya, nagyon keserű; mérgező	Elájult.	Sárga nyers; jól kell főzni.	Semmi változás.	
+kuehneromyces_mutabilis	Kétszínű sapka: halvány középső, sötét határ (nedves állapotban)§A szár sötét és pikkelyes a gyűrű alatt.§Nagy csúcsokban a leveses fák törzsén.	Galerina marginata|Aranyszínű szálú szár a gyűrű alatt, nem pikkelyes; halálos	Kellemes.	Kicsit	Semmi változás.	
+galerina_marginata	Kis csukló (1–5 cm), mézesbarna; Elhalványul, ahogy kiszárad.§vékony membrános gyűrű a száron (hamarosan elveszett); Ezüstszínű szál a gyűrű alatt§rozsdásbarna spóramutató§Halott fa, többnyire ínyfélék§Egyedül vagy kis csoportokban	Kuehneromyces mutabilis|Az alsó szár sötét és pikkelyes; nagy csúcsokban a leveses fákon§Armillaria mellea|A mézgombának fehér spórás nyomja van, sötétbőrű burkolata, és nagy csoportokban nő	Pörgős szag.	Soha ne kóstold meg.	Semmi változás.	AMATOKSIN
+hypholoma_fasciculare	kénsárga burkolat§Zöldsárga, később lila-fekete csontok§Nagy csoportok a fákon	Armillaria mellea|Fehér spóramutató, pikkelyes burkolat, fehéres fényes gerincek§Kuehneromyces mutabilis|Húzó szár, kétszínes csukló, enyhe íze	Elájult.	Nagyon keserű (nem ízletes)	Semmi változás.	GI
+morchella_esculenta	A csuklója lyukas és hálószerű, mint egy méhfészek.§Ha hosszantilag vágják, a csukló és a szár egy üreget alkot§A csukló az alsó szélén a szárhoz van csatlakoztatva§Tavasz	Gyromitra esculenta|A sapka összehajtva, mint egy agy.; belsejében tárolt; halálos§Verpa bohemica|A csukló csak a szár tetejére van rögzítve, szabadon lóg, mint egy szoknya; Csonttartalommal töltött szár	Halvány, kellemes.	Nem nyersen ehető	Semmi változás.	
+morchella_elata	Fekete csukló, függőleges sorokban lyukakkal§Ha hosszantilag vágják, egy üreg van a belsejében.§Tavasz; égett talaj, ínyvesfák	Gyromitra esculenta|A sapka összehajtva, mint egy agy.; belsejében tárolt; halálos§Verpa bohemica|Csak a szár tetejére rögzített fedél; Csonttartalommal töltött szár	Halvány, kellemes.	Nem nyersen ehető	Semmi változás.	
+gyromitra_esculenta	A sapka összehajtva, mint egy agy, vörösbarna.§Ha hosszantilag vágják, a csuklót és a szárat kamrával, a belsejét pedig vatta színűvel látják el§A szár rövid, vastag, fehéres§Tavasz; fenyő alatt, homokos talajon	Morchella esculenta|A morelben a sapka olyan, mint egy méhfű.; hosszairányban vágva, a fedél és a szár egy üreget alkot	Elájult.	Soha ne kóstold meg.	Semmi változás.	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	Magas, henger alakú, fehér, hajszálos pikkelyekkel§A gerincek fehérről rózsaszínre változnak, majd fekete tintává oldódnak§A szár üreges, vékony gyűrűvel§Pázsitok, út menti területek	Coprinopsis atramentaria|Szürke sapka, pikkelytelen; alkoholmérgező	Elájult.	Kicsit	A gerincek feketévé válnak és tintává oldódnak.	
+coprinopsis_atramentaria	Takaró szürke-barna, tojás- vagy harang alakú, pikkelyes§A gerincek feketévé válnak és tintává oldódnak.§Csordákban, eltemetett fákon.	Coprinus comatus|Fehér, magas sapka szőrös pikkelyekkel; nem okoz problémát az alkohollal	Elájult.	Soha ne kóstold meg.	A kagylók fekete tintává válnak.	KOPRIN
+calocybe_gambosa	Takarófehér krém, húsos§Nagyon zsúfolt kagylók, krémfehér§Sem gyűrű, sem volva.§A liszt (friss tészta) határozott illata§Tavasz; a gyepen és az erdő szélén lévő gyűrűkben	Inosperma erubescens|Rákos burkolat, amely az életkor és a sérülés során pirosodik; A kagylók barnavá válnak.; halálos is lehet.§Entoloma sinuatum|A gerincek rózsaszínré válnak, a spórák piros színűek.; súlyos mérgezést okoz§Amanita verna|Gyűrű a száron és volva az alján; halálos	Étel (friss tészta)	Süteményes	Semmi változás.	
+clitocybe_dealbata	Kicsi sapka fehér, lisztes réteggel§A csontok zsúfoltak, enyhén folynak le a szárról.§A gyepeken, a gyűrűkben	Marasmius oreades|Távoli, vastag gerincek; kemény, rugalmas szár	Pörgős szag.	Soha ne kóstold meg.	Semmi változás.	MUSKARIN
+tricholoma_equestre	Sárga-zöld színű burkolat a közepén§Gyöngyök fényes kénsárga§Homokos fenyőerdők	Tricholoma sulphureum|Teljesen ként sárga, széngáz illata van.; mérgező	Pörgős szag.	Soha ne kóstold meg.	Semmi változás.	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	Takaró szürke-krém, húsos, nagy§Először sárgás, aztán rózsaszín.§Rózsaszín spóramutató§Pörgős szag.	Calocybe gambosa|A kagylók fehérek maradnak, a spórák fehérek.; tavasszal jelenik meg.	Étel (friss tészta)	Soha ne kóstold meg.	Semmi változás.	GI_AGIR
+inosperma_erubescens	Főzete kónium alakú, radiálisan szálos, határhasadékos§Vörösszik az életkorral és a sérüléssel együtt§A kagylók barnavá válnak.§Tavasz-nyár; a tölgy és a mész alatt	Calocybe gambosa|A csukló sima, nem vörösedik, a kagylói fehér, krémes, lisztös illatúak	Gyümölcsös	Soha ne kóstold meg.	A hús és a sebek pirosodnak.	MUSKARIN
+cortinarius_orellanus	Takaró narancssárga vagy rozsdás színű, száraz, finom pelenkás§vastag, távoli, rozsdás narancssárga gerincek§Egy pókhálós fátyol (cortina) nyomai a száron§rozsdásbarna spóramutató§A tölgy és a tölgyfa alatt	Cantharellus cibarius|A Chanterelle-nek nincsenek igazi gerincjei.; vastag gerincek húzódnak le a szárról, és aprikós illata van.	A rózsa illata.	Soha ne kóstold meg.	Semmi változás.	ORELLANIN
+cortinarius_rubellus	A csukló narancssárga színű, a középső hegyes dugóval§Rózsdás narancssárga kagyló§sárgás sávok a száron§Hűvöserdőkben, mohás, nedves helyeken	Craterellus tubaeformis|A téli chanterelle-nek sekély, csavargó gerincei vannak a gerincek helyett; üreges szürke-sárga szár	A rózsa illata.	Soha ne kóstold meg.	Semmi változás.	ORELLANIN
+paxillus_involutus	A felső határ mértéke beborított és szőrös§A gerincek a szár mentén folynak, és könnyen letépődnek.§A koponyák barnavá válnak, ha megérintjük őket.§Nincs tej.; Nincs gyűrű a száron.	Lactarius deliciosus|A szafrán tejsapka vágásakor narancssárga tejet bocsát ki, amely később zöldre változik; Paxillus has tej nélkül	Szürke	Soha ne kóstold meg.	A gerincek és a hús sötétbarnává válnak, ha megérintjük őket.	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	Kicsi sapka, világosbarna vagy krémszínű, középső dugóval§Távoli és vastag kagylók§A szár vékony, kemény és rugalmas; nem törik meg, ha elforgatják.§A körökben, a gyepen.	Clitocybe dealbata|Fehér, zsírtartalmú sapka; zsúfolt gerincek, amelyek enyhén futnak le a szárról.; muszkarint tartalmaz§Lepiota brunneoincarnata|Szépszínű burkolat, szár, pikkelyes sávokkal; halálos	Sárga mandula / friss fűrészfa	Kellemes.	Semmi változás.	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	Takaróbarna, vékony, hullámhosszú§Alsó oldala narancssárga, rózsaszín, szinte sima vagy enyhén ráncos§A szár fényes narancssárga, üreges§Nedves, mohás ínyfafa	Cortinarius rubellus|Halálos.; Igazi rozsdás narancssárga szár, szilárd szár, rágcsáló illata.	Gyümölcsös	Kicsit	Semmi változás.	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	Takaró alakú, 2–3 lobos, barna§A szár üreges, üregekkel teli§Ősz; rothadt fa és ínyvesfa	Morchella|A morel tavasszal jelenik meg.; A csuklója olyan, mint egy méhszál.	Elájult.	Soha ne kóstold meg.	Semmi változás.	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	Kis sapka (2–4 cm) kis rózsaszínbarna pikkelyekkel§Nincs gyűrű.; pikkelyes szár§Fehér, szabad csípő§Mezőültetvények és erdőhatárok	Marasmius oreades|A tündér gyűrűs gombának nincs pikkelye, távoli vastag csontjai vannak, és kemény, rugalmas szárja van.	Gyümölcsös	Soha ne kóstold meg.	Semmi változás.	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	Kapcsolt narancssárga, zónázott§Kezdetben tej narancssárga, néhány percen belül borvörös lesz§Zöldek a sebek.§A fenyő alatt.	Lactarius torminosus|Fehér tej, szőrös burkolat; mérgező	Elájult.	Kicsit	A tej narancssárga, a sebek zöld.	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	Kicsi sapka (1–4 cm) kasztánszürke pikkelyekkel§A szár alapja barna pikkelyekkel, gyűrű nélkül§Fehér, az életkorral együtt sárgás kagylók§A levélhulladék között	Lepiota cristata|Még mérgezőbb.; vörösbarna pikkelyek fehér sapkával, gyűrűvel és keserű szaggal	Kicsit gyümölcsös	Soha ne kóstold meg.	Semmi változás.	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	Kicsi fehér színű sapka gyűrű alakú lisztes foltokkal, amint kiszárad§A csontok zsúfoltak, enyhén folynak le a szárról.§A gyepeken, gyakran együtt a tündérgyűrűs champignonnal	Marasmius oreades|Távoli, vastag gerincek; kemény, rugalmas szár	Pörgős szag.	Soha ne kóstold meg.	Semmi változás.	MUSKARIN
+aureonarius_limonius						CORTINARIUS_SUPHE
+calonarius_citrinus						CORTINARIUS_SUPHE
+calonarius_cupreorufus						CORTINARIUS_SUPHE
+calonarius_elegantissimus						CORTINARIUS_SUPHE
+calonarius_odorifer						CORTINARIUS_SUPHE
+clitocybe_barbularum						MUSKARIN
+clitocybe_phaeophthalma						MUSKARIN
+cortinarius_acutus						CORTINARIUS_SUPHE
+cortinarius_armeniacus						CORTINARIUS_SUPHE
+cortinarius_caninus						CORTINARIUS_SUPHE
+cortinarius_elatior						CORTINARIUS_SUPHE
+cortinarius_gentilis						CORTINARIUS_SUPHE
+cortinarius_laniger						CORTINARIUS_SUPHE
+cortinarius_lucorum						CORTINARIUS_SUPHE
+cortinarius_purpureus						CORTINARIUS_SUPHE
+cortinarius_quarciticus						CORTINARIUS_SUPHE
+cortinarius_raphanoides						CORTINARIUS_SUPHE
+cortinarius_salor						CORTINARIUS_SUPHE
+cortinarius_saturninus						CORTINARIUS_SUPHE
+cortinarius_spilomeus						CORTINARIUS_SUPHE
+cortinarius_umbrinolens						CORTINARIUS_SUPHE
+cortinarius_variecolor						CORTINARIUS_SUPHE
+cortinarius_venetus						CORTINARIUS_SUPHE
+entocybe_nitida						GI
+entoloma_araneosum						GI
+entoloma_atrocoeruleum						GI
+entoloma_exile						GI
+entoloma_griseocyaneum						GI
+entoloma_infula						GI
+entoloma_jubatum						GI
+entoloma_pleopodium						GI
+entoloma_porphyrophaeum						GI
+galerina_sideroides						AMATOKSIN_SUPHE
+galerina_uncialis						AMATOKSIN_SUPHE
+inocybe_lanuginosa						MUSKARIN
+lactarius_repraesentaneus						GI
+lactarius_trivialis						GI
+lepiota_brunneolilacea						AMATOKSIN
+lepiota_felina						AMATOKSIN_SUPHE
+panaeolus_fimicola						PSIKOAKTIF
+phlegmacium_balteatocumatile						CORTINARIUS_SUPHE
+phlegmacium_balteatum						CORTINARIUS_SUPHE
+phlegmacium_vulpinum						CORTINARIUS_SUPHE
+psilocybe_fimetaria						PSIKOAKTIF
+ramaria_pallida						GI
+ramaria_testaceoflava						GI
+russula_aquosa						GI
+russula_badia						GI
+russula_laccata						GI
+russula_nana						GI
+russula_olivacea						CIG_ZEHIRLI
+russula_persicina						GI
+russula_rhodopus						GI
+russula_versicolor						GI
+thaxterogaster_croceocoeruleus						CORTINARIUS_SUPHE
+thaxterogaster_multiformis						CORTINARIUS_SUPHE
+thaxterogaster_sphagnophilus						CORTINARIUS_SUPHE
+thaxterogaster_talus						CORTINARIUS_SUPHE
+thaxterogaster_turmalis						CORTINARIUS_SUPHE
+thaxterogaster_vibratilis						CORTINARIUS_SUPHE
+amanita_bisporigera						AMATOKSIN
+amanita_brunnescens						GI
+amanita_flavoconia						GI
+omphalotus_illudens						GI_AGIR
+psilocybe_serbica						PSIKOAKTIF
+russula_silvestris						GI
+turbinellus_floccosus						GI

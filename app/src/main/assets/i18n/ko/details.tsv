@@ -1,0 +1,312 @@
+id	features	compare	smell	taste	color_change	syndrome
+amanita_phalloides	캡 올리브 녹색, 노란색 녹색 또는 연한 녹색; 미세한 방사성 섬유성§흰색, 줄기에 부착되지 않은 갈비 (자유)§윗줄기에 매달린 흰색 막 모양의 반지§흰색 볼바에 싸인 전구 모양의 밑부분§오크, 부크, 가시나무와 같은 낙엽 나무 밑에서	Agaricus campestris|Agaricus the의 진리는 분홍색이고, 초콜릿 갈색이다; 줄기 밑에 볼바가 없습니다.§Russula virescens|Russula has 반지 및 볼바가 없습니다.; 줄기는 크레이드처럼 찢어집니다.§Amanita caesarea|카이사르 버섯의 과 줄기는 노란색입니다.; 죽음의 모자에서 그들은 흰색입니다	젊었을 때 자각; 나이를 먹으면서 달콤하고 썩은 감자 냄새가 난다.	한번도 맛보지 마	변함이 없습니다.	AMATOKSIN
+amanita_verna	전체 버섯은 흰색입니다 (머리, 갈비, 줄기)§은 흰색이고 자유롭다§줄기에 흰색 막 모양의 반지 (옛 표본에서 떨어질 수 있다)§줄기 밑에 있는 흰색 볼바; 토양에 남아있을 수 있습니다. 그래서 그것을 파내십시오.§봄과 여름 초, 오크 나무 아래	Agaricus campestris|Agaricus has 분홍색 갈색 기리, 볼바가 없으며 초원에서 자란다§Calocybe gambosa|세인트 조지 버섯은 반지도 없고 볼바도 없습니다.; 껍질이 꽉 찼고 크림; 강한 밀가루 냄새§Leucoagaricus leucothites|볼바가 없네; 반지는 줄기를 따라 움직입니다.; 주로 가을에 풀밭에서	희미하고 불투명하다	한번도 맛보지 마	변동이 없습니다 (칼륨 하이드록시드와 함께 노란색으로 변하지 않습니다)	AMATOKSIN
+amanita_virosa	완전히 흰색; 어린 모자 밋밋하고 종 모양§줄기 표면 껍질, 섬유성§찢어진 불규칙한 흰 반지§줄기 밑에 있는 흰색 볼바§산성 토양에 있는 느티나무, 소나무 및 부크 숲	Agaricus arvensis|말버섯은 분홍색 갈색 갈비, 볼바가 없고 안니스 냄새가 난다.§Agaricus silvicola|갈래가 흰색에서 갈색으로 변하고, 볼바가 없고, 애니즈 냄새가 난다.	마비, 불쾌한	한번도 맛보지 마	칼륨 하이드록시드로 캡이 노란색으로 변합니다.	AMATOKSIN
+amanita_muscaria	흰색 사마귀 가 있는 빨간색 또는 오렌지색 모자 (바람 이 씻어 버릴 수 있다)§껍질과 줄기 흰색§줄기에 흰 반지§흰색 사마귀의 고리를 가진 덩굴 모양의 줄기 밑부분	Amanita caesarea|카이사르 버섯은 노란 갈과 줄기, 밑부분에 흰색 볼바가 있고 모자에는 사마귀가 없습니다.	불분명	한번도 맛보지 마	변함이 없습니다.	PANTERIN
+amanita_pantherina	흰색 사마귀가 있는 모자 갈색§캡 마진 스트라이트§줄기에 흰 반지, 줄무늬가 없습니다.§덩굴 모양의 줄기 밑부분에 뚜렷한 이 있는 목걸이	Amanita rubescens|피부가 빨아지고 상처가 분홍색으로 변합니다.; 반지는 줄무늬입니다.; 사마귀는 회색입니다.§Macrolepiota procera|우산은 뱀피 모양의 줄기, 이동 가능한 반지 그리고 바닥에 볼바가 없습니다.	레디쉬 냄새	한번도 맛보지 마	변하지 않음 (붉지 않음)	PANTERIN
+amanita_caesarea	캡 오렌지-붉은, 사마귀 없이, 줄무늬 경계§갈비와 줄기 노란색§줄기에 있는 노란색 반지§밑에 있는 큰 흰색 볼바§여름~ 가을; 오크나무와 카슈타인나무 밑에서	Amanita muscaria|뚜, 흰 갈비, 줄기 등에 흰 사마귀; 독성§Amanita phalloides|달걀 단계와 비슷합니다.; 자르면 내부가 흰색과 초록색; 치명적	쾌적하다	약간 달콤한	변함이 없습니다.	
+amanita_rubescens	모자 분홍색 갈색, 회색 사마귀§고기와 상처가 분홍색으로 변합니다.§반지 줄무늬의 위쪽§덩굴 모양의 줄기 밑부분, 불분명한 볼바	Amanita pantherina|빨간색이 없고, 흰색의 사마귀가 있고, 반지는 줄무늬가 없습니다.; 독성	자각상태	독성 원료; 익혀야 합니다.	절단과 상처가 분홍색으로 변합니다.	
+amanita_proxima						PROXIMA
+agaricus_campestris	모자 흰색, 실크색§젊을 때 은 분홍색, 나중에 초콜릿 갈색§줄기에 얇은 반지§베이스에는 볼바가 없습니다.§들판과 초원에서	Amanita verna /바이러스|은 항상 흰색으로 남아있습니다.; 베이스에 있는 volva; 치명적§Agaricus xanthodermus|줄기 밑부분은 자르면 크롬 노란색으로 변하고 잉크/페놀 냄새가 난다; 독성	쾌적하고 버섯처럼	가벼운	변하지 않거나 약간 분홍색	
+agaricus_arvensis	모자 흰색, 만질 때 노란색§은 회색 분홍색, 나중에 ?? 은 갈색§줄기에 있는 톱니바퀴 모양의 이중 반지§아니스 냄새	Agaricus xanthodermus|줄기 밑부분이 자르면 크롬 노란색으로 변하고 잉크 냄새가 난다; 독성§Amanita virosa|흰 갈래, 밑에 볼바; 치명적	아니스 / 아몬드	쾌적하다	만질 때 약간 노란색 (기반을 제외)	
+agaricus_xanthodermus	모자 흰색, 만질 때 즉시 노란색§줄기 밑부분은 자르면 밝은 크롬 노란색으로 변합니다.§잉크나 페놀 냄새	Agaricus arvensis|아니스 냄새; 줄기 밑부분이 자르면 노란색이 되지 않습니다.	잉크, 페놀 (열리면 더 강하다)	한번도 맛보지 마	줄기 밑부분은 크롬 노란색으로 변합니다.	GI
+macrolepiota_procera	큰 모자 (10–30 cm), 중앙에 어두운 덩어리, 갈색 비늘§갈색의 뱀피 모양의 긴 줄기§줄기를 따라 움직일 수 있는 두꺼운 이중 반지§베이스에는 볼바가 없습니다.	Lepiota brunneoincarnata|작은 (2–5cm), 반지 없음; 치명적§Chlorophyllum molybdites|초록색의 포자 표지, 오래된 이 초록빛으로 변합니다.; 독성§Amanita pantherina|바닥에 덩어리 모양의 반지 목걸이, 모자 위에 흰색 사마귀, 고정된 반지; 독성	너티 (nutty)	너티 (nutty)	변함이 없습니다.	
+chlorophyllum_molybdites						GI_AGIR
+lepiota_brunneoincarnata	작은 모자 (2–5cm) 는 분홍색 갈색 껍질로 덮여 있습니다.§줄기에 별다른 반지가 없습니다.; 대신 껍질이 있는 밴드§은 흰색이고 자유롭다§줄기 밑에 볼바가 없습니다.§잔디밭, 공원, 정원 및 숲 가장자리	Macrolepiota procera|방조선은 매우 크다 (10–30 cm), 두꺼운 이동용 반지와 줄기에 뱀피 패턴이 있습니다.§Marasmius oreades|요정 반지 버섯은 껍질이 없고 멀리 떨어져 있는 이 있고 단단하고 유연한 줄기가 있습니다.	과일, 쾌적	한번도 맛보지 마	변함이 없습니다.	AMATOKSIN
+lepiota_cristata						AMATOKSIN_SUPHE
+boletus_edulis	모자 갈색, 빵 껍질처럼§밑에 갈래가 아니라 구멍이 있습니다.; 젊을 때 흰색, 나중에 노란색-녹색§두꺼운 줄기, 위쪽에는 흰색 그물 무늬가 있다.§고기는 잘라내면 흰색을 유지합니다.	Tylopilus felleus|구멍 은 분홍색 으로 변하고 줄기 에는 ?? 은 갈색 의 그물 이 있다; 매우 쓴다§Rubroboletus satanas|붉은 구멍, 줄기에 붉은 망, 자르면 파란색으로 변합니다.; 독성	쾌적하고 버섯처럼	귀여운, 달콤한	변함이 없습니다.	
+rubroboletus_satanas						GI_AGIR
+cantharellus_cibarius	달걀 노란색에서 오렌지색§갈래 대신 줄기 아래로 뻗는 두꺼운 갈라진 기둥§고기는 흰색, 섬유성, 단단한§애프리코트 냄새§토양, 오크, beech 또는 소나무 아래에서	Hygrophoropsis aurantiaca|더 많은 오렌지; 얇고 밀집된 참 갈라들; 냄새가 없고 부드러운 고기§Omphalotus olearius|나무나 뿌리에 묶여서; 진짜 날카로운 갈라; 독성§Cortinarius orellanus|색 진한 갈라; 치명적	아브리코트	가벼운, 약간 고추 후	변함이 없습니다.	
+craterellus_tubaeformis	모자 갈색, 얇고 중추가 누그러진§아래쪽은 갈래가 아니라 은, 갈색과 노란색으로 갈라진 산맥입니다.§줄기 노란색, 구멍§가을; 호두나무 숲 속의 모서리들 사이에서	Cortinarius rubellus|치명적; 진짜 은 주황색 갈비, 단단한 줄기, 나무 냄새	은, 쾌적한	가벼운	변함이 없습니다.	
+omphalotus_olearius	밝은 주황색§사실, 줄기 아래로 날카로운 이 달려갑니다.§올리브나 오크 같은 나무의 뿌리나 나무에 모여서	Cantharellus cibarius|갈래 대신 두꺼운 갈래; 토양에서 단독으로 자란다; 애프리코트 냄새	쾌적하고 불분명하다	한번도 맛보지 마	변함이 없습니다.	GI_AGIR
+lactarius_deliciosus	은 동향적인 구역이 있는 오렌지색 모자§당근-오렌지 우유가 잘 때 흐른다.§상처와 상처는 시간이 지남에 따라 초록색으로 변합니다.§줄기에 작은 덩어리§소나무 밑에서	Lactarius torminosus|흰 우유; 길고 털이 많은 모자 마진; 산성, 독성§Lactarius sanguifluus|와인 레드 우유; 또한 먹을 수 있습니다.§Paxillus involutus|우유가 없네; 가리는 만질 때 갈색으로 변합니다.; 치명적일 수 있습니다.	약간 과일색	달콤하고 약간 쓴다	우유와 상처가 초록색으로 변합니다.	
+lactarius_sanguifluus	두드러진 영역이 있는 오렌지 분홍색 모자§포도주 붉은색에서 보르고뉴색 우유는 잘 때 흐른다.§상처는 시간이 지남에 따라 녹색으로 변합니다.§소나무 밑에, 도자기로 된 토양에	Lactarius deliciosus|당근-오렌지 우유; 또한 먹을 수 있습니다.§Lactarius torminosus|흰 우유, 털이 많은 모자 마진; 독성	약간 과일색	가벼운	우유와 상처가 초록색으로 변합니다.	
+lactarius_torminosus						GI
+russula_virescens	캡 녹색, 작은 패치로 부러진 표면 (열린)§껍데기 흰색 크림색, 부서지기 쉽다§반지도 없고 볼바도 없어요§줄기는 흰색이고, 크레이드처럼 니다.	Amanita phalloides|줄기에 반지와 밑에 볼바; 뚜이 부드럽고 균열이 없습니다.; 치명적	자각상태	쾌적하고, 미쳤어	변함이 없습니다.	
+russula_emetica						GI
+pleurotus_eryngii	모자 갈색, 육색§줄기 아래로 흐르는 갈비§바닥에, Eryngium 같은 식물의 뿌리에	Omphalotus olearius|오렌지색, 나무에 묶여있는 것; 독성	쾌적하다	쾌적하다	변함이 없습니다.	
+armillaria_mellea	뚜은 꿀빛 노란색이고 중앙에는 어두운 껍질이 있습니다.§나무나 뿌리에 큰 군집으로§줄기에 있는 흰색 노란색 반지§흰색 포자 표지	Galerina marginata|은 갈색의 포자 표지판, 단독 또는 작은 그룹으로; 치명적§Hypholoma fasciculare|황색, 초록색 갈비, 매우 쓴다.; 독성	자각상태	고소한 쓴맛; 잘 익어야 합니다.	변함이 없습니다.	
+kuehneromyces_mutabilis	두 가지 색상 모자: 밝은 중심, 어두운 경계 (습기 상태에서)§줄기는 반지 밑에 어두운 껍질이 있고§잎이 자는 나무 덩어리 위에 큰 무리가 있나니	Galerina marginata|줄기, 반지 아래에 은색 섬유가 있고 껍질이 없다.; 치명적	쾌적하다	가벼운	변함이 없습니다.	
+galerina_marginata	작은 모자 (1–5cm), 꿀빛 갈색; 마른 후 사라져버립니다.§줄기 의 얇은 막 모양 의 반지 (속히 사라진); 반지 아래의 은색 섬유§황화한 갈색의 포자 표지§죽은 나무, 대부분 침엽수§단독 또는 작은 그룹으로	Kuehneromyces mutabilis|줄기 아래쪽은 어둡고 껍질이 있다.; 잎겨드랑이 나무에 큰 무리를 지어§Armillaria mellea|꿀버섯은 흰색의 포자 표지판과 어두운 껍질의 모자를 가지고 있으며 큰 군집으로 자란다	닭고기 냄새	한번도 맛보지 마	변함이 없습니다.	AMATOKSIN
+hypholoma_fasciculare	황색 모자§은 녹색 노란색, 나중에 보라색 검은색§나무에 있는 큰 군집	Armillaria mellea|흰색 포자 표지, 껍질이 있는 모자, 흰색 갈비§Kuehneromyces mutabilis|껍질이 있는 줄기, 두 색의 모자, 부드러운 맛	자각상태	매우 쓴다 (맛이 없다)	변함이 없습니다.	GI
+morchella_esculenta	뚜이 뚫고 있고 망처럼, 꿀집처럼§길게 자르면, 뚜 과 줄기 는 하나의 구멍 을 형성 한다§모자는 줄기 아래쪽 가장자리에 붙어있다§봄	Gyromitra esculenta|모자가 뇌처럼 접힌다; 내부에 장착된; 치명적§Verpa bohemica|모자 는 줄기 의 꼭대기 에만 붙여져 있으며, 주머니 처럼 자유로이 매달려 있다; 목화 조직으로 채워진 줄기	은, 쾌적한	생으로 먹지 않음	변함이 없습니다.	
+morchella_elata	뚜이 어둡고, 수직 줄에 구멍이 있다.§길쭉하게 자르면, 내부에 하나의 홀로§봄; 태워진 땅, 침엽수 나무	Gyromitra esculenta|모자가 뇌처럼 접힌다; 내부에 장착된; 치명적§Verpa bohemica|줄기 꼭대기에만 고정된 뚜; 목화 조직으로 채워진 줄기	은, 쾌적한	생으로 먹지 않음	변함이 없습니다.	
+gyromitra_esculenta	머리처럼 접힌 모자, 붉은 갈색§길게 절단 할 때, 뚜 과 줄기는 칸막이가 있고, 안쪽은 면으로 되어 있다§줄기는 짧고 두껍고 흰색§봄; 소나무 밑에, 모래밭에	Morchella esculenta|모렐의 뚜은 꿀집처럼 쪼개져 있습니다.; 길게 잘라, 모자와 줄기는 하나의 구멍을 형성합니다.	자각상태	한번도 맛보지 마	변함이 없습니다.	GIROMITRIN
+verpa_bohemica						CIG_ZEHIRLI
+helvella_crispa						CIG_ZEHIRLI
+coprinus_comatus	뚜 높고 원통형, 흰색, 껍질이 가늘고§갈리는 흰색 에서 분홍색 으로 변하고, 그 후 검은 잉크 로 녹는다§줄기 구멍, 얇은 반지§들판, 길변	Coprinopsis atramentaria|비늘 없는 회색 모자; 알코올 독성	자각상태	가벼운	은 검은색 으로 변하고 잉크 로 녹는다	
+coprinopsis_atramentaria	모자 회갈색, 달걀 모양 또는 종 모양, 비늘이 없다§은 검은색 으로 변하고 잉크 로 녹는다§뭉쳐서, 묻힌 나무 위에	Coprinus comatus|흰색, 높은 모자, 털이 많은 껍질; 알코올에 문제가 없습니다.	자각상태	한번도 맛보지 마	갈래가 검은 잉크로 변합니다.	KOPRIN
+calocybe_gambosa	흰색 크림색 모자, 육성§진드기 매우 밀집, 흰색 크림§반지도 없고 볼바도 없어요§밀가루 (새로운 반죽) 의 뚜렷한 냄새§봄; 목초지와 숲의 가장자리에 있는 고리들	Inosperma erubescens|노화와 손상으로 붉어지는 섬유 뚜; 갈래가 갈색이 됩니다.; 치명적일 수 있습니다.§Entoloma sinuatum|은 분홍색으로 변하고, 분홍 색의 포자 표본; 심각한 중독을 유발합니다.§Amanita verna|줄기에 반지와 밑에 볼바; 치명적	반죽 (새로운 반죽)	메일리	변함이 없습니다.	
+clitocybe_dealbata	흰색, 밀가루 같은 코팅이 있는 작은 모자§껍질이 꽉 찼고, 줄기 아래로 가볍게 흐르고 있다§잔디밭에서, 고리에서	Marasmius oreades|거리가 멀고 두꺼운 기리; 단단하고 유연한 줄기	닭고기 냄새	한번도 맛보지 마	변함이 없습니다.	MUSKARIN
+tricholoma_equestre	모자 중앙에 갈색 껍질이 있는 노란색-녹색§은 황색§모래 가 있는 소나무 숲	Tricholoma sulphureum|완전히 황색, 석탄 가스 냄새; 독성	닭고기 냄새	한번도 맛보지 마	변함이 없습니다.	RABDOMIYOLIZ
+tricholoma_pardinum						GI_AGIR
+entoloma_sinuatum	모자 회색 크림색, 육성, 크다.§은 먼저 노란색, 그리고 분홍색§분홍색 포자 표지§닭고기 냄새	Calocybe gambosa|은 흰색으로 남아 있고, 흰색의 포자 표지판이 있습니다.; 봄에 나타납니다.	반죽 (새로운 반죽)	한번도 맛보지 마	변함이 없습니다.	GI_AGIR
+inosperma_erubescens	모자 피침형, 방사성 섬유형, 변이 갈라진§노화 와 함께 빨게 되고 손상 될 때§껍데기가 갈색이 됩니다.§봄~여름; 나무와 석회나무 밑에서	Calocybe gambosa|모자 부드럽고 붉지 않습니다. 은 흰색 크림색이고 밀 냄새가 있습니다.	과일	한번도 맛보지 마	살과 상처가 빨다	MUSKARIN
+cortinarius_orellanus	모자 주황색에서 색, 건조하고 미세한 펠티§두꺼운 갈비, 먼, 은 주황색§줄기에 거미줄 모양의 베일 (cortina) 의 흔적§황화한 갈색의 포자 표지§오크나무와 부크나무 밑에서	Cantharellus cibarius|테렐레는 진짜 갈라가 없습니다.; 줄기 아래로 가는 두꺼운 기둥이 있고, 애프리코트의 냄새가 난다.	레디쉬 냄새	한번도 맛보지 마	변함이 없습니다.	ORELLANIN
+cortinarius_rubellus	뚜은 오렌지 갈색이고 중앙에 밋밋한 덩어리가 있다.§갈라진 주황색§줄기에 노란색 줄무늬§호두나무 숲, 이 많은 습한 곳	Craterellus tubaeformis|겨울 테렐레 는 갈래 대신 은 갈래 를 가지고 있다; 홀한 회색, 노란색 줄기	레디쉬 냄새	한번도 맛보지 마	변함이 없습니다.	ORELLANIN
+paxillus_involutus	캡 마진 롤링 및 털§갈래 는 줄기 를 따라 내려가며 쉽게 벗겨진다§가늘 은 만질 때 갈색 이 된다§우유가 없네; 줄기에 반지가 없습니다.	Lactarius deliciosus|사프란 우유 뚜 은 깎을 때 오렌지색 우유 를 방출 하며, 나중에 녹색 으로 변한다; Paxillus has 우유가 없습니다.	황색	한번도 맛보지 마	가늘 과 살 은 만질 때 ?? 은 갈색 이 된다	PAXILLUS
+hebeloma_crustuliniforme						GI
+mycena_pura						MUSKARIN
+marasmius_oreades	작은 모자, 밝은 갈색 또는 크림색, 중앙에 덩어리§거리가 멀고 두꺼운 갈비§줄기 얇고 단단하고 유연하다; 회전할 때 깨지지 않습니다.§울퉁불퉁한 잔디밭에서	Clitocybe dealbata|흰색, 밀가루 뚜; 줄기 아래로 가볍게 흐르는 붐비는 갈라; 무스카린을 함유하고 있습니다.§Lepiota brunneoincarnata|껍질이 작은 뚜, 줄기에는 껍데기가 많은 띠가 있다.; 치명적	쓴 아몬드 / 신선한 톱니	쾌적하다	변함이 없습니다.	
+scleroderma_citrinum						GI
+amanita_gemmata						PANTERIN
+agaricus_moelleri						GI
+leucocoprinus_birnbaumii						GI
+echinoderma_asperum						GI
+craterellus_lutescens	모자 갈색, 얇고 물결 모양의 가장자리§아래쪽은 오렌지색 분홍색, 거의 부드럽거나 가벼운 주름§줄기 밝은 주황색 노란색, 구멍§습하고 매운 침엽수 나무	Cortinarius rubellus|치명적; 진짜 은 주황색 갈비, 단단한 줄기, 나무 냄새	과일	가벼운	변함이 없습니다.	
+ramaria_formosa						GI
+lactarius_zonarius						GI
+lactarius_chrysorrheus						GI
+lactarius_turpis						GI
+tricholoma_sulphureum						GI
+tricholoma_ustale						GI
+hygrocybe_conica						GI
+inocybe_geophylla						MUSKARIN
+pseudosperma_rimosum						MUSKARIN
+gymnopilus_junonius						PSIKOAKTIF
+stropharia_aeruginosa						GI
+entoloma_rhodopolium						GI
+megacollybia_platyphylla						GI
+coprinopsis_picacea						GI
+hapalopilus_rutilans						POLIPORIK
+helvella_lacunosa						CIG_ZEHIRLI
+gyromitra_infula	모자  모양, 2–3 엽형, 갈색§줄기, 구멍이 있는 줄기§가을; 썩은 나무와 느티나무 나무	Morchella|나무 는 봄 에 나타난다; 그 뚜은 꿀집처럼 쪼개져 있습니다.	자각상태	한번도 맛보지 마	변함이 없습니다.	GIROMITRIN
+hebeloma_mesophaeum						GI
+mycena_rosea						MUSKARIN
+inocybe_petiginosa						MUSKARIN
+sarcosphaera_coronaria						CIG_ZEHIRLI
+tapinella_panuoides						GI
+phaeolus_schweinitzii						GI
+clitocybe_fragrans						MUSKARIN
+scleroderma_areolatum						GI
+helvella_acetabulum						CIG_ZEHIRLI
+panaeolus_papilionaceus						PSIKOAKTIF
+russula_nobilis						GI
+inocybe_cincinnata						MUSKARIN
+scleroderma_verrucosum						GI
+scleroderma_bovista						GI
+entoloma_sericeum						GI
+hebeloma_sinapizans						GI
+lepiota_clypeolaria						AMATOKSIN_SUPHE
+pluteus_salicinus						PSIKOAKTIF
+lepiota_magnispora						AMATOKSIN_SUPHE
+lepiota_subincarnata	작은 모자 (2–4cm) 는 작은 분홍색 갈색 껍질§반지가 없어요; 껍질이 있는 줄기§흰 갈비, 자유§잔디밭과 숲의 가장자리	Marasmius oreades|요정 반지 버섯은 껍질이 없고 거리가 먼 두꺼운 과 단단하고 유연한 줄기가 있습니다.	과일	한번도 맛보지 마	변함이 없습니다.	AMATOKSIN
+scleroderma_polyrhizum						GI
+tricholoma_sejunctum						GI
+rubroboletus_rhodoxanthus						GI
+russula_fragilis						GI
+psilocybe_semilanceata						PSIKOAKTIF
+cortinarius_semisanguineus						CORTINARIUS_SUPHE
+pleurocybella_porrigens						ENSEFALOPATI
+discina_ancilis						GIROMITRIN
+paxillus_cuprinus						PAXILLUS
+paxillus_ammoniavirescens						PAXILLUS
+lactarius_scrobiculatus						GI
+lactarius_semisanguifluus	캡 오렌지색, 구역§처음엔 우유색 오렌지색, 몇 분 후에 와인색으로 변합니다.§상처가 초록색으로 변해§소나무 밑에서	Lactarius torminosus|흰 우유, 털이 많은 모자 마진; 독성	자각상태	가벼운	우유는 오렌지색에서 빨간색으로 변하고 상처는 녹색으로 변합니다.	
+lactarius_uvidus						GI
+lactarius_evosmus						GI
+russula_queletii						GI
+cortinarius_cinnabarinus						CORTINARIUS_SUPHE
+cortinarius_cinnamomeus						CORTINARIUS_SUPHE
+cortinarius_cotoneus						CORTINARIUS_SUPHE
+cortinarius_croceus						CORTINARIUS_SUPHE
+cortinarius_hinnuleus						CORTINARIUS_SUPHE
+cystinarius_rubicundulus						CORTINARIUS_SUPHE
+inocybe_asterospora						MUSKARIN
+inocybe_corydalina						MUSKARIN
+inocybe_curvipes						MUSKARIN
+inocybe_dulcamara						MUSKARIN
+inocybe_mixtilis						MUSKARIN
+inocybe_napipes						MUSKARIN
+inocybe_nitidiuscula						MUSKARIN
+inocybe_whitei						MUSKARIN
+inosperma_bongardii						MUSKARIN
+hebeloma_cavipes						GI
+hebeloma_laterinum						GI
+hebeloma_limbatum						GI
+hebeloma_radicosum						GI
+hebeloma_sacchariolens						GI
+hebeloma_theobrominum						GI
+hebeloma_velutipes						GI
+entoloma_conferendum						GI
+entoloma_hirtipes						GI
+entoloma_lividoalbum						GI
+entoloma_sepium						GI
+lepiota_castanea	작은 모자 (1–4cm) 가 갈색 껍질§줄기 밑부분에 갈색의 비늘이 있고 고리가 없습니다.§은 흰색, 노란색§잎자루 중	Lepiota cristata|그보다 더 독이 있습니다.; 흰색 모자 위에 붉은 갈색의 껍질, 반지와 가혹한 냄새	약간 과일색	한번도 맛보지 마	변함이 없습니다.	AMATOKSIN
+lepiota_boudieri						AMATOKSIN_SUPHE
+lepiota_erminea						AMATOKSIN_SUPHE
+lepiota_grangei						AMATOKSIN_SUPHE
+lepiota_oreadiformis						AMATOKSIN_SUPHE
+galerina_pumila						AMATOKSIN_SUPHE
+galerina_atkinsoniana						AMATOKSIN_SUPHE
+conocybe_aporos						AMATOKSIN_SUPHE
+conocybe_subpubescens						GI
+clitocybe_agrestis						MUSKARIN
+clitocybe_diatreta						MUSKARIN
+clitocybe_phyllophila						MUSKARIN
+leucocybe_candicans						MUSKARIN
+leucocybe_connata						GI
+tricholoma_ustaloides						GI
+tricholoma_virgatum						GI
+mycena_pelianthina						MUSKARIN
+gyromitra_gigas						GIROMITRIN
+cortinarius_bolaris						CORTINARIUS_SUPHE
+leucocoprinus_cepistipes						GI
+helvella_monachella						CIG_ZEHIRLI
+discina_brunnea						GIROMITRIN
+entoloma_vernum						GI
+panaeolus_antillarum						PSIKOAKTIF
+tricholoma_pessundatum						GI
+amanita_vittadinii						GI
+galerina_hypnorum						AMATOKSIN_SUPHE
+amanita_regalis						PANTERIN
+amanita_porphyria						GI
+conocybe_tenera						GI
+claviceps_purpurea						ERGOT
+galerina_vittiformis						AMATOKSIN_SUPHE
+pseudosperma_sororium						MUSKARIN
+cortinarius_obtusus						CORTINARIUS_SUPHE
+cortinarius_subtortus						CORTINARIUS_SUPHE
+entoloma_undatum						GI
+psilocybe_cyanescens						PSIKOAKTIF
+entoloma_clandestinum						GI
+cortinarius_armillatus						CORTINARIUS_SUPHE
+cortinarius_decipiens						CORTINARIUS_SUPHE
+inocybe_flocculosa						MUSKARIN
+entoloma_aprile						GI
+helvella_fibrosa						CIG_ZEHIRLI
+helvella_corium						CIG_ZEHIRLI
+helvella_solitaria						CIG_ZEHIRLI
+galerina_graminea						AMATOKSIN_SUPHE
+helvella_fusca						CIG_ZEHIRLI
+cortinarius_saniosus						CORTINARIUS_SUPHE
+agaricus_iodosmus						GI
+clitocybe_mediterranea						MUSKARIN
+entoloma_hebes						GI
+lepiota_lilacea						AMATOKSIN_SUPHE
+inosperma_adaequatum						MUSKARIN
+lepiota_ignivolvata						AMATOKSIN_SUPHE
+entoloma_mougeotii						GI
+conocybe_deliquescens						GI
+agaricus_impudicus						GI
+cortinarius_vernus						CORTINARIUS_SUPHE
+inosperma_maculatum						MUSKARIN
+panaeolus_cinctulus						PSIKOAKTIF
+scleroderma_cepa						GI
+entoloma_incanum						GI
+conocybe_arrhenii						AMATOKSIN_SUPHE
+tricholoma_sciodes						GI
+leucocoprinus_brebissonii						GI
+cortinarius_casimirii						CORTINARIUS_SUPHE
+cortinarius_sanguineus						CORTINARIUS_SUPHE
+inocybe_insinuata						MUSKARIN
+inosperma_lanatodiscum						MUSKARIN
+cortinarius_lividoochraceus						CORTINARIUS_SUPHE
+lactarius_pubescens						GI
+inocybe_fuscidula						MUSKARIN
+inocybe_lacera						MUSKARIN
+galerina_paludosa						AMATOKSIN_SUPHE
+tricholoma_frondosae						RABDOMIYOLIZ
+inocybe_fraudans						MUSKARIN
+cortinarius_camphoratus						CORTINARIUS_SUPHE
+inocybe_grammata						MUSKARIN
+rubroboletus_lupinus						GI
+entoloma_serrulatum						GI
+russula_sardonia						GI
+inocybe_calospora						MUSKARIN
+hebeloma_hiemale						GI
+amanita_echinocephala						GI
+hypholoma_dispersum						GI
+inocybe_griseolilacina						MUSKARIN
+panaeolus_acuminatus						PSIKOAKTIF
+inocybe_hirtella						MUSKARIN
+hypholoma_radicosum						GI
+cortinarius_hemitrichus						CORTINARIUS_SUPHE
+inocybe_nemorosa						MUSKARIN
+leucoagaricus_badhamii						GI
+cortinarius_malicorius						CORTINARIUS_SUPHE
+entoloma_cetratum						GI
+lactarius_helvus						GI
+entoloma_bloxamii						GI
+cortinarius_flexipes						CORTINARIUS_SUPHE
+inosperma_calamistratum						MUSKARIN
+cortinarius_uliginosus						CORTINARIUS_SUPHE
+inocybe_sindonia						MUSKARIN
+entoloma_prunuloides						GI
+conocybe_rugosa						AMATOKSIN
+choiromyces_meandriformis						GI
+rubroboletus_legaliae						GI_AGIR
+imperator_rhodopurpureus						GI_AGIR
+ampulloclitocybe_clavipes						KOPRIN
+phaeolepiota_aurea						GI
+cudonia_circinans						GI
+russula_betularum						GI
+paxillus_rubicundulus						PAXILLUS
+clitocybe_rivulosa	작은 흰색 모자, 건조되면서 고리 모양의 밀가루 반점이 있다.§껍질이 꽉 찼고, 줄기 아래로 가볍게 흐르고 있다§잔디밭에서, 종종 요정 반지 샴페인과 함께	Marasmius oreades|거리가 멀고 두꺼운 기리; 단단하고 유연한 줄기	닭고기 냄새	한번도 맛보지 마	변함이 없습니다.	MUSKARIN
+aureonarius_limonius						CORTINARIUS_SUPHE
+calonarius_citrinus						CORTINARIUS_SUPHE
+calonarius_cupreorufus						CORTINARIUS_SUPHE
+calonarius_elegantissimus						CORTINARIUS_SUPHE
+calonarius_odorifer						CORTINARIUS_SUPHE
+clitocybe_barbularum						MUSKARIN
+clitocybe_phaeophthalma						MUSKARIN
+cortinarius_acutus						CORTINARIUS_SUPHE
+cortinarius_armeniacus						CORTINARIUS_SUPHE
+cortinarius_caninus						CORTINARIUS_SUPHE
+cortinarius_elatior						CORTINARIUS_SUPHE
+cortinarius_gentilis						CORTINARIUS_SUPHE
+cortinarius_laniger						CORTINARIUS_SUPHE
+cortinarius_lucorum						CORTINARIUS_SUPHE
+cortinarius_purpureus						CORTINARIUS_SUPHE
+cortinarius_quarciticus						CORTINARIUS_SUPHE
+cortinarius_raphanoides						CORTINARIUS_SUPHE
+cortinarius_salor						CORTINARIUS_SUPHE
+cortinarius_saturninus						CORTINARIUS_SUPHE
+cortinarius_spilomeus						CORTINARIUS_SUPHE
+cortinarius_umbrinolens						CORTINARIUS_SUPHE
+cortinarius_variecolor						CORTINARIUS_SUPHE
+cortinarius_venetus						CORTINARIUS_SUPHE
+entocybe_nitida						GI
+entoloma_araneosum						GI
+entoloma_atrocoeruleum						GI
+entoloma_exile						GI
+entoloma_griseocyaneum						GI
+entoloma_infula						GI
+entoloma_jubatum						GI
+entoloma_pleopodium						GI
+entoloma_porphyrophaeum						GI
+galerina_sideroides						AMATOKSIN_SUPHE
+galerina_uncialis						AMATOKSIN_SUPHE
+inocybe_lanuginosa						MUSKARIN
+lactarius_repraesentaneus						GI
+lactarius_trivialis						GI
+lepiota_brunneolilacea						AMATOKSIN
+lepiota_felina						AMATOKSIN_SUPHE
+panaeolus_fimicola						PSIKOAKTIF
+phlegmacium_balteatocumatile						CORTINARIUS_SUPHE
+phlegmacium_balteatum						CORTINARIUS_SUPHE
+phlegmacium_vulpinum						CORTINARIUS_SUPHE
+psilocybe_fimetaria						PSIKOAKTIF
+ramaria_pallida						GI
+ramaria_testaceoflava						GI
+russula_aquosa						GI
+russula_badia						GI
+russula_laccata						GI
+russula_nana						GI
+russula_olivacea						CIG_ZEHIRLI
+russula_persicina						GI
+russula_rhodopus						GI
+russula_versicolor						GI
+thaxterogaster_croceocoeruleus						CORTINARIUS_SUPHE
+thaxterogaster_multiformis						CORTINARIUS_SUPHE
+thaxterogaster_sphagnophilus						CORTINARIUS_SUPHE
+thaxterogaster_talus						CORTINARIUS_SUPHE
+thaxterogaster_turmalis						CORTINARIUS_SUPHE
+thaxterogaster_vibratilis						CORTINARIUS_SUPHE
+amanita_bisporigera						AMATOKSIN
+amanita_brunnescens						GI
+amanita_flavoconia						GI
+omphalotus_illudens						GI_AGIR
+psilocybe_serbica						PSIKOAKTIF
+russula_silvestris						GI
+turbinellus_floccosus						GI
