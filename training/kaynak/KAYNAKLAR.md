@@ -31,6 +31,10 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
   spor izi rengi, yaşam biçimi, yenebilirlik); 887 türde var (`training/kaynak/mycomorphbox.tsv`, `mycomorphbox_getir.py`). İçerik CC BY-SA 4.0:
   yalnızca yapısal değerler kullanılır ve kartta kaynak gösterilir. Yenebilirlik değeri KARAR için kullanılmaz, yalnızca çelişki denetimi için.
 
+- **FungalTraits** – Põlme vd. 2020, *FungalTraits: a user-friendly traits database of fungi and fungus-like stramenopiles*, Fungal Diversity
+  105: 1–16 (doi:10.1007/s13225-020-00466-2). Cins düzeyinde yaşam biçimi, çürüklük tipi, meyve gövdesi ve himenyum tipi; uygulamadaki 686 cinsin
+  631'i bulundu (`training/kaynak/fungaltraits_cins.tsv`). Cins düzeyi bilgidir: kartta "cins düzeyinde" diye belirtilir; tür düzeyi kaynak varsa o geçerlidir.
+
 ### Türkiye kayıtları
 - **Sesli2005** – Sesli, E. & Denchev, C.M. 2005, *Checklists of the myxomycetes and macromycetes in Turkey*, Mycologia Balcanica 2: 119–160.
   1915–2005 arası 294 yayından 1.778 tür (177 miksomiset, 1.601 makromantar) ve eş anlamlılar dizini. Uygulamadaki 800 türle eşleşti

@@ -817,6 +817,27 @@ def main():
         kaynak[r["id"]] = (onceki + ", " if onceki else "") + "Wikipedia (Mycomorphbox, CC BY-SA 4.0)"
         n_morf += 1
     print("Mycomorphbox eklenen kalıp kart:", n_morf)
+    # FungalTraits (Põlme vd. 2020): kalıp kartlarda cins düzeyinde yaşam biçimi ve çürüklük tipi
+    YASAM = {"ectomycorrhizal": "ektomikorizal (ağaç kökleriyle ortak yaşar)", "wood_saprotroph": "odun çürükçülü",
+             "litter_saprotroph": "döküntü (yaprak/ibre) çürükçülü", "soil_saprotroph": "toprak çürükçülü", "dung_saprotroph": "gübre çürükçülü",
+             "plant_pathogen": "bitki paraziti", "mycoparasite": "başka mantarlar üzerinde parazit", "moss_symbiont": "yosunlarla ilişkili",
+             "animal_parasite": "hayvan (böcek) paraziti", "lichenized": "likenleşmiş", "lichen_parasite": "liken paraziti",
+             "unspecified_saprotroph": "çürükçül"}
+    CURUK = {"white_rot": "beyaz çürüklük", "white-rot": "beyaz çürüklük", "brown_rot": "esmer çürüklük", "soft_rot": "yumuşak çürüklük"}
+    ftr = {r["cins"]: r for r in csv.DictReader(open(os.path.join(ROOT, "training/kaynak/fungaltraits_cins.tsv"), encoding="utf-8"), delimiter="\t")}
+    n_ft = 0
+    for sid, kw in K.items():
+        if kw.get("_durum") != "kalip":
+            continue
+        r = ftr.get(sp[sid]["taxon"].split()[0])
+        if not r or r["primary_lifestyle"] not in YASAM:
+            continue
+        m = "Cins düzeyinde yaşam biçimi: " + YASAM[r["primary_lifestyle"]] + (", " + CURUK[r["decay_type"]] + " yapar" if r["decay_type"] in CURUK else "") + " (FungalTraits)."
+        kw["lifestyle"] = (kw.get("lifestyle", "").rstrip() + " " + m).strip()
+        onceki = kaynak.get(sid, "")
+        kaynak[sid] = (onceki + ", " if onceki else "") + "FungalTraits (Põlme vd. 2020)"
+        n_ft += 1
+    print("FungalTraits eklenen kalıp kart:", n_ft)
     import mikoloji_otomatik
     n_ozet = mikoloji_otomatik.ekle(K)
     out = os.path.join(ROOT, "app/src/main/assets/mikoloji.tsv")
