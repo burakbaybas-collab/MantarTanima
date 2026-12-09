@@ -1,0 +1,16 @@
+mycena_cinerella	31
+lyomyces_crustosus	70
+amylostereum_chailletii	24
+pappia_fissilis	1
+macrolepiota_fuliginosa	0
+gloiothele_lactescens	34
+typhula_setipes	76
+hymenoscyphus_berggrenii	103
+lactarius_romagnesii	35
+athelia_epiphylla	49
+buglossoporus_quercinus	0
+mycena_flavescens	62
+mycoacia_gilvescens	0
+entocybe_turbida	109
+agaricus_dulcidulus	12
+lachnellula_subtilissima	56
