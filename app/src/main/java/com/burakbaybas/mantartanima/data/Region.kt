@@ -47,6 +47,13 @@ object Region {
         return cands.map { it.uppercase(Locale.ROOT) }.firstOrNull { it in all } ?: WORLD
     }
 
+    /** Güney yarımkürede mevsimler ters: tür kartındaki "sonbahar" orada Mart–Mayıs'tır. Ekvator kuşağındaki
+     *  ülkeler listede yok (mevsim adı oralarda anlam taşımaz, ay kaydırılmaz). */
+    private val SOUTHERN = setOf("AR", "AU", "BO", "BW", "CL", "FK", "LS", "MG", "MU", "MZ", "NA", "NC", "NZ", "PY", "RE", "SZ", "UY", "ZA", "ZM", "ZW")
+
+    /** Mevsim ağırlığında kullanılacak ay: güney yarımküre ülkesi seçiliyse altı ay kaydırılır. */
+    fun seasonMonth(month: Int): Int = if (code in SOUTHERN) (month + 5) % 12 + 1 else month
+
     /** Yerleşik nüfusu olmayan bölgeler listede gösterilmez: "Amerika" diye aranınca ABD yerine
      *  "ABD Küçük Dış Adaları" (UM) seçilebiliyordu ve o satırda hiçbir türün kaydı yok. */
     private val UNINHABITED = setOf("UM", "AQ", "BV", "HM", "TF", "GS", "IO")

@@ -145,9 +145,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
      */
     private fun withSeason(all: List<Prediction>): List<Prediction> {
         if (all.isEmpty()) return all
-        val month = Calendar.getInstance().get(Calendar.MONTH) + 1
         val app = getApplication<android.app.Application>()
         com.burakbaybas.mantartanima.data.Region.load(app)
+        val month = com.burakbaybas.mantartanima.data.Region.seasonMonth(Calendar.getInstance().get(Calendar.MONTH) + 1)
         com.burakbaybas.mantartanima.data.RegionPrior.ensure(app, com.burakbaybas.mantartanima.data.Region.code)
         val weighted = all.map {
             val sp = SpeciesCatalog.find(it.label)
