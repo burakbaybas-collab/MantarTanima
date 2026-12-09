@@ -1,0 +1,632 @@
+cins	primary_lifestyle	secondary_lifestyle	decay_substrate	decay_type	growth_form	fruitbody_type	hymenium_type	ectomycorrhiza_exploration_type	specific_hosts
+Abortiporus	wood_saprotroph	plant_pathogen	wood,roots	white_rot	filamentous_mycelium	polyporoid	poroid		
+Adelphella	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Adustoporia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	poroid		
+Agaricus	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Agrocybe	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Albatrellopsis	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	medium-distance_smooth	
+Albatrellus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	medium-distance_smooth	
+Aleuria	soil_saprotroph		soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Aleurina	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	contact	
+Aleurodiscus	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Alloclavaria	moss_symbiont	root-associated			filamentous_mycelium	clavarioid	smooth		
+Amanita	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	contact	
+Amaropostia	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Ampulloclitocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Amylocystis	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Amyloporia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	poroid		
+Amylostereum	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Angelina	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Annulohypoxylon	wood_saprotroph	foliar_endophyte	wood,leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Anthracobia	soil_saprotroph	litter_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Anthracophyllum	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Antrodia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	poroid		
+Antrodiella	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Aphroditeola	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Apioperdon	wood_saprotroph		wood		filamentous_mycelium	gasteroid	closed		
+Arachnopeziza	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Armillaria	litter_saprotroph	plant_pathogen	wood,leaf/fruit/seed,roots,soil	white_rot	filamentous_mycelium	agaricoid	gills		
+Arrhenia	litter_saprotroph	bryophilous	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Artomyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	clavarioid	smooth		
+Ascobolus	litter_saprotroph	dung_saprotroph	leaf/fruit/seed,dung		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Ascocoryne	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Ascotremella	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Aseroe	soil_saprotroph		soil		filamentous_mycelium	phalloid	gel		
+Aspropaxillus	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Asterodon	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Asterophora	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	agaricoid	gills		
+Astraeus	ectomycorrhizal				filamentous_mycelium	gasteroid	closed	long-distance	
+Athelia	lichen_parasite	fungal_decomposer	fungal_material,algal_material		filamentous_mycelium	corticioid	smooth		algae
+Atheniella	wood_saprotroph	soil_saprotroph	wood,leaf/fruit/seed,soil		filamentous_mycelium	agaricoid	gills		
+Atractosporocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Aurantiporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Aureoboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Auricularia	wood_saprotroph		wood		filamentous_mycelium	tremelloid	smooth		
+Auriscalpium	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	hydnoid		Pinaceae_cones
+Austroboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Austropaxillus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	long-distance	
+Bactridium									
+Baeospora	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		Pinaceae_cones
+Baorangia	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Basidioradulum	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Battarrea	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Bertia	wood_saprotroph		wood		filamentous_mycelium	none	none		
+Biscogniauxia	wood_saprotroph	foliar_endophyte	wood,leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Bjerkandera	wood_saprotroph	root_endophyte_dark_septate	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Bogbodia	litter_saprotroph	bryophilous	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Bolbitius	dung_saprotroph	litter_saprotroph	leaf/fruit/seed,dung		filamentous_mycelium	agaricoid	gills		
+Boletellus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Boletinellus	arthropod-associated	root-associated			filamentous_mycelium	agaricoid	poroid		
+Boletopsis	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	mat	
+Boletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Bondarzewia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Bonomyces	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Botryobasidium	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Bovista	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Brevicellicium	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Buchwaldoboletus	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	agaricoid	poroid		
+Buglossoporus	wood_saprotroph	plant_pathogen	wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Bulgaria	wood_saprotroph	foliar_endophyte	wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Butyriboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Byssocorticium	ectomycorrhizal				filamentous_mycelium	corticioid	smooth	medium-distance_fringe	
+Byssomerulius	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Byssonectria	litter_saprotroph	dung_saprotroph	wood,leaf/fruit/seed,soil,dung		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Calbovista	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Calcipostia	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Callistosporium	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Caloboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Calocera	wood_saprotroph		wood	brown_rot	filamentous_mycelium	clavarioid	smooth		
+Calocybe	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Caloscypha	plant_pathogen	litter_saprotroph	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Calosphaeria	unspecified_saprotroph				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Calostoma	ectomycorrhizal				filamentous_mycelium	gasteroid	closed	long-distance	
+Calvatia	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Calycina	wood_saprotroph	foliar_endophyte	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Calyptella	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	agaricoid	smooth		
+Camarophyllopsis	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Camarops	wood_saprotroph		wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Camillea	wood_saprotroph	foliar_endophyte	wood,leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Campanella	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Cantharellula	litter_saprotroph	bryophilous	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Cantharellus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	medium-distance_smooth	
+Capitotricha	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Catathelasma	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	mat	
+Caulorhiza	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Cellulariella	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Cerioporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Ceriporia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	poroid		
+Cerrena	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Chalciporus	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	agaricoid	poroid		Amanita
+Cheilymenia	litter_saprotroph	dung_saprotroph	leaf/fruit/seed,dung,burnt_material		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Cheimonophyllum	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Chlorencoelia	wood_saprotroph	root-associated	wood,roots		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Chlorociboria	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Chlorophyllum	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Chlorosplenium	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Choiromyces	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	contact	
+Chondrostereum	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Chorioactis	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Chromocyphella	unspecified	bryophilous	leaf/fruit/seed		filamentous_mycelium	cyphelloid	smooth		mosses
+Chroogomphus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	long-distance	Pinaceae
+Chrysomphalina	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Ciboria	plant_pathogen	litter_saprotroph	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Cinereomyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	poroid		
+Clathrus	soil_saprotroph		soil		filamentous_mycelium	clathroid	gel		
+Clavaria	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Clavariadelphus	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	clavarioid	smooth	mat	
+Claviceps	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Clavicorona	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	clavarioid	smooth		
+Clavogaster	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Clavulina	ectomycorrhizal				filamentous_mycelium	clavarioid	smooth	contact	
+Clavulinopsis	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Climacocystis	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Climacodon	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Clitocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Clitocybula	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Clitopilus	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Collybia	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	agaricoid	gills		
+Coltricia	ectomycorrhizal				filamentous_mycelium	polyporoid	poroid	short-distance_coarse	
+Colus	soil_saprotroph		soil		filamentous_mycelium	phalloid	gel		
+Conchomyces	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Coniophora	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	smooth		
+Connopus	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Conocybe	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Contumyces	moss_symbiont				filamentous_mycelium	agaricoid	gills		
+Cookeina	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Coprinellus	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Coprinopsis	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Coprinus	dung_saprotroph	litter_saprotroph	leaf/fruit/seed,dung		filamentous_mycelium	agaricoid	gills		
+Cora	lichenized				thallus_photosynthetic	polyporoid	poroid		
+Cordyceps	animal_parasite	foliar_endophyte	animal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Coriolopsis	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Corticium	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Cortinarius	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	medium-distance_fringe	
+Cosmospora	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Cotylidia	moss_symbiont	litter_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	agaricoid	smooth		mosses
+Craterellus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Crepidotus	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Crinipellis	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Crucibulum	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Cruentomycena	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Cryptoporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Cudonia	litter_saprotroph	soil_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Cudoniella	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Cuphophyllus	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Cyanoboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Cyanosporus	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Cyathicula	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Cyathus	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Cyclocybe	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Cylindrobasidium	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Cymatoderma	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	smooth		
+Cyptotrama	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Cystoderma	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Cystodermella	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Cystolepiota	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Cytidia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Cytospora	plant_pathogen	litter_saprotroph	leaf/fruit/seed	soft_rot	filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Cyttaria	plant_pathogen	wood_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		Nothofagus
+Dacrymyces	wood_saprotroph		wood	brown_rot	filamentous_mycelium	tremelloid	smooth		
+Dacryobolus	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	smooth		
+Dacryopinax	wood_saprotroph		wood	brown_rot	filamentous_mycelium	clavarioid	smooth		
+Daedaleopsis	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Daldinia	wood_saprotroph	foliar_endophyte	wood,leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Datronia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	poroid		
+Deconica	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Delicatula	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Dendrocollybia	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	agaricoid	gills		
+Dendrothele	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Dentocorticium	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Dermoloma	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Desarmillaria	plant_pathogen	wood_saprotroph	wood,leaf/fruit/seed,roots		filamentous_mycelium	agaricoid	gills		mosses
+Descolea	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Dialonectria	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Diatrype	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Diatrypella	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Dicephalospora	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Diplocarpa	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Diplomitoporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Discina	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Disciotis	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Ditiola	wood_saprotroph		wood	brown_rot	filamentous_mycelium	tremelloid	smooth		
+Donadinia	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Donkia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	hydnoid		
+Dumontinia	plant_pathogen	unsepcified_saprotroph	roots		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Durella	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Earliella	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Echinoderma	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Echinodontium	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	polyporoid	hydnoid		
+Elaphomyces	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	short-distance_delicate	
+Encoelia	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Endothia	plant_pathogen	litter_saprotroph	leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Entocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Entoloma	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills	medium-distance_smooth	
+Entonaema	wood_saprotroph		wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Eriopezia	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Erythricium	wood_saprotroph		wood		filamentous_mycelium	corticioid	smooth		
+Eutypa	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Eutypella	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Exidia	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	tremelloid	smooth		
+Exidiopsis	wood_saprotroph		wood		filamentous_mycelium	corticioid	smooth		
+Exsudoporus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Favolaschia	wood_saprotroph		wood		filamentous_mycelium	agaricoid	poroid		
+Favolus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Femsjonia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Fibroporia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	poroid		
+Fistulina	plant_pathogen	wood_saprotroph	wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Fistulinella	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Flabellophora	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Flammula	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Flammulaster	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Flammulina	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Flavodon	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Floccularia	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Fomes	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Fomitiporia	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Fomitopsis	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Fulvifomes	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Fuscoporia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Fuscopostia	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Fusicolla	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium				
+Galerina	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Galiella	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Gamundia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Ganoderma	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Gastroboletus	ectomycorrhizal				filamentous_mycelium	gasteroid	closed	long-distance	
+Geastrum	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Geoglossum	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Geopora	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	short-distance_coarse	
+Geopyxis	soil_saprotroph	litter_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Gerronema	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Gliophorus	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Gloeophyllum	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Gloeoporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Gloeosoma	wood_saprotroph		wood	white_rot	filamentous_mycelium	cyphelloid	other		
+Gloiodon	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	hydnoid		
+Gloiothele	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Gloioxanthomyces	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Glutinoglossum	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Gomphidius	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	long-distance	Pinaceae
+Gomphus	ectomycorrhizal				filamentous_mycelium	agaricoid	smooth	mat	
+Grifola	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Guepinia	wood_saprotroph		wood		filamentous_mycelium	tremelloid	smooth		
+Guepiniopsis	wood_saprotroph		wood	brown_rot	filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Gymnopilus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Gymnopus	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Gyrodon	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Gyromitra	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Gyroporus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Hapalopilus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Harrya	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Hebeloma	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Heimiomyces	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Heliocybe	wood_saprotroph		wood	brown_rot	filamentous_mycelium	agaricoid	gills		
+Helminthosphaeria	wood_saprotroph		wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Helvella	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	contact	
+Helvellosebacina	ectomycorrhizal				filamentous_mycelium	clavarioid	smooth	contact	
+Hemileccinum	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Hemimycena	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Hemipholiota	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Hemistropharia	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Henningsomyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	cyphelloid	smooth		
+Hericium	wood_saprotroph	plant_pathogen	wood,roots	white_rot	filamentous_mycelium	polyporoid	hydnoid		
+Heterobasidion	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Heterotextus	wood_saprotroph		wood	brown_rot	filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Hexagonia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Heyderia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		Pinaceae
+Hohenbuehelia	wood_saprotroph	nematophagous	wood,animal_material	white_rot	filamentous_mycelium	agaricoid	gills		
+Holwaya	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Homophron	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Hortiboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Humaria	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	short-distance_coarse	
+Humidicutis	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Hydnangium	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	short-distance_delicate	
+Hydnellum	ectomycorrhizal				filamentous_mycelium	agaricoid	hydnoid	mat	
+Hydnophlebia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Hydnoporia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Hydnum	ectomycorrhizal				filamentous_mycelium	agaricoid	hydnoid	medium-distance_smooth	
+Hydropisphaera	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Hygrocybe	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Hygrophoropsis	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Hygrophorus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	contact	
+Hymenochaete	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	smooth		
+Hymenoscyphus	litter_saprotroph	plant_pathogen	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Hymenotorrendiella	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Hyphoderma	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Hypholoma	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Hypocreopsis	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Hypomyces	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Hypoxylon	wood_saprotroph	foliar_endophyte	wood,leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Hypsizygus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Ileodictyon	soil_saprotroph		soil		filamentous_mycelium	clathroid	gel		
+Imleria	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Imperator	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Infundibulicybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Inocutis	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Inocybe	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Inonotus	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Irpex	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Irpiciporus	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Ischnoderma	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Itajahya	soil_saprotroph		soil		filamentous_mycelium	phalloid	gel		
+Jackrogersella	wood_saprotroph		wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		Betulaceae,Fagaceae
+Jahnoporus	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Kretzschmaria	wood_saprotroph	plant_pathogen	wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Kuehneromyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Laccaria	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Lachnella	wood_saprotroph		wood		filamentous_mycelium	cyphelloid	smooth		
+Lachnellula	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Lachnum	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Lacrymaria	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Lactarius	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	medium-distance_smooth	
+Lactifluus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	medium-distance_smooth	
+Laeticutis	ectomycorrhizal				filamentous_mycelium	polyporoid	poroid	unknown	
+Laetiporus	plant_pathogen	wood_saprotroph	wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Laetisaria	plant_pathogen	wood_saprotroph	wood		filamentous_mycelium	corticioid	smooth		
+Lanmaoa	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Laricifomes	wood_saprotroph	plant_pathogen	wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Lasiosphaeria	unspecified_saprotroph				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Laternea	soil_saprotroph		soil		filamentous_mycelium	clathroid	gel		
+Laxitextum	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	smooth		
+Leccinellum	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Leccinum	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Lentinellus	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Lentinula	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Lentinus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Leotia	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	short-distance_delicate	
+Lepiota	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Lepista	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Leptoporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Leratiomyces	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Leucoagaricus	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Leucocoprinus	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Leucocortinarius	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Leucocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Leucogyrophana	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	other		
+Leucopaxillus	litter_saprotroph	plant_pathogen	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Leucopholiota	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Lichenomphalia	lichenized				thallus_photosynthetic	agaricoid	gills		
+Limacellopsis	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Loreleia	moss_symbiont	liverwort-associated			filamentous_mycelium	agaricoid	gills		liverworts
+Loweomyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Lulesia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Lycoperdon	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Lyomyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Lyophyllum	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	medium-distance_fringe	
+Lysurus	soil_saprotroph		soil		filamentous_mycelium	phalloid	gel		
+Macrocybe	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Macrocystidia	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Macrolepiota	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Macrotyphula	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	clavarioid	smooth		
+Mallocybe	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Marasmiellus	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Marasmius	litter_saprotroph	plant_pathogen	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Marchandiomyces	lichen_parasite	fungal_decomposer	fungal_material,algal_material		filamentous_mycelium	corticioid	smooth		
+Megacollybia	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		
+Melanoleuca	soil_saprotroph	litter_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	agaricoid	gills		
+Melanophyllum	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Melastiza	soil_saprotroph		soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Melogramma	wood_saprotroph		wood	soft_rot	filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Mensularia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Meottomyces	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Meripilus	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Merismodes	wood_saprotroph		wood		filamentous_mycelium	cyphelloid	smooth		
+Meruliopsis	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Merulius	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Microglossum	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Microporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Microstoma	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Mitrula	litter_saprotroph	wood_saprotroph	wood,leaf/fruit/seed	soft_rot	filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Mniaecia	plant_pathogen	bryophilous	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		mosses
+Mollisia	plant_pathogen	litter_saprotroph	leaf/fruit/seed	soft_rot	filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Montagnea	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Morchella	soil_saprotroph	root-associated	roots,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Mucronella	wood_saprotroph		wood		filamentous_mycelium	clavarioid	hydnoid		
+Multiclavula	lichenized				thallus_photosynthetic	clavarioid	smooth		
+Mutinus	soil_saprotroph		soil		filamentous_mycelium	phalloid	gel		
+Mycena	litter_saprotroph	root-associated	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Mycenastrum	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Mycetinis	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Mycoacia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Mycogone	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium				
+Mycorrhaphium	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	hydnoid		
+Mycosarcoma	plant_pathogen	epiphyte			dimorphic_yeast	smut	other		monocots
+Myriostoma	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Myxarium	wood_saprotroph		wood		filamentous_mycelium	tremelloid	smooth		
+Myxomphalia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Naematelia	mycoparasite	fungal_decomposer	fungal_material		dimorphic_yeast	tremelloid			
+Naucoria	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	short-distance_delicate	
+Nectria	plant_pathogen	litter_saprotroph	wood,leaf/fruit/seed,roots,soil		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Nectriopsis	lichen_parasite	protistan_parasite	fungal_material,algal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Nemania	wood_saprotroph		wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Neoalbatrellus	ectomycorrhizal				filamentous_mycelium	polyporoid	poroid	unknown	
+Neoboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Neobulgaria	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Neodasyscypha	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Neofavolus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	smooth		
+Neohygrocybe	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Neolentinus	wood_saprotroph		wood	brown_rot	filamentous_mycelium	agaricoid	gills		
+Neonectria	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Neottiella	moss_symbiont				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		mosses
+Nidula	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Nidularia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	gasteroid	closed		
+Nigroporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Nodulisporium	unspecified_saprotroph				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Omphalina	litter_saprotroph	bryophilous	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		mosses
+Omphalotus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Onnia	wood_saprotroph	plant_pathogen	wood,roots	white_rot	filamentous_mycelium	polyporoid	poroid		
+Ophiocordyceps	animal_parasite	animal_decomposer	animal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Orbilia	wood_saprotroph	animal_parasite	wood,leaf/fruit/seed,soil,fungal_material		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Osmoporus	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Ossicaulis	wood_saprotroph		wood	brown_rot	filamentous_mycelium	agaricoid	gills		
+Osteina	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Otidea	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	short-distance_coarse	
+Oudemansiella	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Pachyella	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Panaeolus	dung_saprotroph		dung		filamentous_mycelium	agaricoid	gills		
+Panellus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Panus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Pappia	wood_saprotroph		wood		filamentous_mycelium				
+Paragymnopus	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Paragyrodon	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Paralepista	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Parasola	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Paurocotylis	soil_saprotroph		soil		filamentous_mycelium	gasteroid-hypogeous	closed		
+Paxillus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	long-distance	
+Peniophora	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Peniophorella	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Perenniporia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Peroneutypa	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Pestalotiopsis	plant_pathogen				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Peziza	soil_saprotroph	foliar_endophyte	soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Phacidium	plant_pathogen	foliar_endophyte	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Phaeoclavulina	litter_saprotroph				filamentous_mycelium	clavarioid	smooth		
+Phaeohelotium	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	short-distance_delicate	
+Phaeolus	wood_saprotroph	plant_pathogen	wood,roots	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Phaeomarasmius	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Phaeotrametes	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Phaeotremella	mycoparasite	fungal_decomposer	fungal_material		dimorphic_yeast	tremelloid			
+Phallus	soil_saprotroph		soil		filamentous_mycelium	phalloid	gel		
+Phanerochaete	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Phellinidium	wood_saprotroph		wood,roots	white_rot	filamentous_mycelium	corticioid	poroid		
+Phellinopsis	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Phellinus	plant_pathogen	wood_saprotroph	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Phellodon	ectomycorrhizal				filamentous_mycelium	agaricoid	hydnoid	mat	
+Phellopilus	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	poroid		
+Phellorinia	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Phillipsia	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Phlebia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Phlebiopsis	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Phlebopus	arthropod-associated	root-associated			filamentous_mycelium	agaricoid	poroid		
+Phloeomana	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Pholiota	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		
+Pholiotina	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Phylloporia	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Phylloporus	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	long-distance	
+Phyllotopsis	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Physalacria	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	clavarioid	smooth		
+Physisporinus	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	poroid		
+Picipes	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Piptoporus	plant_pathogen	wood_saprotroph	wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Pisolithus	ectomycorrhizal				filamentous_mycelium	gasteroid	closed	long-distance	
+Pithya	plant_pathogen	litter_saprotroph	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Plectania	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Pleurocybella	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Pleurotus	wood_saprotroph	nematophagous	wood,animal_material	white_rot	filamentous_mycelium	agaricoid	gills		
+Plicatura	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	gills		
+Pluteus	litter_saprotroph		leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		
+Podaxis	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Podoscypha	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	smooth		
+Podoserpula	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	other		
+Polycephalomyces	animal_parasite	animal_decomposer	animal_material		filamentous_mycelium				
+Polydesmia	wood_saprotroph	fungal_decomposer	wood,fungal_material		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Polyporus	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Porodaedalea	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Porodisculus	plant_pathogen	wood_saprotroph	wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Poronia	unspecified_saprotroph				filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Porostereum	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Porotheleum	wood_saprotroph		wood		filamentous_mycelium	cyphelloid	smooth		
+Porphyrellus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Porpolomopsis	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	agaricoid	gills		
+Postia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Propolis	plant_pathogen				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Protostropharia	dung_saprotroph		dung		filamentous_mycelium	agaricoid	gills		
+Psathyrella	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Pseudoarmillariella	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Pseudoboletus	ectomycorrhizal	mycoparasite			filamentous_mycelium	agaricoid	poroid	long-distance	Scleroderma
+Pseudoclitocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Pseudocolus	soil_saprotroph		soil		filamentous_mycelium	clathroid	gel		
+Pseudohydnum	wood_saprotroph		wood		filamentous_mycelium	tremelloid	hydnoid		
+Pseudoinonotus	wood_saprotroph	plant_pathogen	wood,roots	white_rot	filamentous_mycelium	polyporoid	poroid		
+Pseudombrophila	litter_saprotroph	dung_saprotroph	leaf/fruit/seed,dung,burnt_material		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Pseudomerulius	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	other		
+Pseudoplectania	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Pseudorhizina	litter_saprotroph	soil_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Psilocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Pterula	litter_saprotroph		leaf/fruit/seed	white_rot	filamentous_mycelium	clavarioid	smooth		
+Pulchroboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Pulveroboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Punctularia	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Pycnoporellus	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Pyrofomes	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Pyronema	soil_saprotroph	litter_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Radulomyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Ramaria	ectomycorrhizal				filamentous_mycelium	clavarioid	smooth	mat	
+Ramariopsis	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Resinicium	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Resiniporus	wood_saprotroph		wood		filamentous_mycelium	polyporoid	poroid		
+Resupinatus	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Retiboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Rhizina	plant_pathogen	wood_saprotroph	wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Rhizochaete	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Rhizocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Rhizomarasmius	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Rhizopogon	ectomycorrhizal				filamentous_mycelium	gasteroid	closed	long-distance	Pinaceae
+Rhodocollybia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Rhodocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Rhodofomes	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Rhodonia	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	poroid		
+Rhodophana	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Rhodotus	wood_saprotroph	plant_pathogen	wood		filamentous_mycelium	agaricoid	gills		
+Rickenella	plant_pathogen	bryophilous	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		mosses
+Rigidoporus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Rimbachia	plant_pathogen	moss_parasite	leaf/fruit/seed		filamentous_mycelium	cyphelloid	gills		mosses
+Roridomyces	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Rosellinia	plant_pathogen	wood_saprotroph	wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Roseodiscus	plant_pathogen	bryophilous	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		mosses
+Rossbeevera	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	long-distance	
+Rubroboletus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Russula	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	contact	
+Rutstroemia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Ryvardenia	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Sabuloglossum	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Saproamanita	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Sarcodon	ectomycorrhizal				filamentous_mycelium	agaricoid	hydnoid	mat	
+Sarcodontia	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Sarcomyxa	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Sarcoscypha	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Sarcosoma	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Sarcosphaera	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	short-distance_delicate	
+Schizophyllum	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		
+Sclerencoelia	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Scleroderma	ectomycorrhizal				filamentous_mycelium	gasteroid	closed	long-distance	
+Scutellinia	wood_saprotroph	soil_saprotroph	wood,leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Scutiger	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	medium-distance_smooth	
+Scytinostroma	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Sebacina	ectomycorrhizal				filamentous_mycelium	corticioid	smooth	short-distance_delicate	
+Serpula	wood_saprotroph		wood	brown_rot	filamentous_mycelium	corticioid	other		
+Sidera	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	poroid		
+Simocybe	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Singerocybe	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Skeletocutis	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Sowerbyella	unspecified				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	unknown	
+Sparassis	plant_pathogen	wood_saprotroph	wood	brown_rot	filamentous_mycelium	other	smooth		
+Spathularia	litter_saprotroph	soil_saprotroph	leaf/fruit/seed,soil		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Sphaerobolus	wood_saprotroph		wood	white_rot	filamentous_mycelium	gasteroid	closed		
+Sphaerosporium	soil_saprotroph		soil		filamentous_mycelium				
+Sphagnurus	plant_pathogen	moss_parasite	leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		mosses
+Spongiporus	wood_saprotroph		wood	brown_rot	filamentous_mycelium	polyporoid	poroid		
+Sporophagomyces	mycoparasite	fungal_decomposer	fungal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		Ganoderma
+Staheliomyces	soil_saprotroph		soil		filamentous_mycelium				
+Steccherinum	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Stereum	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	smooth		
+Strobilomyces	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Strobilurus	litter_saprotroph		leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		Pinaceae_cones
+Stropharia	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Suillellus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Suillus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	Pinaceae
+Sutorius	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Syzygospora	mycoparasite		fungal_material		dimorphic_yeast				
+Szczepkamyces	wood_saprotroph		wood	white-rot	filamentous_mycelium	polyporoid	poroid		
+Tapinella	wood_saprotroph		wood	brown_rot	filamentous_mycelium	agaricoid	gills		
+Tarzetta	ectomycorrhizal				filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth	contact	
+Tatraea	wood_saprotroph		wood		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Tectella	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Tephrocybe	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Terana	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Termitomyces	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Tetrapyrgos	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Thaxterogaster	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	medium-distance_fringe	
+Thedgonia	plant_pathogen				filamentous_mycelium				
+Thelephora	ectomycorrhizal				filamentous_mycelium	clavarioid	smooth	medium-distance_smooth	
+Tolypocladium	animal_parasite	foliar_endophyte	animal_material		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		
+Trametes	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Trametopsis	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Tremella	mycoparasite		fungal_material		dimorphic_yeast				
+Tremellodendropsis	ectomycorrhizal				filamentous_mycelium	clavarioid	smooth	short-distance_delicate	
+Trichaptum	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Trichoglossum	soil_saprotroph	unspecified_symbiotroph	roots,soil		filamentous_mycelium	clavarioid	smooth		
+Tricholoma	ectomycorrhizal				filamentous_mycelium	agaricoid	gills	medium-distance_fringe	
+Tricholomella	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
+Tricholomopsis	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Trogia	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Truncocolumella	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	long-distance	
+Truncospora	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Tubaria	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	agaricoid	gills		
+Tuber	ectomycorrhizal				filamentous_mycelium	gasteroid-hypogeous	closed	short-distance_delicate	
+Tulasnella	litter_saprotroph	root-associated	leaf/fruit/seed		filamentous_mycelium	corticioid	smooth		
+Tulostoma	soil_saprotroph		soil		filamentous_mycelium	gasteroid	closed		
+Turbinellus	ectomycorrhizal				filamentous_mycelium	clavarioid	smooth	mat	
+Tylopilus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Typhrasa	wood_saprotroph		wood		filamentous_mycelium	agaricoid	gills		
+Typhula	plant_pathogen	litter_saprotroph	leaf/fruit/seed		filamentous_mycelium	clavarioid	smooth		
+Tyromyces	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	poroid		
+Urnula	plant_pathogen	litter_saprotroph	leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Vanderbylia	wood_saprotroph	plant_pathogen	wood,roots	white_rot	filamentous_mycelium	polyporoid	poroid		
+Verpa	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Vibrissea	litter_saprotroph		leaf/fruit/seed		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Volvariella	litter_saprotroph		leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		
+Volvopluteus	litter_saprotroph		leaf/fruit/seed	white_rot	filamentous_mycelium	agaricoid	gills		
+Vuilleminia	wood_saprotroph	plant_pathogen	wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Whalleya	wood_saprotroph		wood		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Wynnea	mycoparasite	soil_saprotroph	soil,fungal_material		filamentous_mycelium	apothecium_(hymenium_on_surface)	smooth		
+Xanthoconium	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Xenasmatella	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	smooth		
+Xerocomellus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Xerocomus	ectomycorrhizal				filamentous_mycelium	agaricoid	poroid	long-distance	
+Xeromphalina	wood_saprotroph		wood	white_rot	filamentous_mycelium	agaricoid	gills		
+Xerula	plant_pathogen	wood_saprotroph	wood,roots		filamentous_mycelium	agaricoid	gills		
+Xylaria	wood_saprotroph	litter_saprotroph	wood,leaf/fruit/seed		filamentous_mycelium	perithecium_(hymenium_hidden,_narrow_opening)	closed		angiosperms
+Xylobolus	wood_saprotroph		wood	white_rot	filamentous_mycelium	polyporoid	smooth		
+Xylodon	wood_saprotroph		wood	white_rot	filamentous_mycelium	corticioid	hydnoid		
+Zhuliangomyces	soil_saprotroph		soil		filamentous_mycelium	agaricoid	gills		
