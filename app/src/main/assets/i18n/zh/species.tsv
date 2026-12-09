@@ -74,7 +74,7 @@ armillaria_mellea	蜜色的簇，菌柄上有菌环；生食有毒，必须彻�
 kuehneromyces_mutabilis	树桩上成簇生长，菌盖双色（水浸状）。	Galerina marginata（致命）	春季–秋季	阔叶树桩	褐色	与致命的纹缘盔孢伞生于几乎相同的地方，外形也几乎一样；非专家不应采集。
 galerina_marginata	树桩上的小型褐色菌盖，菌柄上有菌环。毒素与毒鹅膏相同。	Kuehneromyces mutabilis; Armillaria mellea	秋季（延至冬季）	腐烂的针叶树和阔叶树木材	锈褐色	含鹅膏毒素；像毒鹅膏一样导致肝衰竭。不要采集树桩上的小型褐色蘑菇。
 hypholoma_fasciculare	在木头上密集成簇，菌盖硫黄色，菌褶带绿色；味苦。	Armillaria mellea	全年，尤其秋季	树桩和枯木上密集成簇	紫褐色	极苦；引起严重胃肠道中毒。可能与蜜环菌混淆。
-pholiota_squarrosa	黄色菌盖和菌柄上有翘起的鳞片，成簇生长。		秋季	活树基部成簇生长	褐色	少数人食用后胃部不适，尤其与酒同食时；被视为不可食。
+pholiota_squarrosa	黄色菌盖和菌柄上有翘起的鳞片，成簇生长。		秋季	活树基部成簇生长	褐色	少数人食用后胃部不适，尤其与酒同食时；被视为不可食。 在西班牙禁止销售（RD 30/2009）；可引起胃肠道中毒，不可食用。
 morchella_esculenta	菌盖中空，像蜂巢。生食或未煮熟会引起中毒。	Gyromitra esculenta	春季（3–5 月）	果园、白蜡树和榆树下、火烧地	无孢子印（子囊菌）	生食和未煮熟时有毒；必须彻底煮熟。少数人与酒同食会头晕。
 morchella_elata	深色，凹坑纵向排列。必须始终煮熟食用。	Gyromitra esculenta; Verpa bohemica	春季	针叶林、火烧地、花园	无孢子印（子囊菌）	必须始终煮熟。从上到下必须是中空的；如果内部充满棉絮状组织，可能是假羊肚菌。
 gyromitra_esculenta	菌盖褐色至带红色，像大脑。含鹿花菌素。	Morchella esculenta	春季	沙质土壤上的松林	无孢子印（子囊菌）	含鹿花菌素；导致肝损伤和神经系统中毒。连烹煮时的蒸汽都有害。
@@ -88,7 +88,7 @@ coprinellus_micaceus	蜜色小钟形菌盖，有闪光颗粒；生于树桩基�
 calocybe_gambosa	春季：菌盖白色至奶油色，肉厚，有面粉味。	Inosperma erubescens; Entoloma sinuatum	春季（4–5 月）	草地、林缘、树篱；形成蘑菇圈	白色	面粉味是典型特征。可能与同季节出现的有毒物种 Inosperma erubescens 和 Entoloma sinuatum 混淆。
 lepista_nuda	菌盖和菌褶淡紫色，有果香。必须煮熟。	Cortinarius属物种	秋季–初冬	落叶层、堆肥、林地地面	淡粉色	生食引起胃部不适；必须煮熟。可能与紫色的丝膜菌混淆（其孢子印为锈褐色）。
 lepista_saeva	菌盖奶油色，菌柄紫色；生于草地。		秋季	草地和牧场；形成蘑菇圈	淡粉色	必须煮熟；少数人可能过敏。
-clitocybe_nebularis	菌盖大，灰色，菌褶奶油色沿菌柄下延；可能引起胃部不适。	Entoloma sinuatum	秋季	阔叶林和针叶林、落叶层	奶油色	许多人食用后会出现胃肠不适；不建议食用。 含细胞毒性的水粉蕈素，疑有致癌性（DGfM 2026）。
+clitocybe_nebularis	菌盖大，灰色，菌褶奶油色沿菌柄下延；可能引起胃部不适。	Entoloma sinuatum	秋季	阔叶林和针叶林、落叶层	奶油色	许多人食用后会出现胃肠不适；不建议食用。 含细胞毒性的水粉蕈素，疑有致癌性（DGfM 2026）。 在西班牙禁止销售（RD 30/2009）；可引起胃肠道中毒，不可食用。
 clitocybe_dealbata	草地上的白色小蘑菇；含毒蕈碱。	Marasmius oreades	夏季–秋季	草地、草坪	白色	含毒蕈碱；15–30 分钟内引起出汗、流涎、流泪和脉搏减慢。
 infundibulicybe_geotropa	菌盖大，奶油色，漏斗形，菌柄长。		秋季	疏林和林缘；形成蘑菇圈	白色	只食用幼嫩的菌盖；菌柄坚韧。
 tricholoma_terreum	菌盖灰色毡状，菌褶白色；生于松树下。	Tricholoma pardinum	秋季–初冬	松树下	白色	可能与有灰色鳞片的豹斑口蘑（Tricholoma pardinum）混淆。
@@ -129,7 +129,7 @@ hortiboletus_rubellus	菌盖小，鲜红色；菌孔黄色。		夏季–秋季	�
 suillus_collinitus	菌盖褐色黏滑，菌柄基部有粉红色菌丝。	Suillus granulatus	秋季	钙质土壤上的松树下	褐色	需剥去菌盖表皮。
 suillus_bellinii	菌盖奶油褐色黏滑，菌柄上有褐色斑点。	Suillus granulatus	秋季–冬季	地中海松林、沙质土壤	褐色	需剥去菌盖表皮。
 leccinum_aurantiacum	菌盖橙红色，白色菌柄上的鳞屑会变深；切开后菌肉变灰。		夏季–秋季	杨树和桦树下	褐色	必须彻底煮熟；未煮熟会引起胃部不适。
-gyroporus_castaneus	菌盖栗色、天鹅绒状，菌孔白色，菌柄中空易碎。		夏季–秋季	沙质土壤上的栎树和栗树下	淡黄色	少数人食用后胃部不适；必须彻底煮熟。
+gyroporus_castaneus	菌盖栗色、天鹅绒状，菌孔白色，菌柄中空易碎。		夏季–秋季	沙质土壤上的栎树和栗树下	淡黄色	少数人食用后胃部不适；必须彻底煮熟。 北美中毒登记（NAMA 2018–2020）中有食用本种后不适的记录：应充分煮熟，初次少量食用，不要与酒同食。
 chalciporus_piperatus	菌盖小，肉桂色，菌孔锈红色；味辣。		夏季–秋季	松树和桦树下	褐色	因味辣不可食；仅以极少量作香料。
 gomphidius_glutinosus	菌盖灰紫色，非常黏滑；菌褶厚，沿菌柄下延；菌柄基部黄色。		秋季	云杉下	近黑色	需剥去黏滑的表皮。
 chroogomphus_rutilus	菌盖铜色至酒红色，顶部尖；菌褶深色，沿菌柄下延。		秋季	松树下	近黑色	烹煮后变成紫酒红色；这无害。
@@ -484,7 +484,7 @@ lycoperdon_echinatum	覆盖着长而弯曲的刺的褐色小球。	Lycoperdon pe
 cuphophyllus_pratensis	菌盖橙鲑色、肉质；菌褶厚、稀疏、下延。	Hygrophoropsis aurantiaca	秋季	草地和放牧地	白色	
 agaricus_sylvicola	菌盖白色，触碰后变黄；有茴香味；菌柄上有菌环；菌柄基部膨大。	Amanita phalloides; Amanita virosa; Agaricus xanthodermus	夏季–秋季	针叶林和阔叶林	深褐色	可能与致命的白色鹅膏混淆；菌柄基部必须没有菌托，菌褶必须是粉褐色。
 neoboletus_xanthopus	菌盖深褐色天鹅绒状；菌孔红色；菌柄黄色；切开后迅速变蓝。	Neoboletus erythropus; Rubroboletus satanas	夏季–秋季	针叶林和阔叶林	橄榄褐色	生食有毒；必须彻底煮熟。
-tricholoma_populinum	菌盖红褐色发黏；菌褶白色，有褐色斑点；有面粉味；成簇生长。	Tricholoma pardinum; Tricholoma ustale	秋季	杨树下	白色	可能与有毒的口蘑混淆。
+tricholoma_populinum	菌盖红褐色发黏；菌褶白色，有褐色斑点；有面粉味；成簇生长。	Tricholoma pardinum; Tricholoma ustale	秋季	杨树下	白色	可能与有毒的口蘑混淆。 北美中毒登记（NAMA 2018–2020）中有食用本种后不适的记录：应充分煮熟，初次少量食用，不要与酒同食。
 lasiosphaeria_ovina	腐木上成簇的极小白色有毛小球。		全年	腐木	黑色	
 mycena_galopus	菌盖小，灰褐色钟形；折断菌柄时流出白色乳汁。	Mycena属物种	夏季–秋季	林地落叶层	白色	
 cortinarius_semisanguineus	菌盖橄榄褐色；菌褶血红色。	Cortinarius sanguineus	秋季	针叶林	锈褐色	丝膜菌属包含致命物种。
@@ -1496,7 +1496,7 @@ hypholoma_marginatum	小型黄褐色菌盖，边缘有白色菌幕残余；菌�
 hypocreopsis_lichenoides	柳枝上橙褐色扁平垫状体，具指状裂片。	Hypocreopsis rhododendri	全年	柳树枝	无孢子印（子囊菌）	值得保护的稀有物种。
 hypomyces_aurantius	覆盖多孔菌的橙色棉絮状至壳状寄生层。	Hypomyces rosellus	秋季	生于多孔菌上	橙色	被寄生的蘑菇不可食用。
 hypomyces_hyalinus	使鹅膏菌变成无形白粉色棒状的寄生菌。	Amanita属物种	夏季–秋季	生于鹅膏菌上	白色	被寄生的蘑菇不可食用。
-hypomyces_lactifluorum	包裹红菇或乳菇的亮橙红色硬壳（"龙虾菌"）。	Hypomyces aurantius	夏季–秋季	生于红菇和乳菇上	白色	其下的寄主蘑菇无法辨认，需谨慎；需专家确认。
+hypomyces_lactifluorum	包裹红菇或乳菇的亮橙红色硬壳（"龙虾菌"）。	Hypomyces aurantius	夏季–秋季	生于红菇和乳菇上	白色	其下的寄主蘑菇无法辨认，需谨慎；需专家确认。 北美中毒登记（NAMA 2018–2020）中有食用本种后不适的记录：应充分煮熟，初次少量食用，不要与酒同食。
 hypomyces_lateritius	覆盖乳菇菌褶的白色至橙色薄而平滑层。	Hypomyces lactifluorum	夏季–秋季	生于乳菇菌褶上	白色	被寄生的蘑菇不可食用。
 hypomyces_luteovirens	覆盖红菇菌褶的黄绿色疙瘩层。	Hypomyces lactifluorum	夏季–秋季	生于红菇上	白色	被寄生的蘑菇不可食用。
 hypoxylon_howeanum	枝条上小型橙褐色半球形子座。	Hypoxylon fragiforme	全年	阔叶树的枯枝	无孢子印（子囊菌）	不可食。
