@@ -13,7 +13,12 @@ SP_RE = re.compile(r"^([A-Z][a-z]+) species$")
 A = "app/src/main/assets"
 SP_COLS = ["description", "lookalikes", "season", "habitat", "spore_print", "note"]
 LIST_COLS = {"lookalikes"}  # ; ile ayrılmış listeler
-NLLB = {"tr": "tur_Latn", "en": "eng_Latn", "zh": "zho_Hans", "ru": "rus_Cyrl", "pl": "pol_Latn", "uk": "ukr_Cyrl"}
+NLLB = {"tr": "tur_Latn", "en": "eng_Latn", "zh": "zho_Hans", "ru": "rus_Cyrl", "pl": "pol_Latn", "uk": "ukr_Cyrl",
+        # 2026-12 eklenen diller (hepsi NLLB-200 1.3B; sözlük D bu dillerde yok, kısa ifadeler de makineyle çevrilir)
+        "ja": "jpn_Jpan", "pt": "por_Latn", "cs": "ces_Latn", "ko": "kor_Hang", "nl": "nld_Latn", "sv": "swe_Latn",
+        "fi": "fin_Latn", "hu": "hun_Latn", "ro": "ron_Latn", "bg": "bul_Cyrl", "el": "ell_Grek", "az": "azj_Latn",
+        "ka": "kat_Geor"}
+YENI_DILLER = ("ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka")
 
 # Türkçe kaynakta terimleri sabitle (çeviri öncesi), İngilizce çıktıda düzelt
 EN_FIX = [(r"\b[Mm]ascaras?\b", "gills"), (r"\b[Ll]amell(a|ae|as)\b", "gills"), (r"\b[Bb]lades\b", "gills"),
@@ -70,7 +75,7 @@ def translate(a):
     sp_src, dt_src, _, genera = source(a.hedef)
     segs = segments(sp_src, dt_src)
     if a.hedef != "en":
-        segs = [x for x in segs if x not in D and not SP_RE.match(x)]
+        segs = [x for x in segs if not SP_RE.match(x) and (x not in D or a.hedef not in LANGS)]
     segs = segs[a.shard::a.shards]
     print(f"{len(segs)} parça çevrilecek (-> {a.hedef}, parça {a.shard}/{a.shards})", flush=True)
     import torch
@@ -80,7 +85,7 @@ def translate(a):
         name = "facebook/m2m100_1.2B"
         tok = AutoTokenizer.from_pretrained(name, src_lang="en")
         gen_kw = {"forced_bos_token_id": tok.get_lang_id("zh")}
-    elif a.hedef in ("en", "ru", "pl", "uk"):  # opus-mt'de en-pl yok; Slav dillerinde NLLB daha iyi
+    elif a.hedef in ("en", "ru", "pl", "uk") + YENI_DILLER:  # opus-mt'de en-pl yok; Slav dillerinde NLLB daha iyi
         name = "facebook/nllb-200-distilled-1.3B"
         tok = AutoTokenizer.from_pretrained(name, src_lang=NLLB["tr" if a.hedef == "en" else "en"])
         gen_kw = {"forced_bos_token_id": tok.convert_tokens_to_ids(NLLB[a.hedef])}
@@ -156,11 +161,11 @@ def assemble(a):
         q = p.strip()
         if li >= 0 and q in D:
             y = D[q][li]
-        elif li >= 0 and SP_RE.match(q):
+        elif a.hedef in SPECIES and SP_RE.match(q):
             y = SPECIES[a.hedef].format(g=SP_RE.match(q).group(1))
         else:
             y = out.get(q, p)
-            if li >= 0 and (col != "habitat" or a.hedef in ("ru", "pl", "uk")):
+            if a.hedef in FIX and (col != "habitat" or a.hedef in ("ru", "pl", "uk") + YENI_DILLER):
                 for pat, r in FIX[a.hedef]:
                     y = re.sub(pat, r, y)
         return y

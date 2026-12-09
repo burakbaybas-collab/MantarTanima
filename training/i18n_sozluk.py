@@ -387,3 +387,8 @@ FIX["pl"] = _forms([("skrzela", "blaszki"), ("skrzeli", "blaszek"), ("skrzelami"
                     ("klamra", "owocnik"), ("klamry", "owocniki"), ("volva", "pochwa"), ("wulwa", "pochwa"), ("anasu", "anyżu"),
                     ("odcisk zarodników", "wysyp zarodników"), ("nadruk zarodników", "wysyp zarodników")])
 SPECIES.update({"ru": "виды рода {g}", "pl": "gatunki z rodzaju {g}", "uk": "види роду {g}"})
+
+# 2026-12 eklenen diller: "X species" kalıbı (D sözlüğü bu dillerde yok, makine çevirisi kullanılır)
+SPECIES.update({"ja": "{g}属の種", "pt": "espécies de {g}", "cs": "druhy rodu {g}", "ko": "{g}속 종", "nl": "{g}-soorten",
+                "sv": "{g}-arter", "fi": "{g}-suvun lajit", "hu": "{g}-fajok", "ro": "specii de {g}", "bg": "видове от род {g}",
+                "el": "είδη του γένους {g}", "az": "{g} cinsinin növləri", "ka": "{g}-ის გვარის სახეობები"})
