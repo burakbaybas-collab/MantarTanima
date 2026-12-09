@@ -23,7 +23,7 @@ object Region {
 
     fun load(c: Context) {
         if (loaded) return
-        code = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(KEY, WORLD) ?: WORLD
+        code = (c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(KEY, WORLD) ?: WORLD).let { if (it == "UM") "US" else it }
         loaded = true
     }
 
@@ -43,15 +43,19 @@ object Region {
             runCatching { tm?.networkCountryIso }.getOrNull(),
             Locale.getDefault().country,
         )
-        val all = Locale.getISOCountries().toSet()
+        val all = Locale.getISOCountries().toSet() - UNINHABITED
         return cands.map { it.uppercase(Locale.ROOT) }.firstOrNull { it in all } ?: WORLD
     }
+
+    /** Yerleşik nüfusu olmayan bölgeler listede gösterilmez: "Amerika" diye aranınca ABD yerine
+     *  "ABD Küçük Dış Adaları" (UM) seçilebiliyordu ve o satırda hiçbir türün kaydı yok. */
+    private val UNINHABITED = setOf("UM", "AQ", "BV", "HM", "TF", "GS", "IO")
 
     /** Tüm ülkeler (ISO listesi), uygulama dilindeki adlarıyla alfabetik. */
     fun countries(): List<Pair<String, String>> {
         val loc = Locale.forLanguageTag(I18n.lang)
         val coll = Collator.getInstance(loc)
-        return Locale.getISOCountries().map { it to name(it) }.sortedWith { a, b -> coll.compare(a.second, b.second) }
+        return Locale.getISOCountries().filter { it !in UNINHABITED }.map { it to name(it) }.sortedWith { a, b -> coll.compare(a.second, b.second) }
     }
 
     fun name(c: String): String =
