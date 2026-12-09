@@ -12,8 +12,8 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
    asla yenir gösterilmez. Güvenli listede olup bizde yenmez olan türler temkin gereği yükseltilmez, karta not düşülür.
    **VAPKO2024** – VAPKO (İsviçre resmî mantar kontrol organları birliği), *Giftpilzliste / Liste des champignons vénéneux* (sürüm 10.01.2024,
    K. Schenk). Kontrolörlerin sınavında "eleyici" sayılan 15 tür + 3 grup (bütün Inocybe, Macrolepiota dışındaki Lepiota, küçük beyaz Clitocybe)
-   ve 5 puan düşüren 18 tür + 3 grup. DGfM ile aynı öncelikte kullanılır. Karşılaştırma (2026-12-09): listedeki 29 türün 28'i bizde zehirli/ölümcül;
-   tek fark Caloboletus radicans (bizde yenmez). Uygulamada olmayanlar: Inosperma erubescens, Inocybe fibrosa, Tricholoma filamentosum,
+   ve 5 puan düşüren 18 tür + 3 grup. DGfM ile aynı öncelikte kullanılır. Karşılaştırma (2026-12-09): listedeki 34 türün 30.u uygulamada var, 29.u zehirli/ölümcül;
+   tek fark Caloboletus radicans (bizde yenmez). Uygulamada olmayanlar: Inocybe fibrosa, Tricholoma filamentosum,
    Imperator torosus, Paralepistopsis amoenolens.
 2. **BfR2005** – Liebenow, Hahn & Michalak, *Risiko Pilze – Einschätzung und Hinweise*, BfR. Sendromlar, gecikme süreleri, ilk yardım.
 3. **Graeme2014** – Graeme, K.A. 2014, *Mycetism: a review of the recent literature*, J. Med. Toxicol. Yeni sendromlar (Proxima/A. smithiana, eritromelalji, Trogia, R. subnigricans).
