@@ -60,3 +60,48 @@ object Region {
     fun flag(c: String): String =
         if (c.length != 2) "🌍" else String(Character.toChars(0x1F1E6 + (c[0] - 'A'))) + String(Character.toChars(0x1F1E6 + (c[1] - 'A')))
 }
+
+/**
+ * Bölge önceliği: assets/bolge.tsv (GBIF ülke dağılımından training/bolge_tablo.py ile üretilir).
+ * Her ülke için tür başına bir rakam: 2 = bölgede görülür, 1 = az / komşu bölgede, 0 = kaydı yok denecek kadar az.
+ * Yalnızca olasılığı azaltır, türü gizlemez; zehirli türlerde alt sınır vardır (mevsim ağırlığıyla aynı mantık).
+ */
+object RegionPrior {
+    const val IN = 1.0f
+    const val NEAR = 0.6f
+    const val OUT = 0.3f
+    const val DANGEROUS_FLOOR = 0.7f
+
+    private var loadedFor: String? = null
+    private var tiers: Map<String, Char> = emptyMap()
+
+    @Synchronized
+    fun ensure(context: Context, code: String) {
+        if (loadedFor == code) return
+        tiers = emptyMap()
+        loadedFor = code
+        if (code == Region.WORLD) return
+        runCatching {
+            context.assets.open("bolge.tsv").bufferedReader(Charsets.UTF_8).useLines { lines ->
+                var ids: List<String> = emptyList()
+                for (l in lines) {
+                    val tab = l.indexOf('\t')
+                    if (tab < 0) continue
+                    val key = l.substring(0, tab)
+                    if (key == "id") { ids = l.substring(tab + 1).split(' '); continue }
+                    if (key == code) {
+                        val s = l.substring(tab + 1)
+                        tiers = ids.indices.filter { it < s.length }.associate { ids[it] to s[it] }
+                        break
+                    }
+                }
+            }
+        }
+    }
+
+    fun weight(species: Species?, id: String): Float {
+        val w = when (tiers[id]) { '0' -> OUT; '1' -> NEAR; else -> IN }
+        val dangerous = species?.edibility == Edibility.POISONOUS || species?.edibility == Edibility.DEADLY
+        return if (dangerous) maxOf(w, DANGEROUS_FLOOR) else w
+    }
+}

@@ -139,11 +139,20 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun removePhoto(angle: PhotoAngle) = _photos.update { it - angle }
 
-    /** Bugünün ayına göre mevsim dışı türlerin olasılığını azaltır ve yeniden normalleştirir. */
+    /**
+     * Bugünün ayına göre mevsim dışı, seçili ülkeye göre de o bölgede kaydı olmayan türlerin olasılığını azaltır
+     * ve yeniden normalleştirir. Hiçbir türü gizlemez; zehirli türlerde alt sınır vardır.
+     */
     private fun withSeason(all: List<Prediction>): List<Prediction> {
         if (all.isEmpty()) return all
         val month = Calendar.getInstance().get(Calendar.MONTH) + 1
-        val weighted = all.map { it.copy(confidence = it.confidence * Season.weight(SpeciesCatalog.find(it.label), month)) }
+        val app = getApplication<android.app.Application>()
+        com.burakbaybas.mantartanima.data.Region.load(app)
+        com.burakbaybas.mantartanima.data.RegionPrior.ensure(app, com.burakbaybas.mantartanima.data.Region.code)
+        val weighted = all.map {
+            val sp = SpeciesCatalog.find(it.label)
+            it.copy(confidence = it.confidence * Season.weight(sp, month) * com.burakbaybas.mantartanima.data.RegionPrior.weight(sp, it.label))
+        }
         val sum = weighted.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return all
         return weighted.map { it.copy(confidence = it.confidence / sum) }.sortedByDescending { it.confidence }
     }

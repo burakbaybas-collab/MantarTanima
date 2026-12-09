@@ -98,4 +98,13 @@ class AssetsTest {
     @Test fun commonNamesHaveAllLanguages() {
         assertEquals(listOf("id") + langs, tsv("i18n/names.tsv")[0])
     }
+
+    @Test fun regionTableMatchesSpecies() {
+        val lines = File(assets, "bolge.tsv").readLines(Charsets.UTF_8).filter { it.isNotBlank() }
+        val tableIds = lines[0].substringAfter('\t').split(' ')
+        assertEquals("bolge.tsv tür sırası species.tsv ile aynı olmalı (training/bolge_tablo.py)", ids, tableIds)
+        val bad = lines.drop(1).filter { l -> l.substringAfter('\t').let { it.length != ids.size || it.any { c -> c !in "012" } } }.map { it.substringBefore('\t') }
+        assertTrue("bolge.tsv bozuk satırlar: $bad", bad.isEmpty())
+        assertTrue("Türkiye satırı yok", lines.any { it.startsWith("TR\t") })
+    }
 }
