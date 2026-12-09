@@ -1769,7 +1769,7 @@ russula_fragrantissima	Champignon à lames. Couleur: brun jaunâtre. Caractères
 cortinarius_fibrillosus	Champignon à lames. Couleur: brun. Caractères: petit et fragile.		Automne–hiver	Sous les eucalyptus (Australie), Australie et Nouvelle-Zélande	Brun rouille	Les cortinaires comptent des espèces mortelles à orellanine ; n'en consommer aucune.
 mycena_cinerella	Champignon à lames. Couleur: gris. Caractères: petit et fragile, odeur marquée.		Automne–hiver	Forêt de conifères, Litière de feuilles et d'aiguilles	Blanche	
 lyomyces_crustosus	Champignon croûteux sur bois. Couleur: blanc, crème. Caractères: sur bois.		Toute l'année	Bois pourrissant	Blanche	
-cyttaria_espinosae	Champignon souterrain en forme de truffe. Couleur: orange, blanc. Caractères: sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Amérique du Sud	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
+cyttaria_espinosae	Couleur: orange, blanc. Caractères: sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Amérique du Sud	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 mycena_vinacea	Champignon à lames. Couleur: rouge, rose. Caractères: petit et fragile.		Automne–hiver	Litière de feuilles et d'aiguilles, Australie et Nouvelle-Zélande	Blanche	
 caloboletus_conifericola	Bolet à tubes. Couleur: gris, olive. Caractères: saveur amère, chair ou pores bleuissant, grand et charnu.		Automne	Forêt de conifères, Ouest de l'Amérique du Nord	Brun olive	
 hygrophorus_fuligineus	Champignon à lames. Couleur: brun, noir. Caractères: chapeau visqueux.		Automne	Sous les pins, Amérique du Nord	Blanche	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
@@ -1785,7 +1785,7 @@ amanita_elongata	Champignon à lames. Couleur: jaune. Caractères: marge striée
 clitocybula_oculus	Champignon à lames. Couleur: gris, brun. Caractères: sur bois.		Été–automne	Bois mort de feuillus, Est de l'Amérique du Nord	Blanche	
 clitocybula_azurea	Champignon à lames. Couleur: bleu, gris. Caractères: petit et fragile.		Saison des pluies (tropiques)	Bois pourrissant, Amérique du Sud	Blanche	
 mycena_austrofilopes	Champignon à lames. Couleur: gris. Caractères: petit et fragile.		Automne–hiver	Litière de feuilles et d'aiguilles, Australie et Nouvelle-Zélande	Blanche	
-cyttaria_darwinii	Champignon souterrain en forme de truffe. Couleur: orange, jaune. Caractères: sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Amérique du Sud	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
+cyttaria_darwinii	Couleur: orange, jaune. Caractères: sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Amérique du Sud	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 entoloma_holoconiotum	Champignon à lames. Couleur: jaune, beige.		Été–automne	Forêt de conifères, Amérique du Nord	Rose	Aucun entolome à spores roses ne doit être consommé ; troubles digestifs.
 russula_flavida	Champignon à lames. Couleur: jaune.		Été–automne	Forêt de feuillus, Est de l'Amérique du Nord	Crème	
 lacrymaria_asperospora	Champignon à lames. Couleur: brun. Caractères: surface grossièrement hirsute.		Automne–hiver	Sol forestier, Australie et Nouvelle-Zélande, Nouvelle-Zélande, Afrique	Noire	
@@ -1834,7 +1834,7 @@ cantharellus_cascadensis	Champignon en entonnoir à plis. Couleur: jaune. Caract
 coltricia_dependens	Polypore en console sur le bois. Couleur: brun. Caractères: pores dessous.		Été–automne	Bois pourrissant, Est de l'Amérique du Nord	Brune	
 termitomyces_microcarpus	Champignon à lames. Couleur: blanc, gris. Caractères: petit et fragile, pousse en touffes.		Saison des pluies (tropiques)	Sur les termitières, Afrique, Asie de l'Est et du Sud	Rose	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 tricholoma_subsejunctum	Champignon à lames. Couleur: jaune, vert.	Tricholoma sejunctum	Automne	Forêt de conifères, Amérique du Nord	Blanche	Provoque des troubles gastro-intestinaux.
-rimbachia_bryophila	Champignon à lames. Couleur: blanc. Caractères: petit et fragile, sessile ou à pied latéral.		Automne	Parmi les mousses	Blanche	
+rimbachia_bryophila	Couleur: blanc. Caractères: petit et fragile, sessile ou à pied latéral.		Automne	Parmi les mousses	Blanche	
 hygrophoropsis_rufa	Champignon à lames. Couleur: orange, brun. Caractères: lames décurrentes.	Hygrophoropsis aurantiaca	Automne	Bois mort de conifères	Blanche	
 psathyrella_microrhiza	Champignon à lames. Couleur: brun. Caractères: petit et fragile.		Été–automne	Litière de feuilles et d'aiguilles	Brun pourpre	
 tylopilus_badiceps	Bolet à tubes. Couleur: brun rougeâtre. Caractères: chapeau velouté.		Été–automne	Sous les chênes, Est de l'Amérique du Nord	Brune	
@@ -1887,7 +1887,7 @@ typhula_setipes	Champignon en corail ou en massue. Couleur: blanc. Caractères: 
 calostoma_rodwayi	Vesse-de-loup pédicellée. Couleur: rouge, brun. Caractères: consistance gélatineuse.		Automne–hiver	Australie et Nouvelle-Zélande, Nouvelle-Zélande	Spores en poudre interne	
 hebeloma_leucosarx	Champignon à lames. Couleur: crème, brun.		Automne	Forêt de feuillus, Sous les bouleaux	Brune	Provoque des troubles gastro-intestinaux.
 gyroporus_purpurinus	Bolet à tubes. Couleur: pourpre, rouge.		Été–automne	Sous les chênes, Est de l'Amérique du Nord	Jaunâtre	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
-echinodontium_tinctorium	Polypore en console sur le bois. Couleur: gris, noir. Caractères: aiguillons dessous, consistance dure et ligneuse.		Toute l'année	Troncs d'arbres vivants, Ouest de l'Amérique du Nord	Blanche	
+echinodontium_tinctorium	Hydne (champignon à aiguillons). Couleur: gris, noir. Caractères: aiguillons dessous, consistance dure et ligneuse.		Toute l'année	Troncs d'arbres vivants, Ouest de l'Amérique du Nord	Blanche	
 marasmius_pulcherripes	Champignon à lames. Couleur: rose. Caractères: petit et fragile.		Été–automne	Litière de feuilles et d'aiguilles, Est de l'Amérique du Nord	Blanche	
 russula_clelandii	Champignon à lames. Couleur: pourpre, rouge.		Automne–hiver	Sous les eucalyptus (Australie), Australie et Nouvelle-Zélande	Crème	
 caloboletus_inedulis	Bolet à tubes. Couleur: crème, gris. Caractères: saveur amère, pied rougeâtre, chair ou pores bleuissant.		Été–automne	Sous les chênes, Est de l'Amérique du Nord	Brun olive	
@@ -1896,7 +1896,7 @@ gymnopilus_eucalyptorum	Champignon à lames. Couleur: orange, brun. Caractères:
 hymenoscyphus_berggrenii	Petit discomycète. Couleur: jaune, blanc. Caractères: petit et fragile.		Automne–hiver	Litière de feuilles et d'aiguilles, Nouvelle-Zélande, Australie et Nouvelle-Zélande	Pas de sporée (ascomycète)	
 wynnea_americana	Pézize (champignon en coupe). Couleur: brun, rouge. Caractères: pousse en touffes.		Été–automne	Forêt de feuillus, Est de l'Amérique du Nord	Pas de sporée (ascomycète)	
 coprinellus_bipellis	Champignon à lames. Couleur: brun. Caractères: petit et fragile.		Été–automne	Fumier et sol fumé	Noire	
-campanella_tristis	Champignon à lames. Couleur: bleu, gris. Caractères: petit et fragile, sessile ou à pied latéral.		Automne–hiver	Bois pourrissant, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Blanche	
+campanella_tristis	Couleur: bleu, gris. Caractères: petit et fragile, sessile ou à pied latéral.		Automne–hiver	Bois pourrissant, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Blanche	
 lactarius_romagnesii	Champignon à lames. Couleur: brun, noir. Caractères: lait (latex) à la coupe, chapeau velouté.		Été–automne	Forêt de feuillus	Crème	
 athelia_epiphylla	Champignon croûteux sur bois. Couleur: blanc. Caractères: sur bois.		Toute l'année	Bois pourrissant	Blanche	
 buglossoporus_quercinus	Polypore en console sur le bois. Couleur: crème, brun. Caractères: pores dessous.		Été–automne	Sous les chênes, Troncs d'arbres vivants	Blanche	
@@ -2266,7 +2266,7 @@ nidula_niveotomentosa	Nidulaire (nid d'oiseau). Couleur: blanc. Caractères: pé
 hygrocybe_singeri	Champignon à lames. Couleur: rouge, orange. Caractères: chapeau visqueux, petit et fragile.		Automne–hiver	Parmi les mousses, Forêt de conifères, Ouest de l'Amérique du Nord	Blanche	
 neolentinus_ponderosus	Champignon à lames. Couleur: crème, brun. Caractères: grand et charnu, consistance dure et ligneuse.		Printemps–été	Bois mort de conifères, Ouest de l'Amérique du Nord	Blanche	
 entoloma_hochstetteri	Champignon à lames. Couleur: bleu. Caractères: petit et fragile.		Automne–hiver	Sol forestier, Nouvelle-Zélande	Rose	Aucun entolome à spores roses ne doit être consommé ; troubles digestifs.
-leratiomyces_erythrocephalus	Champignon à lames. Couleur: rouge. Caractères: petit et fragile.		Automne–hiver	Bois pourrissant, Nouvelle-Zélande, Australie et Nouvelle-Zélande	Brun pourpre	
+leratiomyces_erythrocephalus	Champignon sécotioïde restant fermé. Couleur: rouge. Caractères: petit et fragile.		Automne–hiver	Bois pourrissant, Nouvelle-Zélande, Australie et Nouvelle-Zélande	Brun pourpre	
 scytinotus_longinquus	Champignon à lames. Couleur: blanc, crème. Caractères: sessile ou à pied latéral, petit et fragile.		Automne–hiver	Bois pourrissant, Nouvelle-Zélande, Australie et Nouvelle-Zélande	Blanche	
 sparassis_radicata	Champignon en corail ou en massue. Couleur: crème, beige. Caractères: grand et charnu.	Sparassis crispa	Automne	Forêt de conifères, Ouest de l'Amérique du Nord	Blanche	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 phallus_indusiatus	Phalle (glèbe visqueuse malodorante). Couleur: blanc. Caractères: voile en dentelle (indusie), odeur désagréable.		Saison des pluies (tropiques)	Forêts tropicales et subtropicales, Asie de l'Est et du Sud, Amérique du Sud	—	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
@@ -2280,7 +2280,7 @@ baorangia_bicolor	Bolet à tubes. Couleur: rouge, jaune. Caractères: chair ou p
 calostoma_lutescens	Vesse-de-loup pédicellée. Couleur: jaune. Caractères: consistance gélatineuse.		Été–automne	Forêt de feuillus, Est de l'Amérique du Nord	Spores en poudre interne	
 pleurotus_populinus	Champignon à lames. Couleur: blanc, crème. Caractères: lames décurrentes, sur bois.	Pleurotus pulmonarius	Printemps–automne	Bois mort de feuillus, Amérique du Nord	Blanche	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 nidula_candida	Nidulaire (nid d'oiseau). Couleur: crème, brun. Caractères: péridioles en forme d'œufs, petit et fragile.		Automne–hiver	Bois pourrissant, Ouest de l'Amérique du Nord	—	
-favolaschia_manipularis	Champignon à lames. Couleur: blanc. Caractères: pores dessous, petit et fragile, luminescent dans l'obscurité.		Saison des pluies (tropiques)	Bois pourrissant en forêt tropicale, Asie de l'Est et du Sud, Australie et Nouvelle-Zélande	Blanche	
+favolaschia_manipularis	Polypore en console sur le bois. Couleur: blanc. Caractères: pores dessous, petit et fragile, luminescent dans l'obscurité.		Saison des pluies (tropiques)	Bois pourrissant en forêt tropicale, Asie de l'Est et du Sud, Australie et Nouvelle-Zélande	Blanche	
 punctularia_atropurpurascens	Champignon croûteux sur bois. Couleur: pourpre, brun. Caractères: sur bois.		Toute l'année	Bois mort de feuillus, Amérique du Nord	Blanche	
 xylaria_flabelliformis	Ascomycète dur et sombre sur bois. Couleur: noir, blanc. Caractères: sur bois.		Saison des pluies (tropiques)	Bois pourrissant en forêt tropicale, Forêts tropicales et subtropicales	Noire	
 cantharellus_lateritius	Champignon en entonnoir à plis. Couleur: orange. Caractères: plis épais dessous.	Omphalotus illudens	Été	Sous les chênes, Est de l'Amérique du Nord	Rose	Comestible ; ne pas confondre avec l'Omphalotus toxique (vraies lames, en touffes sur bois) ni Hygrophoropsis.
@@ -2372,7 +2372,7 @@ gymnopilus_aurantiophyllus	Champignon à lames. Couleur: orange, jaune. Caractè
 hygrocybe_cuspidata	Champignon à lames. Couleur: rouge, orange. Caractères: petit et fragile.	Hygrocybe conica	Été–automne	Prairies et pâturages, Parmi les mousses, Amérique du Nord	Blanche	
 gymnopilus_allantopus	Champignon à lames. Couleur: jaune, brun. Caractères: petit et fragile, sur bois.		Automne–hiver	Bois pourrissant, Australie et Nouvelle-Zélande	Brun rouille	
 morchella_diminutiva	Morille à chapeau alvéolé. Couleur: crème, jaune. Caractères: chapeau alvéolé, petit et fragile.		Printemps	Forêt de feuillus, Est de l'Amérique du Nord	Crème	Comestible mais toxique cru ou mal cuit ; bien cuire. Creuse à l'intérieur ; ne pas confondre avec les gyromitres.
-cyttaria_gunnii	Champignon souterrain en forme de truffe. Couleur: orange, jaune. Caractères: petit et fragile, sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Australie et Nouvelle-Zélande	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
+cyttaria_gunnii	Couleur: orange, jaune. Caractères: petit et fragile, sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Australie et Nouvelle-Zélande	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 clavogaster_virescens	Champignon sécotioïde restant fermé. Couleur: vert, bleu. Caractères: petit et fragile.		Automne–hiver	Sol forestier, Nouvelle-Zélande	—	
 pholiota_polychroa	Champignon à lames. Couleur: vert, pourpre, jaune. Caractères: chapeau visqueux, sur bois.		Été–automne	Bois mort de feuillus, Est de l'Amérique du Nord	Brune	
 hexagonia_tenuis	Polypore en console sur le bois. Couleur: brun, gris. Caractères: pores dessous, consistance dure et ligneuse.		Toute l'année	Bois pourrissant en forêt tropicale, Forêts tropicales et subtropicales	Blanche	
@@ -2388,7 +2388,7 @@ hericium_novae-zealandiae	Hydne (champignon à aiguillons). Couleur: blanc. Cara
 ramaria_araiospora	Champignon en corail ou en massue. Couleur: rouge, rose.		Automne	Forêt de conifères, Ouest de l'Amérique du Nord	Jaunâtre	
 xylaria_liquidambaris	Ascomycète dur et sombre sur bois. Couleur: noir. Caractères: petit et fragile.		Toute l'année	Brindilles et branches mortes, Est de l'Amérique du Nord	Noire	
 ceriporia_spissa	Champignon croûteux sur bois. Couleur: orange. Caractères: pores dessous, sur bois.		Toute l'année	Bois pourrissant, Amérique du Nord	Blanche	
-podoserpula_pusio	Champignon à lames. Couleur: rose, orange. Caractères: petit et fragile.		Automne–hiver	Sol forestier, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Blanche	
+podoserpula_pusio	Couleur: rose, orange. Caractères: petit et fragile.		Automne–hiver	Sol forestier, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Blanche	
 rossbeevera_pachydermis	Champignon souterrain en forme de truffe. Couleur: blanc, bleu. Caractères: chair ou pores bleuissant.		Automne–hiver	Sol forestier, Australie et Nouvelle-Zélande	—	
 amanita_vernicoccora	Champignon à lames. Couleur: jaune, crème. Caractères: volve à la base, anneau.	Amanita ocreata	Printemps	Sous les chênes, Ouest de l'Amérique du Nord	Blanche	Les amanites se confondent avec des espèces mortelles ; à laisser aux experts.
 aleurina_ferruginea	Pézize (champignon en coupe). Couleur: brun. Caractères: petit et fragile.		Automne–hiver	Sol forestier, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Pas de sporée (ascomycète)	
@@ -2443,7 +2443,7 @@ mycena_nargan	Champignon à lames. Couleur: brun, blanc. Caractères: petit et f
 suillus_ampliporus	Bolet à tubes. Couleur: brun rougeâtre, jaune. Caractères: anneau.		Été–automne	Forêt de conifères, Amérique du Nord	Brune	Comestible avec prudence : peler la cuticule visqueuse ; peut donner la diarrhée.
 perenniporia_ohiensis	Polypore en console sur le bois. Couleur: crème, brun. Caractères: consistance dure et ligneuse.		Toute l'année	Bois mort de feuillus, Est de l'Amérique du Nord	Blanche	
 rubroboletus_eastwoodiae	Bolet à tubes. Couleur: rouge, brun. Caractères: pores rouges à orangés, chair ou pores bleuissant, grand et charnu.	Rubroboletus pulcherrimus	Automne–hiver	Sous les chênes, Ouest de l'Amérique du Nord	Brun olive	Les bolets à pores rouges bleuissants ne doivent pas être consommés ; troubles digestifs possibles.
-cyttaria_hariotii	Champignon souterrain en forme de truffe. Couleur: orange, blanc. Caractères: sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Amérique du Sud	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
+cyttaria_hariotii	Couleur: orange, blanc. Caractères: sur bois.		Printemps–été	Sous les hêtres austraux (Nothofagus), Amérique du Sud	Pas de sporée (ascomycète)	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 amanita_constricta	Champignon à lames. Couleur: gris, brun. Caractères: marge striée, volve à la base.	Amanita vaginata	Automne–hiver	Forêt de conifères, Ouest de l'Amérique du Nord	Blanche	Les amanites se confondent avec des espèces mortelles ; à laisser aux experts.
 albatrellopsis_flettii	Polypore à pied. Couleur: bleu, orange. Caractères: pores dessous, grand et charnu.		Automne	Forêt de conifères, Ouest de l'Amérique du Nord	Blanche	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
 laccaria_trullisata	Champignon à lames. Couleur: pourpre, brun. Caractères: petit et fragile.		Automne	Sols sableux et dunes, Amérique du Nord	Blanche	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.
@@ -2485,7 +2485,7 @@ thaxterogaster_magellanicus	Champignon à lames. Couleur: pourpre, lilas. Caract
 tectella_patellaris	Champignon à lames. Couleur: brun. Caractères: petit et fragile, sessile ou à pied latéral.		Été–automne	Bois pourrissant, Amérique du Nord, Asie de l'Est et du Sud	Blanche	
 phaeoclavulina_flaccida	Champignon en corail ou en massue. Couleur: jaune, brun. Caractères: petit et fragile.		Automne	Forêt de conifères, Litière de feuilles et d'aiguilles	Jaunâtre	
 pholiota_glutinosa	Champignon à lames. Couleur: brun jaunâtre. Caractères: chapeau visqueux.		Automne–hiver	Bois pourrissant, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Brune	
-favolaschia_pustulosa	Champignon à lames. Couleur: orange, jaune. Caractères: pores dessous, petit et fragile.		Automne–hiver	Bois pourrissant, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Blanche	
+favolaschia_pustulosa	Polypore en console sur le bois. Couleur: orange, jaune. Caractères: pores dessous, petit et fragile.		Automne–hiver	Bois pourrissant, Australie et Nouvelle-Zélande, Nouvelle-Zélande	Blanche	
 gymnopilus_subspectabilis	Champignon à lames. Couleur: orange. Caractères: grand et charnu, pousse en touffes.	Gymnopilus junonius	Été–automne	Bois mort de feuillus, Amérique du Nord	Brun rouille	
 hymenotorrendiella_eucalypti	Petit discomycète. Couleur: brun. Caractères: petit et fragile.		Automne–hiver	Sous les eucalyptus (Australie), Australie et Nouvelle-Zélande	Pas de sporée (ascomycète)	
 catathelasma_ventricosum	Champignon à lames. Couleur: blanc, gris. Caractères: grand et charnu, anneau.	Tricholoma murrillianum	Automne	Forêt de conifères, Ouest de l'Amérique du Nord	Blanche	Réputé comestible ; ne récolter que s'il est identifié avec certitude et bien cuire.

@@ -44,6 +44,9 @@ def ekle(K):
         sp = {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
     with open(f"{A}/labels.txt", encoding="utf-8") as f:
         labels = [l.strip() for l in f if l.strip()]
+    ek = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kart_ek_turler.txt")
+    if os.path.exists(ek):
+        labels += [l.strip() for l in open(ek, encoding="utf-8") if l.strip() and l.strip() not in set(labels)]
     with open(f"{A}/gizli_turler.txt", encoding="utf-8") as f:
         gizli = {l.strip() for l in f if l.strip()}
     with open(f"{A}/details.tsv", encoding="utf-8") as f:

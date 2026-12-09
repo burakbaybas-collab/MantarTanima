@@ -69,8 +69,48 @@ BICIM = {
                "metatrichia physarum reticularia stemonitis stemonitopsis trichia tubifera"),
     "liken": S("cora lichenomphalia"),
 }
+# E-11 küresel türleriyle gelen cinsler (2026-12): lamelli olmayanlar doğru biçime bağlandı
+for _b, _g in {
+    "kadeh": "adelphella aleurina chorioactis donadinia phillipsia sowerbyella wynnea",
+    "saplipolipor": "albatrellopsis bondarzewia flabellophora jahnoporus neoalbatrellus phaeolus",
+    "jel": "auricularia heterotextus",
+    "bolet": "baorangia boletinellus cyanoboletus exsudoporus fistulinella harrya paragyrodon pulchroboletus xanthoconium",
+    "puf": "calbovista",
+    "kabuk": "ceriporia fibroporia peniophorella punctularia",
+    "kucukkadeh": "chlorencoelia chlorosplenium dicephalospora hymenotorrendiella lachnellula phaeohelotium",
+    "mercan": "clavicorona",
+    "sekotioid": "clavogaster gastroboletus",
+    "dikenli": "donkia echinodontium",
+    "kokarca": "itajahya staheliomyces",
+    "kafes": "laternea lysurus",
+    "raf": "loweomyces nigroporus phaeotrametes pyrofomes ryvardenia",
+    "yuva": "nidula",
+    "yumru": "paurocotylis rossbeevera truncocolumella",
+    "mantarust": "syzygospora",
+    "yanlamel": "conchomyces scytinotus",
+    "kantarel": "cantharellus turbinellus",
+    "sarkit": "hericium",
+    "saplidiken": "hydnum",
+    "kuzugobegi": "morchella",
+    "beyin": "gyromitra neogyromitra",
+    "karnabahar": "sparassis",
+    # Biçimi kalıba sığmayan ya da emin olunamayan cinsler: biçim cümlesi yazılmaz
+    "belirsiz": "berkcurtia chromelosporiopsis cyttaria entonaema favolaschia gloeosoma helvellosebacina physalacria podoserpula "
+                "propolis rimbachia sphaerosporium campanella",
+}.items():
+    BICIM.setdefault(_b, set()).update(_g.split())
+# Lamelli cinslerin açılmayan (sekotioid) türleri
+TUR_BICIM = {"pholiota_nubigena": "sekotioid", "thaxterogaster_magellanicus": "belirsiz", "psilocybe_weraroa": "sekotioid", "leratiomyces_erythrocephalus": "sekotioid", "agaricus_deserticola": "sekotioid"}
+
 # biçim: (genel önek, lamel/spor yüzeyi, sap, et)
 KALIP = {
+    "kantarel": ("Huni ya da trompet biçimli, alt yüzü kıvrımlı mantar.", "Sapa inen kıvrımlar ya da damarlar (gerçek lamel değil).", "Merkezi sap.", ""),
+    "sarkit": ("Odunda büyüyen, sarkan dikenlerden oluşan mantar.", "Spor tabakası sarkan dikenlerin yüzeyinde.", "Yok ya da kısa.", "Yumuşak, etli."),
+    "saplidiken": ("Şapkalı, alt yüzü dikenli mantar.", "Dikenli spor yüzeyi.", "Merkezi ya da hafif yanal sap.", "Etli, kırılgan."),
+    "kuzugobegi": ("Bal peteği gibi gözlü başlıklı keseli mantar.", "Spor tabakası gözlerin iç yüzünde.", "İçi boş sap.", "İnce, kırılgan."),
+    "beyin": ("Beyin ya da eyer biçimli kıvrımlı başlıklı keseli mantar.", "Spor tabakası başlığın dış yüzünde.", "Saplı.", "İnce, kırılgan."),
+    "karnabahar": ("Karnabahar ya da marul gibi kıvrımlı loblardan oluşan mantar.", "Spor tabakası lobların yüzeyinde.", "Kısa, köksü taban.", "Esnek, kırılgan."),
+    "belirsiz": ("", "", "", ""),
     "lamel": ("Şapkalı, lamelli mantar.", "Lamelli.", "Merkezi sap.", ""),
     "yanlamel": ("Odunda yan ya da sapsız tutunan lamelli mantar.", "Lamelli.", "Yok ya da kısa, yanal.", ""),
     "bolet": ("Şapkalı, etli bolet.", "Gözenekli (borucuklu) spor tabakası.", "Etli, merkezi sap.", ""),
@@ -110,7 +150,18 @@ YENMEZ = {"kara": "Yenmez.", "kabuk": "Yenmez; ince ve serttir.", "raf": "Yenmez
           "kucukkadeh": "Yenmez; çok küçüktür.", "sifel": "Yenmez; çok küçüktür.", "mantarust": "Yenmez.", "bocek": "Yenmez."}
 
 
+def _bicimsiz(tanim, onek):
+    """Kodlu tanımların (e11_sozluk) ilk cümlesi de biçimi söyler; kalıp öneki varken yinelenmesin."""
+    if not onek:
+        return tanim
+    from e11_sozluk import BICIM as B11
+    ilk, _, kalan = tanim.partition(". ")
+    return kalan if ilk in {v[0] for v in B11.values()} else tanim
+
+
 def bicim(sid):
+    if sid in TUR_BICIM:
+        return TUR_BICIM[sid]
     g = sid.split("_")[0]
     for b, s in BICIM.items():
         if g in s:
@@ -122,6 +173,10 @@ def ekle_eksik(K):
     """K'de kartı olmayan (gizli olmayan) bütün etiketler için kalıp kart ekler. mikoloji_data.main içinden çağrılır."""
     sp = {r["id"]: r for r in csv.DictReader(open(f"{A}/species.tsv", encoding="utf-8"), delimiter="\t")}
     labels = [l.strip() for l in open(f"{A}/labels.txt", encoding="utf-8") if l.strip()]
+    # Aday modelin yeni türleri: model ana sürüme geçmeden kartları hazır olsun
+    ek = os.path.join(ROOT, "training/kart_ek_turler.txt")
+    if os.path.exists(ek):
+        labels += [l.strip() for l in open(ek, encoding="utf-8") if l.strip() and l.strip() not in set(labels)]
     gizli = {l.strip() for l in open(f"{A}/gizli_turler.txt", encoding="utf-8") if l.strip()}
     yaz = {}
     p = os.path.join(ROOT, "training/yazarlar.tsv")
@@ -139,7 +194,7 @@ def ekle_eksik(K):
         genel, yuzey, sap, et = KALIP[b]
         g = sid.split("_")[0]
         ring = "Çoğu türde halka bulunur." if g in ("amanita", "limacellopsis", "stropharia", "protostropharia", "pholiota", "cystoderma",
-                                                       "cystodermella", "agrocybe", "cyclocybe", "hemistropharia", "leratiomyces") else ""
+                                                       "cystodermella", "agrocybe", "cyclocybe", "hemistropharia", "leratiomyces") and b == "lamel" else ""
         volva = "Sap tabanında volva (kese) bulunur." if g in ("amanita", "volvariella", "volvopluteus") else ""
         spor = r["spore_print"].strip()
         spores = "" if not spor or spor == "—" else (spor if spor.startswith("Spor") else "Spor izi: " + spor[0].lower() + spor[1:] + ".")
@@ -147,7 +202,7 @@ def ekle_eksik(K):
         if r["edibility"] == "INEDIBLE" and not not_:
             not_ = YENMEZ.get(b, "Yenmez sayılır.")
         K[sid] = {k: v for k, v in {
-            "author": yaz.get(sid, ""), "genel": genel + " " + r["description"].strip(), "cap": "", "gills": yuzey, "stem": sap,
+            "author": yaz.get(sid, ""), "genel": (genel + " " + _bicimsiz(r["description"].strip(), genel)).strip(), "cap": "", "gills": yuzey, "stem": sap,
             "ring": ring, "volva": volva, "flesh": et, "spores": spores, "lifestyle": yasam(sid, r["habitat"]),
             "hosts": r["habitat"].strip(), "phenology": r["season"].strip(), "toxins": sb.get(det.get(sid, ""), ""), "tox_note": not_,
             "_durum": "kalip"}.items() if v}
