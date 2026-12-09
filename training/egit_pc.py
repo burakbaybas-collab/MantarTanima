@@ -33,20 +33,20 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-11b"
+EGITIM = "E-11c"
 OUT = WORK / "out_E08"
-TURLER = "training/turler_E11.txt"     # E-11: E-10c (1.918) + 536 küresel yeni tür (e11_ids.txt içinden iNaturalist fotoğrafı >=150 olanlar; 16 az fotoğraflı tür e11_az_foto.txt). Önceki not, E-10c: E-10 listesinden 12 bitki/liken patojeni çıkarıldı
+TURLER = "training/turler_E11c.txt"    # E-11c: E-11 yeni türlerinin seçilmiş ilk yarısı (292): eski türlerle karışmayan ve kendi doğruluğu >=%55 olanlar + zehirliler; kalan 244 tür e11c_ikinci_asama.txt. Önceki not, E-11: E-10c (1.918) + 536 küresel yeni tür (e11_ids.txt içinden iNaturalist fotoğrafı >=150 olanlar; 16 az fotoğraflı tür e11_az_foto.txt). Önceki not, E-10c: E-10 listesinden 12 bitki/liken patojeni çıkarıldı
 TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
 TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum,inocybe_curvipes,paxillus_cuprinus,inocybe_insinuata,scleroderma_bovista"  # regresyonda yenebilir sanılan zehirliler (E-09c: + Inocybe curvipes; E-10: + Paxillus cuprinus -> Suillus viscidus %64; E-10b: + Inocybe insinuata -> Hygrophorus piceae %84, Scleroderma bovista -> Bovista aestivalis %61)
-INIT = ("pc-egitim", "best_model.pt")   # E-11b: E-11 modelinden (2.438 tür, 2 tur, %75,3; yavaş sunucu yüzünden yarım kaldı) devam. Önceki not, E-11: E-10c modelinden sıcak başlangıç
-HEAD_EPOCHS, LR = 0, 3e-5              # E-11b: sınıflandırıcı turu E-11'de yapıldı; 3e-5 ile ince ayar sürüyor
+INIT = ("pc-egitim", "best_model.pt")   # E-11c: E-11b modelinden (2.438 tür) başlar; listeden çıkan türlerin son katman satırları atılır. Önceki not, E-11b: E-11 modelinden (2.438 tür, 2 tur, %75,3; yavaş sunucu yüzünden yarım kaldı) devam. Önceki not, E-11: E-10c modelinden sıcak başlangıç
+HEAD_EPOCHS, LR = 0, 2e-5              # E-11c: sınıflandırıcı turu gerekmez (tüm türler E-11b'de öğrenildi); 2e-5 ile ince ayar. Önceki not, E-11b: sınıflandırıcı turu E-11'de yapıldı; 3e-5 ile ince ayar sürüyor
 TUR_TABLOSU = "training/species_E11.tsv"  # E-10 tablosu + E-11 yeni türler
 YENI = "training/yeni_ids_e05.txt"      # Avrupa sınırı yalnız E-05 türlerinde; E-11 küresel türleri bu listede yok (GBIF tüm dünyadan)
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 4, 60.0  # E-11b: 4 ince ayar turu (E-11 yalnız 1 sınıflandırıcı + 1 ince ayar turu yapabildi; ortak türlerde %84,7 -> %81,2)
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 3, 60.0  # E-11c: 3 ince ayar turu. Önceki not, E-11b: 4 ince ayar turu (E-11 yalnız 1 sınıflandırıcı + 1 ince ayar turu yapabildi; ortak türlerde %84,7 -> %81,2)
 DENEME = "--deneme" in sys.argv
 
 
