@@ -24,9 +24,9 @@ jobs:
           python training/regresyon_bolge.py ${{ inputs.ulkeler }} | tee bolge_olcum.txt
       - name: Ayrı uygulama olarak ayarla
         run: |
-          sed -i 's/applicationId = "com.burakbaybas.mantartanima"/applicationId = "com.burakbaybas.mantartanima.deneme"/' app/build.gradle.kts
+          sed -i 's/applicationId = "com.fungilens.app"/applicationId = "com.fungilens.app.deneme"/' app/build.gradle.kts
           sed -i 's|<string name="app_name">[^<]*</string>|<string name="app_name">FungiLens Deneme</string>|' app/src/main/res/values/strings.xml
-          grep -n applicationId app/build.gradle.kts
+          grep -n "com.fungilens.app.deneme" app/build.gradle.kts
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: "17"}
       - uses: gradle/actions/setup-gradle@v4
