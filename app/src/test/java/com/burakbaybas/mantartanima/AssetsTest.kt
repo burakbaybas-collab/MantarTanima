@@ -107,4 +107,22 @@ class AssetsTest {
         assertTrue("bolge.tsv bozuk satırlar: $bad", bad.isEmpty())
         assertTrue("Türkiye satırı yok", lines.any { it.startsWith("TR\t") })
     }
+
+    /** Bölge ağırlığı gerçek tabloyla: uygulamadaki ayrıştırıcı ve ağırlık işlevi beklenen değerleri vermeli. */
+    @Test fun regionWeightsFromRealTable() {
+        val RP = com.burakbaybas.mantartanima.data.RegionPrior
+        fun load(code: String) = RP.use(code, File(assets, "bolge.tsv").useLines(Charsets.UTF_8) { RP.parse(it, code) })
+        load("TR")
+        assertEquals(ids.size, RP.size)
+        assertEquals("TR: H. americanum kaydı yok", RP.OUT, RP.weight(null, "hericium_americanum"))
+        assertEquals("TR: H. novae-zealandiae kaydı yok", RP.OUT, RP.weight(null, "hericium_novae-zealandiae"))
+        assertEquals("TR: H. coralloides görülür", RP.IN, RP.weight(null, "hericium_coralloides"))
+        load("US")
+        assertEquals("US: H. americanum görülür", RP.IN, RP.weight(null, "hericium_americanum"))
+        assertEquals("US: H. novae-zealandiae kaydı yok", RP.OUT, RP.weight(null, "hericium_novae-zealandiae"))
+        load("NZ")
+        assertEquals("NZ: H. novae-zealandiae görülür", RP.IN, RP.weight(null, "hericium_novae-zealandiae"))
+        load("")
+        assertEquals("Tüm dünya: ağırlık yok", RP.IN, RP.weight(null, "hericium_americanum"))
+    }
 }

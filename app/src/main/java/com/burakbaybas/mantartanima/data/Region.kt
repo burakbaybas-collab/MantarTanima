@@ -75,6 +75,29 @@ object RegionPrior {
     private var loadedFor: String? = null
     private var tiers: Map<String, Char> = emptyMap()
 
+    /** Yüklü ülke kodu ve tablo boyutu; deneme sürümündeki tanı satırı için. */
+    val loadedCode: String? get() = loadedFor
+    val size: Int get() = tiers.size
+    fun tier(id: String): Char? = tiers[id]
+
+    /** bolge.tsv satırlarından bir ülkenin tür -> rakam eşlemesini çıkarır (Android'siz; birim testte de kullanılır). */
+    fun parse(lines: Sequence<String>, code: String): Map<String, Char> {
+        var ids: List<String> = emptyList()
+        for (l in lines) {
+            val tab = l.indexOf('\t')
+            if (tab < 0) continue
+            val key = l.substring(0, tab)
+            if (key == "id") { ids = l.substring(tab + 1).split(' '); continue }
+            if (key == code) {
+                val s = l.substring(tab + 1)
+                return ids.indices.filter { it < s.length }.associate { ids[it] to s[it] }
+            }
+        }
+        return emptyMap()
+    }
+
+    fun use(code: String, table: Map<String, Char>) { loadedFor = code; tiers = table }
+
     @Synchronized
     fun ensure(context: Context, code: String) {
         if (loadedFor == code) return
@@ -82,20 +105,7 @@ object RegionPrior {
         loadedFor = code
         if (code == Region.WORLD) return
         runCatching {
-            context.assets.open("bolge.tsv").bufferedReader(Charsets.UTF_8).useLines { lines ->
-                var ids: List<String> = emptyList()
-                for (l in lines) {
-                    val tab = l.indexOf('\t')
-                    if (tab < 0) continue
-                    val key = l.substring(0, tab)
-                    if (key == "id") { ids = l.substring(tab + 1).split(' '); continue }
-                    if (key == code) {
-                        val s = l.substring(tab + 1)
-                        tiers = ids.indices.filter { it < s.length }.associate { ids[it] to s[it] }
-                        break
-                    }
-                }
-            }
+            tiers = context.assets.open("bolge.tsv").bufferedReader(Charsets.UTF_8).useLines { parse(it, code) }
         }
     }
 
@@ -104,4 +114,9 @@ object RegionPrior {
         val dangerous = species?.edibility == Edibility.POISONOUS || species?.edibility == Edibility.DEADLY
         return if (dangerous) maxOf(w, DANGEROUS_FLOOR) else w
     }
+}
+
+/** Deneme sürümünde sonuç ekranında gösterilen tanı metni: ham olasılık × mevsim × bölge = son değer. */
+object Diagnostics {
+    var text by mutableStateOf("")
 }

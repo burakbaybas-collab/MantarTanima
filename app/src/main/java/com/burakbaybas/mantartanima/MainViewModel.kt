@@ -154,7 +154,19 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             it.copy(confidence = it.confidence * Season.weight(sp, month) * com.burakbaybas.mantartanima.data.RegionPrior.weight(sp, it.label))
         }
         val sum = weighted.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return all
-        return weighted.map { it.copy(confidence = it.confidence / sum) }.sortedByDescending { it.confidence }
+        val out = weighted.map { it.copy(confidence = it.confidence / sum) }.sortedByDescending { it.confidence }
+        if (app.packageName.endsWith(".deneme")) {
+            val RP = com.burakbaybas.mantartanima.data.RegionPrior
+            val fin = out.associate { it.label to it.confidence }
+            val rows = (all.sortedByDescending { it.confidence }.take(5).map { it.label } + out.take(3).map { it.label }).distinct().map { id ->
+                val sp = SpeciesCatalog.find(id)
+                val raw = all.first { it.label == id }.confidence
+                "%s  ham %%%.0f × mevsim %.2f × bölge %.2f (%s) = %%%.0f".format(java.util.Locale.ROOT, id, raw * 100, Season.weight(sp, month), RP.weight(sp, id), RP.tier(id) ?: '-', (fin[id] ?: 0f) * 100)
+            }
+            com.burakbaybas.mantartanima.data.Diagnostics.text =
+                "TANI · ülke=\"${com.burakbaybas.mantartanima.data.Region.code}\" · tablo=${RP.size} tür · ay=$month\n" + rows.joinToString("\n")
+        }
+        return out
     }
 
     private val MIN_SCAN_MS = 4000L

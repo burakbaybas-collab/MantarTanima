@@ -696,6 +696,12 @@ private fun VerdictHeader(v: Verdict) {
                 fontSize = 14.sp, lineHeight = 18.sp, color = Color(0xFF4B5563),
             )
         }
+        // Yalnızca deneme sürümünde: mevsim ve bölge ağırlığının sonuca nasıl yansıdığı
+        val diag = com.burakbaybas.mantartanima.data.Diagnostics.text
+        if (diag.isNotEmpty() && LocalContext.current.packageName.endsWith(".deneme")) {
+            Spacer(Modifier.height(8.dp))
+            Text(diag, fontSize = 10.sp, lineHeight = 13.sp, color = Color(0xFF6B7280), fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace)
+        }
     }
 }
 
