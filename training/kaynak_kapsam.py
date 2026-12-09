@@ -15,7 +15,7 @@ KAYNAK = [
     ("graeme", "Graeme2014"), ("KELIMELER", "Terzi2021"), ("Edible_and_Poisonous", "Hall2003"), ("Harris", "Harris2014"),
     ("Jordan", "Jordan2015"), ("Peterson", "McKnight1987"), ("T_rkiye", "OGM2023"), ("Ohio", "Ohio"), ("MushroomGuide", "Missouri"),
     ("Field-Manual", "Mekong2014"), ("Book1", "Book1"), ("CREAM", "CREAM"), ("Healing", "HealingMushrooms"),
-    ("identification-starting", "Leacock"), ("cu31924000588156", "Cornell-eski"), ("Deter-Genre", "Cins-tablosu"), ("web_pnw", "PNW-Key"), ("web_mykoweb", "MykoWeb"), ("web_mycokey", "MycoKey"),
+    ("identification-starting", "Leacock"), ("cu31924000588156", "Cornell-eski"), ("Deter-Genre", "Cins-tablosu"), ("Sesli_Denchev", "Sesli2005"), ("web_pnw", "PNW-Key"), ("web_mykoweb", "MykoWeb"), ("web_mycokey", "MycoKey"),
 ]
 
 

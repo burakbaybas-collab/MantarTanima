@@ -50,6 +50,8 @@ def main():
     tr_var = {r["id"] for r in csv.DictReader(open(os.path.join(ROOT, "training/tr_adlari_kitap.tsv"), encoding="utf-8"), delimiter="\t")}
     mly = {r["latince"].strip().lower() for r in csv.DictReader(open(os.path.join(ROOT, "training/mly_turkiye.tsv"), encoding="utf-8"), delimiter="\t")}
     tr_var |= {r["id"] for r in sp if r["taxon"].lower() in mly}
+    # Sesli & Denchev 2005 kontrol listesi (1915-2005 arası 294 yayındaki Türkiye kayıtları)
+    tr_var |= {r["id"] for r in csv.DictReader(open(os.path.join(ROOT, "training/kaynak/sesli2005_turkiye.tsv"), encoding="utf-8"), delimiter="\t")}
     n = {}  # ülke -> tür -> kayıt
     for r in csv.DictReader(open(os.path.join(ROOT, "training/bolge/tur_ulke.tsv"), encoding="utf-8"), delimiter="\t"):
         for p in r["ulkeler"].split(";"):

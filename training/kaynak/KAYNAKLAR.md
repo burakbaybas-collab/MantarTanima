@@ -27,6 +27,13 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
 - Web (indirme: `.github/workflows/kaynak-indir.yml`, robots.txt'e uyarak): **PNW Key Council** (svims.ca/council), **MykoWeb** Kaliforniya anahtarları
   (Thiers bolet anahtarı dahil), **MycoKey** cins tanımları. mycodb.fr robots.txt ile kapalı olduğundan kullanılmaz.
 
+### Türkiye kayıtları
+- **Sesli2005** – Sesli, E. & Denchev, C.M. 2005, *Checklists of the myxomycetes and macromycetes in Turkey*, Mycologia Balcanica 2: 119–160.
+  1915–2005 arası 294 yayından 1.778 tür (177 miksomiset, 1.601 makromantar) ve eş anlamlılar dizini. Uygulamadaki 800 türle eşleşti
+  (`training/kaynak/sesli2005_turkiye.tsv`, üretim: eş anlamlılar dahil ad eşleştirme). Kullanım: kartlardaki "Türkiye" satırı ve bölge
+  önceliğinde Türkiye'de "görülür" sayılan türler. Yenebilirlik bilgisi içermez.
+- **Sesli vd. 2020** (*Türkiye Mantarları Listesi*, kitap) ve Mantarlı Yaşam kayıtları – Türkçe adlar ve güncel Türkiye kayıtları.
+
 ## İlkeler
 - Metin kopyalanmaz; bilgi kendi cümlelerimizle ve kaynak adıyla karta yazılır. Fotoğraflar kullanılmaz.
 - Kaynaklar çelişirse temkinli olan seçilir (yenmez > dikkatle yenir > yenir) ve karta not düşülür.

@@ -739,6 +739,9 @@ def turkiye_kaydi():
         for r in csv.DictReader(f, delimiter="\t"):
             s = r["sayfa"].strip()
             kayit[r["id"]] = "Türkiye Mantarları Listesi'nde kayıtlı (Sesli vd. 2020" + (f", s. {s})" if s.isdigit() else ")")
+    with open(os.path.join(ROOT, "training", "kaynak", "sesli2005_turkiye.tsv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            kayit.setdefault(r["id"], "Türkiye kontrol listesinde kayıtlı (Sesli & Denchev 2005)")
     mly = set()
     with open(os.path.join(ROOT, "training", "mly_turkiye.tsv"), encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="\t"):

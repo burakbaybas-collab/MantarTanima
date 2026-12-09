@@ -1,51 +1,51 @@
 id	durum	yenebilirlik	kaynak_sayisi	kaynaklar
-abortiporus_biennis	model	INEDIBLE	6	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+abortiporus_biennis	model	INEDIBLE	7	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 adelphella_babingtonii	E-11	INEDIBLE	1	MykoWeb
 adustoporia_sinuosa	model	INEDIBLE	0	
-agaricus_arvensis	model	EDIBLE	11	Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
-agaricus_augustus	model	EDIBLE	9	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-agaricus_bernardii	model	EDIBLE_WITH_CAUTION	7	DGfM-tartışmalı,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-agaricus_bisporus	model	EDIBLE	9	DGfM-yenir,Graeme2014,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-agaricus_bitorquis	model	EDIBLE	6	Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+agaricus_arvensis	model	EDIBLE	12	Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
+agaricus_augustus	model	EDIBLE	10	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+agaricus_bernardii	model	EDIBLE_WITH_CAUTION	8	DGfM-tartışmalı,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+agaricus_bisporus	model	EDIBLE	10	DGfM-yenir,Graeme2014,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+agaricus_bitorquis	model	EDIBLE	7	Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 agaricus_bohusii	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
 agaricus_brunneolus	model	EDIBLE_WITH_CAUTION	0	
 agaricus_butyreburneus	model	EDIBLE_WITH_CAUTION	0	
 agaricus_californicus	model	POISONOUS	1	MykoWeb
-agaricus_campestris	model	EDIBLE	12	BfR2005,Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+agaricus_campestris	model	EDIBLE	13	BfR2005,Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 agaricus_crocodilinus	model	EDIBLE	5	Book1,Liu2021,McKnight1987,MykoWeb,PNW-Key
 agaricus_deardorffensis	E-11	POISONOUS	2	MykoWeb,PNW-Key
 agaricus_deserticola	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-agaricus_devoniensis	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
+agaricus_devoniensis	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,Sesli2005
 agaricus_diminutivus	E-11	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 agaricus_dulcidulus	E-11	INEDIBLE	2	Liu2021,PNW-Key
 agaricus_hondensis	model	POISONOUS	3	Hall2003,MykoWeb,PNW-Key
-agaricus_impudicus	model	POISONOUS	2	Liu2021,MycoKey
+agaricus_impudicus	model	POISONOUS	3	Liu2021,MycoKey,Sesli2005
 agaricus_iodosmus	model	POISONOUS	0	
-agaricus_langei	model	EDIBLE	3	DGfM-yenir,Liu2021,MycoKey
-agaricus_litoralis	model	EDIBLE	2	Liu2021,MycoKey
-agaricus_moelleri	model	POISONOUS	4	DGfM-zehirli,Liu2021,MycoKey,PNW-Key
-agaricus_placomyces	E-11	POISONOUS	4	Hall2003,Liu2021,McKnight1987,MykoWeb
+agaricus_langei	model	EDIBLE	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
+agaricus_litoralis	model	EDIBLE	3	Liu2021,MycoKey,Sesli2005
+agaricus_moelleri	model	POISONOUS	5	DGfM-zehirli,Liu2021,MycoKey,PNW-Key,Sesli2005
+agaricus_placomyces	E-11	POISONOUS	5	Hall2003,Liu2021,McKnight1987,MykoWeb,Sesli2005
 agaricus_semotus	kayit	INEDIBLE	5	Jordan2015,Liu2021,MycoKey,MykoWeb,PNW-Key
-agaricus_subperonatus	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
+agaricus_subperonatus	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,Sesli2005
 agaricus_subrutilescens	model	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 agaricus_sylvaticus	model	EDIBLE	4	Hall2003,Liu2021,McKnight1987,PNW-Key
 agaricus_sylvicola	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key
-agaricus_urinascens	kayit	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Jordan2015,Liu2021,MycoKey
-agaricus_xanthodermus	model	POISONOUS	8	DGfM-zehirli,Harris2014,HealingMushrooms,Jordan2015,McKnight1987,MykoWeb,OGM2023,PNW-Key
+agaricus_urinascens	kayit	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Jordan2015,Liu2021,MycoKey,Sesli2005
+agaricus_xanthodermus	model	POISONOUS	9	DGfM-zehirli,Harris2014,HealingMushrooms,Jordan2015,McKnight1987,MykoWeb,OGM2023,PNW-Key,Sesli2005
 agrocybe_acericola	model	INEDIBLE	2	McKnight1987,PNW-Key
-agrocybe_dura	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
+agrocybe_dura	model	INEDIBLE	4	Liu2021,McKnight1987,PNW-Key,Sesli2005
 agrocybe_firma	model	INEDIBLE	0	
-agrocybe_molesta	kayit	INEDIBLE	1	PNW-Key
-agrocybe_pediades	model	INEDIBLE	6	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-agrocybe_praecox	model	EDIBLE_WITH_CAUTION	8	Book1,DGfM-tartışmalı,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-agrocybe_putaminum	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+agrocybe_molesta	kayit	INEDIBLE	2	PNW-Key,Sesli2005
+agrocybe_pediades	model	INEDIBLE	7	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+agrocybe_praecox	model	EDIBLE_WITH_CAUTION	9	Book1,DGfM-tartışmalı,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+agrocybe_putaminum	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 agrocybe_retigera	E-11	INEDIBLE	0	
 agrocybe_rivulosa	model	INEDIBLE	0	
 albatrellopsis_flettii	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
 albatrellus_confluens	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key
 albatrellus_ovinus	model	EDIBLE	4	DGfM-yenir,Liu2021,MycoKey,PNW-Key
-albatrellus_subrubescens	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-aleuria_aurantia	model	INEDIBLE	8	Book1,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+albatrellus_subrubescens	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+aleuria_aurantia	model	INEDIBLE	9	Book1,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 aleurina_ferruginea	E-11	INEDIBLE	1	Book1
 aleurodiscus_amorphus	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 aleurodiscus_disciformis	model	INEDIBLE	1	MycoKey
@@ -56,21 +56,21 @@ amanita_amerivirosa	E-11	DEADLY	0
 amanita_aprica	E-11	POISONOUS	2	MykoWeb,PNW-Key
 amanita_augusta	model	INEDIBLE	2	MykoWeb,PNW-Key
 amanita_basii	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
-amanita_battarrae	model	EDIBLE_WITH_CAUTION	1	Liu2021
+amanita_battarrae	model	EDIBLE_WITH_CAUTION	2	Liu2021,Sesli2005
 amanita_bisporigera	model	DEADLY	6	Graeme2014,Hall2003,McKnight1987,Missouri,MykoWeb,Ohio
 amanita_brunnescens	model	POISONOUS	2	Hall2003,McKnight1987
-amanita_caesarea	model	EDIBLE	8	DGfM-yenir,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,Terzi2021
+amanita_caesarea	model	EDIBLE	9	DGfM-yenir,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,Sesli2005,Terzi2021
 amanita_calyptroderma	model	INEDIBLE	4	HealingMushrooms,Liu2021,MykoWeb,PNW-Key
 amanita_canescens	E-11	POISONOUS	0	
-amanita_ceciliae	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+amanita_ceciliae	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 amanita_cheelii	E-11	POISONOUS	1	Liu2021
-amanita_citrina	model	POISONOUS	9	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023
+amanita_citrina	model	POISONOUS	10	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,Sesli2005
 amanita_cokeri	E-11	POISONOUS	2	McKnight1987,MykoWeb
 amanita_constricta	E-11	POISONOUS	3	Liu2021,MykoWeb,PNW-Key
 amanita_crenulata	E-11	POISONOUS	1	Hall2003
 amanita_crocea	model	INEDIBLE	2	Liu2021,MycoKey
 amanita_daucipes	E-11	POISONOUS	1	McKnight1987
-amanita_echinocephala	model	POISONOUS	4	DGfM-zehirli,Graeme2014,Liu2021,McKnight1987
+amanita_echinocephala	model	POISONOUS	5	DGfM-zehirli,Graeme2014,Liu2021,McKnight1987,Sesli2005
 amanita_egregia	E-11	POISONOUS	0	
 amanita_eliae	model	INEDIBLE	0	
 amanita_elongata	E-11	POISONOUS	1	Ohio
@@ -83,7 +83,7 @@ amanita_flavorubens	model	INEDIBLE	1	Ohio
 amanita_franchetii	model	INEDIBLE	3	Graeme2014,Liu2021,MykoWeb
 amanita_frostiana	model	POISONOUS	2	Hall2003,Ohio
 amanita_fulva	model	EDIBLE_WITH_CAUTION	6	Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,PNW-Key
-amanita_gemmata	model	POISONOUS	7	DGfM-zehirli,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+amanita_gemmata	model	POISONOUS	8	DGfM-zehirli,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 amanita_jacksonii	model	INEDIBLE	2	Hall2003,Liu2021
 amanita_laurae	E-11	POISONOUS	1	Liu2021
 amanita_lavendula	E-11	POISONOUS	0	
@@ -92,7 +92,7 @@ amanita_magniverrucata	E-11	POISONOUS	1	MykoWeb
 amanita_mairei	model	INEDIBLE	0	
 amanita_marmorata	E-11	POISONOUS	0	
 amanita_multisquamosa	model	POISONOUS	0	
-amanita_muscaria	model	POISONOUS	16	BfR2005,Book1,Cornell-eski,DGfM-zehirli,FTE-çark,Graeme2014,Hall2003,Harris2014,Jordan2015,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Terzi2021
+amanita_muscaria	model	POISONOUS	17	BfR2005,Book1,Cornell-eski,DGfM-zehirli,FTE-çark,Graeme2014,Hall2003,Harris2014,Jordan2015,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005,Terzi2021
 amanita_nehuta	E-11	POISONOUS	1	Book1
 amanita_nivalis	model	INEDIBLE	2	Liu2021,MycoKey
 amanita_nothofagi	E-11	POISONOUS	1	Book1
@@ -102,12 +102,12 @@ amanita_ocreata	model	DEADLY	2	MykoWeb,PNW-Key
 amanita_onusta	model	INEDIBLE	1	McKnight1987
 amanita_ovoidea	model	INEDIBLE	1	Liu2021
 amanita_pachycolea	E-11	POISONOUS	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-amanita_pantherina	model	POISONOUS	10	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,Harris2014,Jordan2015,McKnight1987,MycoKey,MykoWeb,PNW-Key
+amanita_pantherina	model	POISONOUS	11	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,Harris2014,Jordan2015,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 amanita_pantherinoides	E-11	POISONOUS	1	PNW-Key
 amanita_parcivolvata	model	INEDIBLE	4	Hall2003,Liu2021,McKnight1987,Ohio
 amanita_pekeoides	E-11	POISONOUS	2	Book1,Liu2021
 amanita_persicina	model	POISONOUS	0	
-amanita_phalloides	model	DEADLY	16	BfR2005,Book1,Cornell-eski,DGfM-zehirli,FTE-çark,Graeme2014,Hall2003,Harris2014,HealingMushrooms,Jordan2015,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Terzi2021
+amanita_phalloides	model	DEADLY	17	BfR2005,Book1,Cornell-eski,DGfM-zehirli,FTE-çark,Graeme2014,Hall2003,Harris2014,HealingMushrooms,Jordan2015,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005,Terzi2021
 amanita_polypyramis	E-11	POISONOUS	1	McKnight1987
 amanita_ponderosa	model	EDIBLE_WITH_CAUTION	1	Liu2021
 amanita_porphyria	model	POISONOUS	6	DGfM-zehirli,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
@@ -116,25 +116,25 @@ amanita_pyramidifera	E-11	POISONOUS	0
 amanita_regalis	model	POISONOUS	2	DGfM-zehirli,Hall2003
 amanita_rhacopus	E-11	POISONOUS	0	
 amanita_roseotincta	E-11	POISONOUS	0	
-amanita_rubescens	model	EDIBLE_WITH_CAUTION	12	BfR2005,DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+amanita_rubescens	model	EDIBLE_WITH_CAUTION	13	BfR2005,DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 amanita_simulans	model	INEDIBLE	0	
 amanita_smithiana	E-11	POISONOUS	5	DGfM-zehirli,Graeme2014,McKnight1987,MykoWeb,PNW-Key
 amanita_spreta	model	POISONOUS	1	McKnight1987
-amanita_strobiliformis	model	INEDIBLE	4	DGfM-yenir,FTE,Liu2021,MycoKey
+amanita_strobiliformis	model	INEDIBLE	5	DGfM-yenir,FTE,Liu2021,MycoKey,Sesli2005
 amanita_submembranacea	model	INEDIBLE	2	Liu2021,MycoKey
-amanita_vaginata	model	EDIBLE_WITH_CAUTION	9	Hall2003,Harris2014,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,PNW-Key,Terzi2021
+amanita_vaginata	model	EDIBLE_WITH_CAUTION	10	Hall2003,Harris2014,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,PNW-Key,Sesli2005,Terzi2021
 amanita_velatipes	E-11	POISONOUS	1	Ohio
 amanita_velosa	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
-amanita_verna	model	DEADLY	7	Cornell-eski,DGfM-zehirli,Graeme2014,Hall2003,McKnight1987,OGM2023,PNW-Key
+amanita_verna	model	DEADLY	8	Cornell-eski,DGfM-zehirli,Graeme2014,Hall2003,McKnight1987,OGM2023,PNW-Key,Sesli2005
 amanita_vernicoccora	E-11	POISONOUS	2	MykoWeb,PNW-Key
-amanita_virosa	model	DEADLY	10	BfR2005,DGfM-zehirli,FTE-çark,Graeme2014,Hall2003,Harris2014,Jordan2015,McKnight1987,MycoKey,PNW-Key
+amanita_virosa	model	DEADLY	11	BfR2005,DGfM-zehirli,FTE-çark,Graeme2014,Hall2003,Harris2014,Jordan2015,McKnight1987,MycoKey,PNW-Key,Sesli2005
 amanita_vittadinii	model	POISONOUS	2	FTE-çark,Liu2021
 amanita_wellsii	E-11	POISONOUS	0	
 amanita_xanthocephala	model	INEDIBLE	0	
 amanita_xylinivolva	E-11	POISONOUS	0	
 ampulloclitocybe_clavipes	model	POISONOUS	7	DGfM-tartışmalı,DGfM-zehirli,FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
 amylocystis_lapponica	model	INEDIBLE	2	MycoKey,PNW-Key
-amylostereum_chailletii	E-11	INEDIBLE	2	MycoKey,PNW-Key
+amylostereum_chailletii	E-11	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 amylostereum_laevigatum	kayit	INEDIBLE	1	MycoKey
 angelina_rufescens	model	INEDIBLE	0	
 annulohypoxylon_annulatum	E-11	INEDIBLE	0	
@@ -145,47 +145,47 @@ anthina_flammea	model	INEDIBLE	0
 anthracobia_melaloma	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 anthracophyllum_archeri	E-11	INEDIBLE	1	Book1
 anthracophyllum_discolor	E-11	INEDIBLE	0	
-antrodia_heteromorpha	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+antrodia_heteromorpha	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 antrodiella_serpula	model	INEDIBLE	1	MycoKey
 aphroditeola_olida	model	INEDIBLE	2	Liu2021,PNW-Key
 apioperdon_pyriforme	model	EDIBLE_WITH_CAUTION	4	Liu2021,MykoWeb,Ohio,PNW-Key
 arachnopeziza_aurelia	model	INEDIBLE	2	MycoKey,MykoWeb
 arcyria_cinerea	model	INEDIBLE	0	
 arcyria_denudata	model	INEDIBLE	0	
-arcyria_obvelata	model	INEDIBLE	0	
-armillaria_borealis	model	EDIBLE_WITH_CAUTION	2	FTE,Liu2021
-armillaria_cepistipes	model	EDIBLE_WITH_CAUTION	3	FTE,Liu2021,PNW-Key
-armillaria_gallica	model	EDIBLE_WITH_CAUTION	3	Liu2021,Ohio,PNW-Key
+arcyria_obvelata	model	INEDIBLE	1	Sesli2005
+armillaria_borealis	model	EDIBLE_WITH_CAUTION	3	FTE,Liu2021,Sesli2005
+armillaria_cepistipes	model	EDIBLE_WITH_CAUTION	4	FTE,Liu2021,PNW-Key,Sesli2005
+armillaria_gallica	model	EDIBLE_WITH_CAUTION	4	Liu2021,Ohio,PNW-Key,Sesli2005
 armillaria_limonea	E-11	EDIBLE_WITH_CAUTION	1	Book1
 armillaria_lutea	model	EDIBLE_WITH_CAUTION	2	FTE,MycoKey
 armillaria_luteobubalina	model	EDIBLE_WITH_CAUTION	1	Liu2021
-armillaria_mellea	model	EDIBLE_WITH_CAUTION	13	BfR2005,Cornell-eski,FTE,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
+armillaria_mellea	model	EDIBLE_WITH_CAUTION	14	BfR2005,Cornell-eski,FTE,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 armillaria_novae-zelandiae	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
-armillaria_ostoyae	model	EDIBLE_WITH_CAUTION	6	FTE,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+armillaria_ostoyae	model	EDIBLE_WITH_CAUTION	7	FTE,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 armillaria_sinapina	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 arrhenia_acerosa	model	INEDIBLE	2	MycoKey,PNW-Key
 arrhenia_chlorocyanea	model	INEDIBLE	1	PNW-Key
 arrhenia_epichysium	E-11	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 arrhenia_gerardiana	model	INEDIBLE	1	MycoKey
 arrhenia_peltigerina	model	INEDIBLE	1	MycoKey
-arrhenia_retiruga	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+arrhenia_retiruga	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 arrhenia_rickenii	model	INEDIBLE	1	MycoKey
 arrhenia_spathulata	model	INEDIBLE	1	PNW-Key
 artomyces_microsporus	model	INEDIBLE	0	
 artomyces_pyxidatus	model	EDIBLE_WITH_CAUTION	5	Liu2021,Missouri,MycoKey,Ohio,PNW-Key
 ascobolus_furfuraceus	model	INEDIBLE	2	MycoKey,PNW-Key
-ascocoryne_cylichnium	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+ascocoryne_cylichnium	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 ascocoryne_sarcoides	model	INEDIBLE	5	Book1,Harris2014,MycoKey,MykoWeb,PNW-Key
 ascotremella_faginea	model	INEDIBLE	3	MycoKey,Ohio,PNW-Key
 aseroe_rubra	model	INEDIBLE	2	Book1,Hall2003
 asterodon_ferruginosus	model	INEDIBLE	1	PNW-Key
 asterophora_lycoperdoides	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 asterophora_parasitica	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-astraeus_hygrometricus	model	INEDIBLE	7	Cornell-eski,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,PNW-Key
+astraeus_hygrometricus	model	INEDIBLE	8	Cornell-eski,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,PNW-Key,Sesli2005
 astraeus_morganii	E-11	INEDIBLE	0	
 astraeus_pteridis	E-11	INEDIBLE	4	Book1,FTE,MykoWeb,PNW-Key
 astraeus_smithii	E-11	INEDIBLE	0	
-athelia_arachnoidea	gizli	INEDIBLE	2	MycoKey,PNW-Key
+athelia_arachnoidea	gizli	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 athelia_epiphylla	E-11	INEDIBLE	2	MycoKey,PNW-Key
 atheniella_adonis	model	INEDIBLE	2	Liu2021,MykoWeb
 atheniella_aurantiidisca	E-11	INEDIBLE	0	
@@ -207,13 +207,13 @@ aureoboletus_russellii	model	EDIBLE_WITH_CAUTION	1	Liu2021
 aureonarius_limonius	model	POISONOUS	0	
 auricularia_americana	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 auricularia_angiospermarum	E-11	EDIBLE_WITH_CAUTION	1	PNW-Key
-auricularia_auricula_judae	model	EDIBLE	7	DGfM-yenir,Harris2014,Liu2021,Mekong2014,MycoKey,MykoWeb,PNW-Key
+auricularia_auricula_judae	model	EDIBLE	8	DGfM-yenir,Harris2014,Liu2021,Mekong2014,MycoKey,MykoWeb,PNW-Key,Sesli2005
 auricularia_cornea	model	EDIBLE	3	Book1,DGfM-yenir,Liu2021
 auricularia_delicata	model	EDIBLE	1	Liu2021
 auricularia_fuscosuccinea	E-11	EDIBLE_WITH_CAUTION	2	Hall2003,Liu2021
-auricularia_mesenterica	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
+auricularia_mesenterica	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,Sesli2005
 auricularia_nigricans	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
-auriscalpium_vulgare	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+auriscalpium_vulgare	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 austroboletus_gracilis	model	INEDIBLE	1	Liu2021
 austroboletus_lacunosus	E-11	INEDIBLE	0	
 austroboletus_niveus	E-11	INEDIBLE	1	Book1
@@ -222,41 +222,41 @@ austroboletus_subflavidus	E-11	INEDIBLE	0
 austrocortinarius_australiensis	E-11	POISONOUS	1	Book1
 austropaxillus_infundibuliformis	E-11	INEDIBLE	0	
 bactridium_flavum	model	INEDIBLE	0	
-badhamia_utricularis	model	INEDIBLE	1	FTE-çark
-baeospora_myosura	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+badhamia_utricularis	model	INEDIBLE	2	FTE-çark,Sesli2005
+baeospora_myosura	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 baeospora_myriadophylla	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 baorangia_bicolor	E-11	EDIBLE_WITH_CAUTION	1	Klofac2018
-basidioradulum_radula	model	INEDIBLE	2	MycoKey,PNW-Key
+basidioradulum_radula	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 battarrea_phalloides	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 berkcurtia_persicina	E-11	INEDIBLE	0	
 bertia_moriformis	model	INEDIBLE	2	MycoKey,PNW-Key
 biscogniauxia_atropunctata	E-11	INEDIBLE	0	
 biscogniauxia_marginata	model	INEDIBLE	0	
 biscogniauxia_mediterranea	E-11	INEDIBLE	1	PNW-Key
-biscogniauxia_nummularia	model	INEDIBLE	0	
+biscogniauxia_nummularia	model	INEDIBLE	1	Sesli2005
 biscogniauxia_repanda	model	INEDIBLE	1	MycoKey
-bjerkandera_adusta	model	INEDIBLE	6	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
-bjerkandera_fumosa	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+bjerkandera_adusta	model	INEDIBLE	7	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+bjerkandera_fumosa	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 bogbodia_uda	E-11	INEDIBLE	0	
 bolbitius_coprophilus	kayit	INEDIBLE	2	MycoKey,Ohio
 bolbitius_reticulatus	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-bolbitius_titubans	model	INEDIBLE	6	Book1,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+bolbitius_titubans	model	INEDIBLE	7	Book1,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 boletellus_ananas	E-11	INEDIBLE	2	Book1,Liu2021
 boletellus_chrysenteroides	model	INEDIBLE	1	Liu2021
 boletellus_emodensis	E-11	INEDIBLE	2	Liu2021,Mekong2014
 boletellus_obscurecoccineus	E-11	INEDIBLE	1	Liu2021
 boletinellus_merulioides	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,McKnight1987,Missouri
 boletopsis_grisea	model	INEDIBLE	3	Liu2021,MycoKey,MykoWeb
-boletopsis_leucomelaena	model	EDIBLE_WITH_CAUTION	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-boletus_aereus	model	EDIBLE	9	DGfM-yenir,Hall2003,Jordan2015,Klofac2018,Liu2021,MycoKey,MykoWeb,OGM2023,PNW-Key
+boletopsis_leucomelaena	model	EDIBLE_WITH_CAUTION	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+boletus_aereus	model	EDIBLE	10	DGfM-yenir,Hall2003,Jordan2015,Klofac2018,Liu2021,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 boletus_auripes	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
 boletus_barrowsii	E-11	EDIBLE_WITH_CAUTION	4	Klofac2018,Liu2021,MykoWeb,PNW-Key
 boletus_chippewaensis	E-11	EDIBLE_WITH_CAUTION	0	
-boletus_edulis	model	EDIBLE	16	Cornell-eski,DGfM-yenir,Graeme2014,Hall2003,Harris2014,HealingMushrooms,Jordan2015,Klofac2018,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key,Terzi2021
+boletus_edulis	model	EDIBLE	17	Cornell-eski,DGfM-yenir,Graeme2014,Hall2003,Harris2014,HealingMushrooms,Jordan2015,Klofac2018,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005,Terzi2021
 boletus_fibrillosus	E-11	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
-boletus_pinophilus	model	EDIBLE	7	DGfM-yenir,Klofac2018,Liu2021,MycoKey,MykoWeb,OGM2023,PNW-Key
+boletus_pinophilus	model	EDIBLE	8	DGfM-yenir,Klofac2018,Liu2021,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 boletus_regineus	E-11	EDIBLE_WITH_CAUTION	3	HealingMushrooms,MykoWeb,PNW-Key
-boletus_reticulatus	model	EDIBLE	5	DGfM-yenir,Hall2003,Liu2021,MycoKey,OGM2023
+boletus_reticulatus	model	EDIBLE	6	DGfM-yenir,Hall2003,Liu2021,MycoKey,OGM2023,Sesli2005
 boletus_rex-veris	model	EDIBLE	2	MykoWeb,PNW-Key
 boletus_rubriceps	E-11	EDIBLE_WITH_CAUTION	0	
 boletus_separans	E-11	EDIBLE_WITH_CAUTION	2	Klofac2018,McKnight1987
@@ -267,23 +267,23 @@ bondarzewia_berkeleyi	E-11	EDIBLE_WITH_CAUTION	4	Hall2003,Liu2021,Ohio,PNW-Key
 bondarzewia_occidentalis	E-11	EDIBLE_WITH_CAUTION	1	MykoWeb
 bonomyces_sinopicus	model	EDIBLE_WITH_CAUTION	1	Liu2021
 botryobasidium_aureum	model	INEDIBLE	1	MycoKey
-botryobasidium_subcoronatum	model	INEDIBLE	2	MycoKey,PNW-Key
-bovista_aestivalis	model	EDIBLE_WITH_CAUTION	2	Liu2021,MykoWeb
-bovista_nigrescens	model	EDIBLE_WITH_CAUTION	4	Hall2003,Liu2021,MycoKey,PNW-Key
-bovista_pila	model	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-bovista_plumbea	model	EDIBLE_WITH_CAUTION	8	Cornell-eski,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+botryobasidium_subcoronatum	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+bovista_aestivalis	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,Sesli2005
+bovista_nigrescens	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
+bovista_pila	model	INEDIBLE	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+bovista_plumbea	model	EDIBLE_WITH_CAUTION	9	Cornell-eski,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 bovistella_utriformis	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 brefeldia_maxima	model	INEDIBLE	0	
 brevicellicium_olivascens	model	INEDIBLE	1	MycoKey
 britzelmayria_multipedata	model	INEDIBLE	0	
 buchwaldoboletus_lignicola	model	INEDIBLE	2	MycoKey,PNW-Key
 buglossoporus_quercinus	E-11	INEDIBLE	2	Liu2021,MycoKey
-bulgaria_inquinans	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+bulgaria_inquinans	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 butyriboletus_appendiculatus	model	EDIBLE	3	DGfM-yenir,Klofac2018,Liu2021
 butyriboletus_regius	model	EDIBLE	3	DGfM-yenir,Klofac2018,Liu2021
 butyriboletus_subappendiculatus	model	EDIBLE	1	DGfM-yenir
-byssocorticium_atrovirens	model	INEDIBLE	2	MycoKey,PNW-Key
-byssomerulius_corium	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
+byssocorticium_atrovirens	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+byssomerulius_corium	model	INEDIBLE	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
 byssonectria_fusispora	model	INEDIBLE	0	
 byssonectria_terrestris	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 calbovista_subsculpta	E-11	EDIBLE_WITH_CAUTION	3	McKnight1987,MykoWeb,PNW-Key
@@ -295,11 +295,11 @@ caloboletus_conifericola	E-11	INEDIBLE	1	PNW-Key
 caloboletus_inedulis	E-11	INEDIBLE	0	
 caloboletus_radicans	model	INEDIBLE	3	FTE-çark,Liu2021,PNW-Key
 caloboletus_rubripes	E-11	INEDIBLE	3	Klofac2018,MykoWeb,PNW-Key
-calocera_cornea	model	INEDIBLE	5	Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key
+calocera_cornea	model	INEDIBLE	6	Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 calocera_furcata	model	INEDIBLE	2	MycoKey,PNW-Key
-calocera_viscosa	model	INEDIBLE	6	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-calocybe_carnea	model	INEDIBLE	3	FTE,Liu2021,PNW-Key
-calocybe_gambosa	model	EDIBLE	9	BfR2005,DGfM-yenir,FTE,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,Terzi2021
+calocera_viscosa	model	INEDIBLE	7	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+calocybe_carnea	model	INEDIBLE	4	FTE,Liu2021,PNW-Key,Sesli2005
+calocybe_gambosa	model	EDIBLE	10	BfR2005,DGfM-yenir,FTE,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,Sesli2005,Terzi2021
 calocybe_ionides	model	EDIBLE_WITH_CAUTION	2	FTE,Liu2021
 calonarius_alcalinophilus	model	POISONOUS	0	
 calonarius_callochrous	model	POISONOUS	0	
@@ -309,7 +309,7 @@ calonarius_elegantior	model	INEDIBLE	1	Liu2021
 calonarius_elegantissimus	model	POISONOUS	0	
 calonarius_odorifer	model	POISONOUS	0	
 calonarius_rufo_olivaceus	model	INEDIBLE	2	McKnight1987,MycoKey
-caloscypha_fulgens	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+caloscypha_fulgens	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 calosphaeria_pulchella	model	INEDIBLE	0	
 calostoma_cinnabarinum	E-11	INEDIBLE	2	Cornell-eski,Liu2021
 calostoma_fuscum	E-11	INEDIBLE	0	
@@ -318,8 +318,8 @@ calostoma_ravenelii	E-11	INEDIBLE	1	McKnight1987
 calostoma_rodwayi	E-11	INEDIBLE	1	Book1
 calvatia_booniana	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 calvatia_craniiformis	model	EDIBLE_WITH_CAUTION	2	Liu2021,Ohio
-calvatia_cyathiformis	model	EDIBLE_WITH_CAUTION	7	Cornell-eski,Hall2003,Liu2021,McKnight1987,MykoWeb,Ohio,PNW-Key
-calvatia_gigantea	model	EDIBLE_WITH_CAUTION	9	Book1,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MykoWeb,Ohio,PNW-Key
+calvatia_cyathiformis	model	EDIBLE_WITH_CAUTION	8	Cornell-eski,Hall2003,Liu2021,McKnight1987,MykoWeb,Ohio,PNW-Key,Sesli2005
+calvatia_gigantea	model	EDIBLE_WITH_CAUTION	10	Book1,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MykoWeb,Ohio,PNW-Key,Sesli2005
 calvatia_lilacina	E-11	EDIBLE_WITH_CAUTION	2	Hall2003,Liu2021
 calvatia_sculpta	E-11	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 calycina_citrina	model	INEDIBLE	2	Book1,PNW-Key
@@ -333,27 +333,27 @@ camillea_tinctor	model	INEDIBLE	0
 campanella_tristis	E-11	INEDIBLE	1	Book1
 candolleomyces_typhae	model	INEDIBLE	0	
 cantharellula_umbonata	model	EDIBLE	3	Liu2021,MycoKey,PNW-Key
-cantharellus_amethysteus	model	EDIBLE	3	DGfM-yenir,Liu2021,MycoKey
+cantharellus_amethysteus	model	EDIBLE	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
 cantharellus_appalachiensis	model	EDIBLE_WITH_CAUTION	0	
 cantharellus_californicus	model	EDIBLE_WITH_CAUTION	2	HealingMushrooms,MykoWeb
 cantharellus_cascadensis	E-11	EDIBLE_WITH_CAUTION	1	PNW-Key
-cantharellus_cibarius	model	EDIBLE	14	Cornell-eski,DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,Missouri,MycoKey,MykoWeb,OGM2023,PNW-Key
-cantharellus_cinereus	model	EDIBLE	5	DGfM-yenir,FTE-çark,Liu2021,MycoKey,OGM2023
+cantharellus_cibarius	model	EDIBLE	15	Cornell-eski,DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,Missouri,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
+cantharellus_cinereus	model	EDIBLE	6	DGfM-yenir,FTE-çark,Liu2021,MycoKey,OGM2023,Sesli2005
 cantharellus_cinnabarinus	model	EDIBLE_WITH_CAUTION	3	Hall2003,Liu2021,McKnight1987
 cantharellus_coccolobae	E-11	EDIBLE_WITH_CAUTION	0	
 cantharellus_corallinus	E-11	EDIBLE_WITH_CAUTION	0	
 cantharellus_enelensis	E-11	EDIBLE_WITH_CAUTION	0	
-cantharellus_ferruginascens	model	EDIBLE	1	Liu2021
+cantharellus_ferruginascens	model	EDIBLE	2	Liu2021,Sesli2005
 cantharellus_flavolateritius	E-11	EDIBLE_WITH_CAUTION	0	
 cantharellus_formosus	E-11	EDIBLE_WITH_CAUTION	4	HealingMushrooms,Liu2021,MykoWeb,PNW-Key
-cantharellus_friesii	model	EDIBLE	3	DGfM-yenir,Liu2021,MycoKey
+cantharellus_friesii	model	EDIBLE	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
 cantharellus_lateritius	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,McKnight1987,Missouri
 cantharellus_melanoxeros	model	EDIBLE	2	Liu2021,MycoKey
 cantharellus_minor	E-11	EDIBLE_WITH_CAUTION	2	Liu2021,McKnight1987
 cantharellus_pallens	model	EDIBLE	2	MycoKey,PNW-Key
 cantharellus_phasmatis	E-11	EDIBLE_WITH_CAUTION	0	
 cantharellus_roseocanus	E-11	EDIBLE_WITH_CAUTION	3	HealingMushrooms,MykoWeb,PNW-Key
-cantharellus_subalbidus	model	EDIBLE_WITH_CAUTION	5	Hall2003,HealingMushrooms,Liu2021,MykoWeb,PNW-Key
+cantharellus_subalbidus	model	EDIBLE_WITH_CAUTION	6	Hall2003,HealingMushrooms,Liu2021,MykoWeb,PNW-Key,Sesli2005
 cantharellus_wellingtonensis	E-11	EDIBLE_WITH_CAUTION	1	Book1
 capitotricha_bicolor	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 catathelasma_ventricosum	E-11	EDIBLE_WITH_CAUTION	6	HealingMushrooms,Liu2021,McKnight1987,Mekong2014,MykoWeb,PNW-Key
@@ -365,7 +365,7 @@ cerioporus_squamosus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Liu2021,OGM2023,Ohio
 cerioporus_varius	model	INEDIBLE	1	Liu2021
 ceriporia_purpurea	E-11	INEDIBLE	2	MycoKey,PNW-Key
 ceriporia_spissa	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-cerrena_unicolor	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+cerrena_unicolor	model	INEDIBLE	6	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 cerrena_zonata	E-11	INEDIBLE	1	Book1
 chalciporus_piperatoides	model	INEDIBLE	2	MykoWeb,PNW-Key
 chalciporus_piperatus	model	INEDIBLE	7	Book1,DGfM-tartışmalı,Jordan2015,Liu2021,MycoKey,MykoWeb,PNW-Key
@@ -374,7 +374,7 @@ cheilymenia_stercorea	model	INEDIBLE	1	PNW-Key
 cheimonophyllum_candidissimum	kayit	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 chlorencoelia_versiformis	E-11	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 chlorociboria_aeruginascens	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-chlorociboria_aeruginosa	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+chlorociboria_aeruginosa	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 chlorophyllum_agaricoides	model	INEDIBLE	4	FTE-çark,Liu2021,MycoKey,PNW-Key
 chlorophyllum_brunneum	model	POISONOUS	6	Book1,DGfM-zehirli,Liu2021,MycoKey,MykoWeb,PNW-Key
 chlorophyllum_hortense	E-11	POISONOUS	1	Liu2021
@@ -382,20 +382,20 @@ chlorophyllum_molybdites	model	POISONOUS	10	DGfM-zehirli,Graeme2014,Hall2003,Liu
 chlorophyllum_olivieri	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,MycoKey,MykoWeb,PNW-Key
 chlorophyllum_rhacodes	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
 chlorosplenium_chlora	E-11	INEDIBLE	0	
-choiromyces_meandriformis	kayit	POISONOUS	3	Hall2003,Liu2021,PNW-Key
-chondrostereum_purpureum	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+choiromyces_meandriformis	kayit	POISONOUS	4	Hall2003,Liu2021,PNW-Key,Sesli2005
+chondrostereum_purpureum	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 chorioactis_geaster	E-11	INEDIBLE	0	
 chromelosporiopsis_coerulescens	E-11	INEDIBLE	0	
 chromocyphella_muscicola	model	INEDIBLE	1	MycoKey
-chroogomphus_helveticus	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,FTE,Liu2021
+chroogomphus_helveticus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,FTE,Liu2021,Sesli2005
 chroogomphus_mediterraneus	model	EDIBLE	1	FTE
 chroogomphus_ochraceus	E-11	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
-chroogomphus_rutilus	model	EDIBLE	10	DGfM-yenir,FTE,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+chroogomphus_rutilus	model	EDIBLE	11	DGfM-yenir,FTE,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 chroogomphus_tomentosus	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key
 chroogomphus_vinicolor	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 chrysomphalina_aurantiaca	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 chrysomphalina_chrysophylla	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-chrysomphalina_grossula	model	INEDIBLE	2	MycoKey,PNW-Key
+chrysomphalina_grossula	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 ciboria_amentacea	model	INEDIBLE	1	PNW-Key
 ciboria_batschiana	model	INEDIBLE	2	Liu2021,MycoKey
 ciboria_rufofusca	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
@@ -403,66 +403,66 @@ cinereomyces_lindbladii	model	INEDIBLE	1	PNW-Key
 clathrus_archeri	model	INEDIBLE	6	Book1,FTE-çark,Hall2003,Liu2021,MycoKey,MykoWeb
 clathrus_chrysomycelinus	E-11	INEDIBLE	1	Book1
 clathrus_columnatus	model	INEDIBLE	3	Cornell-eski,Liu2021,McKnight1987
-clathrus_ruber	model	INEDIBLE	5	Hall2003,McKnight1987,MycoKey,MykoWeb,PNW-Key
+clathrus_ruber	model	INEDIBLE	6	Hall2003,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 clavaria_acuta	model	INEDIBLE	2	Liu2021,PNW-Key
 clavaria_argillacea	model	INEDIBLE	2	Liu2021,MycoKey
 clavaria_falcata	model	INEDIBLE	1	MycoKey
-clavaria_fragilis	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+clavaria_fragilis	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 clavaria_fumosa	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,MykoWeb
 clavaria_rosea	E-11	INEDIBLE	1	PNW-Key
 clavaria_schaefferi	E-11	INEDIBLE	0	
 clavaria_tenuipes	model	INEDIBLE	0	
 clavariadelphus_ligula	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
 clavariadelphus_occidentalis	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-clavariadelphus_pistillaris	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-clavariadelphus_truncatus	model	EDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+clavariadelphus_pistillaris	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+clavariadelphus_truncatus	model	EDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 claviceps_purpurea	gizli	POISONOUS	3	Hall2003,MycoKey,PNW-Key
 clavicorona_taxophila	E-11	INEDIBLE	2	MycoKey,PNW-Key
 clavogaster_virescens	E-11	INEDIBLE	1	Book1
-clavulina_cinerea	model	EDIBLE_WITH_CAUTION	6	Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
-clavulina_cristata	model	INEDIBLE	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
-clavulina_rugosa	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+clavulina_cinerea	model	EDIBLE_WITH_CAUTION	7	Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+clavulina_cristata	model	INEDIBLE	6	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+clavulina_rugosa	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 clavulina_subrugosa	E-11	INEDIBLE	1	Book1
 clavulinopsis_amoena	E-11	INEDIBLE	1	Liu2021
 clavulinopsis_aurantiocinnabarina	E-11	INEDIBLE	0	
 clavulinopsis_corallinorosacea	E-11	INEDIBLE	0	
-clavulinopsis_corniculata	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+clavulinopsis_corniculata	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 clavulinopsis_fusiformis	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-clavulinopsis_helvola	model	INEDIBLE	4	Harris2014,Liu2021,MycoKey,PNW-Key
+clavulinopsis_helvola	model	INEDIBLE	5	Harris2014,Liu2021,MycoKey,PNW-Key,Sesli2005
 clavulinopsis_laeticolor	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 clavulinopsis_luteoalba	model	INEDIBLE	4	Harris2014,Liu2021,MycoKey,PNW-Key
 clavulinopsis_sulcata	E-11	INEDIBLE	1	Liu2021
-clavulinopsis_umbrinella	model	INEDIBLE	0	
+clavulinopsis_umbrinella	model	INEDIBLE	1	Sesli2005
 climacocystis_borealis	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 climacodon_septentrionalis	model	INEDIBLE	3	Liu2021,McKnight1987,MycoKey
 clitocella_mundula	model	INEDIBLE	0	
-clitocybe_agrestis	model	POISONOUS	0	
+clitocybe_agrestis	model	POISONOUS	1	Sesli2005
 clitocybe_barbularum	model	POISONOUS	0	
-clitocybe_costata	model	INEDIBLE	1	Liu2021
-clitocybe_dealbata	model	POISONOUS	8	BfR2005,DGfM-zehirli,Hall2003,Jordan2015,Liu2021,McKnight1987,MykoWeb,PNW-Key
-clitocybe_diatreta	model	POISONOUS	2	MycoKey,PNW-Key
-clitocybe_fragrans	model	POISONOUS	5	DGfM-zehirli,Liu2021,MycoKey,MykoWeb,PNW-Key
+clitocybe_costata	model	INEDIBLE	2	Liu2021,Sesli2005
+clitocybe_dealbata	model	POISONOUS	9	BfR2005,DGfM-zehirli,Hall2003,Jordan2015,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+clitocybe_diatreta	model	POISONOUS	3	MycoKey,PNW-Key,Sesli2005
+clitocybe_fragrans	model	POISONOUS	6	DGfM-zehirli,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 clitocybe_glacialis	model	INEDIBLE	2	MykoWeb,PNW-Key
 clitocybe_mediterranea	model	POISONOUS	0	
-clitocybe_metachroa	model	INEDIBLE	2	MycoKey,PNW-Key
-clitocybe_nebularis	model	INEDIBLE	11	Book1,DGfM-tartışmalı,DGfM-zehirli,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-clitocybe_odora	model	EDIBLE	10	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
-clitocybe_phaeophthalma	model	POISONOUS	3	Hall2003,MycoKey,PNW-Key
-clitocybe_phyllophila	model	POISONOUS	3	Hall2003,Liu2021,PNW-Key
-clitocybe_rivulosa	model	POISONOUS	9	BfR2005,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,MykoWeb,PNW-Key
+clitocybe_metachroa	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+clitocybe_nebularis	model	INEDIBLE	12	Book1,DGfM-tartışmalı,DGfM-zehirli,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+clitocybe_odora	model	EDIBLE	11	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
+clitocybe_phaeophthalma	model	POISONOUS	4	Hall2003,MycoKey,PNW-Key,Sesli2005
+clitocybe_phyllophila	model	POISONOUS	4	Hall2003,Liu2021,PNW-Key,Sesli2005
+clitocybe_rivulosa	model	POISONOUS	10	BfR2005,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 clitocybe_robusta	model	INEDIBLE	4	Hall2003,Liu2021,McKnight1987,PNW-Key
-clitocybe_vibecina	model	INEDIBLE	2	MycoKey,PNW-Key
+clitocybe_vibecina	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 clitocybula_azurea	E-11	INEDIBLE	0	
 clitocybula_oculus	E-11	INEDIBLE	0	
 clitopilus_cystidiatus	model	INEDIBLE	1	PNW-Key
-clitopilus_geminus	model	INEDIBLE	4	DGfM-yenir,FTE,Liu2021,MycoKey
+clitopilus_geminus	model	INEDIBLE	5	DGfM-yenir,FTE,Liu2021,MycoKey,Sesli2005
 clitopilus_hobsonii	model	INEDIBLE	2	MycoKey,PNW-Key
-clitopilus_prunulus	model	EDIBLE_WITH_CAUTION	11	BfR2005,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
+clitopilus_prunulus	model	EDIBLE_WITH_CAUTION	12	BfR2005,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 clitopilus_scyphoides	model	INEDIBLE	2	Liu2021,MycoKey
-collybia_cirrhata	model	INEDIBLE	4	McKnight1987,MycoKey,MykoWeb,PNW-Key
-collybia_cookei	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+collybia_cirrhata	model	INEDIBLE	5	McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+collybia_cookei	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 collybia_kurara	E-11	INEDIBLE	0	
-collybia_tuberosa	model	INEDIBLE	4	McKnight1987,MycoKey,MykoWeb,PNW-Key
+collybia_tuberosa	model	INEDIBLE	5	McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 collybiopsis_biformis	model	INEDIBLE	0	
 collybiopsis_confluens	model	INEDIBLE	1	PNW-Key
 collybiopsis_dichroa	model	INEDIBLE	0	
@@ -473,18 +473,18 @@ collybiopsis_subnuda	E-11	INEDIBLE	0
 collybiopsis_subpruinosa	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 collybiopsis_vaillantii	model	INEDIBLE	0	
 collybiopsis_villosipes	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-coltricia_cinnamomea	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
+coltricia_cinnamomea	model	INEDIBLE	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
 coltricia_dependens	E-11	INEDIBLE	0	
 coltricia_montagnei	E-11	INEDIBLE	2	Liu2021,PNW-Key
-coltricia_perennis	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+coltricia_perennis	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 colus_hirudinosus	model	INEDIBLE	0	
 colus_pusillus	E-11	INEDIBLE	0	
-comatricha_nigra	model	INEDIBLE	0	
+comatricha_nigra	model	INEDIBLE	1	Sesli2005
 conchomyces_bursiformis	E-11	INEDIBLE	1	Book1
-coniophora_puteana	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+coniophora_puteana	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 connopus_acervatus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 conocybe_apala	model	INEDIBLE	6	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
-conocybe_aporos	model	POISONOUS	1	MycoKey
+conocybe_aporos	model	POISONOUS	2	MycoKey,Sesli2005
 conocybe_arrhenii	model	POISONOUS	2	MycoKey,MykoWeb
 conocybe_aurea	model	INEDIBLE	1	PNW-Key
 conocybe_deliquescens	model	POISONOUS	1	Ohio
@@ -514,18 +514,18 @@ coprinopsis_stercorea	model	INEDIBLE	3	Book1,MycoKey,MykoWeb
 coprinopsis_strossmayeri	model	INEDIBLE	1	Ohio
 coprinopsis_variegata	model	POISONOUS	1	Ohio
 coprinus_calyptratus	E-11	INEDIBLE	1	MykoWeb
-coprinus_comatus	model	EDIBLE_WITH_CAUTION	15	BfR2005,Book1,Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
+coprinus_comatus	model	EDIBLE_WITH_CAUTION	16	BfR2005,Book1,Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 cora_glabrata	model	INEDIBLE	0	
 cordyceps_militaris	model	EDIBLE	5	Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key
 cordyceps_sinclairii	E-11	INEDIBLE	1	Book1
 cordyceps_tenuipes	model	INEDIBLE	1	Book1
 coriolopsis_caperata	model	INEDIBLE	0	
-coriolopsis_gallica	model	INEDIBLE	2	MycoKey,PNW-Key
+coriolopsis_gallica	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 corticium_roseum	model	INEDIBLE	2	MycoKey,PNW-Key
 cortinarius_acutus	model	POISONOUS	1	PNW-Key
 cortinarius_alboviolaceus	model	INEDIBLE	5	Cornell-eski,Liu2021,MycoKey,MykoWeb,PNW-Key
 cortinarius_anomalus	model	INEDIBLE	3	Liu2021,MycoKey,MykoWeb
-cortinarius_anserinus	model	INEDIBLE	0	
+cortinarius_anserinus	model	INEDIBLE	1	Sesli2005
 cortinarius_archeri	model	POISONOUS	0	
 cortinarius_armeniacus	model	POISONOUS	2	Liu2021,PNW-Key
 cortinarius_armillatus	model	POISONOUS	7	Cornell-eski,DGfM-zehirli,Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key
@@ -539,11 +539,11 @@ cortinarius_caninus	model	POISONOUS	2	Cornell-eski,PNW-Key
 cortinarius_caperatus	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,FTE-çark,Liu2021,MycoKey,MykoWeb,PNW-Key
 cortinarius_casimirii	model	POISONOUS	0	
 cortinarius_cinnabarinus	model	POISONOUS	1	MycoKey
-cortinarius_cinnamomeus	model	POISONOUS	4	Hall2003,Liu2021,MykoWeb,PNW-Key
+cortinarius_cinnamomeus	model	POISONOUS	5	Hall2003,Liu2021,MykoWeb,PNW-Key,Sesli2005
 cortinarius_collinitus	model	INEDIBLE	7	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
 cortinarius_corrugatus	model	POISONOUS	0	
 cortinarius_cotoneus	model	POISONOUS	2	Liu2021,MycoKey
-cortinarius_croceus	model	POISONOUS	2	MykoWeb,PNW-Key
+cortinarius_croceus	model	POISONOUS	3	MykoWeb,PNW-Key,Sesli2005
 cortinarius_decipiens	model	POISONOUS	2	MycoKey,PNW-Key
 cortinarius_delibutus	model	INEDIBLE	2	McKnight1987,PNW-Key
 cortinarius_elatior	model	POISONOUS	5	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey
@@ -565,11 +565,11 @@ cortinarius_laniger	model	POISONOUS	3	McKnight1987,MykoWeb,PNW-Key
 cortinarius_largus	model	INEDIBLE	2	Liu2021,MycoKey
 cortinarius_lividoochraceus	kayit	POISONOUS	2	Liu2021,PNW-Key
 cortinarius_lucorum	model	POISONOUS	1	PNW-Key
-cortinarius_malachius	model	POISONOUS	1	PNW-Key
+cortinarius_malachius	model	POISONOUS	2	PNW-Key,Sesli2005
 cortinarius_malicorius	model	POISONOUS	1	PNW-Key
-cortinarius_mucosus	model	INEDIBLE	5	DGfM-yenir,Liu2021,McKnight1987,MykoWeb,PNW-Key
-cortinarius_obtusus	model	POISONOUS	3	Liu2021,MycoKey,PNW-Key
-cortinarius_olivaceofuscus	model	INEDIBLE	1	PNW-Key
+cortinarius_mucosus	model	INEDIBLE	6	DGfM-yenir,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+cortinarius_obtusus	model	POISONOUS	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+cortinarius_olivaceofuscus	model	INEDIBLE	2	PNW-Key,Sesli2005
 cortinarius_orellanus	model	DEADLY	5	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,McKnight1987
 cortinarius_persplendidus	E-11	POISONOUS	2	Book1,Liu2021
 cortinarius_pholideus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
@@ -584,7 +584,7 @@ cortinarius_salor	model	POISONOUS	3	Liu2021,MycoKey,PNW-Key
 cortinarius_sanguineus	model	POISONOUS	3	Liu2021,McKnight1987,MycoKey
 cortinarius_saniosus	model	POISONOUS	1	PNW-Key
 cortinarius_saturninus	model	POISONOUS	2	MycoKey,PNW-Key
-cortinarius_semisanguineus	model	POISONOUS	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+cortinarius_semisanguineus	model	POISONOUS	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 cortinarius_sinapicolor	E-11	POISONOUS	0	
 cortinarius_smithii	E-11	POISONOUS	2	MykoWeb,PNW-Key
 cortinarius_spilomeus	model	POISONOUS	1	PNW-Key
@@ -593,10 +593,10 @@ cortinarius_subtortus	model	POISONOUS	1	PNW-Key
 cortinarius_thiersii	E-11	POISONOUS	2	MykoWeb,PNW-Key
 cortinarius_torvus	model	INEDIBLE	1	MycoKey
 cortinarius_traganus	model	INEDIBLE	5	BfR2005,Liu2021,McKnight1987,MykoWeb,PNW-Key
-cortinarius_trivialis	model	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
+cortinarius_trivialis	model	INEDIBLE	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 cortinarius_uliginosus	model	POISONOUS	2	MycoKey,PNW-Key
 cortinarius_umbrinolens	model	POISONOUS	0	
-cortinarius_variecolor	model	POISONOUS	0	
+cortinarius_variecolor	model	POISONOUS	1	Sesli2005
 cortinarius_varius	model	INEDIBLE	2	DGfM-yenir,Liu2021
 cortinarius_venetus	model	POISONOUS	1	PNW-Key
 cortinarius_vernus	model	POISONOUS	1	PNW-Key
@@ -604,31 +604,31 @@ cortinarius_violaceus	model	INEDIBLE	8	Cornell-eski,DGfM-yenir,Hall2003,Liu2021,
 cosmospora_arxii	model	INEDIBLE	0	
 cotylidia_aurantiaca	E-11	INEDIBLE	1	Liu2021
 craterellus_calicornucopioides	model	EDIBLE	2	MykoWeb,PNW-Key
-craterellus_cornucopioides	model	EDIBLE	11	DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+craterellus_cornucopioides	model	EDIBLE	12	DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 craterellus_ignicolor	model	EDIBLE_WITH_CAUTION	1	Liu2021
 craterellus_lutescens	model	EDIBLE	3	DGfM-yenir,Liu2021,MycoKey
 craterellus_odoratus	model	EDIBLE_WITH_CAUTION	0	
 craterellus_tubaeformis	model	EDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 craterellus_undulatus	model	EDIBLE	1	MycoKey
-craterium_minutum	model	INEDIBLE	0	
+craterium_minutum	model	INEDIBLE	1	Sesli2005
 crepidotus_applanatus	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
-crepidotus_calolepis	model	INEDIBLE	1	MykoWeb
+crepidotus_calolepis	model	INEDIBLE	2	MykoWeb,Sesli2005
 crepidotus_caspari	model	INEDIBLE	1	MykoWeb
-crepidotus_cesatii	model	INEDIBLE	2	Liu2021,MycoKey
+crepidotus_cesatii	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 crepidotus_cinnabarinus	model	INEDIBLE	2	McKnight1987,MycoKey
 crepidotus_crocophyllus	model	INEDIBLE	3	MykoWeb,Ohio,PNW-Key
-crepidotus_epibryus	model	INEDIBLE	1	PNW-Key
-crepidotus_mollis	model	INEDIBLE	6	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+crepidotus_epibryus	model	INEDIBLE	2	PNW-Key,Sesli2005
+crepidotus_mollis	model	INEDIBLE	7	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 crepidotus_nephrodes	E-11	INEDIBLE	0	
-crepidotus_variabilis	model	INEDIBLE	2	Harris2014,PNW-Key
+crepidotus_variabilis	model	INEDIBLE	3	Harris2014,PNW-Key,Sesli2005
 crinipellis_scabella	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 crinipellis_zonata	model	INEDIBLE	0	
 crucibulum_crucibuliforme	model	INEDIBLE	2	Ohio,PNW-Key
-crucibulum_laeve	model	INEDIBLE	6	Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+crucibulum_laeve	model	INEDIBLE	7	Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 crucibulum_simile	E-11	INEDIBLE	1	Book1
 cruentomycena_viscidocruenta	model	INEDIBLE	1	Book1
 cryptoporus_volvatus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
-cudonia_circinans	model	POISONOUS	6	DGfM-zehirli,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+cudonia_circinans	model	POISONOUS	7	DGfM-zehirli,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 cudoniella_acicularis	model	INEDIBLE	1	MycoKey
 cudoniella_clavus	E-11	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 cuphophyllus_colemannianus	model	INEDIBLE	1	FTE
@@ -637,7 +637,7 @@ cuphophyllus_fornicatus	model	INEDIBLE	1	FTE
 cuphophyllus_lacmus	model	INEDIBLE	3	FTE,Liu2021,PNW-Key
 cuphophyllus_pratensis	model	EDIBLE	6	DGfM-yenir,FTE,HealingMushrooms,Liu2021,MykoWeb,PNW-Key
 cuphophyllus_russocoriaceus	model	INEDIBLE	3	FTE,MykoWeb,PNW-Key
-cuphophyllus_virgineus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE,Liu2021,MykoWeb,PNW-Key
+cuphophyllus_virgineus	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,FTE,Liu2021,MykoWeb,PNW-Key,Sesli2005
 cyanoboletus_cyaneitinctus	E-11	EDIBLE_WITH_CAUTION	0	
 cyanoboletus_pulverulentus	model	EDIBLE_WITH_CAUTION	4	DGfM-tartışmalı,Klofac2018,Liu2021,PNW-Key
 cyanosporus_alni	model	INEDIBLE	0	
@@ -645,53 +645,53 @@ cyanosporus_caesius	model	INEDIBLE	0
 cyanosporus_livens	E-11	INEDIBLE	0	
 cyanosporus_subcaesius	model	INEDIBLE	0	
 cyathicula_cyathoidea	model	INEDIBLE	0	
-cyathus_olla	model	INEDIBLE	5	Book1,MycoKey,MykoWeb,Ohio,PNW-Key
-cyathus_stercoreus	model	INEDIBLE	5	Liu2021,McKnight1987,MykoWeb,Ohio,PNW-Key
-cyathus_striatus	model	INEDIBLE	8	Book1,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
+cyathus_olla	model	INEDIBLE	6	Book1,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+cyathus_stercoreus	model	INEDIBLE	6	Liu2021,McKnight1987,MykoWeb,Ohio,PNW-Key,Sesli2005
+cyathus_striatus	model	INEDIBLE	9	Book1,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 cyclocybe_aegerita	model	EDIBLE	1	Liu2021
 cyclocybe_cylindracea	model	EDIBLE	3	DGfM-yenir,Liu2021,OGM2023
 cyclocybe_erebia	model	INEDIBLE	2	Liu2021,PNW-Key
 cyclocybe_parasitica	E-11	INEDIBLE	2	Book1,Liu2021
 cylindrobasidium_evolvens	model	INEDIBLE	1	MycoKey
-cylindrobasidium_laeve	model	INEDIBLE	1	PNW-Key
+cylindrobasidium_laeve	model	INEDIBLE	2	PNW-Key,Sesli2005
 cymatoderma_caperatum	model	INEDIBLE	0	
 cymatoderma_dendriticum	model	INEDIBLE	1	Liu2021
 cymatoderma_elegans	model	INEDIBLE	1	Liu2021
 cyptotrama_asprata	E-11	INEDIBLE	2	Book1,Liu2021
 cyptotrama_chrysopepla	model	INEDIBLE	1	McKnight1987
 cystinarius_rubicundulus	model	POISONOUS	0	
-cystoderma_amianthinum	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-cystoderma_carcharias	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+cystoderma_amianthinum	model	INEDIBLE	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+cystoderma_carcharias	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 cystoderma_jasonis	model	INEDIBLE	2	Liu2021,MycoKey
 cystodermella_cinnabarina	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 cystodermella_granulosa	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 cystolepiota_bucknallii	model	INEDIBLE	2	MycoKey,PNW-Key
-cystolepiota_seminuda	model	INEDIBLE	2	MycoKey,PNW-Key
+cystolepiota_seminuda	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 cytidia_salicina	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 cytospora_chrysosperma	gizli	INEDIBLE	0	
 cyttaria_darwinii	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
 cyttaria_espinosae	E-11	EDIBLE_WITH_CAUTION	2	Hall2003,Liu2021
 cyttaria_gunnii	E-11	EDIBLE_WITH_CAUTION	2	Hall2003,Liu2021
 cyttaria_hariotii	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
-dacrymyces_capitatus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
+dacrymyces_capitatus	model	INEDIBLE	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
 dacrymyces_chrysospermus	model	INEDIBLE	4	Liu2021,MykoWeb,Ohio,PNW-Key
 dacrymyces_lacrymalis	model	INEDIBLE	1	FTE-çark
 dacrymyces_spathularia	model	INEDIBLE	0	
 dacrymyces_stillatus	model	INEDIBLE	4	FTE-çark,Harris2014,MykoWeb,PNW-Key
 dacryobolus_karstenii	model	INEDIBLE	2	MycoKey,PNW-Key
 dacryopinax_elegans	model	INEDIBLE	2	Liu2021,PNW-Key
-daedalea_quercina	model	INEDIBLE	4	McKnight1987,MycoKey,Ohio,PNW-Key
+daedalea_quercina	model	INEDIBLE	5	McKnight1987,MycoKey,Ohio,PNW-Key,Sesli2005
 daedalea_xantha	model	INEDIBLE	0	
-daedaleopsis_confragosa	model	INEDIBLE	6	Harris2014,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key
+daedaleopsis_confragosa	model	INEDIBLE	7	Harris2014,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key,Sesli2005
 daedaleopsis_nitida	model	INEDIBLE	0	
 daedaleopsis_tricolor	model	INEDIBLE	0	
 daldinia_childiae	E-11	INEDIBLE	1	PNW-Key
-daldinia_concentrica	model	INEDIBLE	4	Hall2003,Harris2014,Liu2021,MycoKey
+daldinia_concentrica	model	INEDIBLE	5	Hall2003,Harris2014,Liu2021,MycoKey,Sesli2005
 deconica_coprophila	model	INEDIBLE	2	Book1,MykoWeb
 deconica_horizontalis	model	INEDIBLE	0	
 deconica_inquilina	model	INEDIBLE	1	MykoWeb
 deconica_montana	model	INEDIBLE	1	MykoWeb
-delicatula_integrella	model	INEDIBLE	1	MycoKey
+delicatula_integrella	model	INEDIBLE	2	MycoKey,Sesli2005
 dendrocollybia_racemosa	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 dendrostilbella_smaragdina	model	INEDIBLE	0	
 dendrothele_acerina	model	INEDIBLE	1	MycoKey
@@ -705,19 +705,19 @@ dialonectria_episphaeria	model	INEDIBLE	0
 diaporthopsis_urticae	gizli	INEDIBLE	0	
 diatrype_bullata	model	INEDIBLE	1	PNW-Key
 diatrype_decorticata	model	INEDIBLE	0	
-diatrype_disciformis	model	INEDIBLE	0	
-diatrype_stigma	model	INEDIBLE	0	
+diatrype_disciformis	model	INEDIBLE	1	Sesli2005
+diatrype_stigma	model	INEDIBLE	1	Sesli2005
 diatrype_virescens	model	INEDIBLE	0	
 diatrypella_favacea	model	INEDIBLE	0	
 diatrypella_quercina	model	INEDIBLE	0	
 dicephalospora_rufocornea	E-11	INEDIBLE	1	Liu2021
 dictydiaethalium_plumbeum	model	INEDIBLE	0	
-didymium_squamulosum	model	INEDIBLE	0	
+didymium_squamulosum	model	INEDIBLE	1	Sesli2005
 diplocarpa_irregularis	model	INEDIBLE	0	
 diplomitoporus_flavescens	model	INEDIBLE	1	MycoKey
-discina_ancilis	model	POISONOUS	1	Liu2021
+discina_ancilis	model	POISONOUS	2	Liu2021,Sesli2005
 discina_brunnea	model	POISONOUS	0	
-disciotis_venosa	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key
+disciotis_venosa	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 dissingia_leucomelaena	model	INEDIBLE	2	Liu2021,MykoWeb
 ditiola_radicata	model	INEDIBLE	2	MycoKey,PNW-Key
 donadinia_nigrella	E-11	INEDIBLE	2	Liu2021,MykoWeb
@@ -741,10 +741,10 @@ entoloma_atrocoeruleum	kayit	POISONOUS	1	MycoKey
 entoloma_bloxamii	model	POISONOUS	3	Liu2021,MykoWeb,PNW-Key
 entoloma_byssisedum	model	INEDIBLE	1	MycoKey
 entoloma_canoconicum	E-11	POISONOUS	1	Book1
-entoloma_cetratum	model	POISONOUS	2	MycoKey,MykoWeb
+entoloma_cetratum	model	POISONOUS	3	MycoKey,MykoWeb,Sesli2005
 entoloma_chalybeum	model	INEDIBLE	1	MykoWeb
 entoloma_clandestinum	model	POISONOUS	0	
-entoloma_clypeatum	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Harris2014,Liu2021,MycoKey
+entoloma_clypeatum	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Harris2014,Liu2021,MycoKey,Sesli2005
 entoloma_conferendum	model	POISONOUS	3	Harris2014,Liu2021,MycoKey
 entoloma_euchroum	model	INEDIBLE	1	MycoKey
 entoloma_exile	model	POISONOUS	1	MycoKey
@@ -752,10 +752,10 @@ entoloma_ferruginans	E-11	POISONOUS	0
 entoloma_formosum	model	INEDIBLE	1	MycoKey
 entoloma_griseocyaneum	model	POISONOUS	0	
 entoloma_hebes	model	POISONOUS	0	
-entoloma_hirtipes	model	POISONOUS	0	
+entoloma_hirtipes	model	POISONOUS	1	Sesli2005
 entoloma_hochstetteri	E-11	POISONOUS	1	Book1
 entoloma_holoconiotum	E-11	POISONOUS	1	MykoWeb
-entoloma_incanum	model	POISONOUS	1	MycoKey
+entoloma_incanum	model	POISONOUS	2	MycoKey,Sesli2005
 entoloma_incarnatofuscescens	model	POISONOUS	1	MycoKey
 entoloma_infula	model	POISONOUS	0	
 entoloma_jubatum	model	POISONOUS	1	PNW-Key
@@ -771,17 +771,17 @@ entoloma_porphyrophaeum	model	POISONOUS	1	MycoKey
 entoloma_prunuloides	model	POISONOUS	1	MycoKey
 entoloma_quadratum	model	POISONOUS	0	
 entoloma_rhodocylix	model	INEDIBLE	0	
-entoloma_rhodopolium	model	POISONOUS	6	FTE-çark,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
-entoloma_sepium	model	POISONOUS	2	DGfM-yenir,Liu2021
-entoloma_sericatum	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-entoloma_sericellum	model	INEDIBLE	4	Book1,Liu2021,MycoKey,MykoWeb
-entoloma_sericeum	model	POISONOUS	2	MycoKey,MykoWeb
+entoloma_rhodopolium	model	POISONOUS	7	FTE-çark,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+entoloma_sepium	model	POISONOUS	3	DGfM-yenir,Liu2021,Sesli2005
+entoloma_sericatum	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
+entoloma_sericellum	model	INEDIBLE	5	Book1,Liu2021,MycoKey,MykoWeb,Sesli2005
+entoloma_sericeum	model	POISONOUS	3	MycoKey,MykoWeb,Sesli2005
 entoloma_serrulatum	model	POISONOUS	1	MycoKey
-entoloma_sinuatum	model	POISONOUS	6	BfR2005,DGfM-zehirli,Hall2003,OGM2023,PNW-Key,Terzi2021
-entoloma_sordidulum	model	INEDIBLE	1	MycoKey
+entoloma_sinuatum	model	POISONOUS	7	BfR2005,DGfM-zehirli,Hall2003,OGM2023,PNW-Key,Sesli2005,Terzi2021
+entoloma_sordidulum	model	INEDIBLE	2	MycoKey,Sesli2005
 entoloma_strictius	E-11	POISONOUS	1	PNW-Key
 entoloma_subserrulatum	model	INEDIBLE	0	
-entoloma_undatum	model	POISONOUS	1	MycoKey
+entoloma_undatum	model	POISONOUS	2	MycoKey,Sesli2005
 entoloma_vernum	model	POISONOUS	4	DGfM-zehirli,Liu2021,MycoKey,MykoWeb
 entoloma_virescens	E-11	POISONOUS	1	Liu2021
 entonaema_liquescens	E-11	INEDIBLE	0	
@@ -792,13 +792,13 @@ eutypa_spinosa	model	INEDIBLE	0
 eutypella_prunastri	model	INEDIBLE	0	
 eutypella_quaternata	model	INEDIBLE	0	
 eutypella_sorbi	model	INEDIBLE	0	
-exidia_glandulosa	model	INEDIBLE	7	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
+exidia_glandulosa	model	INEDIBLE	8	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 exidia_nigricans	model	INEDIBLE	1	MykoWeb
-exidia_pithya	model	INEDIBLE	1	MycoKey
+exidia_pithya	model	INEDIBLE	2	MycoKey,Sesli2005
 exidia_recisa	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
 exidia_repanda	model	INEDIBLE	1	PNW-Key
-exidia_saccharina	kayit	INEDIBLE	2	MycoKey,PNW-Key
-exidia_thuretiana	model	INEDIBLE	2	MycoKey,MykoWeb
+exidia_saccharina	kayit	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+exidia_thuretiana	model	INEDIBLE	3	MycoKey,MykoWeb,Sesli2005
 exidiopsis_effusa	model	INEDIBLE	1	MycoKey
 exsudoporus_floridanus	E-11	INEDIBLE	0	
 exsudoporus_frostii	E-11	EDIBLE_WITH_CAUTION	0	
@@ -811,7 +811,7 @@ favolus_tessellatus	E-11	INEDIBLE	0
 femsjonia_peziziformis	model	INEDIBLE	2	MycoKey,PNW-Key
 fibroporia_radiculosa	E-11	INEDIBLE	0	
 fistulina_antarctica	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
-fistulina_hepatica	model	EDIBLE	13	Cornell-eski,DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key
+fistulina_hepatica	model	EDIBLE	14	Cornell-eski,DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 fistulina_spiculifera	E-11	INEDIBLE	0	
 fistulinella_mollis	E-11	INEDIBLE	0	
 flabellophora_obovata	E-11	INEDIBLE	0	
@@ -822,11 +822,11 @@ flammulaster_limulatus	model	INEDIBLE	0
 flammulaster_muricatus	model	INEDIBLE	2	MycoKey,MykoWeb
 flammulina_elastica	model	EDIBLE_WITH_CAUTION	0	
 flammulina_populicola	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
-flammulina_velutipes	model	EDIBLE	12	Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
+flammulina_velutipes	model	EDIBLE	13	Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 flavodon_flavus	model	INEDIBLE	0	
 floccularia_albolanaripes	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 fomes_fasciatus	E-11	INEDIBLE	0	
-fomes_fomentarius	model	INEDIBLE	8	Cornell-eski,FTE-çark,Harris2014,Liu2021,MycoKey,OGM2023,Ohio,PNW-Key
+fomes_fomentarius	model	INEDIBLE	9	Cornell-eski,FTE-çark,Harris2014,Liu2021,MycoKey,OGM2023,Ohio,PNW-Key,Sesli2005
 fomes_graveolens	model	INEDIBLE	0	
 fomitiporia_hartigii	model	INEDIBLE	1	PNW-Key
 fomitiporia_hippophaeicola	model	INEDIBLE	0	
@@ -838,11 +838,11 @@ fomitopsis_lilacinogilva	model	INEDIBLE	0
 fomitopsis_mounceae	E-11	INEDIBLE	1	MykoWeb
 fomitopsis_ochracea	model	INEDIBLE	1	MykoWeb
 fomitopsis_officinalis	model	INEDIBLE	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
-fomitopsis_pinicola	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+fomitopsis_pinicola	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 fomitopsis_pulvina	model	INEDIBLE	0	
 fomitopsis_schrenkii	E-11	INEDIBLE	1	MykoWeb
 fomitopsis_spraguei	model	INEDIBLE	2	Ohio,PNW-Key
-fuligo_septica	model	INEDIBLE	3	Hall2003,Liu2021,PNW-Key
+fuligo_septica	model	INEDIBLE	4	Hall2003,Liu2021,PNW-Key,Sesli2005
 fulvifomes_robiniae	model	INEDIBLE	2	Ohio,PNW-Key
 fuscoporia_ferrea	model	INEDIBLE	1	PNW-Key
 fuscoporia_ferruginosa	model	INEDIBLE	1	PNW-Key
@@ -850,60 +850,60 @@ fuscoporia_gilva	E-11	INEDIBLE	3	MykoWeb,Ohio,PNW-Key
 fuscoporia_torulosa	model	INEDIBLE	0	
 fuscopostia_fragilis	model	INEDIBLE	1	Ohio
 fusicolla_merismoides	model	INEDIBLE	0	
-galerina_atkinsoniana	model	POISONOUS	2	MykoWeb,PNW-Key
-galerina_badipes	E-11	POISONOUS	1	PNW-Key
+galerina_atkinsoniana	model	POISONOUS	3	MykoWeb,PNW-Key,Sesli2005
+galerina_badipes	E-11	POISONOUS	2	PNW-Key,Sesli2005
 galerina_clavata	E-11	POISONOUS	0	
 galerina_graminea	model	POISONOUS	1	MycoKey
 galerina_hypnorum	model	POISONOUS	0	
-galerina_marginata	model	DEADLY	9	BfR2005,DGfM-zehirli,Hall2003,Harris2014,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
+galerina_marginata	model	DEADLY	10	BfR2005,DGfM-zehirli,Hall2003,Harris2014,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 galerina_mniophila	model	POISONOUS	1	PNW-Key
-galerina_paludosa	model	POISONOUS	2	MycoKey,PNW-Key
+galerina_paludosa	model	POISONOUS	3	MycoKey,PNW-Key,Sesli2005
 galerina_patagonica	E-11	POISONOUS	1	Book1
-galerina_pumila	model	POISONOUS	4	FTE,Harris2014,MycoKey,PNW-Key
+galerina_pumila	model	POISONOUS	5	FTE,Harris2014,MycoKey,PNW-Key,Sesli2005
 galerina_semilanceata	E-11	POISONOUS	2	MykoWeb,PNW-Key
-galerina_sideroides	model	POISONOUS	2	MycoKey,PNW-Key
+galerina_sideroides	model	POISONOUS	3	MycoKey,PNW-Key,Sesli2005
 galerina_triscopa	model	POISONOUS	2	MycoKey,PNW-Key
 galerina_uncialis	model	POISONOUS	0	
 galerina_vittiformis	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
 galiella_rufa	model	INEDIBLE	1	McKnight1987
 gamundia_xerophila	model	INEDIBLE	0	
-ganoderma_adspersum	model	INEDIBLE	1	MycoKey
-ganoderma_applanatum	model	INEDIBLE	7	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
+ganoderma_adspersum	model	INEDIBLE	2	MycoKey,Sesli2005
+ganoderma_applanatum	model	INEDIBLE	8	Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 ganoderma_australe	model	INEDIBLE	2	Harris2014,Mekong2014
 ganoderma_brownii	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-ganoderma_carnosum	model	INEDIBLE	0	
+ganoderma_carnosum	model	INEDIBLE	1	Sesli2005
 ganoderma_curtisii	model	INEDIBLE	1	Ohio
 ganoderma_lobatum	model	INEDIBLE	1	Ohio
-ganoderma_lucidum	model	INEDIBLE	6	Graeme2014,Hall2003,Liu2021,MycoKey,OGM2023,PNW-Key
+ganoderma_lucidum	model	INEDIBLE	7	Graeme2014,Hall2003,Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005
 ganoderma_oregonense	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 ganoderma_pfeifferi	model	INEDIBLE	1	MycoKey
 ganoderma_polychromum	E-11	INEDIBLE	0	
-ganoderma_resinaceum	model	INEDIBLE	2	Liu2021,MycoKey
+ganoderma_resinaceum	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 ganoderma_tsugae	model	INEDIBLE	5	Hall2003,Liu2021,MykoWeb,Ohio,PNW-Key
 ganoderma_zonatum	model	INEDIBLE	0	
 gastroboletus_turbinatus	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 geastrum_campestre	model	INEDIBLE	3	FTE,McKnight1987,PNW-Key
-geastrum_corollinum	model	INEDIBLE	2	FTE,PNW-Key
-geastrum_coronatum	model	INEDIBLE	4	FTE,MycoKey,MykoWeb,PNW-Key
-geastrum_elegans	model	INEDIBLE	1	FTE
+geastrum_corollinum	model	INEDIBLE	3	FTE,PNW-Key,Sesli2005
+geastrum_coronatum	model	INEDIBLE	5	FTE,MycoKey,MykoWeb,PNW-Key,Sesli2005
+geastrum_elegans	model	INEDIBLE	2	FTE,Sesli2005
 geastrum_fimbriatum	model	INEDIBLE	5	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
-geastrum_fornicatum	model	INEDIBLE	3	FTE,MycoKey,MykoWeb
+geastrum_fornicatum	model	INEDIBLE	4	FTE,MycoKey,MykoWeb,Sesli2005
 geastrum_lageniforme	model	INEDIBLE	1	FTE
 geastrum_melanocephalum	model	INEDIBLE	2	FTE,MycoKey
 geastrum_michelianum	model	INEDIBLE	1	FTE
 geastrum_minimum	model	INEDIBLE	2	FTE,PNW-Key
-geastrum_nanum	model	INEDIBLE	3	FTE,Liu2021,PNW-Key
-geastrum_pectinatum	model	INEDIBLE	5	FTE,Liu2021,McKnight1987,MycoKey,PNW-Key
+geastrum_nanum	model	INEDIBLE	4	FTE,Liu2021,PNW-Key,Sesli2005
+geastrum_pectinatum	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 geastrum_quadrifidum	model	INEDIBLE	3	FTE,MycoKey,PNW-Key
-geastrum_rufescens	model	INEDIBLE	3	FTE,McKnight1987,PNW-Key
+geastrum_rufescens	model	INEDIBLE	4	FTE,McKnight1987,PNW-Key,Sesli2005
 geastrum_saccatum	model	INEDIBLE	6	FTE,Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key
 geastrum_striatum	model	INEDIBLE	3	FTE,MycoKey,PNW-Key
-geastrum_triplex	model	INEDIBLE	7	Book1,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+geastrum_triplex	model	INEDIBLE	8	Book1,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 geoglossum_cookeanum	model	INEDIBLE	1	MycoKey
 geoglossum_fallax	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 geoglossum_umbratile	model	INEDIBLE	2	MycoKey,PNW-Key
-geopora_arenicola	model	INEDIBLE	2	Liu2021,MycoKey
-geopora_sumneriana	model	INEDIBLE	1	MycoKey
+geopora_arenicola	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
+geopora_sumneriana	model	INEDIBLE	2	MycoKey,Sesli2005
 geopyxis_carbonaria	model	INEDIBLE	4	McKnight1987,MycoKey,MykoWeb,PNW-Key
 geoscypha_violacea	model	INEDIBLE	1	MykoWeb
 gerronema_atrialbum	E-11	INEDIBLE	1	PNW-Key
@@ -914,10 +914,10 @@ gliophorus_laetus	model	INEDIBLE	4	FTE,Liu2021,MykoWeb,PNW-Key
 gliophorus_psittacinus	model	INEDIBLE	5	Book1,FTE,Liu2021,MykoWeb,PNW-Key
 gliophorus_reginae	model	INEDIBLE	1	FTE
 gliophorus_viridis	E-11	INEDIBLE	1	Book1
-gloeophyllum_abietinum	model	INEDIBLE	2	Liu2021,MycoKey
-gloeophyllum_odoratum	model	INEDIBLE	2	MycoKey,PNW-Key
-gloeophyllum_sepiarium	model	INEDIBLE	6	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
-gloeophyllum_trabeum	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
+gloeophyllum_abietinum	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
+gloeophyllum_odoratum	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+gloeophyllum_sepiarium	model	INEDIBLE	7	Book1,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+gloeophyllum_trabeum	model	INEDIBLE	5	Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 gloeosoma_vitellinum	E-11	INEDIBLE	0	
 gloiodon_strigosus	model	INEDIBLE	1	MycoKey
 gloiothele_citrina	model	INEDIBLE	1	PNW-Key
@@ -925,13 +925,13 @@ gloiothele_lactescens	E-11	INEDIBLE	2	MycoKey,PNW-Key
 gloioxanthomyces_nitidus	model	INEDIBLE	2	Liu2021,PNW-Key
 gloioxanthomyces_vitellinus	model	INEDIBLE	1	FTE
 glutinoglossum_glutinosum	model	INEDIBLE	1	PNW-Key
-gomphidius_glutinosus	model	EDIBLE	9	DGfM-yenir,FTE,FTE-çark,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
-gomphidius_maculatus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,FTE,Liu2021,PNW-Key
+gomphidius_glutinosus	model	EDIBLE	10	DGfM-yenir,FTE,FTE-çark,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
+gomphidius_maculatus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE,Liu2021,PNW-Key,Sesli2005
 gomphidius_oregonensis	model	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
-gomphidius_roseus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,FTE,Liu2021,MycoKey
+gomphidius_roseus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE,Liu2021,MycoKey,Sesli2005
 gomphidius_subroseus	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-gomphus_clavatus	model	EDIBLE	8	DGfM-yenir,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-grifola_frondosa	model	EDIBLE	11	DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,Missouri,MycoKey,OGM2023,Ohio,PNW-Key
+gomphus_clavatus	model	EDIBLE	9	DGfM-yenir,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+grifola_frondosa	model	EDIBLE	12	DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,Missouri,MycoKey,OGM2023,Ohio,PNW-Key,Sesli2005
 guepinia_helvelloides	model	EDIBLE	2	Liu2021,PNW-Key
 guepiniopsis_alpina	model	INEDIBLE	3	McKnight1987,MycoKey,PNW-Key
 guepiniopsis_buccina	model	INEDIBLE	2	MycoKey,PNW-Key
@@ -941,50 +941,50 @@ gymnopilus_dilepis	model	POISONOUS	1	Book1
 gymnopilus_eucalyptorum	E-11	INEDIBLE	0	
 gymnopilus_ferruginosus	E-11	INEDIBLE	0	
 gymnopilus_hybridus	E-11	INEDIBLE	1	PNW-Key
-gymnopilus_junonius	model	POISONOUS	7	Book1,DGfM-zehirli,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+gymnopilus_junonius	model	POISONOUS	8	Book1,DGfM-zehirli,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 gymnopilus_luteofolius	model	INEDIBLE	2	MykoWeb,PNW-Key
 gymnopilus_luteus	model	POISONOUS	0	
-gymnopilus_penetrans	model	INEDIBLE	4	Harris2014,MycoKey,MykoWeb,PNW-Key
-gymnopilus_picreus	model	INEDIBLE	2	MycoKey,PNW-Key
+gymnopilus_penetrans	model	INEDIBLE	5	Harris2014,MycoKey,MykoWeb,PNW-Key,Sesli2005
+gymnopilus_picreus	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 gymnopilus_purpuratus	E-11	POISONOUS	2	Book1,DGfM-zehirli
-gymnopilus_sapineus	model	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
+gymnopilus_sapineus	model	INEDIBLE	4	McKnight1987,MykoWeb,PNW-Key,Sesli2005
 gymnopilus_suberis	model	INEDIBLE	0	
 gymnopilus_subspectabilis	E-11	INEDIBLE	1	PNW-Key
 gymnopilus_ventricosus	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 gymnopus_androsaceus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 gymnopus_aquosus	model	INEDIBLE	1	PNW-Key
-gymnopus_brassicolens	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-gymnopus_dryophilus	model	EDIBLE_WITH_CAUTION	5	DGfM-tartışmalı,Liu2021,MycoKey,MykoWeb,PNW-Key
-gymnopus_erythropus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+gymnopus_brassicolens	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
+gymnopus_dryophilus	model	EDIBLE_WITH_CAUTION	6	DGfM-tartışmalı,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+gymnopus_erythropus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 gymnopus_foetidus	model	INEDIBLE	0	
-gymnopus_fusipes	model	POISONOUS	4	DGfM-zehirli,Liu2021,MycoKey,PNW-Key
+gymnopus_fusipes	model	POISONOUS	5	DGfM-zehirli,Liu2021,MycoKey,PNW-Key,Sesli2005
 gymnopus_iocephalus	model	INEDIBLE	1	Liu2021
 gymnopus_montagnei	model	INEDIBLE	0	
-gymnopus_ocior	model	INEDIBLE	2	Liu2021,PNW-Key
+gymnopus_ocior	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 gymnopus_semihirtipes	model	INEDIBLE	0	
 gymnopus_spongiosus	E-11	INEDIBLE	1	PNW-Key
 gymnopus_subsulphureus	model	INEDIBLE	1	PNW-Key
 gyrodon_lividus	model	EDIBLE	4	Klofac2018,Liu2021,MycoKey,MykoWeb
-gyromitra_esculenta	model	DEADLY	14	BfR2005,Cornell-eski,DGfM-zehirli,Graeme2014,Hall2003,Harris2014,HealingMushrooms,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Terzi2021
-gyromitra_gigas	model	POISONOUS	8	DGfM-zehirli,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Terzi2021
-gyromitra_infula	model	DEADLY	8	DGfM-zehirli,Hall2003,HealingMushrooms,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+gyromitra_esculenta	model	DEADLY	15	BfR2005,Cornell-eski,DGfM-zehirli,Graeme2014,Hall2003,Harris2014,HealingMushrooms,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005,Terzi2021
+gyromitra_gigas	model	POISONOUS	9	DGfM-zehirli,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005,Terzi2021
+gyromitra_infula	model	DEADLY	9	DGfM-zehirli,Hall2003,HealingMushrooms,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 gyromitra_tasmanica	E-11	POISONOUS	1	Book1
 gyroporus_borealis	E-11	EDIBLE_WITH_CAUTION	0	
-gyroporus_castaneus	model	EDIBLE_WITH_CAUTION	8	DGfM-yenir,Hall2003,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+gyroporus_castaneus	model	EDIBLE_WITH_CAUTION	9	DGfM-yenir,Hall2003,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 gyroporus_cyanescens	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,Hall2003,Klofac2018,Liu2021,McKnight1987,MycoKey
 gyroporus_purpurinus	E-11	EDIBLE_WITH_CAUTION	2	Liu2021,McKnight1987
-hapalopilus_rutilans	model	POISONOUS	6	DGfM-zehirli,Graeme2014,Liu2021,MycoKey,Ohio,PNW-Key
+hapalopilus_rutilans	model	POISONOUS	7	DGfM-zehirli,Graeme2014,Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 harrya_chromipes	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
 hebeloma_cavipes	model	POISONOUS	0	
 hebeloma_crustuliniforme	model	POISONOUS	8	Book1,FTE-çark,Hall2003,Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key
-hebeloma_hiemale	model	POISONOUS	0	
+hebeloma_hiemale	model	POISONOUS	1	Sesli2005
 hebeloma_laterinum	model	POISONOUS	0	
-hebeloma_leucosarx	E-11	POISONOUS	1	Liu2021
+hebeloma_leucosarx	E-11	POISONOUS	2	Liu2021,Sesli2005
 hebeloma_limbatum	model	POISONOUS	0	
-hebeloma_mesophaeum	model	POISONOUS	8	FTE,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-hebeloma_radicosum	model	POISONOUS	3	FTE-çark,Liu2021,MycoKey
+hebeloma_mesophaeum	model	POISONOUS	9	FTE,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+hebeloma_radicosum	model	POISONOUS	4	FTE-çark,Liu2021,MycoKey,Sesli2005
 hebeloma_sacchariolens	model	POISONOUS	4	FTE-çark,Liu2021,MycoKey,PNW-Key
-hebeloma_sinapizans	model	POISONOUS	6	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+hebeloma_sinapizans	model	POISONOUS	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 hebeloma_theobrominum	model	POISONOUS	1	MycoKey
 hebeloma_velutipes	model	POISONOUS	1	PNW-Key
 heimiomyces_fulvipes	E-11	INEDIBLE	0	
@@ -992,20 +992,20 @@ heimiomyces_tenuipes	E-11	INEDIBLE	0
 heimiomyces_velutipes	E-11	INEDIBLE	1	Book1
 heliocybe_sulcata	E-11	INEDIBLE	1	PNW-Key
 helminthosphaeria_clavariarum	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-helvella_acetabulum	model	POISONOUS	6	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-helvella_atra	model	INEDIBLE	2	Liu2021,PNW-Key
+helvella_acetabulum	model	POISONOUS	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+helvella_atra	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 helvella_compressa	E-11	POISONOUS	3	Liu2021,MykoWeb,PNW-Key
 helvella_corium	model	POISONOUS	3	Liu2021,MycoKey,PNW-Key
-helvella_crispa	model	POISONOUS	6	Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key
+helvella_crispa	model	POISONOUS	7	Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 helvella_dryophila	E-11	POISONOUS	2	MykoWeb,PNW-Key
 helvella_elastica	model	INEDIBLE	5	Cornell-eski,Liu2021,MycoKey,MykoWeb,PNW-Key
 helvella_fibrosa	model	POISONOUS	1	PNW-Key
 helvella_fusca	model	POISONOUS	0	
-helvella_lacunosa	model	POISONOUS	6	Cornell-eski,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+helvella_lacunosa	model	POISONOUS	7	Cornell-eski,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 helvella_macropus	model	INEDIBLE	2	Liu2021,PNW-Key
 helvella_maculata	E-11	POISONOUS	2	MykoWeb,PNW-Key
-helvella_monachella	model	POISONOUS	1	Liu2021
-helvella_solitaria	model	POISONOUS	3	Liu2021,MykoWeb,PNW-Key
+helvella_monachella	model	POISONOUS	2	Liu2021,Sesli2005
+helvella_solitaria	model	POISONOUS	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
 helvella_vespertina	model	POISONOUS	2	MykoWeb,PNW-Key
 helvellosebacina_concrescens	E-11	INEDIBLE	1	Liu2021
 hemileccinum_hortonii	model	INEDIBLE	0	
@@ -1013,18 +1013,18 @@ hemileccinum_impolitum	model	EDIBLE	3	DGfM-yenir,Klofac2018,Liu2021
 hemileccinum_rubropunctum	E-11	EDIBLE_WITH_CAUTION	0	
 hemileccinum_subglabripes	E-11	EDIBLE_WITH_CAUTION	2	Liu2021,PNW-Key
 hemimycena_candida	model	INEDIBLE	0	
-hemimycena_lactea	model	INEDIBLE	2	MycoKey,PNW-Key
+hemimycena_lactea	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 hemistropharia_albocrenulata	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-hemitrichia_clavata	model	INEDIBLE	0	
+hemitrichia_clavata	model	INEDIBLE	1	Sesli2005
 hemitrichia_decipiens	model	INEDIBLE	0	
-henningsomyces_candidus	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+henningsomyces_candidus	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 hericium_abietis	E-11	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key
 hericium_americanum	model	EDIBLE	2	Ohio,PNW-Key
-hericium_cirrhatum	model	EDIBLE	2	Liu2021,MycoKey
-hericium_coralloides	model	EDIBLE	10	DGfM-yenir,Hall2003,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
-hericium_erinaceus	model	EDIBLE	9	Hall2003,Liu2021,McKnight1987,Mekong2014,Missouri,MykoWeb,OGM2023,Ohio,PNW-Key
+hericium_cirrhatum	model	EDIBLE	3	Liu2021,MycoKey,Sesli2005
+hericium_coralloides	model	EDIBLE	11	DGfM-yenir,Hall2003,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
+hericium_erinaceus	model	EDIBLE	10	Hall2003,Liu2021,McKnight1987,Mekong2014,Missouri,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 hericium_novae-zealandiae	E-11	EDIBLE_WITH_CAUTION	1	Book1
-heterobasidion_annosum	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+heterobasidion_annosum	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 heterobasidion_parviporum	model	INEDIBLE	0	
 heterotextus_miltinus	E-11	INEDIBLE	2	Book1,PNW-Key
 heterotextus_peziziformis	E-11	INEDIBLE	1	Liu2021
@@ -1036,26 +1036,26 @@ heyderia_abietis	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 hohenbuehelia_angustata	model	INEDIBLE	1	PNW-Key
 hohenbuehelia_fluxilis	model	INEDIBLE	2	Liu2021,MycoKey
 hohenbuehelia_mastrucata	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-hohenbuehelia_petaloides	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
+hohenbuehelia_petaloides	model	EDIBLE_WITH_CAUTION	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 holwaya_mucida	model	INEDIBLE	2	Liu2021,MycoKey
 homophron_spadiceum	model	INEDIBLE	2	DGfM-yenir,Liu2021
 hortiboletus_bubalinus	model	EDIBLE	0	
 hortiboletus_engelii	model	EDIBLE_WITH_CAUTION	2	DGfM-yenir,Klofac2018
 hortiboletus_rubellus	model	EDIBLE	2	DGfM-yenir,Liu2021
-humaria_hemisphaerica	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+humaria_hemisphaerica	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 humidicutis_marginata	E-11	INEDIBLE	3	Liu2021,Ohio,PNW-Key
 humidicutis_mavis	E-11	INEDIBLE	1	Book1
 hydnangium_carneum	model	INEDIBLE	5	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
 hydnellum_aurantiacum	model	INEDIBLE	5	FTE,McKnight1987,MycoKey,MykoWeb,PNW-Key
-hydnellum_caeruleum	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-hydnellum_concrescens	model	INEDIBLE	4	FTE,Liu2021,MycoKey,PNW-Key
+hydnellum_caeruleum	model	INEDIBLE	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+hydnellum_concrescens	model	INEDIBLE	5	FTE,Liu2021,MycoKey,PNW-Key,Sesli2005
 hydnellum_cyanopodium	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-hydnellum_ferrugineum	model	INEDIBLE	2	FTE,MycoKey
+hydnellum_ferrugineum	model	INEDIBLE	3	FTE,MycoKey,Sesli2005
 hydnellum_fuscoindicum	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 hydnellum_geogenium	model	INEDIBLE	3	FTE,MycoKey,PNW-Key
-hydnellum_peckii	model	INEDIBLE	5	FTE,MycoKey,MykoWeb,Ohio,PNW-Key
+hydnellum_peckii	model	INEDIBLE	6	FTE,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 hydnellum_scabrosum	model	INEDIBLE	3	FTE,Liu2021,PNW-Key
-hydnellum_scrobiculatum	E-11	INEDIBLE	3	FTE,MykoWeb,PNW-Key
+hydnellum_scrobiculatum	E-11	INEDIBLE	4	FTE,MykoWeb,PNW-Key,Sesli2005
 hydnellum_spongiosipes	model	INEDIBLE	2	FTE,MycoKey
 hydnellum_stereosarcinon	E-11	INEDIBLE	0	
 hydnellum_suaveolens	model	INEDIBLE	5	FTE,McKnight1987,MycoKey,MykoWeb,PNW-Key
@@ -1066,22 +1066,22 @@ hydnoporia_olivacea	model	INEDIBLE	0
 hydnoporia_tabacina	model	INEDIBLE	0	
 hydnum_albidum	model	EDIBLE	4	DGfM-yenir,Liu2021,McKnight1987,MycoKey
 hydnum_oregonense	E-11	EDIBLE_WITH_CAUTION	1	MykoWeb
-hydnum_repandum	model	EDIBLE	12	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Terzi2021
-hydnum_rufescens	model	EDIBLE	4	Cornell-eski,DGfM-yenir,Liu2021,MycoKey
+hydnum_repandum	model	EDIBLE	13	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005,Terzi2021
+hydnum_rufescens	model	EDIBLE	5	Cornell-eski,DGfM-yenir,Liu2021,MycoKey,Sesli2005
 hydnum_umbilicatum	model	EDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 hydropisphaera_peziza	model	INEDIBLE	1	MycoKey
 hydropodia_subalpina	model	INEDIBLE	0	
-hygrocybe_acutoconica	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+hygrocybe_acutoconica	model	INEDIBLE	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 hygrocybe_astatogala	E-11	INEDIBLE	1	Book1
 hygrocybe_aurantiosplendens	model	INEDIBLE	1	FTE
 hygrocybe_caespitosa	E-11	INEDIBLE	0	
 hygrocybe_cantharellus	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
-hygrocybe_ceracea	model	INEDIBLE	5	FTE,Harris2014,Liu2021,MycoKey,PNW-Key
+hygrocybe_ceracea	model	INEDIBLE	6	FTE,Harris2014,Liu2021,MycoKey,PNW-Key,Sesli2005
 hygrocybe_chlorophana	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
 hygrocybe_citrinovirens	model	INEDIBLE	2	FTE,Liu2021
 hygrocybe_coccinea	model	INEDIBLE	8	Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
 hygrocybe_coccineocrenata	model	INEDIBLE	3	FTE,Liu2021,PNW-Key
-hygrocybe_conica	model	POISONOUS	10	Book1,DGfM-zehirli,FTE,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+hygrocybe_conica	model	POISONOUS	11	Book1,DGfM-zehirli,FTE,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 hygrocybe_conicoides	model	INEDIBLE	1	FTE
 hygrocybe_constans	E-11	INEDIBLE	1	PNW-Key
 hygrocybe_cuspidata	E-11	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
@@ -1093,9 +1093,9 @@ hygrocybe_insipida	model	INEDIBLE	1	FTE
 hygrocybe_intermedia	model	EDIBLE_WITH_CAUTION	2	FTE,Liu2021
 hygrocybe_laetissima	E-11	INEDIBLE	0	
 hygrocybe_lepida	model	INEDIBLE	1	FTE
-hygrocybe_miniata	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+hygrocybe_miniata	model	INEDIBLE	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 hygrocybe_mucronella	model	INEDIBLE	1	FTE
-hygrocybe_nigrescens	E-11	INEDIBLE	3	Liu2021,McKnight1987,MykoWeb
+hygrocybe_nigrescens	E-11	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,Sesli2005
 hygrocybe_parvula	E-11	INEDIBLE	1	PNW-Key
 hygrocybe_phaeococcinea	model	INEDIBLE	1	FTE
 hygrocybe_punicea	model	INEDIBLE	5	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
@@ -1105,64 +1105,64 @@ hygrocybe_singeri	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 hygrocybe_spadicea	model	INEDIBLE	1	FTE
 hygrocybe_splendidissima	model	EDIBLE_WITH_CAUTION	1	FTE
 hygrocybe_turunda	model	INEDIBLE	3	FTE,MycoKey,PNW-Key
-hygrophoropsis_aurantiaca	model	INEDIBLE	11	BfR2005,DGfM-tartışmalı,Hall2003,Harris2014,HealingMushrooms,Jordan2015,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+hygrophoropsis_aurantiaca	model	INEDIBLE	12	BfR2005,DGfM-tartışmalı,Hall2003,Harris2014,HealingMushrooms,Jordan2015,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 hygrophoropsis_pallida	model	INEDIBLE	0	
 hygrophoropsis_rufa	E-11	INEDIBLE	0	
 hygrophorus_agathosmoides	model	INEDIBLE	2	FTE,PNW-Key
-hygrophorus_agathosmus	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,FTE,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key
-hygrophorus_camarophyllus	model	EDIBLE_WITH_CAUTION	5	FTE,Liu2021,McKnight1987,MycoKey,PNW-Key
-hygrophorus_chrysodon	model	EDIBLE_WITH_CAUTION	5	FTE,Liu2021,McKnight1987,MykoWeb,PNW-Key
+hygrophorus_agathosmus	model	EDIBLE_WITH_CAUTION	8	DGfM-yenir,FTE,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key,Sesli2005
+hygrophorus_camarophyllus	model	EDIBLE_WITH_CAUTION	6	FTE,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+hygrophorus_chrysodon	model	EDIBLE_WITH_CAUTION	6	FTE,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 hygrophorus_cossus	model	INEDIBLE	3	FTE,McKnight1987,PNW-Key
-hygrophorus_discoideus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE,Liu2021,McKnight1987,PNW-Key
-hygrophorus_discoxanthus	model	EDIBLE_WITH_CAUTION	2	FTE,Liu2021
-hygrophorus_eburneus	model	EDIBLE_WITH_CAUTION	8	Cornell-eski,FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-hygrophorus_erubescens	model	EDIBLE_WITH_CAUTION	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+hygrophorus_discoideus	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,FTE,Liu2021,McKnight1987,PNW-Key,Sesli2005
+hygrophorus_discoxanthus	model	EDIBLE_WITH_CAUTION	3	FTE,Liu2021,Sesli2005
+hygrophorus_eburneus	model	EDIBLE_WITH_CAUTION	9	Cornell-eski,FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+hygrophorus_erubescens	model	EDIBLE_WITH_CAUTION	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 hygrophorus_flavodiscus	E-11	EDIBLE_WITH_CAUTION	2	McKnight1987,PNW-Key
 hygrophorus_fuligineus	E-11	EDIBLE_WITH_CAUTION	2	McKnight1987,PNW-Key
-hygrophorus_gliocyclus	E-11	EDIBLE_WITH_CAUTION	4	FTE,McKnight1987,MykoWeb,PNW-Key
+hygrophorus_gliocyclus	E-11	EDIBLE_WITH_CAUTION	5	FTE,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 hygrophorus_glutinifer	model	INEDIBLE	1	FTE
-hygrophorus_hedrychii	model	EDIBLE_WITH_CAUTION	2	FTE,Liu2021
-hygrophorus_hypothejus	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-hygrophorus_latitabundus	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,FTE,Liu2021
-hygrophorus_lucorum	model	INEDIBLE	4	FTE,Hall2003,Liu2021,PNW-Key
-hygrophorus_marzuolus	model	EDIBLE	7	DGfM-yenir,FTE,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key
+hygrophorus_hedrychii	model	EDIBLE_WITH_CAUTION	3	FTE,Liu2021,Sesli2005
+hygrophorus_hypothejus	model	EDIBLE_WITH_CAUTION	8	DGfM-yenir,FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+hygrophorus_latitabundus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,FTE,Liu2021,Sesli2005
+hygrophorus_lucorum	model	INEDIBLE	5	FTE,Hall2003,Liu2021,PNW-Key,Sesli2005
+hygrophorus_marzuolus	model	EDIBLE	8	DGfM-yenir,FTE,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key,Sesli2005
 hygrophorus_nemoreus	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,FTE,Liu2021
-hygrophorus_olivaceoalbus	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,FTE,Liu2021,McKnight1987,MycoKey,PNW-Key
-hygrophorus_penarius	model	EDIBLE	5	DGfM-yenir,FTE,Liu2021,MycoKey,PNW-Key
-hygrophorus_piceae	model	EDIBLE_WITH_CAUTION	2	FTE,PNW-Key
+hygrophorus_olivaceoalbus	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,FTE,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+hygrophorus_penarius	model	EDIBLE	6	DGfM-yenir,FTE,Liu2021,MycoKey,PNW-Key,Sesli2005
+hygrophorus_piceae	model	EDIBLE_WITH_CAUTION	3	FTE,PNW-Key,Sesli2005
 hygrophorus_pinophilus	kayit	EDIBLE_WITH_CAUTION	0	
-hygrophorus_pudorinus	kayit	EDIBLE_WITH_CAUTION	6	FTE,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key
+hygrophorus_pudorinus	kayit	EDIBLE_WITH_CAUTION	7	FTE,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key,Sesli2005
 hygrophorus_purpurascens	model	INEDIBLE	5	FTE,Liu2021,McKnight1987,MykoWeb,PNW-Key
 hygrophorus_pustulatus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE,Liu2021,MycoKey,PNW-Key
 hygrophorus_roseobrunneus	E-11	INEDIBLE	1	MykoWeb
-hygrophorus_russula	model	EDIBLE	7	FTE,Hall2003,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key
+hygrophorus_russula	model	EDIBLE	8	FTE,Hall2003,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key,Sesli2005
 hygrophorus_siccipes	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 hygrophorus_speciosus	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
 hygrophorus_subalpinus	E-11	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-hygrophorus_unicolor	model	EDIBLE_WITH_CAUTION	2	FTE,Liu2021
-hymenochaete_cruenta	model	INEDIBLE	1	MycoKey
+hygrophorus_unicolor	model	EDIBLE_WITH_CAUTION	3	FTE,Liu2021,Sesli2005
+hymenochaete_cruenta	model	INEDIBLE	2	MycoKey,Sesli2005
 hymenochaete_microcycla	E-11	INEDIBLE	0	
-hymenochaete_rubiginosa	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-hymenopellis_radicata	model	EDIBLE	3	Hall2003,Liu2021,McKnight1987
+hymenochaete_rubiginosa	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+hymenopellis_radicata	model	EDIBLE	4	Hall2003,Liu2021,McKnight1987,Sesli2005
 hymenoscyphus_berggrenii	E-11	INEDIBLE	0	
-hymenoscyphus_calyculus	model	INEDIBLE	0	
+hymenoscyphus_calyculus	model	INEDIBLE	1	Sesli2005
 hymenoscyphus_fraxineus	gizli	INEDIBLE	0	
 hymenoscyphus_fructigenus	model	INEDIBLE	1	MycoKey
 hymenoscyphus_scutula	model	INEDIBLE	2	MycoKey,PNW-Key
 hymenotorrendiella_clelandii	E-11	INEDIBLE	0	
 hymenotorrendiella_eucalypti	E-11	INEDIBLE	0	
-hyphoderma_setigerum	model	INEDIBLE	2	MycoKey,PNW-Key
+hyphoderma_setigerum	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 hypholoma_acutum	E-11	INEDIBLE	1	Book1
 hypholoma_australianum	E-11	POISONOUS	0	
 hypholoma_brunneum	E-11	POISONOUS	1	Book1
-hypholoma_capnoides	model	EDIBLE_WITH_CAUTION	7	BfR2005,Cornell-eski,DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key
+hypholoma_capnoides	model	EDIBLE_WITH_CAUTION	8	BfR2005,Cornell-eski,DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 hypholoma_dispersum	model	POISONOUS	1	PNW-Key
 hypholoma_elongatum	model	INEDIBLE	2	MycoKey,PNW-Key
-hypholoma_fasciculare	model	POISONOUS	9	BfR2005,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,MycoKey,MykoWeb,OGM2023,PNW-Key
+hypholoma_fasciculare	model	POISONOUS	10	BfR2005,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 hypholoma_lateritium	model	INEDIBLE	4	Harris2014,Liu2021,MycoKey,PNW-Key
-hypholoma_marginatum	model	INEDIBLE	2	Liu2021,MycoKey
+hypholoma_marginatum	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 hypholoma_myosotis	model	INEDIBLE	2	MycoKey,PNW-Key
-hypholoma_radicosum	model	POISONOUS	1	MycoKey
+hypholoma_radicosum	model	POISONOUS	2	MycoKey,Sesli2005
 hypocreopsis_lichenoides	model	INEDIBLE	1	MycoKey
 hypocreopsis_rhododendri	model	INEDIBLE	0	
 hypomyces_armeniacus	model	INEDIBLE	0	
@@ -1177,14 +1177,14 @@ hypomyces_microspermus	model	INEDIBLE	2	MykoWeb,PNW-Key
 hypomyces_papulasporae	model	INEDIBLE	0	
 hypomyces_rosellus	model	INEDIBLE	2	MycoKey,PNW-Key
 hypomyces_tremellicola	model	INEDIBLE	0	
-hypoxylon_fragiforme	model	INEDIBLE	1	MycoKey
-hypoxylon_fuscum	model	INEDIBLE	1	PNW-Key
-hypoxylon_howeanum	model	INEDIBLE	3	Book1,MycoKey,PNW-Key
+hypoxylon_fragiforme	model	INEDIBLE	2	MycoKey,Sesli2005
+hypoxylon_fuscum	model	INEDIBLE	2	PNW-Key,Sesli2005
+hypoxylon_howeanum	model	INEDIBLE	4	Book1,MycoKey,PNW-Key,Sesli2005
 hypoxylon_macrocarpum	model	INEDIBLE	0	
 hypoxylon_petriniae	model	INEDIBLE	0	
 hypoxylon_rubiginosum	model	INEDIBLE	1	PNW-Key
 hypsizygus_tessulatus	model	EDIBLE	3	FTE,Liu2021,PNW-Key
-hypsizygus_ulmarius	model	EDIBLE	4	FTE,Liu2021,MycoKey,PNW-Key
+hypsizygus_ulmarius	model	EDIBLE	5	FTE,Liu2021,MycoKey,PNW-Key,Sesli2005
 ileodictyon_cibarium	E-11	INEDIBLE	4	Book1,Hall2003,Liu2021,MycoKey
 ileodictyon_gracile	E-11	INEDIBLE	1	Liu2021
 imleria_badia	model	EDIBLE	2	DGfM-yenir,Liu2021
@@ -1197,16 +1197,16 @@ infundibulicybe_squamulosa	model	INEDIBLE	0
 inocutis_dryophila	kayit	INEDIBLE	1	PNW-Key
 inocutis_rheades	model	INEDIBLE	1	PNW-Key
 inocutis_tamaricis	model	INEDIBLE	0	
-inocybe_asterospora	model	POISONOUS	1	Liu2021
+inocybe_asterospora	model	POISONOUS	2	Liu2021,Sesli2005
 inocybe_calospora	model	POISONOUS	1	MycoKey
-inocybe_cincinnata	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
-inocybe_corydalina	model	POISONOUS	4	DGfM-zehirli,FTE-çark,Hall2003,MykoWeb
-inocybe_curvipes	model	POISONOUS	2	MykoWeb,PNW-Key
-inocybe_dulcamara	model	POISONOUS	2	Hall2003,PNW-Key
+inocybe_cincinnata	model	POISONOUS	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
+inocybe_corydalina	model	POISONOUS	5	DGfM-zehirli,FTE-çark,Hall2003,MykoWeb,Sesli2005
+inocybe_curvipes	model	POISONOUS	3	MykoWeb,PNW-Key,Sesli2005
+inocybe_dulcamara	model	POISONOUS	3	Hall2003,PNW-Key,Sesli2005
 inocybe_flocculosa	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
 inocybe_fraudans	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
-inocybe_fuscidula	model	POISONOUS	2	MykoWeb,PNW-Key
-inocybe_geophylla	model	POISONOUS	6	DGfM-zehirli,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+inocybe_fuscidula	model	POISONOUS	3	MykoWeb,PNW-Key,Sesli2005
+inocybe_geophylla	model	POISONOUS	7	DGfM-zehirli,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 inocybe_grammata	model	POISONOUS	1	PNW-Key
 inocybe_griseolilacina	model	POISONOUS	3	Hall2003,MykoWeb,PNW-Key
 inocybe_hirtella	model	POISONOUS	3	Hall2003,Liu2021,MycoKey
@@ -1216,18 +1216,18 @@ inocybe_lanuginosa	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
 inocybe_mixtilis	model	POISONOUS	2	MykoWeb,PNW-Key
 inocybe_napipes	model	POISONOUS	4	Hall2003,MycoKey,MykoWeb,PNW-Key
 inocybe_nemorosa	model	POISONOUS	0	
-inocybe_nitidiuscula	model	POISONOUS	2	MykoWeb,PNW-Key
+inocybe_nitidiuscula	model	POISONOUS	3	MykoWeb,PNW-Key,Sesli2005
 inocybe_pallidicremea	E-11	POISONOUS	2	MykoWeb,PNW-Key
 inocybe_petiginosa	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
 inocybe_sindonia	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
 inocybe_stellatospora	model	POISONOUS	2	MykoWeb,PNW-Key
 inocybe_tahquamenonensis	E-11	POISONOUS	2	MykoWeb,PNW-Key
-inocybe_whitei	model	POISONOUS	3	MycoKey,MykoWeb,PNW-Key
-inonotus_cuticularis	model	INEDIBLE	3	MycoKey,Ohio,PNW-Key
+inocybe_whitei	model	POISONOUS	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
+inonotus_cuticularis	model	INEDIBLE	4	MycoKey,Ohio,PNW-Key,Sesli2005
 inonotus_glomeratus	model	INEDIBLE	1	PNW-Key
-inonotus_hispidus	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
+inonotus_hispidus	model	INEDIBLE	5	Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 inonotus_leporinus	model	INEDIBLE	1	MycoKey
-inonotus_obliquus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+inonotus_obliquus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 inonotus_rickii	E-11	INEDIBLE	0	
 inosperma_adaequatum	model	POISONOUS	2	Liu2021,MykoWeb
 inosperma_bongardii	model	POISONOUS	0	
@@ -1239,74 +1239,74 @@ irpex_lacteus	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
 irpex_latemarginatus	E-11	INEDIBLE	0	
 irpex_rosettiformis	E-11	INEDIBLE	0	
 irpiciporus_pachyodon	model	INEDIBLE	0	
-ischnoderma_benzoinum	model	INEDIBLE	1	MycoKey
-ischnoderma_resinosum	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
+ischnoderma_benzoinum	model	INEDIBLE	2	MycoKey,Sesli2005
+ischnoderma_resinosum	model	INEDIBLE	5	Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 itajahya_galericulata	E-11	INEDIBLE	1	PNW-Key
 jackrogersella_cohaerens	model	INEDIBLE	0	
 jackrogersella_multiformis	model	INEDIBLE	0	
 jahnoporus_hirtus	E-11	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-kretzschmaria_deusta	model	INEDIBLE	3	FTE-çark,Liu2021,PNW-Key
+kretzschmaria_deusta	model	INEDIBLE	4	FTE-çark,Liu2021,PNW-Key,Sesli2005
 kuehneromyces_marginellus	model	INEDIBLE	1	Ohio
-kuehneromyces_mutabilis	model	EDIBLE_WITH_CAUTION	7	BfR2005,DGfM-yenir,Hall2003,Harris2014,Liu2021,MycoKey,PNW-Key
+kuehneromyces_mutabilis	model	EDIBLE_WITH_CAUTION	8	BfR2005,DGfM-yenir,Hall2003,Harris2014,Liu2021,MycoKey,PNW-Key,Sesli2005
 laccaria_amethysteo-occidentalis	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
-laccaria_amethystina	model	EDIBLE	8	BfR2005,DGfM-yenir,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,Ohio
-laccaria_bicolor	model	EDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+laccaria_amethystina	model	EDIBLE	9	BfR2005,DGfM-yenir,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,Ohio,Sesli2005
+laccaria_bicolor	model	EDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 laccaria_fraterna	model	INEDIBLE	2	Liu2021,MykoWeb
-laccaria_laccata	model	EDIBLE	9	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+laccaria_laccata	model	EDIBLE	10	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 laccaria_macrocystidiata	model	EDIBLE_WITH_CAUTION	0	
 laccaria_nobilis	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 laccaria_ochropurpurea	model	EDIBLE_WITH_CAUTION	3	Liu2021,McKnight1987,Ohio
-laccaria_proxima	model	EDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+laccaria_proxima	model	EDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 laccaria_tortilis	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 laccaria_trullisata	E-11	EDIBLE_WITH_CAUTION	1	McKnight1987
 lachnella_alboviolascens	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-lachnellula_arida	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-lachnellula_subtilissima	E-11	INEDIBLE	1	MycoKey
+lachnellula_arida	E-11	INEDIBLE	3	MykoWeb,PNW-Key,Sesli2005
+lachnellula_subtilissima	E-11	INEDIBLE	2	MycoKey,Sesli2005
 lachnum_virgineum	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 lacrymaria_asperospora	E-11	INEDIBLE	1	Book1
-lacrymaria_lacrymabunda	model	EDIBLE_WITH_CAUTION	6	Book1,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
-lacrymaria_pyrotricha	model	INEDIBLE	0	
-lactarius_acerrimus	model	INEDIBLE	2	MycoKey,OGM2023
-lactarius_acris	model	INEDIBLE	2	Liu2021,MycoKey
+lacrymaria_lacrymabunda	model	EDIBLE_WITH_CAUTION	7	Book1,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+lacrymaria_pyrotricha	model	INEDIBLE	1	Sesli2005
+lactarius_acerrimus	model	INEDIBLE	3	MycoKey,OGM2023,Sesli2005
+lactarius_acris	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 lactarius_albocarneus	model	INEDIBLE	0	
 lactarius_alnicola	model	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 lactarius_argillaceifolius	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 lactarius_atlanticus	model	INEDIBLE	0	
 lactarius_atroviridis	E-11	INEDIBLE	2	Liu2021,McKnight1987
-lactarius_aurantiacus	model	INEDIBLE	2	Liu2021,MycoKey
-lactarius_azonites	model	INEDIBLE	1	Liu2021
+lactarius_aurantiacus	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
+lactarius_azonites	model	INEDIBLE	2	Liu2021,Sesli2005
 lactarius_badiosanguineus	model	INEDIBLE	0	
-lactarius_blennius	model	INEDIBLE	3	Hall2003,Liu2021,MycoKey
-lactarius_camphoratus	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+lactarius_blennius	model	INEDIBLE	4	Hall2003,Liu2021,MycoKey,Sesli2005
+lactarius_camphoratus	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 lactarius_chelidonium	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
-lactarius_chrysorrheus	model	POISONOUS	5	Liu2021,McKnight1987,MycoKey,OGM2023,Terzi2021
+lactarius_chrysorrheus	model	POISONOUS	6	Liu2021,McKnight1987,MycoKey,OGM2023,Sesli2005,Terzi2021
 lactarius_cinereus	model	INEDIBLE	0	
-lactarius_circellatus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-lactarius_controversus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-lactarius_deliciosus	model	EDIBLE	12	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key
-lactarius_deterrimus	model	EDIBLE	5	DGfM-yenir,Jordan2015,Liu2021,MycoKey,PNW-Key
+lactarius_circellatus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+lactarius_controversus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+lactarius_deliciosus	model	EDIBLE	13	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
+lactarius_deterrimus	model	EDIBLE	6	DGfM-yenir,Jordan2015,Liu2021,MycoKey,PNW-Key,Sesli2005
 lactarius_eucalypti	E-11	INEDIBLE	0	
-lactarius_evosmus	model	POISONOUS	1	MycoKey
+lactarius_evosmus	model	POISONOUS	2	MycoKey,Sesli2005
 lactarius_fallax	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 lactarius_fennoscandicus	model	EDIBLE_WITH_CAUTION	0	
 lactarius_flexuosus	model	INEDIBLE	1	Liu2021
 lactarius_fluens	model	INEDIBLE	0	
-lactarius_fuliginosus	model	INEDIBLE	1	Liu2021
-lactarius_fulvissimus	model	INEDIBLE	2	Harris2014,MycoKey
-lactarius_glyciosmus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+lactarius_fuliginosus	model	INEDIBLE	2	Liu2021,Sesli2005
+lactarius_fulvissimus	model	INEDIBLE	3	Harris2014,MycoKey,Sesli2005
+lactarius_glyciosmus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 lactarius_griseus	model	INEDIBLE	0	
-lactarius_helvus	model	POISONOUS	6	DGfM-zehirli,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey
-lactarius_hepaticus	model	INEDIBLE	2	MycoKey,PNW-Key
-lactarius_hysginus	model	INEDIBLE	2	Liu2021,PNW-Key
+lactarius_helvus	model	POISONOUS	7	DGfM-zehirli,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,Sesli2005
+lactarius_hepaticus	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+lactarius_hysginus	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 lactarius_indigo	model	EDIBLE_WITH_CAUTION	3	Hall2003,Liu2021,McKnight1987
 lactarius_lacunarum	model	INEDIBLE	0	
 lactarius_lignyotus	model	INEDIBLE	5	DGfM-yenir,Liu2021,McKnight1987,MycoKey,PNW-Key
 lactarius_lilacinus	model	INEDIBLE	1	MycoKey
 lactarius_luculentus	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-lactarius_mammosus	model	INEDIBLE	0	
+lactarius_mammosus	model	INEDIBLE	1	Sesli2005
 lactarius_musteus	model	INEDIBLE	1	Liu2021
 lactarius_obscuratus	model	INEDIBLE	2	Liu2021,PNW-Key
-lactarius_pallidus	model	INEDIBLE	3	Liu2021,McKnight1987,MycoKey
+lactarius_pallidus	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,Sesli2005
 lactarius_paradoxus	E-11	EDIBLE_WITH_CAUTION	0	
 lactarius_peckii	E-11	INEDIBLE	1	McKnight1987
 lactarius_picinus	model	INEDIBLE	2	DGfM-tartışmalı,Liu2021
@@ -1314,39 +1314,39 @@ lactarius_porniniae	model	INEDIBLE	0
 lactarius_psammicola	model	INEDIBLE	0	
 lactarius_pseudomucidus	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 lactarius_pterosporus	model	INEDIBLE	2	Liu2021,MycoKey
-lactarius_pubescens	model	POISONOUS	7	Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-lactarius_pyrogalus	model	INEDIBLE	1	Liu2021
-lactarius_quieticolor	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
-lactarius_quietus	model	INEDIBLE	5	FTE,Hall2003,Harris2014,Liu2021,MycoKey
+lactarius_pubescens	model	POISONOUS	8	Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+lactarius_pyrogalus	model	INEDIBLE	2	Liu2021,Sesli2005
+lactarius_quieticolor	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,Sesli2005
+lactarius_quietus	model	INEDIBLE	6	FTE,Hall2003,Harris2014,Liu2021,MycoKey,Sesli2005
 lactarius_repraesentaneus	model	POISONOUS	3	Hall2003,Liu2021,PNW-Key
-lactarius_resimus	model	INEDIBLE	2	Liu2021,PNW-Key
+lactarius_resimus	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 lactarius_romagnesii	E-11	INEDIBLE	2	Liu2021,MycoKey
 lactarius_rubidus	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 lactarius_rubrilacteus	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 lactarius_rubrocinctus	model	INEDIBLE	0	
 lactarius_rufulus	E-11	INEDIBLE	2	Liu2021,MykoWeb
-lactarius_rufus	model	INEDIBLE	8	DGfM-tartışmalı,Hall2003,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-lactarius_salmonicolor	model	EDIBLE	3	DGfM-yenir,Liu2021,OGM2023
+lactarius_rufus	model	INEDIBLE	9	DGfM-tartışmalı,Hall2003,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+lactarius_salmonicolor	model	EDIBLE	4	DGfM-yenir,Liu2021,OGM2023,Sesli2005
 lactarius_sanguifluus	model	EDIBLE	6	DGfM-yenir,Hall2003,Liu2021,MykoWeb,OGM2023,PNW-Key
 lactarius_scoticus	model	INEDIBLE	0	
-lactarius_scrobiculatus	model	POISONOUS	6	Hall2003,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key
+lactarius_scrobiculatus	model	POISONOUS	7	Hall2003,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key,Sesli2005
 lactarius_semisanguifluus	model	EDIBLE	2	DGfM-yenir,Liu2021
 lactarius_serifluus	model	INEDIBLE	2	Liu2021,MycoKey
 lactarius_spinosulus	model	INEDIBLE	1	MycoKey
-lactarius_subdulcis	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+lactarius_subdulcis	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 lactarius_subplinthogalus	E-11	INEDIBLE	2	Liu2021,McKnight1987
 lactarius_subpurpureus	model	EDIBLE_WITH_CAUTION	1	McKnight1987
 lactarius_tabidus	model	INEDIBLE	2	Liu2021,MycoKey
-lactarius_torminosus	model	POISONOUS	10	BfR2005,DGfM-tartışmalı,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+lactarius_torminosus	model	POISONOUS	11	BfR2005,DGfM-tartışmalı,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 lactarius_trivialis	model	POISONOUS	4	Liu2021,McKnight1987,MycoKey,PNW-Key
 lactarius_turpis	model	POISONOUS	3	DGfM-zehirli,Liu2021,PNW-Key
-lactarius_uvidus	model	POISONOUS	5	Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key
-lactarius_vietus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+lactarius_uvidus	model	POISONOUS	6	Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+lactarius_vietus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 lactarius_vinaceorufescens	E-11	POISONOUS	2	MykoWeb,PNW-Key
-lactarius_vinosus	model	EDIBLE	0	
+lactarius_vinosus	model	EDIBLE	1	Sesli2005
 lactarius_xanthogalactus	model	POISONOUS	2	MykoWeb,PNW-Key
-lactarius_zonarioides	model	INEDIBLE	0	
-lactarius_zonarius	model	POISONOUS	4	Hall2003,Liu2021,OGM2023,PNW-Key
+lactarius_zonarioides	model	INEDIBLE	1	Sesli2005
+lactarius_zonarius	model	POISONOUS	5	Hall2003,Liu2021,OGM2023,PNW-Key,Sesli2005
 lactifluus_corrugis	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
 lactifluus_gerardii	model	INEDIBLE	0	
 lactifluus_glaucescens	kayit	INEDIBLE	2	Liu2021,Mekong2014
@@ -1358,38 +1358,38 @@ laeticutis_cristata	model	INEDIBLE	1	Liu2021
 laetiporus_conifericola	E-11	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
 laetiporus_gilbertsonii	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 laetiporus_portentosus	E-11	INEDIBLE	2	Book1,Liu2021
-laetiporus_sulphureus	model	EDIBLE_WITH_CAUTION	13	DGfM-tartışmalı,Hall2003,Harris2014,Jordan2015,Leacock,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
+laetiporus_sulphureus	model	EDIBLE_WITH_CAUTION	14	DGfM-tartışmalı,Hall2003,Harris2014,Jordan2015,Leacock,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 laetisaria_lichenicola	gizli	INEDIBLE	0	
 lanmaoa_fragrans	model	EDIBLE_WITH_CAUTION	3	Klofac2018,Liu2021,PNW-Key
 lasiosphaeria_ovina	model	INEDIBLE	2	FTE-çark,MycoKey
 laternea_pusilla	E-11	INEDIBLE	0	
-laxitextum_bicolor	model	INEDIBLE	2	MycoKey,PNW-Key
+laxitextum_bicolor	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 leccinellum_albellum	model	INEDIBLE	1	Liu2021
 leccinellum_crocipodium	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Klofac2018,Liu2021
 leccinellum_lepidum	model	EDIBLE_WITH_CAUTION	1	Liu2021
 leccinellum_pseudoscabrum	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Klofac2018,Liu2021
 leccinellum_rugosiceps	E-11	EDIBLE_WITH_CAUTION	0	
 leccinum_albostipitatum	model	EDIBLE_WITH_CAUTION	2	Klofac2018,MycoKey
-leccinum_aurantiacum	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,Hall2003,Klofac2018,Liu2021,McKnight1987,MykoWeb,PNW-Key
+leccinum_aurantiacum	model	EDIBLE_WITH_CAUTION	8	DGfM-yenir,Hall2003,Klofac2018,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 leccinum_cyaneobasileucum	model	EDIBLE_WITH_CAUTION	2	Klofac2018,MycoKey
 leccinum_duriusculum	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Klofac2018,Liu2021
-leccinum_holopus	model	EDIBLE_WITH_CAUTION	3	Liu2021,McKnight1987,PNW-Key
-leccinum_insigne	E-11	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
+leccinum_holopus	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,PNW-Key,Sesli2005
+leccinum_insigne	E-11	EDIBLE_WITH_CAUTION	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 leccinum_leucopodium	kayit	EDIBLE_WITH_CAUTION	2	DGfM-yenir,Klofac2018
 leccinum_longicurvipes	model	EDIBLE_WITH_CAUTION	0	
 leccinum_manzanitae	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 leccinum_melaneum	model	EDIBLE_WITH_CAUTION	0	
-leccinum_scabrum	model	EDIBLE_WITH_CAUTION	11	BfR2005,Book1,Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+leccinum_scabrum	model	EDIBLE_WITH_CAUTION	12	BfR2005,Book1,Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 leccinum_variicolor	model	EDIBLE_WITH_CAUTION	3	Klofac2018,Liu2021,MycoKey
-leccinum_versipelle	model	EDIBLE_WITH_CAUTION	7	Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,MycoKey,PNW-Key
+leccinum_versipelle	model	EDIBLE_WITH_CAUTION	8	Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,MycoKey,PNW-Key,Sesli2005
 leccinum_vulpinum	model	EDIBLE_WITH_CAUTION	3	Klofac2018,Liu2021,MycoKey
 legaliana_badia	model	INEDIBLE	0	
-lentinellus_castoreus	model	INEDIBLE	1	PNW-Key
-lentinellus_cochleatus	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+lentinellus_castoreus	model	INEDIBLE	2	PNW-Key,Sesli2005
+lentinellus_cochleatus	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 lentinellus_flabelliformis	kayit	INEDIBLE	1	PNW-Key
 lentinellus_micheneri	model	INEDIBLE	1	PNW-Key
 lentinellus_ursinus	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
-lentinula_edodes	model	EDIBLE	7	Book1,DGfM-yenir,FTE,Graeme2014,Hall2003,Liu2021,MycoKey
+lentinula_edodes	model	EDIBLE	8	Book1,DGfM-yenir,FTE,Graeme2014,Hall2003,Liu2021,MycoKey,Sesli2005
 lentinus_arcularius	model	INEDIBLE	2	Book1,Liu2021
 lentinus_berteroi	E-11	INEDIBLE	1	Liu2021
 lentinus_brumalis	model	INEDIBLE	1	Liu2021
@@ -1399,41 +1399,41 @@ lentinus_sajor-caju	model	EDIBLE	2	Liu2021,Mekong2014
 lentinus_scleropus	E-11	INEDIBLE	1	Liu2021
 lentinus_squarrosulus	model	EDIBLE	2	Liu2021,Mekong2014
 lentinus_substrictus	model	INEDIBLE	0	
-lentinus_tigrinus	model	EDIBLE	3	Liu2021,McKnight1987,MycoKey
+lentinus_tigrinus	model	EDIBLE	4	Liu2021,McKnight1987,MycoKey,Sesli2005
 lenzites_betulinus	model	INEDIBLE	3	Liu2021,MykoWeb,Ohio
-leocarpus_fragilis	model	INEDIBLE	0	
+leocarpus_fragilis	model	INEDIBLE	1	Sesli2005
 leotia_lubrica	model	INEDIBLE	6	Cornell-eski,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
 lepiota_boudieri	model	POISONOUS	2	DGfM-zehirli,MycoKey
-lepiota_brunneoincarnata	model	DEADLY	3	DGfM-zehirli,Hall2003,MycoKey
+lepiota_brunneoincarnata	model	DEADLY	4	DGfM-zehirli,Hall2003,MycoKey,Sesli2005
 lepiota_brunneolilacea	model	DEADLY	1	DGfM-zehirli
-lepiota_castanea	model	DEADLY	5	BfR2005,DGfM-zehirli,Hall2003,MycoKey,PNW-Key
-lepiota_clypeolaria	model	POISONOUS	6	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-lepiota_cristata	model	POISONOUS	8	Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,MycoKey,OGM2023,PNW-Key
-lepiota_erminea	model	POISONOUS	2	Liu2021,MycoKey
-lepiota_felina	model	DEADLY	2	MycoKey,PNW-Key
+lepiota_castanea	model	DEADLY	6	BfR2005,DGfM-zehirli,Hall2003,MycoKey,PNW-Key,Sesli2005
+lepiota_clypeolaria	model	POISONOUS	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+lepiota_cristata	model	POISONOUS	9	Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005
+lepiota_erminea	model	POISONOUS	3	Liu2021,MycoKey,Sesli2005
+lepiota_felina	model	DEADLY	3	MycoKey,PNW-Key,Sesli2005
 lepiota_grangei	model	POISONOUS	1	MycoKey
-lepiota_ignivolvata	model	POISONOUS	1	MycoKey
+lepiota_ignivolvata	model	POISONOUS	2	MycoKey,Sesli2005
 lepiota_lilacea	model	POISONOUS	1	Liu2021
 lepiota_magnispora	model	POISONOUS	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-lepiota_oreadiformis	model	POISONOUS	0	
-lepiota_subincarnata	model	DEADLY	6	DGfM-zehirli,Graeme2014,Hall2003,MycoKey,MykoWeb,PNW-Key
+lepiota_oreadiformis	model	POISONOUS	1	Sesli2005
+lepiota_subincarnata	model	DEADLY	7	DGfM-zehirli,Graeme2014,Hall2003,MycoKey,MykoWeb,PNW-Key,Sesli2005
 lepista_glaucocana	model	EDIBLE_WITH_CAUTION	4	FTE,Liu2021,MycoKey,PNW-Key
-lepista_irina	model	EDIBLE_WITH_CAUTION	5	FTE,Hall2003,Liu2021,MycoKey,PNW-Key
-lepista_luscina	model	EDIBLE_WITH_CAUTION	2	Hall2003,Jordan2015
-lepista_nuda	model	EDIBLE_WITH_CAUTION	11	BfR2005,DGfM-yenir,FTE,Hall2003,Harris2014,Jordan2015,Liu2021,Mekong2014,MycoKey,OGM2023,PNW-Key
+lepista_irina	model	EDIBLE_WITH_CAUTION	6	FTE,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
+lepista_luscina	model	EDIBLE_WITH_CAUTION	3	Hall2003,Jordan2015,Sesli2005
+lepista_nuda	model	EDIBLE_WITH_CAUTION	12	BfR2005,DGfM-yenir,FTE,Hall2003,Harris2014,Jordan2015,Liu2021,Mekong2014,MycoKey,OGM2023,PNW-Key,Sesli2005
 lepista_saeva	model	EDIBLE_WITH_CAUTION	5	FTE,Harris2014,Jordan2015,MycoKey,PNW-Key
-lepista_sordida	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE,Hall2003,Liu2021,MycoKey
+lepista_sordida	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,FTE,Hall2003,Liu2021,MycoKey,Sesli2005
 lepista_subconnexa	model	INEDIBLE	1	PNW-Key
 lepista_sublilacina	E-11	INEDIBLE	0	
 lepista_tarda	model	EDIBLE_WITH_CAUTION	2	Liu2021,PNW-Key
-leptoporus_mollis	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+leptoporus_mollis	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 leratiomyces_ceres	model	INEDIBLE	3	Book1,MykoWeb,PNW-Key
 leratiomyces_erythrocephalus	E-11	INEDIBLE	1	Book1
 leratiomyces_percevalii	model	INEDIBLE	1	MykoWeb
 leratiomyces_squamosus	model	INEDIBLE	2	Liu2021,PNW-Key
-leucoagaricus_badhamii	model	POISONOUS	2	Liu2021,MycoKey
-leucoagaricus_leucothites	model	EDIBLE_WITH_CAUTION	7	Book1,DGfM-tartışmalı,FTE-çark,Liu2021,MycoKey,MykoWeb,PNW-Key
-leucoagaricus_nympharum	model	EDIBLE_WITH_CAUTION	3	DGfM-tartışmalı,Liu2021,MycoKey
+leucoagaricus_badhamii	model	POISONOUS	3	Liu2021,MycoKey,Sesli2005
+leucoagaricus_leucothites	model	EDIBLE_WITH_CAUTION	8	Book1,DGfM-tartışmalı,FTE-çark,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+leucoagaricus_nympharum	model	EDIBLE_WITH_CAUTION	4	DGfM-tartışmalı,Liu2021,MycoKey,Sesli2005
 leucoagaricus_rubrotinctus	E-11	INEDIBLE	2	Liu2021,PNW-Key
 leucocoprinus_barssii	model	INEDIBLE	0	
 leucocoprinus_birnbaumii	model	POISONOUS	6	Book1,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
@@ -1443,72 +1443,72 @@ leucocoprinus_cepistipes	model	POISONOUS	4	Book1,Liu2021,MykoWeb,PNW-Key
 leucocoprinus_cretaceus	model	POISONOUS	1	PNW-Key
 leucocoprinus_fragilissimus	E-11	POISONOUS	2	Book1,Liu2021
 leucocoprinus_ianthinus	model	POISONOUS	1	PNW-Key
-leucocortinarius_bulbiger	model	INEDIBLE	4	FTE,FTE-çark,Liu2021,MycoKey
+leucocortinarius_bulbiger	model	INEDIBLE	5	FTE,FTE-çark,Liu2021,MycoKey,Sesli2005
 leucocybe_candicans	model	POISONOUS	1	PNW-Key
 leucocybe_connata	model	POISONOUS	4	DGfM-tartışmalı,FTE,Liu2021,PNW-Key
 leucogyrophana_mollusca	model	INEDIBLE	2	MycoKey,PNW-Key
-leucopaxillus_albissimus	model	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-leucopaxillus_gentianeus	model	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-leucopaxillus_giganteus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key
+leucopaxillus_albissimus	model	INEDIBLE	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+leucopaxillus_gentianeus	model	INEDIBLE	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+leucopaxillus_giganteus	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
 leucopholiota_decorosa	E-11	INEDIBLE	3	FTE,MycoKey,PNW-Key
 lichenomphalia_chromacea	E-11	INEDIBLE	0	
 lichenomphalia_hudsoniana	model	INEDIBLE	2	MycoKey,PNW-Key
-lichenomphalia_umbellifera	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+lichenomphalia_umbellifera	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 limacellopsis_guttata	model	INEDIBLE	1	Liu2021
 loreleia_marchantiae	model	INEDIBLE	2	MycoKey,PNW-Key
 loweomyces_fractipes	E-11	INEDIBLE	0	
-lycogala_epidendrum	model	INEDIBLE	1	PNW-Key
+lycogala_epidendrum	model	INEDIBLE	2	PNW-Key,Sesli2005
 lycoperdon_compactum	E-11	INEDIBLE	1	Book1
 lycoperdon_curtisii	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-lycoperdon_echinatum	model	INEDIBLE	3	Liu2021,McKnight1987,MycoKey
+lycoperdon_echinatum	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,Sesli2005
 lycoperdon_excipuliforme	model	EDIBLE_WITH_CAUTION	3	Book1,Liu2021,Ohio
-lycoperdon_lividum	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
-lycoperdon_mammiforme	model	INEDIBLE	2	Liu2021,MycoKey
-lycoperdon_marginatum	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key
-lycoperdon_molle	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-lycoperdon_nigrescens	model	EDIBLE_WITH_CAUTION	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-lycoperdon_perlatum	model	EDIBLE_WITH_CAUTION	14	BfR2005,Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,Missouri,MycoKey,MykoWeb,Ohio,PNW-Key
+lycoperdon_lividum	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,Sesli2005
+lycoperdon_mammiforme	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
+lycoperdon_marginatum	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+lycoperdon_molle	model	EDIBLE_WITH_CAUTION	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+lycoperdon_nigrescens	model	EDIBLE_WITH_CAUTION	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+lycoperdon_perlatum	model	EDIBLE_WITH_CAUTION	15	BfR2005,Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Mekong2014,Missouri,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 lycoperdon_pratense	model	EDIBLE_WITH_CAUTION	1	Liu2021
 lycoperdon_subincarnatum	E-11	INEDIBLE	3	Cornell-eski,Liu2021,PNW-Key
-lycoperdon_umbrinum	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
+lycoperdon_umbrinum	model	EDIBLE_WITH_CAUTION	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 lyomyces_crustosus	E-11	INEDIBLE	0	
 lyomyces_sambuci	model	INEDIBLE	0	
-lyophyllum_decastes	model	EDIBLE	10	DGfM-yenir,FTE,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+lyophyllum_decastes	model	EDIBLE	11	DGfM-yenir,FTE,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 lyophyllum_shimeji	model	EDIBLE	3	FTE,Hall2003,Liu2021
 lysurus_cruciatus	E-11	INEDIBLE	4	Book1,MycoKey,MykoWeb,PNW-Key
 lysurus_mokusin	E-11	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,MykoWeb
 lysurus_sphaerocephalus	E-11	INEDIBLE	0	
 macrocybe_titans	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
-macrocystidia_cucumis	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+macrocystidia_cucumis	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 macrolepiota_capelariae	E-11	EDIBLE_WITH_CAUTION	0	
 macrolepiota_clelandii	model	EDIBLE_WITH_CAUTION	1	Book1
 macrolepiota_dolichaula	model	EDIBLE_WITH_CAUTION	1	Liu2021
-macrolepiota_excoriata	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Liu2021,MycoKey
+macrolepiota_excoriata	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
 macrolepiota_fuliginosa	E-11	EDIBLE_WITH_CAUTION	0	
-macrolepiota_mastoidea	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Liu2021,MycoKey
-macrolepiota_procera	model	EDIBLE_WITH_CAUTION	9	BfR2005,DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023
+macrolepiota_mastoidea	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
+macrolepiota_procera	model	EDIBLE_WITH_CAUTION	10	BfR2005,DGfM-yenir,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023,Sesli2005
 macrolepiota_rhodosperma	model	EDIBLE_WITH_CAUTION	0	
 macrotyphula_juncea	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 mallocybe_unicolor	E-11	POISONOUS	0	
 marasmiellus_alliiodorus	E-11	INEDIBLE	0	
-marasmiellus_candidus	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+marasmiellus_candidus	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 marasmiellus_luxurians	model	INEDIBLE	2	Liu2021,PNW-Key
-marasmius_bulliardii	model	INEDIBLE	1	MycoKey
+marasmius_bulliardii	model	INEDIBLE	2	MycoKey,Sesli2005
 marasmius_calhouniae	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 marasmius_capillaris	model	INEDIBLE	1	McKnight1987
-marasmius_cohaerens	model	INEDIBLE	2	Liu2021,PNW-Key
+marasmius_cohaerens	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 marasmius_crinis-equi	E-11	INEDIBLE	1	Liu2021
 marasmius_curreyi	model	INEDIBLE	2	MycoKey,MykoWeb
 marasmius_elegans	E-11	INEDIBLE	0	
 marasmius_epiphylloides	model	INEDIBLE	0	
-marasmius_epiphyllus	model	INEDIBLE	2	MycoKey,PNW-Key
+marasmius_epiphyllus	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 marasmius_haematocephalus	model	INEDIBLE	1	Liu2021
-marasmius_hudsonii	model	INEDIBLE	1	MycoKey
+marasmius_hudsonii	model	INEDIBLE	2	MycoKey,Sesli2005
 marasmius_nigrodiscus	E-11	INEDIBLE	0	
-marasmius_oreades	model	EDIBLE	10	DGfM-yenir,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+marasmius_oreades	model	EDIBLE	11	DGfM-yenir,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 marasmius_plicatulus	model	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 marasmius_pulcherripes	E-11	INEDIBLE	2	Liu2021,McKnight1987
-marasmius_rotula	model	INEDIBLE	4	Hall2003,Harris2014,McKnight1987,MycoKey
+marasmius_rotula	model	INEDIBLE	5	Hall2003,Harris2014,McKnight1987,MycoKey,Sesli2005
 marasmius_siccus	model	INEDIBLE	4	Hall2003,Liu2021,McKnight1987,MycoKey
 marasmius_strictipes	model	INEDIBLE	0	
 marasmius_sullivantii	E-11	INEDIBLE	0	
@@ -1517,26 +1517,26 @@ marasmius_vagus	E-11	INEDIBLE	0
 marasmius_wettsteinii	model	INEDIBLE	0	
 marasmius_wynneae	model	INEDIBLE	1	Liu2021
 marchandiomyces_corallinus	gizli	INEDIBLE	0	
-megacollybia_platyphylla	model	POISONOUS	8	DGfM-tartışmalı,DGfM-zehirli,FTE,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+megacollybia_platyphylla	model	POISONOUS	9	DGfM-tartışmalı,DGfM-zehirli,FTE,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 megacollybia_rodmanii	model	INEDIBLE	0	
 melanoleuca_alboflavida	model	INEDIBLE	1	McKnight1987
-melanoleuca_brevipes	model	INEDIBLE	1	Liu2021
-melanoleuca_cognata	model	EDIBLE_WITH_CAUTION	4	FTE,Liu2021,MycoKey,PNW-Key
-melanoleuca_exscissa	model	INEDIBLE	3	FTE,Liu2021,MycoKey
-melanoleuca_grammopodia	model	INEDIBLE	2	FTE,Liu2021
-melanoleuca_melaleuca	model	EDIBLE_WITH_CAUTION	4	FTE,Liu2021,McKnight1987,PNW-Key
+melanoleuca_brevipes	model	INEDIBLE	2	Liu2021,Sesli2005
+melanoleuca_cognata	model	EDIBLE_WITH_CAUTION	5	FTE,Liu2021,MycoKey,PNW-Key,Sesli2005
+melanoleuca_exscissa	model	INEDIBLE	4	FTE,Liu2021,MycoKey,Sesli2005
+melanoleuca_grammopodia	model	INEDIBLE	3	FTE,Liu2021,Sesli2005
+melanoleuca_melaleuca	model	EDIBLE_WITH_CAUTION	5	FTE,Liu2021,McKnight1987,PNW-Key,Sesli2005
 melanoleuca_strictipes	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,PNW-Key
 melanoleuca_verrucipes	model	INEDIBLE	5	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
 melanophyllum_haematospermum	model	INEDIBLE	4	Book1,MycoKey,MykoWeb,PNW-Key
 melastiza_cornubiensis	model	INEDIBLE	1	MycoKey
-melogramma_spiniferum	model	INEDIBLE	0	
+melogramma_spiniferum	model	INEDIBLE	1	Sesli2005
 mensularia_nodulosa	model	INEDIBLE	0	
 meottomyces_dissimulans	model	INEDIBLE	0	
-meripilus_giganteus	model	EDIBLE_WITH_CAUTION	7	Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023
+meripilus_giganteus	model	EDIBLE_WITH_CAUTION	8	Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,Sesli2005
 meripilus_sumstinei	model	EDIBLE_WITH_CAUTION	2	Ohio,PNW-Key
 merismodes_anomala	model	INEDIBLE	1	PNW-Key
 merismodes_fasciculata	E-11	INEDIBLE	1	PNW-Key
-meruliopsis_taxicola	model	INEDIBLE	0	
+meruliopsis_taxicola	model	INEDIBLE	1	Sesli2005
 metatrichia_floriformis	model	INEDIBLE	0	
 metatrichia_vesparia	model	INEDIBLE	0	
 microglossum_olivaceum	model	INEDIBLE	3	Book1,MycoKey,PNW-Key
@@ -1548,14 +1548,14 @@ microstoma_protractum	model	INEDIBLE	2	MycoKey,PNW-Key
 mitrula_paludosa	model	INEDIBLE	2	Liu2021,MycoKey
 mniaecia_jungermanniae	model	INEDIBLE	1	MycoKey
 mollisia_cinerea	model	INEDIBLE	2	MycoKey,PNW-Key
-montagnea_arenaria	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+montagnea_arenaria	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 morchella_americana	E-11	EDIBLE_WITH_CAUTION	4	FTE-çark,Missouri,Ohio,PNW-Key
-morchella_angusticeps	E-11	EDIBLE_WITH_CAUTION	6	Liu2021,McKnight1987,Missouri,MykoWeb,Ohio,PNW-Key
+morchella_angusticeps	E-11	EDIBLE_WITH_CAUTION	7	Liu2021,McKnight1987,Missouri,MykoWeb,Ohio,PNW-Key,Sesli2005
 morchella_australiana	E-11	EDIBLE_WITH_CAUTION	0	
-morchella_deliciosa	model	EDIBLE_WITH_CAUTION	3	Cornell-eski,Liu2021,MykoWeb
+morchella_deliciosa	model	EDIBLE_WITH_CAUTION	4	Cornell-eski,Liu2021,MykoWeb,Sesli2005
 morchella_diminutiva	E-11	EDIBLE_WITH_CAUTION	1	Ohio
-morchella_elata	model	EDIBLE_WITH_CAUTION	8	Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key
-morchella_esculenta	model	EDIBLE_WITH_CAUTION	12	BfR2005,Cornell-eski,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+morchella_elata	model	EDIBLE_WITH_CAUTION	9	Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MykoWeb,OGM2023,PNW-Key,Sesli2005
+morchella_esculenta	model	EDIBLE_WITH_CAUTION	13	BfR2005,Cornell-eski,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 morchella_importuna	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 morchella_punctipes	E-11	EDIBLE_WITH_CAUTION	2	Missouri,Ohio
 morchella_rufobrunnea	model	EDIBLE_WITH_CAUTION	4	HealingMushrooms,Liu2021,MykoWeb,PNW-Key
@@ -1563,25 +1563,25 @@ morchella_semilibera	model	EDIBLE_WITH_CAUTION	6	Hall2003,Harris2014,Liu2021,McK
 morchella_snyderi	E-11	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 morchella_steppicola	model	EDIBLE_WITH_CAUTION	1	FTE-çark
 morchella_tridentina	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
-morchella_vulgaris	model	EDIBLE_WITH_CAUTION	4	FTE-çark,Jordan2015,Liu2021,PNW-Key
-mucidula_mucida	model	EDIBLE	4	Hall2003,Harris2014,Liu2021,MycoKey
+morchella_vulgaris	model	EDIBLE_WITH_CAUTION	5	FTE-çark,Jordan2015,Liu2021,PNW-Key,Sesli2005
+mucidula_mucida	model	EDIBLE	5	Hall2003,Harris2014,Liu2021,MycoKey,Sesli2005
 mucronella_calva	model	INEDIBLE	2	MycoKey,PNW-Key
 mucronella_flava	E-11	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 mucronella_pendula	E-11	INEDIBLE	1	PNW-Key
 multiclavula_mucida	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-mutinus_caninus	model	INEDIBLE	8	Cornell-eski,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key
+mutinus_caninus	model	INEDIBLE	9	Cornell-eski,FTE-çark,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 mutinus_elegans	model	INEDIBLE	4	FTE-çark,Hall2003,McKnight1987,Ohio
 mutinus_ravenelii	model	INEDIBLE	4	Book1,FTE-çark,MycoKey,Ohio
-mycena_abramsii	model	INEDIBLE	2	MykoWeb,PNW-Key
-mycena_acicula	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-mycena_aetites	model	INEDIBLE	1	MycoKey
-mycena_amicta	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+mycena_abramsii	model	INEDIBLE	3	MykoWeb,PNW-Key,Sesli2005
+mycena_acicula	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+mycena_aetites	model	INEDIBLE	2	MycoKey,Sesli2005
+mycena_amicta	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 mycena_arcangeliana	model	INEDIBLE	2	Harris2014,MycoKey
-mycena_aurantiomarginata	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+mycena_aurantiomarginata	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 mycena_austrofilopes	E-11	INEDIBLE	0	
 mycena_belliae	model	INEDIBLE	1	MycoKey
-mycena_capillaripes	model	INEDIBLE	2	MykoWeb,PNW-Key
-mycena_capillaris	model	INEDIBLE	2	MycoKey,PNW-Key
+mycena_capillaripes	model	INEDIBLE	3	MykoWeb,PNW-Key,Sesli2005
+mycena_capillaris	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 mycena_carmeliana	E-11	INEDIBLE	0	
 mycena_chlorantha	model	INEDIBLE	1	MycoKey
 mycena_chlorophos	E-11	INEDIBLE	1	Liu2021
@@ -1590,25 +1590,25 @@ mycena_citrinomarginata	model	INEDIBLE	2	MykoWeb,PNW-Key
 mycena_clarkeana	E-11	INEDIBLE	1	Book1
 mycena_clavicularis	model	INEDIBLE	2	MycoKey,PNW-Key
 mycena_clavularis	model	INEDIBLE	1	MycoKey
-mycena_corticola	model	INEDIBLE	0	
-mycena_crocata	model	INEDIBLE	2	Liu2021,MycoKey
+mycena_corticola	model	INEDIBLE	1	Sesli2005
+mycena_crocata	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 mycena_crocea	model	INEDIBLE	0	
 mycena_cyanocephala	E-11	INEDIBLE	0	
 mycena_cystidiosa	E-11	INEDIBLE	1	Book1
-mycena_epipterygia	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+mycena_epipterygia	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 mycena_erubescens	model	INEDIBLE	0	
 mycena_filopes	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 mycena_flavescens	E-11	INEDIBLE	1	Liu2021
-mycena_galericulata	model	INEDIBLE	8	Cornell-eski,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
-mycena_galopus	model	INEDIBLE	5	FTE-çark,Liu2021,MycoKey,MykoWeb,PNW-Key
+mycena_galericulata	model	INEDIBLE	9	Cornell-eski,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+mycena_galopus	model	INEDIBLE	6	FTE-çark,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 mycena_haematopus	model	INEDIBLE	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
-mycena_inclinata	model	INEDIBLE	5	Harris2014,McKnight1987,MycoKey,Ohio,PNW-Key
+mycena_inclinata	model	INEDIBLE	6	Harris2014,McKnight1987,MycoKey,Ohio,PNW-Key,Sesli2005
 mycena_interrupta	model	INEDIBLE	1	Book1
 mycena_juniperina	model	INEDIBLE	1	MycoKey
 mycena_kuurkacea	E-11	INEDIBLE	0	
 mycena_laevigata	model	INEDIBLE	2	Liu2021,PNW-Key
 mycena_lazulina	E-11	INEDIBLE	0	
-mycena_leptocephala	model	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
+mycena_leptocephala	model	INEDIBLE	4	McKnight1987,MykoWeb,PNW-Key,Sesli2005
 mycena_maculata	model	INEDIBLE	4	McKnight1987,MykoWeb,Ohio,PNW-Key
 mycena_megaspora	model	INEDIBLE	1	PNW-Key
 mycena_meliigena	model	INEDIBLE	1	MycoKey
@@ -1622,10 +1622,10 @@ mycena_oregonensis	E-11	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 mycena_overholtsii	model	INEDIBLE	2	MykoWeb,PNW-Key
 mycena_pelianthina	model	POISONOUS	2	MycoKey,PNW-Key
 mycena_plumipes	model	INEDIBLE	0	
-mycena_polygramma	model	INEDIBLE	2	Liu2021,MycoKey
+mycena_polygramma	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 mycena_pseudocorticola	model	INEDIBLE	1	MycoKey
 mycena_pterigena	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-mycena_pura	model	POISONOUS	9	DGfM-zehirli,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
+mycena_pura	model	POISONOUS	10	DGfM-zehirli,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 mycena_purpureofusca	model	INEDIBLE	3	MykoWeb,Ohio,PNW-Key
 mycena_renati	model	INEDIBLE	0	
 mycena_robusta	E-11	INEDIBLE	1	PNW-Key
@@ -1651,23 +1651,23 @@ mycena_viridimarginata	model	INEDIBLE	1	PNW-Key
 mycena_vitilis	model	INEDIBLE	2	MycoKey,PNW-Key
 mycena_vulgaris	model	INEDIBLE	2	MycoKey,PNW-Key
 mycena_zephirus	model	INEDIBLE	1	MycoKey
-mycenastrum_corium	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+mycenastrum_corium	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 mycetinis_alliaceus	model	EDIBLE_WITH_CAUTION	4	FTE-çark,Liu2021,MycoKey,PNW-Key
 mycetinis_opacus	model	INEDIBLE	0	
 mycetinis_scorodonius	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,FTE-çark,Liu2021,MycoKey,PNW-Key
 mycoacia_gilvescens	E-11	INEDIBLE	0	
-mycoacia_uda	kayit	INEDIBLE	1	PNW-Key
+mycoacia_uda	kayit	INEDIBLE	2	PNW-Key,Sesli2005
 mycogone_rosea	model	INEDIBLE	0	
 mycorrhaphium_adustum	model	INEDIBLE	0	
 mycosarcoma_maydis	gizli	EDIBLE_WITH_CAUTION	4	Hall2003,Liu2021,McKnight1987,PNW-Key
-myriostoma_coliforme	model	INEDIBLE	3	FTE,MycoKey,PNW-Key
+myriostoma_coliforme	model	INEDIBLE	4	FTE,MycoKey,PNW-Key,Sesli2005
 myxarium_nucleatum	model	INEDIBLE	2	MykoWeb,PNW-Key
-myxomphalia_maura	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+myxomphalia_maura	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 naematelia_aurantia	model	INEDIBLE	3	MykoWeb,Ohio,PNW-Key
 naematelia_encephala	model	INEDIBLE	1	PNW-Key
 naucoria_escharioides	model	INEDIBLE	2	MycoKey,PNW-Key
 naucoria_scolecina	model	INEDIBLE	0	
-nectria_cinnabarina	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+nectria_cinnabarina	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 nectriopsis_violacea	model	INEDIBLE	2	Book1,PNW-Key
 nemania_serpens	model	INEDIBLE	1	PNW-Key
 neoalbatrellus_caeruleoporus	E-11	EDIBLE_WITH_CAUTION	1	Liu2021
@@ -1685,7 +1685,7 @@ neohygrocybe_nitrata	model	INEDIBLE	1	FTE
 neohygrocybe_ovina	model	INEDIBLE	1	FTE
 neolentinus_adhaerens	model	INEDIBLE	2	Liu2021,PNW-Key
 neolentinus_cyathiformis	model	INEDIBLE	1	Liu2021
-neolentinus_lepideus	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+neolentinus_lepideus	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 neolentinus_ponderosus	E-11	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 neonectria_coccinea	model	INEDIBLE	1	MycoKey
 neottiella_rutilans	model	INEDIBLE	2	MycoKey,PNW-Key
@@ -1694,10 +1694,10 @@ nidula_niveotomentosa	E-11	INEDIBLE	4	Book1,Liu2021,MykoWeb,PNW-Key
 nidularia_deformis	model	INEDIBLE	2	MycoKey,PNW-Key
 nigroporus_vinosus	E-11	INEDIBLE	1	Liu2021
 nodulisporium_cecidiogenes	model	INEDIBLE	0	
-omphalina_pyxidata	model	INEDIBLE	2	MycoKey,PNW-Key
-omphalotus_illudens	model	POISONOUS	7	DGfM-zehirli,Graeme2014,Hall2003,McKnight1987,Missouri,MycoKey,Ohio
+omphalina_pyxidata	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+omphalotus_illudens	model	POISONOUS	8	DGfM-zehirli,Graeme2014,Hall2003,McKnight1987,Missouri,MycoKey,Ohio,Sesli2005
 omphalotus_nidiformis	E-11	POISONOUS	1	Hall2003
-omphalotus_olearius	model	POISONOUS	7	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,Jordan2015,Liu2021,Missouri
+omphalotus_olearius	model	POISONOUS	8	BfR2005,DGfM-zehirli,Graeme2014,Hall2003,Jordan2015,Liu2021,Missouri,Sesli2005
 omphalotus_olivascens	E-11	POISONOUS	3	Hall2003,MykoWeb,PNW-Key
 omphalotus_subilludens	E-11	POISONOUS	0	
 onnia_tomentosa	model	INEDIBLE	2	Liu2021,PNW-Key
@@ -1708,12 +1708,12 @@ ophiocordyceps_kimflemingiae	E-11	INEDIBLE	0
 ophiocordyceps_robertsii	E-11	INEDIBLE	1	Book1
 ophiocordyceps_variabilis	E-11	INEDIBLE	0	
 orbilia_xanthostigma	model	INEDIBLE	1	Liu2021
-ossicaulis_lignatilis	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+ossicaulis_lignatilis	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 osteina_obducta	model	INEDIBLE	2	Liu2021,MycoKey
 osteina_undosa	model	INEDIBLE	1	Liu2021
 otidea_alutacea	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 otidea_bufonia	model	INEDIBLE	1	MycoKey
-otidea_leporina	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+otidea_leporina	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 otidea_onotica	model	INEDIBLE	5	DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key
 oudemansiella_australis	E-11	INEDIBLE	1	Book1
 oudemansiella_cubensis	E-11	INEDIBLE	1	Liu2021
@@ -1722,22 +1722,22 @@ oudemansiella_gigaspora	model	INEDIBLE	0
 oxyporus_corticola	model	INEDIBLE	2	MycoKey,PNW-Key
 oxyporus_populinus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 pachyella_clypeata	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
-panaeolina_foenisecii	model	INEDIBLE	7	Book1,Hall2003,Harris2014,MycoKey,MykoWeb,Ohio,PNW-Key
-panaeolus_acuminatus	model	POISONOUS	2	MycoKey,PNW-Key
+panaeolina_foenisecii	model	INEDIBLE	8	Book1,Hall2003,Harris2014,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+panaeolus_acuminatus	model	POISONOUS	3	MycoKey,PNW-Key,Sesli2005
 panaeolus_antillarum	model	POISONOUS	2	Liu2021,Ohio
 panaeolus_cinctulus	model	POISONOUS	3	DGfM-zehirli,MycoKey,Ohio
 panaeolus_cyanescens	model	POISONOUS	3	DGfM-zehirli,Ohio,PNW-Key
 panaeolus_fimicola	model	POISONOUS	2	Harris2014,PNW-Key
-panaeolus_papilionaceus	model	POISONOUS	7	Book1,DGfM-zehirli,Hall2003,MycoKey,MykoWeb,Ohio,PNW-Key
-panaeolus_semiovatus	model	INEDIBLE	5	Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key
+panaeolus_papilionaceus	model	POISONOUS	8	Book1,DGfM-zehirli,Hall2003,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+panaeolus_semiovatus	model	INEDIBLE	6	Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 panellus_luxfilamentus	E-11	INEDIBLE	0	
-panellus_mitis	model	INEDIBLE	2	MycoKey,PNW-Key
-panellus_pusillus	E-11	INEDIBLE	2	Liu2021,Ohio
+panellus_mitis	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+panellus_pusillus	E-11	INEDIBLE	3	Liu2021,Ohio,Sesli2005
 panellus_ringens	kayit	INEDIBLE	2	MycoKey,PNW-Key
-panellus_stipticus	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
-panus_conchatus	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+panellus_stipticus	model	INEDIBLE	7	Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+panus_conchatus	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 panus_fasciatus	E-11	INEDIBLE	0	
-panus_neostrigosus	model	INEDIBLE	1	Liu2021
+panus_neostrigosus	model	INEDIBLE	2	Liu2021,Sesli2005
 panus_strigellus	E-11	INEDIBLE	1	Liu2021
 panus_velutinus	model	INEDIBLE	1	Liu2021
 pappia_fissilis	E-11	INEDIBLE	0	
@@ -1756,16 +1756,16 @@ parasola_plicatilis	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 paurocotylis_pila	E-11	INEDIBLE	2	Book1,MycoKey
 paxillus_ammoniavirescens	model	POISONOUS	4	Book1,FTE,MykoWeb,PNW-Key
 paxillus_cuprinus	model	POISONOUS	4	Book1,FTE,MykoWeb,PNW-Key
-paxillus_involutus	model	DEADLY	13	BfR2005,DGfM-zehirli,FTE,FTE-çark,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+paxillus_involutus	model	DEADLY	14	BfR2005,DGfM-zehirli,FTE,FTE-çark,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 paxillus_obscurisporus	E-11	POISONOUS	3	FTE,MycoKey,PNW-Key
-paxillus_rubicundulus	model	POISONOUS	1	FTE
+paxillus_rubicundulus	model	POISONOUS	2	FTE,Sesli2005
 peniophora_albobadia	model	INEDIBLE	0	
-peniophora_cinerea	model	INEDIBLE	2	MycoKey,PNW-Key
+peniophora_cinerea	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 peniophora_incarnata	model	INEDIBLE	2	MycoKey,PNW-Key
-peniophora_limitata	model	INEDIBLE	1	MycoKey
-peniophora_lycii	model	INEDIBLE	1	MycoKey
-peniophora_polygonia	model	INEDIBLE	2	MycoKey,PNW-Key
-peniophora_quercina	model	INEDIBLE	2	Liu2021,MycoKey
+peniophora_limitata	model	INEDIBLE	2	MycoKey,Sesli2005
+peniophora_lycii	model	INEDIBLE	2	MycoKey,Sesli2005
+peniophora_polygonia	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+peniophora_quercina	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 peniophora_rufa	model	INEDIBLE	1	PNW-Key
 peniophorella_pubera	E-11	INEDIBLE	1	PNW-Key
 perenniporia_fraxinophila	model	INEDIBLE	2	Ohio,PNW-Key
@@ -1773,27 +1773,27 @@ perenniporia_ohiensis	E-11	INEDIBLE	0
 peroneutypa_scoparia	model	INEDIBLE	0	
 pestalotiopsis_funerea	gizli	INEDIBLE	0	
 peziza_ammophila	model	INEDIBLE	3	Hall2003,MycoKey,PNW-Key
-peziza_arvernensis	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-peziza_domiciliana	model	INEDIBLE	2	Liu2021,PNW-Key
+peziza_arvernensis	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+peziza_domiciliana	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 peziza_fimeti	model	INEDIBLE	2	MycoKey,PNW-Key
-peziza_varia	model	INEDIBLE	3	Book1,MycoKey,PNW-Key
-peziza_vesiculosa	model	INEDIBLE	7	Book1,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+peziza_varia	model	INEDIBLE	4	Book1,MycoKey,PNW-Key,Sesli2005
+peziza_vesiculosa	model	INEDIBLE	8	Book1,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 phacidium_lauri	gizli	INEDIBLE	0	
 phaeoclavulina_abietina	model	INEDIBLE	2	Liu2021,MykoWeb
 phaeoclavulina_eumorpha	model	INEDIBLE	0	
 phaeoclavulina_flaccida	E-11	INEDIBLE	2	Book1,Liu2021
 phaeohelotium_baileyanum	E-11	INEDIBLE	0	
-phaeolepiota_aurea	model	POISONOUS	6	DGfM-tartışmalı,FTE-çark,Hall2003,Liu2021,MycoKey,PNW-Key
-phaeolus_schweinitzii	model	POISONOUS	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+phaeolepiota_aurea	model	POISONOUS	7	DGfM-tartışmalı,FTE-çark,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
+phaeolus_schweinitzii	model	POISONOUS	6	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 phaeolus_tabulaeformis	E-11	INEDIBLE	0	
-phaeomarasmius_erinaceus	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+phaeomarasmius_erinaceus	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 phaeotrametes_decipiens	E-11	INEDIBLE	0	
 phaeotremella_foliacea	model	INEDIBLE	2	Liu2021,PNW-Key
 phaeotremella_frondosa	model	INEDIBLE	2	Liu2021,PNW-Key
 phallus_duplicatus	E-11	INEDIBLE	0	
-phallus_hadriani	model	INEDIBLE	3	Liu2021,MycoKey,MykoWeb
+phallus_hadriani	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,Sesli2005
 phallus_haitangensis	E-11	INEDIBLE	0	
-phallus_impudicus	model	INEDIBLE	11	Cornell-eski,DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+phallus_impudicus	model	INEDIBLE	12	Cornell-eski,DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 phallus_indusiatus	E-11	EDIBLE_WITH_CAUTION	2	Liu2021,Mekong2014
 phallus_lutescens	E-11	INEDIBLE	0	
 phallus_luteus	E-11	INEDIBLE	1	Liu2021
@@ -1801,17 +1801,17 @@ phallus_merulinus	E-11	INEDIBLE	0
 phallus_multicolor	E-11	INEDIBLE	0	
 phallus_ravenelii	model	INEDIBLE	1	McKnight1987
 phanerochaete_sanguinea	model	INEDIBLE	1	PNW-Key
-phanerochaete_sordida	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+phanerochaete_sordida	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 phanerochaete_velutina	model	INEDIBLE	2	MycoKey,PNW-Key
 phellinidium_ferrugineofuscum	model	INEDIBLE	1	PNW-Key
 phellinopsis_conchata	model	INEDIBLE	2	Liu2021,Ohio
 phellinus_alni	model	INEDIBLE	0	
-phellinus_chrysoloma	model	INEDIBLE	2	MycoKey,PNW-Key
-phellinus_igniarius	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+phellinus_chrysoloma	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+phellinus_igniarius	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 phellinus_laevigatus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 phellinus_lundellii	model	INEDIBLE	1	MycoKey
-phellinus_nigricans	model	INEDIBLE	0	
-phellinus_pomaceus	model	INEDIBLE	1	PNW-Key
+phellinus_nigricans	model	INEDIBLE	1	Sesli2005
+phellinus_pomaceus	model	INEDIBLE	2	PNW-Key,Sesli2005
 phellinus_populicola	model	INEDIBLE	1	MycoKey
 phellinus_tremulae	model	INEDIBLE	2	MycoKey,PNW-Key
 phellinus_viticola	kayit	INEDIBLE	1	MycoKey
@@ -1819,7 +1819,7 @@ phellodon_confluens	model	INEDIBLE	2	FTE,McKnight1987
 phellodon_fuligineoalbus	model	INEDIBLE	2	FTE,Liu2021
 phellodon_melaleucus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 phellodon_niger	model	INEDIBLE	4	FTE,Liu2021,McKnight1987,MycoKey
-phellodon_tomentosus	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+phellodon_tomentosus	model	INEDIBLE	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 phellodon_violascens	model	INEDIBLE	1	FTE
 phellopilus_nigrolimitatus	model	INEDIBLE	1	PNW-Key
 phellorinia_herculeana	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
@@ -1827,31 +1827,31 @@ phillipsia_domingensis	E-11	INEDIBLE	1	Liu2021
 phlebia_centrifuga	model	INEDIBLE	2	MycoKey,PNW-Key
 phlebia_coccineofulva	model	INEDIBLE	2	Liu2021,PNW-Key
 phlebia_incarnata	model	INEDIBLE	0	
-phlebia_radiata	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+phlebia_radiata	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 phlebia_rufa	model	INEDIBLE	2	MycoKey,PNW-Key
 phlebia_subceracea	E-11	INEDIBLE	1	MykoWeb
-phlebia_tremellosa	model	INEDIBLE	6	Hall2003,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+phlebia_tremellosa	model	INEDIBLE	7	Hall2003,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 phlebiodontia_subochracea	model	INEDIBLE	0	
 phlebiopsis_crassa	model	INEDIBLE	2	Book1,Liu2021
-phlebiopsis_gigantea	model	INEDIBLE	2	MycoKey,PNW-Key
+phlebiopsis_gigantea	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 phlebopus_marginatus	model	INEDIBLE	1	Liu2021
 phlegmacium_balteatocumatile	model	POISONOUS	0	
 phlegmacium_balteatum	model	POISONOUS	0	
 phlegmacium_olidum	model	INEDIBLE	0	
-phlegmacium_triumphans	model	INEDIBLE	3	DGfM-yenir,Liu2021,MycoKey
+phlegmacium_triumphans	model	INEDIBLE	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
 phlegmacium_vulpinum	model	POISONOUS	0	
 phloeomana_hiemalis	model	INEDIBLE	0	
 phloeomana_minutula	model	INEDIBLE	0	
 phloeomana_speirea	model	INEDIBLE	2	FTE-çark,MykoWeb
 pholiota_adiposa	model	INEDIBLE	6	Cornell-eski,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
-pholiota_aurivella	model	INEDIBLE	6	DGfM-tartışmalı,Hall2003,Harris2014,Liu2021,MykoWeb,PNW-Key
-pholiota_carbonaria	model	INEDIBLE	5	Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key
+pholiota_aurivella	model	INEDIBLE	7	DGfM-tartışmalı,Hall2003,Harris2014,Liu2021,MykoWeb,PNW-Key,Sesli2005
+pholiota_carbonaria	model	INEDIBLE	6	Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 pholiota_communis	E-11	INEDIBLE	0	
-pholiota_conissans	model	INEDIBLE	1	MycoKey
+pholiota_conissans	model	INEDIBLE	2	MycoKey,Sesli2005
 pholiota_flammans	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 pholiota_glutinosa	E-11	INEDIBLE	1	Book1
 pholiota_granulosa	E-11	INEDIBLE	0	
-pholiota_gummosa	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+pholiota_gummosa	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 pholiota_jahnii	model	INEDIBLE	0	
 pholiota_lenta	model	INEDIBLE	4	DGfM-tartışmalı,Liu2021,MycoKey,PNW-Key
 pholiota_lignicola	model	INEDIBLE	1	PNW-Key
@@ -1860,54 +1860,54 @@ pholiota_lubrica	model	INEDIBLE	3	Hall2003,Liu2021,PNW-Key
 pholiota_lucifera	model	INEDIBLE	0	
 pholiota_nubigena	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 pholiota_polychroa	E-11	INEDIBLE	1	PNW-Key
-pholiota_populnea	model	INEDIBLE	4	FTE-çark,Liu2021,MycoKey,PNW-Key
-pholiota_spumosa	model	INEDIBLE	2	Liu2021,PNW-Key
+pholiota_populnea	model	INEDIBLE	5	FTE-çark,Liu2021,MycoKey,PNW-Key,Sesli2005
+pholiota_spumosa	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 pholiota_squarrosa	model	INEDIBLE	9	DGfM-tartışmalı,Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,MykoWeb,PNW-Key
 pholiota_squarrosoides	model	INEDIBLE	5	Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key
 pholiota_subflammans	E-11	INEDIBLE	1	Book1
 pholiota_terrestris	model	INEDIBLE	4	Hall2003,Liu2021,MykoWeb,PNW-Key
 pholiota_tuberculosa	model	INEDIBLE	1	MycoKey
 pholiota_velaglutinosa	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-phylloporia_ribis	model	INEDIBLE	2	MycoKey,PNW-Key
+phylloporia_ribis	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 phylloporus_arenicola	E-11	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
 phylloporus_leucomycelinus	E-11	EDIBLE_WITH_CAUTION	0	
-phylloporus_pelletieri	model	INEDIBLE	5	DGfM-yenir,FTE,Klofac2018,Liu2021,MycoKey
+phylloporus_pelletieri	model	INEDIBLE	6	DGfM-yenir,FTE,Klofac2018,Liu2021,MycoKey,Sesli2005
 phylloporus_rhodoxanthus	E-11	EDIBLE_WITH_CAUTION	6	Hall2003,Klofac2018,Liu2021,McKnight1987,MykoWeb,PNW-Key
 phylloscypha_phyllogena	model	INEDIBLE	0	
-phyllotopsis_nidulans	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
+phyllotopsis_nidulans	model	INEDIBLE	7	Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 physalacria_inflata	E-11	INEDIBLE	0	
-physarum_album	model	INEDIBLE	0	
-physisporinus_vitreus	model	INEDIBLE	2	MycoKey,PNW-Key
+physarum_album	model	INEDIBLE	1	Sesli2005
+physisporinus_vitreus	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 picipes_badius	model	INEDIBLE	2	Liu2021,Ohio
 picipes_melanopus	model	INEDIBLE	1	Book1
 picipes_tubaeformis	model	INEDIBLE	0	
 piptoporus_australiensis	E-11	INEDIBLE	0	
 pisolithus_albus	E-11	INEDIBLE	0	
 pisolithus_arenarius	E-11	INEDIBLE	0	
-pisolithus_arhizus	model	INEDIBLE	4	DGfM-yenir,Liu2021,MykoWeb,PNW-Key
-pisolithus_tinctorius	model	INEDIBLE	4	Hall2003,McKnight1987,MykoWeb,PNW-Key
+pisolithus_arhizus	model	INEDIBLE	5	DGfM-yenir,Liu2021,MykoWeb,PNW-Key,Sesli2005
+pisolithus_tinctorius	model	INEDIBLE	5	Hall2003,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 pithya_cupressina	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-pithya_vulgaris	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
+pithya_vulgaris	model	INEDIBLE	4	MycoKey,MykoWeb,PNW-Key,Sesli2005
 plectania_melastoma	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-pleurocybella_porrigens	model	POISONOUS	7	DGfM-zehirli,Graeme2014,Hall2003,Liu2021,MycoKey,Ohio,PNW-Key
+pleurocybella_porrigens	model	POISONOUS	8	DGfM-zehirli,Graeme2014,Hall2003,Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 pleurotus_australis	E-11	EDIBLE_WITH_CAUTION	1	Book1
 pleurotus_calyptratus	model	EDIBLE	1	Liu2021
 pleurotus_citrinopileatus	model	EDIBLE	2	Liu2021,Ohio
-pleurotus_cornucopiae	model	EDIBLE	7	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023
+pleurotus_cornucopiae	model	EDIBLE	8	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023,Sesli2005
 pleurotus_djamor	E-11	EDIBLE_WITH_CAUTION	2	Hall2003,Liu2021
-pleurotus_dryinus	model	EDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-pleurotus_eryngii	model	EDIBLE	3	Hall2003,Liu2021,OGM2023
+pleurotus_dryinus	model	EDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+pleurotus_eryngii	model	EDIBLE	4	Hall2003,Liu2021,OGM2023,Sesli2005
 pleurotus_levis	E-11	EDIBLE_WITH_CAUTION	1	Ohio
-pleurotus_ostreatus	model	EDIBLE	14	Cornell-eski,DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
-pleurotus_populinus	E-11	EDIBLE_WITH_CAUTION	2	Ohio,PNW-Key
-pleurotus_pulmonarius	model	EDIBLE	9	Book1,DGfM-yenir,Hall2003,Liu2021,Mekong2014,Missouri,MycoKey,Ohio,PNW-Key
+pleurotus_ostreatus	model	EDIBLE	15	Cornell-eski,DGfM-yenir,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
+pleurotus_populinus	E-11	EDIBLE_WITH_CAUTION	3	Ohio,PNW-Key,Sesli2005
+pleurotus_pulmonarius	model	EDIBLE	10	Book1,DGfM-yenir,Hall2003,Liu2021,Mekong2014,Missouri,MycoKey,Ohio,PNW-Key,Sesli2005
 pleurotus_purpureo-olivaceus	E-11	INEDIBLE	1	Book1
 plicatura_nivea	model	INEDIBLE	3	FTE-çark,MycoKey,PNW-Key
-plicaturopsis_crispa	model	INEDIBLE	6	FTE-çark,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key
+plicaturopsis_crispa	model	INEDIBLE	7	FTE-çark,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key,Sesli2005
 pluteus_americanus	E-11	INEDIBLE	0	
-pluteus_atromarginatus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
-pluteus_aurantiorugosus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-pluteus_cervinus	model	INEDIBLE	10	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Terzi2021
+pluteus_atromarginatus	model	INEDIBLE	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
+pluteus_aurantiorugosus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+pluteus_cervinus	model	INEDIBLE	11	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005,Terzi2021
 pluteus_chrysophaeus	model	INEDIBLE	3	McKnight1987,MycoKey,PNW-Key
 pluteus_chrysophlebius	model	INEDIBLE	1	PNW-Key
 pluteus_ephebeus	model	INEDIBLE	2	Liu2021,MycoKey
@@ -1916,24 +1916,24 @@ pluteus_hongoi	model	INEDIBLE	1	PNW-Key
 pluteus_leoninus	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 pluteus_longistriatus	model	INEDIBLE	2	Liu2021,MykoWeb
 pluteus_nanus	model	INEDIBLE	2	McKnight1987,MykoWeb
-pluteus_petasatus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
+pluteus_petasatus	model	INEDIBLE	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
 pluteus_phlebophorus	model	INEDIBLE	0	
 pluteus_plautus	model	INEDIBLE	1	Liu2021
 pluteus_pouzarianus	model	INEDIBLE	1	MykoWeb
 pluteus_romellii	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-pluteus_salicinus	model	POISONOUS	5	DGfM-zehirli,Hall2003,Liu2021,MycoKey,PNW-Key
+pluteus_salicinus	model	POISONOUS	6	DGfM-zehirli,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
 pluteus_semibulbosus	model	INEDIBLE	0	
 pluteus_thomsonii	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 pluteus_umbrosus	model	INEDIBLE	3	Harris2014,Liu2021,MycoKey
 podaxis_pistillaris	model	INEDIBLE	5	Hall2003,Liu2021,McKnight1987,MykoWeb,PNW-Key
-podofomes_mollis	model	INEDIBLE	2	MycoKey,PNW-Key
+podofomes_mollis	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 podoscypha_petalodes	model	INEDIBLE	1	Book1
 podoserpula_pusio	E-11	INEDIBLE	2	Book1,Liu2021
 polycephalomyces_tomentosus	model	INEDIBLE	0	
 polydesmia_pruinosa	model	INEDIBLE	2	MycoKey,PNW-Key
 polyporus_radicatus	model	INEDIBLE	0	
-polyporus_tuberaster	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key
-polyporus_umbellatus	model	EDIBLE	6	DGfM-yenir,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key
+polyporus_tuberaster	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+polyporus_umbellatus	model	EDIBLE	7	DGfM-yenir,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key,Sesli2005
 poriella_subacida	model	INEDIBLE	0	
 porodaedalea_abietis	model	INEDIBLE	0	
 porodaedalea_pini	model	INEDIBLE	2	MykoWeb,PNW-Key
@@ -1942,18 +1942,18 @@ poronia_erici	E-11	INEDIBLE	1	MycoKey
 poronia_punctata	model	INEDIBLE	1	MycoKey
 porostereum_spadiceum	model	INEDIBLE	2	Liu2021,MycoKey
 porotheleum_fimbriatum	model	INEDIBLE	2	MycoKey,PNW-Key
-porphyrellus_porphyrosporus	model	INEDIBLE	5	Klofac2018,Liu2021,MycoKey,MykoWeb,PNW-Key
+porphyrellus_porphyrosporus	model	INEDIBLE	6	Klofac2018,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 porpolomopsis_calyptriformis	model	INEDIBLE	3	FTE,Liu2021,MykoWeb
 porpolomopsis_lewelliniae	E-11	INEDIBLE	0	
 postia_pelliculosa	E-11	INEDIBLE	0	
 postia_ptychogaster	kayit	INEDIBLE	1	MycoKey
-postia_stiptica	model	INEDIBLE	2	Liu2021,MycoKey
-postia_tephroleuca	model	INEDIBLE	1	MycoKey
+postia_stiptica	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
+postia_tephroleuca	model	INEDIBLE	2	MycoKey,Sesli2005
 propolis_farinosa	E-11	INEDIBLE	2	Liu2021,MycoKey
 protostropharia_alcis	model	INEDIBLE	0	
 protostropharia_semiglobata	model	INEDIBLE	3	Book1,Liu2021,MykoWeb
 prunulus_diosmus	model	POISONOUS	0	
-psathyrella_ammophila	model	INEDIBLE	2	MycoKey,PNW-Key
+psathyrella_ammophila	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 psathyrella_bipellis	model	INEDIBLE	3	Liu2021,MycoKey,MykoWeb
 psathyrella_candolleana	model	INEDIBLE	9	Book1,DGfM-yenir,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
 psathyrella_corrugis	model	INEDIBLE	5	Book1,Liu2021,MycoKey,MykoWeb,PNW-Key
@@ -1962,15 +1962,15 @@ psathyrella_echinata	E-11	INEDIBLE	0
 psathyrella_longipes	kayit	INEDIBLE	2	MykoWeb,PNW-Key
 psathyrella_longistriata	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 psathyrella_microrhiza	E-11	INEDIBLE	0	
-psathyrella_piluliformis	model	INEDIBLE	6	DGfM-yenir,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+psathyrella_piluliformis	model	INEDIBLE	7	DGfM-yenir,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 psathyrella_spadiceogrisea	model	INEDIBLE	2	Liu2021,PNW-Key
 psathyrella_uliginicola	model	INEDIBLE	2	MykoWeb,PNW-Key
 pseudoarmillariella_ectypoides	model	INEDIBLE	1	PNW-Key
 pseudoboletus_parasiticus	model	INEDIBLE	1	Liu2021
-pseudoclitocybe_cyathiformis	model	INEDIBLE	5	DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key
+pseudoclitocybe_cyathiformis	model	INEDIBLE	6	DGfM-yenir,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 pseudoclitocybe_expallens	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 pseudocolus_fusiformis	model	INEDIBLE	2	Liu2021,McKnight1987
-pseudohydnum_gelatinosum	model	EDIBLE	6	Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,PNW-Key
+pseudohydnum_gelatinosum	model	EDIBLE	7	Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,PNW-Key,Sesli2005
 pseudoinonotus_dryadeus	model	INEDIBLE	2	Liu2021,PNW-Key
 pseudombrophila_guldeniae	model	INEDIBLE	0	
 pseudomerulius_aureus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
@@ -1985,7 +1985,7 @@ psilocybe_aztecorum	E-11	POISONOUS	0
 psilocybe_azurescens	E-11	POISONOUS	1	PNW-Key
 psilocybe_caerulescens	model	POISONOUS	1	Hall2003
 psilocybe_caerulipes	model	POISONOUS	1	Hall2003
-psilocybe_coronilla	model	POISONOUS	9	BfR2005,DGfM-zehirli,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+psilocybe_coronilla	model	POISONOUS	10	BfR2005,DGfM-zehirli,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 psilocybe_cubensis	E-11	POISONOUS	4	DGfM-zehirli,Graeme2014,Hall2003,McKnight1987
 psilocybe_cyanescens	model	POISONOUS	4	DGfM-zehirli,MycoKey,MykoWeb,PNW-Key
 psilocybe_fimetaria	model	POISONOUS	1	PNW-Key
@@ -2013,17 +2013,17 @@ radulomyces_confluens	model	INEDIBLE	1	PNW-Key
 radulomyces_copelandii	model	INEDIBLE	0	
 radulomyces_molaris	model	INEDIBLE	0	
 ramaria_araiospora	E-11	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
-ramaria_botrytis	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+ramaria_botrytis	model	EDIBLE_WITH_CAUTION	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 ramaria_capitata	E-11	INEDIBLE	0	
 ramaria_fagetorum	model	INEDIBLE	1	MycoKey
 ramaria_filicicola	E-11	INEDIBLE	0	
 ramaria_flava	kayit	EDIBLE_WITH_CAUTION	2	Liu2021,PNW-Key
-ramaria_formosa	model	POISONOUS	7	DGfM-zehirli,Hall2003,HealingMushrooms,Liu2021,MycoKey,MykoWeb,PNW-Key
+ramaria_formosa	model	POISONOUS	8	DGfM-zehirli,Hall2003,HealingMushrooms,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 ramaria_gracilis	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 ramaria_lorithamnus	E-11	INEDIBLE	0	
 ramaria_pallida	model	POISONOUS	4	DGfM-zehirli,Hall2003,Liu2021,MycoKey
 ramaria_sanguinea	model	INEDIBLE	2	Liu2021,MycoKey
-ramaria_stricta	model	INEDIBLE	6	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+ramaria_stricta	model	INEDIBLE	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 ramaria_subbotrytis	model	INEDIBLE	1	Liu2021
 ramaria_testaceoflava	model	POISONOUS	3	Liu2021,MycoKey,PNW-Key
 ramariopsis_crocea	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
@@ -2031,23 +2031,23 @@ ramariopsis_kunzei	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 ramariopsis_pulchella	model	INEDIBLE	3	Book1,Liu2021,MycoKey
 resinicium_bicolor	model	INEDIBLE	2	MycoKey,PNW-Key
 resiniporus_resinascens	model	INEDIBLE	0	
-resupinatus_applicatus	model	INEDIBLE	2	MycoKey,PNW-Key
-resupinatus_trichotis	model	INEDIBLE	1	Liu2021
+resupinatus_applicatus	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+resupinatus_trichotis	model	INEDIBLE	2	Liu2021,Sesli2005
 retiboletus_griseus	model	INEDIBLE	1	Liu2021
 retiboletus_ornatipes	E-11	INEDIBLE	1	Liu2021
-reticularia_lycoperdon	model	INEDIBLE	1	Liu2021
-rhizina_undulata	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
+reticularia_lycoperdon	model	INEDIBLE	2	Liu2021,Sesli2005
+rhizina_undulata	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 rhizochaete_filamentosa	model	INEDIBLE	0	
 rhizocybe_pruinosa	model	INEDIBLE	1	Liu2021
 rhizocybe_vermicularis	model	INEDIBLE	1	Liu2021
 rhizomarasmius_pyrrhocephalus	E-11	INEDIBLE	0	
-rhizopogon_luteolus	model	INEDIBLE	6	Book1,FTE,Hall2003,Liu2021,OGM2023,PNW-Key
+rhizopogon_luteolus	model	INEDIBLE	7	Book1,FTE,Hall2003,Liu2021,OGM2023,PNW-Key,Sesli2005
 rhizopogon_occidentalis	model	INEDIBLE	3	FTE,MykoWeb,PNW-Key
-rhizopogon_roseolus	model	EDIBLE_WITH_CAUTION	6	FTE,Liu2021,MycoKey,OGM2023,PNW-Key,Terzi2021
+rhizopogon_roseolus	model	EDIBLE_WITH_CAUTION	7	FTE,Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005,Terzi2021
 rhodocollybia_asema	model	EDIBLE_WITH_CAUTION	1	PNW-Key
-rhodocollybia_butyracea	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-rhodocollybia_maculata	model	INEDIBLE	6	DGfM-tartışmalı,Klofac2018,Liu2021,MycoKey,MykoWeb,PNW-Key
-rhodocollybia_prolixa	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+rhodocollybia_butyracea	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+rhodocollybia_maculata	model	INEDIBLE	7	DGfM-tartışmalı,Klofac2018,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+rhodocollybia_prolixa	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 rhodofomes_roseus	kayit	INEDIBLE	0	
 rhodonia_placenta	model	INEDIBLE	0	
 rhodophana_nitellina	model	INEDIBLE	1	MykoWeb
@@ -2055,7 +2055,7 @@ rhodotus_palmatus	model	INEDIBLE	4	FTE,Liu2021,McKnight1987,MycoKey
 rickenella_fibula	model	INEDIBLE	5	Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
 rickenella_swartzii	model	INEDIBLE	4	Harris2014,MycoKey,MykoWeb,PNW-Key
 rigidoporus_microporus	model	INEDIBLE	1	Liu2021
-rigidoporus_sanguinolentus	model	INEDIBLE	0	
+rigidoporus_sanguinolentus	model	INEDIBLE	1	Sesli2005
 rimbachia_bryophila	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 roridomyces_austrororidus	E-11	INEDIBLE	1	Book1
 roridomyces_roridus	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
@@ -2068,126 +2068,126 @@ rubroboletus_legaliae	model	POISONOUS	1	Klofac2018
 rubroboletus_lupinus	model	POISONOUS	1	Klofac2018
 rubroboletus_rhodoxanthus	model	POISONOUS	0	
 rubroboletus_satanas	model	POISONOUS	5	DGfM-zehirli,Klofac2018,Liu2021,MykoWeb,Terzi2021
-russula_acrifolia	model	INEDIBLE	0	
+russula_acrifolia	model	INEDIBLE	1	Sesli2005
 russula_adusta	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
-russula_aeruginea	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-russula_albonigra	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-russula_alutacea	kayit	EDIBLE	3	Hall2003,Liu2021,PNW-Key
+russula_aeruginea	model	EDIBLE_WITH_CAUTION	7	Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+russula_albonigra	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+russula_alutacea	kayit	EDIBLE	4	Hall2003,Liu2021,PNW-Key,Sesli2005
 russula_amoenolens	model	INEDIBLE	4	Book1,McKnight1987,MykoWeb,PNW-Key
-russula_aquosa	model	POISONOUS	1	PNW-Key
-russula_atropurpurea	model	INEDIBLE	3	Hall2003,Liu2021,PNW-Key
-russula_atrorubens	model	POISONOUS	1	MycoKey
-russula_aurea	model	EDIBLE	5	DGfM-yenir,Liu2021,MycoKey,OGM2023,Terzi2021
-russula_aurora	model	EDIBLE_WITH_CAUTION	1	Liu2021
+russula_aquosa	model	POISONOUS	2	PNW-Key,Sesli2005
+russula_atropurpurea	model	INEDIBLE	4	Hall2003,Liu2021,PNW-Key,Sesli2005
+russula_atrorubens	model	POISONOUS	2	MycoKey,Sesli2005
+russula_aurea	model	EDIBLE	6	DGfM-yenir,Liu2021,MycoKey,OGM2023,Sesli2005,Terzi2021
+russula_aurora	model	EDIBLE_WITH_CAUTION	2	Liu2021,Sesli2005
 russula_badia	model	POISONOUS	2	Liu2021,PNW-Key
-russula_betularum	model	POISONOUS	1	MycoKey
-russula_brevipes	model	INEDIBLE	5	HealingMushrooms,Liu2021,McKnight1987,MykoWeb,PNW-Key
-russula_brunneoviolacea	model	INEDIBLE	2	Liu2021,PNW-Key
+russula_betularum	model	POISONOUS	2	MycoKey,Sesli2005
+russula_brevipes	model	INEDIBLE	6	HealingMushrooms,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
+russula_brunneoviolacea	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
 russula_caerulea	model	EDIBLE_WITH_CAUTION	1	Liu2021
 russula_cerolens	model	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
-russula_cessans	model	EDIBLE_WITH_CAUTION	2	MycoKey,PNW-Key
-russula_chloroides	model	INEDIBLE	4	Liu2021,MycoKey,OGM2023,PNW-Key
+russula_cessans	model	EDIBLE_WITH_CAUTION	3	MycoKey,PNW-Key,Sesli2005
+russula_chloroides	model	INEDIBLE	5	Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005
 russula_claroflava	model	EDIBLE	6	DGfM-yenir,Harris2014,Jordan2015,Liu2021,MycoKey,PNW-Key
 russula_clelandii	E-11	INEDIBLE	0	
 russula_compacta	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
 russula_cremoricolor	model	POISONOUS	1	PNW-Key
 russula_crustosa	E-11	EDIBLE_WITH_CAUTION	2	Liu2021,McKnight1987
-russula_cyanoxantha	model	EDIBLE	10	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key
+russula_cyanoxantha	model	EDIBLE	11	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,Mekong2014,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 russula_decolorans	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Liu2021,MycoKey,PNW-Key
-russula_delica	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,McKnight1987,OGM2023,PNW-Key
-russula_densifolia	model	INEDIBLE	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
+russula_delica	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,McKnight1987,OGM2023,PNW-Key,Sesli2005
+russula_densifolia	model	INEDIBLE	5	Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 russula_depallens	model	INEDIBLE	2	Liu2021,MycoKey
-russula_emetica	model	POISONOUS	11	BfR2005,Cornell-eski,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key
-russula_fellea	model	INEDIBLE	2	Liu2021,MycoKey
+russula_emetica	model	POISONOUS	12	BfR2005,Cornell-eski,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key,Sesli2005
+russula_fellea	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 russula_flavida	E-11	INEDIBLE	1	Liu2021
-russula_foetens	model	INEDIBLE	5	Hall2003,Liu2021,MycoKey,OGM2023,PNW-Key
-russula_fragilis	model	POISONOUS	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+russula_foetens	model	INEDIBLE	6	Hall2003,Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005
+russula_fragilis	model	POISONOUS	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 russula_fragrantissima	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
-russula_grata	model	INEDIBLE	2	Liu2021,MycoKey
+russula_grata	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 russula_graveolens	model	EDIBLE_WITH_CAUTION	1	Liu2021
-russula_grisea	model	EDIBLE	4	Liu2021,MycoKey,OGM2023,PNW-Key
-russula_heterophylla	model	EDIBLE	5	Cornell-eski,DGfM-yenir,Liu2021,MykoWeb,PNW-Key
-russula_integra	model	EDIBLE	4	DGfM-yenir,Liu2021,MycoKey,PNW-Key
-russula_ionochlora	model	EDIBLE_WITH_CAUTION	1	Liu2021
+russula_grisea	model	EDIBLE	5	Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005
+russula_heterophylla	model	EDIBLE	6	Cornell-eski,DGfM-yenir,Liu2021,MykoWeb,PNW-Key,Sesli2005
+russula_integra	model	EDIBLE	5	DGfM-yenir,Liu2021,MycoKey,PNW-Key,Sesli2005
+russula_ionochlora	model	EDIBLE_WITH_CAUTION	2	Liu2021,Sesli2005
 russula_kermesina	E-11	INEDIBLE	1	Book1
 russula_laccata	model	POISONOUS	2	MycoKey,PNW-Key
 russula_lenkunya	E-11	INEDIBLE	0	
-russula_luteotacta	model	INEDIBLE	3	Hall2003,Liu2021,MycoKey
-russula_maculata	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+russula_luteotacta	model	INEDIBLE	4	Hall2003,Liu2021,MycoKey,Sesli2005
+russula_maculata	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 russula_mariae	E-11	INEDIBLE	2	Liu2021,PNW-Key
 russula_mustelina	model	EDIBLE	6	DGfM-yenir,Klofac2018,Liu2021,MycoKey,MykoWeb,PNW-Key
 russula_nana	model	POISONOUS	0	
 russula_nauseosa	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-russula_nigricans	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+russula_nigricans	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 russula_nitida	model	EDIBLE_WITH_CAUTION	2	Liu2021,PNW-Key
-russula_nobilis	model	POISONOUS	1	Jordan2015
-russula_ochroleuca	model	INEDIBLE	6	BfR2005,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023
+russula_nobilis	model	POISONOUS	2	Jordan2015,Sesli2005
+russula_ochroleuca	model	INEDIBLE	7	BfR2005,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023,Sesli2005
 russula_odorata	model	INEDIBLE	2	Liu2021,MycoKey
-russula_olivacea	model	POISONOUS	5	DGfM-tartışmalı,Liu2021,MycoKey,MykoWeb,PNW-Key
-russula_paludosa	model	EDIBLE	4	DGfM-yenir,Liu2021,MycoKey,PNW-Key
-russula_parazurea	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,PNW-Key
+russula_olivacea	model	POISONOUS	6	DGfM-tartışmalı,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+russula_paludosa	model	EDIBLE	5	DGfM-yenir,Liu2021,MycoKey,PNW-Key,Sesli2005
+russula_parazurea	model	EDIBLE_WITH_CAUTION	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 russula_parvovirescens	model	INEDIBLE	0	
-russula_pectinatoides	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+russula_pectinatoides	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 russula_persanguinea	E-11	INEDIBLE	0	
-russula_persicina	model	POISONOUS	0	
-russula_puellaris	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+russula_persicina	model	POISONOUS	1	Sesli2005
+russula_puellaris	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 russula_queletii	model	POISONOUS	4	Liu2021,MycoKey,MykoWeb,PNW-Key
 russula_recondita	model	INEDIBLE	0	
 russula_rhodocephala	E-11	INEDIBLE	1	MykoWeb
 russula_rhodopus	model	POISONOUS	1	MycoKey
 russula_risigallina	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
-russula_romellii	model	EDIBLE	2	Liu2021,MycoKey
-russula_rosea	model	INEDIBLE	1	Liu2021
-russula_sanguinea	model	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
+russula_romellii	model	EDIBLE	3	Liu2021,MycoKey,Sesli2005
+russula_rosea	model	INEDIBLE	2	Liu2021,Sesli2005
+russula_sanguinea	model	INEDIBLE	4	Liu2021,MykoWeb,PNW-Key,Sesli2005
 russula_sardonia	model	POISONOUS	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
-russula_silvestris	model	POISONOUS	0	
-russula_solaris	model	INEDIBLE	1	MycoKey
+russula_silvestris	model	POISONOUS	1	Sesli2005
+russula_solaris	model	INEDIBLE	2	MycoKey,Sesli2005
 russula_subrubens	model	INEDIBLE	1	MycoKey
-russula_torulosa	model	INEDIBLE	1	PNW-Key
-russula_turci	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Liu2021,PNW-Key
-russula_velenovskyi	model	EDIBLE_WITH_CAUTION	2	Liu2021,PNW-Key
+russula_torulosa	model	INEDIBLE	2	PNW-Key,Sesli2005
+russula_turci	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Liu2021,PNW-Key,Sesli2005
+russula_velenovskyi	model	EDIBLE_WITH_CAUTION	3	Liu2021,PNW-Key,Sesli2005
 russula_versicolor	model	POISONOUS	2	MycoKey,PNW-Key
-russula_vesca	model	EDIBLE	5	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key
+russula_vesca	model	EDIBLE	6	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
 russula_veternosa	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-russula_vinosa	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key
-russula_violeipes	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Hall2003,Liu2021,MycoKey
-russula_virescens	model	EDIBLE	8	Cornell-eski,DGfM-yenir,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,PNW-Key
-russula_xerampelina	model	EDIBLE	9	DGfM-yenir,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+russula_vinosa	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
+russula_violeipes	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Hall2003,Liu2021,MycoKey,Sesli2005
+russula_virescens	model	EDIBLE	9	Cornell-eski,DGfM-yenir,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+russula_xerampelina	model	EDIBLE	10	DGfM-yenir,Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 rutstroemia_firma	model	INEDIBLE	1	MycoKey
 ryvardenia_campyla	E-11	INEDIBLE	0	
 sabuloglossum_arenarium	model	INEDIBLE	0	
 sanguinoderma_rude	model	INEDIBLE	0	
 sanguinoderma_rugosum	model	INEDIBLE	0	
 saproamanita_thiersii	E-11	POISONOUS	1	Liu2021
-sarcodon_imbricatus	model	EDIBLE_WITH_CAUTION	9	DGfM-tartışmalı,FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
-sarcodon_squamosus	model	INEDIBLE	4	DGfM-tartışmalı,FTE,MykoWeb,PNW-Key
+sarcodon_imbricatus	model	EDIBLE_WITH_CAUTION	10	DGfM-tartışmalı,FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
+sarcodon_squamosus	model	INEDIBLE	5	DGfM-tartışmalı,FTE,MykoWeb,PNW-Key,Sesli2005
 sarcodontia_setosa	model	INEDIBLE	0	
 sarcodontia_uda	model	INEDIBLE	0	
 sarcomyxa_serotina	model	EDIBLE_WITH_CAUTION	4	DGfM-tartışmalı,MycoKey,Ohio,PNW-Key
 sarcoscypha_austriaca	model	INEDIBLE	1	MycoKey
-sarcoscypha_coccinea	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+sarcoscypha_coccinea	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 sarcoscypha_occidentalis	model	INEDIBLE	2	Liu2021,McKnight1987
 sarcosoma_globosum	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
-sarcosphaera_coronaria	model	POISONOUS	4	DGfM-zehirli,Liu2021,MycoKey,PNW-Key
+sarcosphaera_coronaria	model	POISONOUS	5	DGfM-zehirli,Liu2021,MycoKey,PNW-Key,Sesli2005
 satyrus_rubicundus	model	INEDIBLE	0	
 schizophyllum_amplum	model	INEDIBLE	2	FTE-çark,MycoKey
-schizophyllum_commune	model	INEDIBLE	10	Book1,Cornell-eski,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
-schizopora_paradoxa	model	INEDIBLE	2	MykoWeb,PNW-Key
+schizophyllum_commune	model	INEDIBLE	11	Book1,Cornell-eski,FTE-çark,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+schizopora_paradoxa	model	INEDIBLE	3	MykoWeb,PNW-Key,Sesli2005
 sclerencoelia_fascicularis	model	INEDIBLE	0	
-scleroderma_areolatum	model	POISONOUS	6	DGfM-zehirli,Hall2003,Harris2014,Liu2021,MycoKey,PNW-Key
-scleroderma_bovista	model	POISONOUS	3	Liu2021,MycoKey,PNW-Key
-scleroderma_cepa	model	POISONOUS	5	DGfM-zehirli,Hall2003,Liu2021,MykoWeb,PNW-Key
-scleroderma_citrinum	model	POISONOUS	11	BfR2005,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key
-scleroderma_polyrhizum	model	POISONOUS	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-scleroderma_verrucosum	model	POISONOUS	7	Book1,DGfM-zehirli,Hall2003,Harris2014,Liu2021,MycoKey,PNW-Key
+scleroderma_areolatum	model	POISONOUS	7	DGfM-zehirli,Hall2003,Harris2014,Liu2021,MycoKey,PNW-Key,Sesli2005
+scleroderma_bovista	model	POISONOUS	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+scleroderma_cepa	model	POISONOUS	6	DGfM-zehirli,Hall2003,Liu2021,MykoWeb,PNW-Key,Sesli2005
+scleroderma_citrinum	model	POISONOUS	12	BfR2005,DGfM-zehirli,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+scleroderma_polyrhizum	model	POISONOUS	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+scleroderma_verrucosum	model	POISONOUS	8	Book1,DGfM-zehirli,Hall2003,Harris2014,Liu2021,MycoKey,PNW-Key,Sesli2005
 scutellinia_crinita	model	INEDIBLE	1	MycoKey
-scutellinia_scutellata	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+scutellinia_scutellata	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 scutellinia_setosa	model	INEDIBLE	1	MycoKey
 scutiger_pes_caprae	kayit	EDIBLE	1	Liu2021
 scytinostroma_hemidichophyticum	model	INEDIBLE	0	
 scytinotus_longinquus	E-11	INEDIBLE	1	Book1
-sebacina_grisea	model	INEDIBLE	0	
-sebacina_incrustans	model	INEDIBLE	2	Liu2021,MycoKey
+sebacina_grisea	model	INEDIBLE	1	Sesli2005
+sebacina_incrustans	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 sebacina_schweinitzii	model	INEDIBLE	2	Liu2021,Ohio
 sebacina_sparassoidea	model	INEDIBLE	2	Liu2021,Ohio
 serpula_himantioides	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
@@ -2195,18 +2195,18 @@ serpula_lacrymans	model	INEDIBLE	5	FTE-çark,Liu2021,MycoKey,MykoWeb,PNW-Key
 sidera_vulgaris	model	INEDIBLE	0	
 simocybe_centunculus	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
 singerocybe_clitocyboides	E-11	INEDIBLE	1	Book1
-skeletocutis_amorpha	model	INEDIBLE	2	MycoKey,PNW-Key
-skeletocutis_carneogrisea	model	INEDIBLE	1	MycoKey
+skeletocutis_amorpha	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+skeletocutis_carneogrisea	model	INEDIBLE	2	MycoKey,Sesli2005
 skeletocutis_nemoralis	model	INEDIBLE	0	
 sowerbyella_rhenana	E-11	INEDIBLE	3	Liu2021,MykoWeb,PNW-Key
 sparassis_americana	E-11	EDIBLE_WITH_CAUTION	0	
 sparassis_brevipes	model	EDIBLE_WITH_CAUTION	1	Liu2021
-sparassis_crispa	model	EDIBLE	11	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+sparassis_crispa	model	EDIBLE	12	Cornell-eski,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 sparassis_radicata	E-11	EDIBLE_WITH_CAUTION	2	McKnight1987,MykoWeb
 sparassis_spathulata	model	EDIBLE_WITH_CAUTION	1	MycoKey
 spathularia_flavida	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 spathulariopsis_velutipes	model	INEDIBLE	1	Liu2021
-sphaerobolus_stellatus	model	INEDIBLE	7	Book1,FTE-çark,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+sphaerobolus_stellatus	model	INEDIBLE	8	Book1,FTE-çark,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 sphaerosporium_lignatile	E-11	INEDIBLE	0	
 sphagnurus_paluster	model	INEDIBLE	1	PNW-Key
 spodocybe_trulliformis	model	INEDIBLE	0	
@@ -2218,60 +2218,60 @@ steccherinum_bourdotii	model	INEDIBLE	0
 steccherinum_fimbriatum	kayit	INEDIBLE	2	MykoWeb,PNW-Key
 steccherinum_nitidum	model	INEDIBLE	0	
 steccherinum_ochraceum	model	INEDIBLE	4	Liu2021,MykoWeb,Ohio,PNW-Key
-stemonitis_axifera	model	INEDIBLE	0	
-stemonitis_fusca	model	INEDIBLE	0	
-stemonitopsis_typhina	model	INEDIBLE	0	
+stemonitis_axifera	model	INEDIBLE	1	Sesli2005
+stemonitis_fusca	model	INEDIBLE	1	Sesli2005
+stemonitopsis_typhina	model	INEDIBLE	1	Sesli2005
 stereum_complicatum	model	INEDIBLE	2	Ohio,PNW-Key
-stereum_gausapatum	model	INEDIBLE	2	Ohio,PNW-Key
-stereum_hirsutum	model	INEDIBLE	5	Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+stereum_gausapatum	model	INEDIBLE	3	Ohio,PNW-Key,Sesli2005
+stereum_hirsutum	model	INEDIBLE	6	Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 stereum_illudens	model	INEDIBLE	0	
-stereum_insignitum	model	INEDIBLE	0	
+stereum_insignitum	model	INEDIBLE	1	Sesli2005
 stereum_lobatum	model	INEDIBLE	2	McKnight1987,Ohio
 stereum_ochraceoflavum	model	INEDIBLE	1	PNW-Key
-stereum_ostrea	model	INEDIBLE	3	Liu2021,McKnight1987,PNW-Key
-stereum_rugosum	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-stereum_sanguinolentum	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+stereum_ostrea	model	INEDIBLE	4	Liu2021,McKnight1987,PNW-Key,Sesli2005
+stereum_rugosum	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+stereum_sanguinolentum	model	INEDIBLE	6	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 stereum_striatum	model	INEDIBLE	2	Ohio,PNW-Key
-stereum_subtomentosum	model	INEDIBLE	3	MycoKey,Ohio,PNW-Key
+stereum_subtomentosum	model	INEDIBLE	4	MycoKey,Ohio,PNW-Key,Sesli2005
 stereum_versicolor	model	INEDIBLE	1	Book1
 strobilomyces_strobilaceus	model	EDIBLE_WITH_CAUTION	3	Cornell-eski,Liu2021,MycoKey
 strobilurus_conigenoides	model	INEDIBLE	1	McKnight1987
-strobilurus_esculentus	model	INEDIBLE	3	DGfM-yenir,Liu2021,MycoKey
-strobilurus_stephanocystis	model	EDIBLE_WITH_CAUTION	2	Liu2021,MycoKey
-strobilurus_tenacellus	model	INEDIBLE	1	Liu2021
-strobilurus_trullisatus	model	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
-stropharia_aeruginosa	model	POISONOUS	8	Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,PNW-Key
+strobilurus_esculentus	model	INEDIBLE	4	DGfM-yenir,Liu2021,MycoKey,Sesli2005
+strobilurus_stephanocystis	model	EDIBLE_WITH_CAUTION	3	Liu2021,MycoKey,Sesli2005
+strobilurus_tenacellus	model	INEDIBLE	2	Liu2021,Sesli2005
+strobilurus_trullisatus	model	INEDIBLE	4	McKnight1987,MykoWeb,PNW-Key,Sesli2005
+stropharia_aeruginosa	model	POISONOUS	9	Graeme2014,Hall2003,Harris2014,Jordan2015,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 stropharia_ambigua	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
-stropharia_caerulea	model	INEDIBLE	4	DGfM-tartışmalı,Harris2014,Liu2021,PNW-Key
+stropharia_caerulea	model	INEDIBLE	5	DGfM-tartışmalı,Harris2014,Liu2021,PNW-Key,Sesli2005
 stropharia_cyanea	kayit	INEDIBLE	1	MycoKey
 stropharia_hardii	E-11	INEDIBLE	1	McKnight1987
-stropharia_hornemannii	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
-stropharia_inuncta	model	INEDIBLE	2	MycoKey,PNW-Key
+stropharia_hornemannii	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+stropharia_inuncta	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
 stropharia_pseudocyanea	model	INEDIBLE	2	MycoKey,PNW-Key
-stropharia_rugosoannulata	model	EDIBLE	7	BfR2005,Book1,DGfM-tartışmalı,Hall2003,Liu2021,McKnight1987,PNW-Key
+stropharia_rugosoannulata	model	EDIBLE	8	BfR2005,Book1,DGfM-tartışmalı,Hall2003,Liu2021,McKnight1987,PNW-Key,Sesli2005
 suillellus_amygdalinus	model	POISONOUS	2	MykoWeb,PNW-Key
 suillellus_luridus	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Klofac2018,Liu2021
 suillellus_queletii	model	EDIBLE_WITH_CAUTION	2	Klofac2018,Liu2021
 suillus_acidus	model	EDIBLE_WITH_CAUTION	3	Liu2021,McKnight1987,PNW-Key
 suillus_americanus	model	EDIBLE_WITH_CAUTION	5	Klofac2018,Liu2021,McKnight1987,MykoWeb,PNW-Key
 suillus_ampliporus	E-11	EDIBLE_WITH_CAUTION	1	PNW-Key
-suillus_bellinii	model	EDIBLE	2	Klofac2018,Liu2021
-suillus_bovinus	model	EDIBLE	8	Book1,DGfM-yenir,FTE,Hall2003,Jordan2015,Liu2021,MycoKey,OGM2023
+suillus_bellinii	model	EDIBLE	3	Klofac2018,Liu2021,Sesli2005
+suillus_bovinus	model	EDIBLE	9	Book1,DGfM-yenir,FTE,Hall2003,Jordan2015,Liu2021,MycoKey,OGM2023,Sesli2005
 suillus_brevipes	model	EDIBLE_WITH_CAUTION	7	Hall2003,HealingMushrooms,Klofac2018,Liu2021,McKnight1987,MykoWeb,PNW-Key
 suillus_caerulescens	model	EDIBLE_WITH_CAUTION	3	Liu2021,MykoWeb,PNW-Key
 suillus_cavipes	model	EDIBLE_WITH_CAUTION	6	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key
-suillus_collinitus	model	EDIBLE	2	Klofac2018,Liu2021
+suillus_collinitus	model	EDIBLE	3	Klofac2018,Liu2021,Sesli2005
 suillus_flavidus	model	EDIBLE_WITH_CAUTION	5	Klofac2018,Liu2021,MycoKey,MykoWeb,PNW-Key
 suillus_fuscotomentosus	E-11	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
-suillus_granulatus	model	EDIBLE_WITH_CAUTION	11	Book1,DGfM-yenir,FTE,Hall2003,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-suillus_grevillei	model	EDIBLE_WITH_CAUTION	10	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key
+suillus_granulatus	model	EDIBLE_WITH_CAUTION	12	Book1,DGfM-yenir,FTE,Hall2003,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+suillus_grevillei	model	EDIBLE_WITH_CAUTION	11	DGfM-yenir,Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,OGM2023,PNW-Key,Sesli2005
 suillus_hirtellus	model	EDIBLE_WITH_CAUTION	1	Liu2021
 suillus_kaibabensis	E-11	EDIBLE_WITH_CAUTION	0	
 suillus_lakei	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
-suillus_luteus	model	EDIBLE_WITH_CAUTION	12	Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
+suillus_luteus	model	EDIBLE_WITH_CAUTION	13	Book1,DGfM-yenir,Hall2003,Harris2014,Jordan2015,Klofac2018,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key,Sesli2005
 suillus_mediterraneensis	model	EDIBLE	2	Klofac2018,Liu2021
 suillus_paluster	E-11	EDIBLE_WITH_CAUTION	0	
-suillus_placidus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Liu2021,MycoKey,PNW-Key
+suillus_placidus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Liu2021,MycoKey,PNW-Key,Sesli2005
 suillus_ponderosus	E-11	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 suillus_pseudobrevipes	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 suillus_punctipes	model	EDIBLE_WITH_CAUTION	1	Liu2021
@@ -2282,16 +2282,16 @@ suillus_spraguei	model	EDIBLE_WITH_CAUTION	1	Liu2021
 suillus_tomentosus	model	EDIBLE_WITH_CAUTION	4	Liu2021,McKnight1987,MykoWeb,PNW-Key
 suillus_tridentinus	model	EDIBLE_WITH_CAUTION	2	DGfM-yenir,Liu2021
 suillus_umbonatus	E-11	EDIBLE_WITH_CAUTION	5	Klofac2018,Liu2021,McKnight1987,MykoWeb,PNW-Key
-suillus_variegatus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Jordan2015,Liu2021,MycoKey
+suillus_variegatus	model	EDIBLE_WITH_CAUTION	5	DGfM-yenir,Jordan2015,Liu2021,MycoKey,Sesli2005
 suillus_viscidus	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,Klofac2018,Liu2021,PNW-Key
 suillus_weaverae	E-11	EDIBLE_WITH_CAUTION	1	PNW-Key
 sutorius_eximius	model	INEDIBLE	1	Liu2021
 syzygospora_mycetophila	E-11	INEDIBLE	2	MycoKey,PNW-Key
 szczepkamyces_campestris	model	INEDIBLE	0	
 tapinella_atrotomentosa	model	INEDIBLE	6	DGfM-tartışmalı,Liu2021,MycoKey,MykoWeb,OGM2023,PNW-Key
-tapinella_panuoides	model	POISONOUS	5	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
-tarzetta_catinus	model	INEDIBLE	2	Liu2021,PNW-Key
-tarzetta_cupularis	E-11	INEDIBLE	3	McKnight1987,MycoKey,PNW-Key
+tapinella_panuoides	model	POISONOUS	6	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
+tarzetta_catinus	model	INEDIBLE	3	Liu2021,PNW-Key,Sesli2005
+tarzetta_cupularis	E-11	INEDIBLE	4	McKnight1987,MycoKey,PNW-Key,Sesli2005
 tatraea_macrospora	model	INEDIBLE	2	Liu2021,PNW-Key
 tectella_patellaris	E-11	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
 tephrocybe_rancida	model	INEDIBLE	1	PNW-Key
@@ -2302,18 +2302,18 @@ thaxterogaster_barbatus	model	INEDIBLE	1	MycoKey
 thaxterogaster_croceocoeruleus	model	POISONOUS	0	
 thaxterogaster_magellanicus	E-11	POISONOUS	0	
 thaxterogaster_multiformis	model	POISONOUS	0	
-thaxterogaster_purpurascens	model	INEDIBLE	5	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
+thaxterogaster_purpurascens	model	INEDIBLE	6	Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 thaxterogaster_scaurus	model	INEDIBLE	2	MykoWeb,PNW-Key
 thaxterogaster_sphagnophilus	model	POISONOUS	0	
 thaxterogaster_talus	model	POISONOUS	0	
 thaxterogaster_turmalis	model	POISONOUS	0	
 thaxterogaster_vibratilis	model	POISONOUS	0	
 thedgonia_ligustrina	gizli	INEDIBLE	0	
-thelephora_anthocephala	model	INEDIBLE	2	Liu2021,MycoKey
-thelephora_caryophyllea	model	INEDIBLE	3	McKnight1987,MycoKey,PNW-Key
-thelephora_palmata	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-thelephora_penicillata	model	INEDIBLE	2	MycoKey,PNW-Key
-thelephora_terrestris	model	INEDIBLE	5	Book1,McKnight1987,MycoKey,MykoWeb,PNW-Key
+thelephora_anthocephala	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
+thelephora_caryophyllea	model	INEDIBLE	4	McKnight1987,MycoKey,PNW-Key,Sesli2005
+thelephora_palmata	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+thelephora_penicillata	model	INEDIBLE	3	MycoKey,PNW-Key,Sesli2005
+thelephora_terrestris	model	INEDIBLE	6	Book1,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 thelephora_vialis	model	INEDIBLE	2	Liu2021,McKnight1987
 thelephora_wakefieldiae	kayit	INEDIBLE	0	
 tolypocladium_capitatum	model	INEDIBLE	2	Liu2021,MykoWeb
@@ -2321,110 +2321,110 @@ tolypocladium_ophioglossoides	model	INEDIBLE	2	Liu2021,MykoWeb
 trametes_cinnabarina	model	INEDIBLE	2	Cornell-eski,Ohio
 trametes_coccinea	model	INEDIBLE	1	Liu2021
 trametes_conchifer	model	INEDIBLE	0	
-trametes_cubensis	model	INEDIBLE	1	Liu2021
+trametes_cubensis	model	INEDIBLE	2	Liu2021,Sesli2005
 trametes_elegans	model	INEDIBLE	1	Liu2021
-trametes_gibbosa	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
-trametes_hirsuta	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
+trametes_gibbosa	model	INEDIBLE	5	Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
+trametes_hirsuta	model	INEDIBLE	5	Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 trametes_lactinea	E-11	INEDIBLE	1	Ohio
 trametes_menziesii	E-11	INEDIBLE	0	
-trametes_ochracea	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
+trametes_ochracea	model	INEDIBLE	5	Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
 trametes_orientalis	E-11	INEDIBLE	1	Liu2021
-trametes_pubescens	model	INEDIBLE	3	Liu2021,Ohio,PNW-Key
+trametes_pubescens	model	INEDIBLE	4	Liu2021,Ohio,PNW-Key,Sesli2005
 trametes_sanguinea	E-11	INEDIBLE	1	Ohio
-trametes_suaveolens	model	INEDIBLE	5	Cornell-eski,Liu2021,MycoKey,Ohio,PNW-Key
-trametes_trogii	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-trametes_versicolor	model	INEDIBLE	8	Book1,Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+trametes_suaveolens	model	INEDIBLE	6	Cornell-eski,Liu2021,MycoKey,Ohio,PNW-Key,Sesli2005
+trametes_trogii	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+trametes_versicolor	model	INEDIBLE	9	Book1,Hall2003,Harris2014,Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 trametes_villosa	model	INEDIBLE	0	
 trametopsis_cervina	model	INEDIBLE	2	Liu2021,Ohio
-tremella_fuciformis	E-11	EDIBLE_WITH_CAUTION	5	Book1,Hall2003,Liu2021,Mekong2014,PNW-Key
-tremella_mesenterica	model	INEDIBLE	9	Book1,Hall2003,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,Ohio,PNW-Key
+tremella_fuciformis	E-11	EDIBLE_WITH_CAUTION	6	Book1,Hall2003,Liu2021,Mekong2014,PNW-Key,Sesli2005
+tremella_mesenterica	model	INEDIBLE	10	Book1,Hall2003,Liu2021,McKnight1987,Mekong2014,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 tremellodendropsis_tuberosa	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
-trichaptum_abietinum	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key
+trichaptum_abietinum	model	INEDIBLE	6	Liu2021,MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 trichaptum_biforme	model	INEDIBLE	4	Liu2021,MycoKey,Ohio,PNW-Key
-trichaptum_fuscoviolaceum	model	INEDIBLE	2	Liu2021,MycoKey
+trichaptum_fuscoviolaceum	model	INEDIBLE	3	Liu2021,MycoKey,Sesli2005
 trichaptum_subchartaceum	model	INEDIBLE	2	Ohio,PNW-Key
 trichia_crateriformis	model	INEDIBLE	0	
 trichia_scabra	model	INEDIBLE	0	
 trichia_varia	model	INEDIBLE	0	
 trichoglossum_hirsutum	model	INEDIBLE	6	Book1,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-tricholoma_acerbum	model	INEDIBLE	3	FTE,Liu2021,MycoKey
+tricholoma_acerbum	model	INEDIBLE	4	FTE,Liu2021,MycoKey,Sesli2005
 tricholoma_aestuans	model	INEDIBLE	4	FTE,Liu2021,MycoKey,PNW-Key
-tricholoma_albobrunneum	model	INEDIBLE	5	FTE,Liu2021,McKnight1987,MycoKey,PNW-Key
-tricholoma_album	model	INEDIBLE	3	FTE,Hall2003,Liu2021
-tricholoma_apium	model	INEDIBLE	3	DGfM-yenir,FTE,PNW-Key
-tricholoma_argyraceum	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,FTE,MycoKey
-tricholoma_arvernense	model	INEDIBLE	3	FTE,MycoKey,PNW-Key
+tricholoma_albobrunneum	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+tricholoma_album	model	INEDIBLE	4	FTE,Hall2003,Liu2021,Sesli2005
+tricholoma_apium	model	INEDIBLE	4	DGfM-yenir,FTE,PNW-Key,Sesli2005
+tricholoma_argyraceum	model	EDIBLE_WITH_CAUTION	4	DGfM-yenir,FTE,MycoKey,Sesli2005
+tricholoma_arvernense	model	INEDIBLE	4	FTE,MycoKey,PNW-Key,Sesli2005
 tricholoma_atrosquamosum	model	EDIBLE_WITH_CAUTION	2	Liu2021,PNW-Key
-tricholoma_aurantium	model	INEDIBLE	7	FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-tricholoma_basirubens	model	INEDIBLE	2	FTE,MycoKey
-tricholoma_batschii	model	INEDIBLE	2	Book1,FTE
-tricholoma_caligatum	model	EDIBLE_WITH_CAUTION	5	Hall2003,Liu2021,MycoKey,OGM2023,PNW-Key
+tricholoma_aurantium	model	INEDIBLE	8	FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_basirubens	model	INEDIBLE	3	FTE,MycoKey,Sesli2005
+tricholoma_batschii	model	INEDIBLE	3	Book1,FTE,Sesli2005
+tricholoma_caligatum	model	EDIBLE_WITH_CAUTION	6	Hall2003,Liu2021,MycoKey,OGM2023,PNW-Key,Sesli2005
 tricholoma_cedretorum	model	INEDIBLE	0	
-tricholoma_cingulatum	model	EDIBLE_WITH_CAUTION	7	DGfM-yenir,FTE,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+tricholoma_cingulatum	model	EDIBLE_WITH_CAUTION	8	DGfM-yenir,FTE,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 tricholoma_colossus	model	INEDIBLE	3	FTE,Liu2021,MycoKey
-tricholoma_columbetta	model	EDIBLE	4	DGfM-yenir,FTE,Liu2021,MycoKey
+tricholoma_columbetta	model	EDIBLE	5	DGfM-yenir,FTE,Liu2021,MycoKey,Sesli2005
 tricholoma_dryophilum	E-11	INEDIBLE	2	MykoWeb,PNW-Key
-tricholoma_equestre	model	POISONOUS	9	BfR2005,DGfM-zehirli,FTE,Graeme2014,HealingMushrooms,Liu2021,MycoKey,MykoWeb,PNW-Key
-tricholoma_focale	model	INEDIBLE	5	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
-tricholoma_fracticum	model	INEDIBLE	2	Liu2021,MykoWeb
+tricholoma_equestre	model	POISONOUS	10	BfR2005,DGfM-zehirli,FTE,Graeme2014,HealingMushrooms,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_focale	model	INEDIBLE	6	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_fracticum	model	INEDIBLE	3	Liu2021,MykoWeb,Sesli2005
 tricholoma_frondosae	model	POISONOUS	1	Liu2021
-tricholoma_fulvum	model	INEDIBLE	4	FTE,Liu2021,MycoKey,PNW-Key
+tricholoma_fulvum	model	INEDIBLE	5	FTE,Liu2021,MycoKey,PNW-Key,Sesli2005
 tricholoma_guldeniae	model	INEDIBLE	0	
-tricholoma_imbricatum	model	EDIBLE_WITH_CAUTION	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+tricholoma_imbricatum	model	EDIBLE_WITH_CAUTION	7	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 tricholoma_inamoenum	model	INEDIBLE	6	FTE,Hall2003,McKnight1987,MycoKey,MykoWeb,PNW-Key
 tricholoma_inocybeoides	model	INEDIBLE	1	FTE
-tricholoma_lascivum	model	INEDIBLE	3	FTE,Liu2021,MycoKey
+tricholoma_lascivum	model	INEDIBLE	4	FTE,Liu2021,MycoKey,Sesli2005
 tricholoma_matsutake	model	EDIBLE	5	DGfM-yenir,FTE,Hall2003,Liu2021,Mekong2014
 tricholoma_murrillianum	E-11	EDIBLE_WITH_CAUTION	2	MykoWeb,PNW-Key
-tricholoma_orirubens	model	INEDIBLE	4	DGfM-yenir,FTE,Liu2021,PNW-Key
+tricholoma_orirubens	model	INEDIBLE	5	DGfM-yenir,FTE,Liu2021,PNW-Key,Sesli2005
 tricholoma_pardinum	model	POISONOUS	9	BfR2005,DGfM-zehirli,FTE,Hall2003,McKnight1987,MycoKey,MykoWeb,OGM2023,PNW-Key
-tricholoma_pessundatum	model	POISONOUS	6	FTE,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key
-tricholoma_populinum	model	EDIBLE_WITH_CAUTION	6	FTE,HealingMushrooms,Liu2021,McKnight1987,MycoKey,PNW-Key
-tricholoma_portentosum	model	EDIBLE	9	DGfM-yenir,FTE,Hall2003,HealingMushrooms,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
+tricholoma_pessundatum	model	POISONOUS	7	FTE,Hall2003,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_populinum	model	EDIBLE_WITH_CAUTION	7	FTE,HealingMushrooms,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
+tricholoma_portentosum	model	EDIBLE	10	DGfM-yenir,FTE,Hall2003,HealingMushrooms,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 tricholoma_psammopus	model	INEDIBLE	4	FTE,Liu2021,MycoKey,PNW-Key
-tricholoma_saponaceum	model	INEDIBLE	7	FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-tricholoma_scalpturatum	model	EDIBLE	5	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key
-tricholoma_sciodes	model	POISONOUS	1	FTE
-tricholoma_sejunctum	model	POISONOUS	7	FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-tricholoma_squarrulosum	model	EDIBLE_WITH_CAUTION	1	FTE
-tricholoma_stans	model	INEDIBLE	2	FTE,PNW-Key
+tricholoma_saponaceum	model	INEDIBLE	8	FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_scalpturatum	model	EDIBLE	6	FTE,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_sciodes	model	POISONOUS	2	FTE,Sesli2005
+tricholoma_sejunctum	model	POISONOUS	8	FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_squarrulosum	model	EDIBLE_WITH_CAUTION	2	FTE,Sesli2005
+tricholoma_stans	model	INEDIBLE	3	FTE,PNW-Key,Sesli2005
 tricholoma_stiparophyllum	model	INEDIBLE	2	FTE,MycoKey
 tricholoma_subsejunctum	E-11	POISONOUS	2	MykoWeb,PNW-Key
-tricholoma_sulphureum	model	POISONOUS	9	BfR2005,DGfM-zehirli,FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-tricholoma_terreum	model	EDIBLE	8	Book1,DGfM-yenir,FTE,Hall2003,Harris2014,Liu2021,MykoWeb,PNW-Key
-tricholoma_triste	model	INEDIBLE	2	FTE,PNW-Key
-tricholoma_ustale	model	POISONOUS	5	FTE,Hall2003,Liu2021,MycoKey,PNW-Key
-tricholoma_ustaloides	model	POISONOUS	3	FTE,Liu2021,MykoWeb
+tricholoma_sulphureum	model	POISONOUS	10	BfR2005,DGfM-zehirli,FTE,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+tricholoma_terreum	model	EDIBLE	9	Book1,DGfM-yenir,FTE,Hall2003,Harris2014,Liu2021,MykoWeb,PNW-Key,Sesli2005
+tricholoma_triste	model	INEDIBLE	3	FTE,PNW-Key,Sesli2005
+tricholoma_ustale	model	POISONOUS	6	FTE,Hall2003,Liu2021,MycoKey,PNW-Key,Sesli2005
+tricholoma_ustaloides	model	POISONOUS	4	FTE,Liu2021,MykoWeb,Sesli2005
 tricholoma_vaccinum	model	INEDIBLE	6	FTE,Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-tricholoma_virgatum	model	POISONOUS	5	FTE,Liu2021,McKnight1987,MykoWeb,PNW-Key
+tricholoma_virgatum	model	POISONOUS	6	FTE,Liu2021,McKnight1987,MykoWeb,PNW-Key,Sesli2005
 tricholoma_viridilutescens	model	INEDIBLE	1	FTE
 tricholomella_constricta	model	EDIBLE_WITH_CAUTION	3	FTE,Liu2021,MycoKey
 tricholomopsis_aurea	E-11	INEDIBLE	1	Liu2021
 tricholomopsis_decora	model	INEDIBLE	4	FTE,Liu2021,MycoKey,PNW-Key
-tricholomopsis_rutilans	model	INEDIBLE	6	FTE,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key
+tricholomopsis_rutilans	model	INEDIBLE	7	FTE,Harris2014,Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 tricholomopsis_sulfureoides	E-11	INEDIBLE	1	PNW-Key
 trogia_cantharelloides	E-11	INEDIBLE	1	Mekong2014
 truncocolumella_citrina	E-11	INEDIBLE	3	McKnight1987,MykoWeb,PNW-Key
 truncospora_atlantica	model	INEDIBLE	0	
 truncospora_ochroleuca	E-11	INEDIBLE	0	
 tubaria_confragosa	model	INEDIBLE	3	MycoKey,MykoWeb,PNW-Key
-tubaria_conspersa	model	INEDIBLE	1	MycoKey
+tubaria_conspersa	model	INEDIBLE	2	MycoKey,Sesli2005
 tubaria_dispersa	model	INEDIBLE	1	MycoKey
-tubaria_furfuracea	model	INEDIBLE	5	Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key
+tubaria_furfuracea	model	INEDIBLE	6	Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 tubaria_rufofulva	E-11	INEDIBLE	1	Book1
-tuber_aestivum	model	EDIBLE	8	FTE,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023
+tuber_aestivum	model	EDIBLE	9	FTE,FTE-çark,Hall2003,Harris2014,Jordan2015,Liu2021,MycoKey,OGM2023,Sesli2005
 tuber_melanosporum	model	EDIBLE	4	Hall2003,Jordan2015,Liu2021,OGM2023
 tubifera_ferruginosa	model	INEDIBLE	0	
 tulasnella_aurantiaca	E-11	INEDIBLE	0	
 tulasnella_violea	model	INEDIBLE	2	MycoKey,PNW-Key
-tulostoma_brumale	model	INEDIBLE	4	FTE,McKnight1987,MycoKey,PNW-Key
+tulostoma_brumale	model	INEDIBLE	5	FTE,McKnight1987,MycoKey,PNW-Key,Sesli2005
 tulostoma_fimbriatum	model	INEDIBLE	2	FTE,PNW-Key
 tulostoma_melanocyclum	model	INEDIBLE	1	FTE
 turbinellus_floccosus	model	POISONOUS	2	Liu2021,MykoWeb
 turbinellus_kauffmanii	E-11	INEDIBLE	2	Liu2021,MykoWeb
 tylopilus_badiceps	E-11	INEDIBLE	0	
 tylopilus_balloui	model	INEDIBLE	0	
-tylopilus_felleus	model	INEDIBLE	9	BfR2005,DGfM-tartışmalı,FTE-çark,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023
+tylopilus_felleus	model	INEDIBLE	10	BfR2005,DGfM-tartışmalı,FTE-çark,Hall2003,Jordan2015,Liu2021,McKnight1987,MycoKey,OGM2023,Sesli2005
 tylopilus_formosus	E-11	INEDIBLE	1	Book1
 tylopilus_plumbeoviolaceus	E-11	INEDIBLE	1	Liu2021
 tylopilus_rhoadsiae	E-11	INEDIBLE	0	
@@ -2434,7 +2434,7 @@ typhula_contorta	kayit	INEDIBLE	0
 typhula_erythropus	model	INEDIBLE	2	MycoKey,PNW-Key
 typhula_fistulosa	kayit	INEDIBLE	0	
 typhula_setipes	E-11	INEDIBLE	2	MycoKey,PNW-Key
-tyromyces_chioneus	model	INEDIBLE	4	MycoKey,MykoWeb,Ohio,PNW-Key
+tyromyces_chioneus	model	INEDIBLE	5	MycoKey,MykoWeb,Ohio,PNW-Key,Sesli2005
 tyromyces_galactinus	model	INEDIBLE	2	Ohio,PNW-Key
 tyromyces_lacteus	model	INEDIBLE	0	
 urnula_campylospora	model	INEDIBLE	1	Book1
@@ -2442,15 +2442,15 @@ urnula_craterium	model	INEDIBLE	4	Liu2021,McKnight1987,MycoKey,PNW-Key
 urnula_padeniana	E-11	INEDIBLE	2	MykoWeb,PNW-Key
 vanderbylia_fraxinea	model	INEDIBLE	0	
 verpa_bohemica	model	POISONOUS	11	DGfM-yenir,DGfM-zehirli,Graeme2014,Hall2003,HealingMushrooms,Liu2021,McKnight1987,Missouri,MycoKey,MykoWeb,PNW-Key
-verpa_conica	model	INEDIBLE	9	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key
+verpa_conica	model	INEDIBLE	10	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey,MykoWeb,OGM2023,Ohio,PNW-Key,Sesli2005
 vibrissea_truncorum	model	INEDIBLE	4	Cornell-eski,Liu2021,MycoKey,PNW-Key
-vitreoporus_dichrous	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
-volvariella_bombycina	model	EDIBLE	6	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key
+vitreoporus_dichrous	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
+volvariella_bombycina	model	EDIBLE	7	DGfM-yenir,Hall2003,Liu2021,McKnight1987,MycoKey,PNW-Key,Sesli2005
 volvariella_murinella	model	INEDIBLE	1	MycoKey
 volvariella_surrecta	model	INEDIBLE	3	FTE-çark,MycoKey,PNW-Key
 volvariella_volvacea	model	EDIBLE	5	DGfM-yenir,Hall2003,Liu2021,Mekong2014,PNW-Key
 volvopluteus_gloiocephalus	model	EDIBLE_WITH_CAUTION	5	Book1,DGfM-yenir,FTE-çark,Liu2021,MykoWeb
-vuilleminia_comedens	model	INEDIBLE	1	MycoKey
+vuilleminia_comedens	model	INEDIBLE	2	MycoKey,Sesli2005
 vuilleminia_coryli	model	INEDIBLE	1	MycoKey
 whalleya_microplaca	model	INEDIBLE	0	
 wynnea_americana	E-11	INEDIBLE	1	Liu2021
@@ -2469,23 +2469,23 @@ xerocomellus_porosporus	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Klofac2018,Liu202
 xerocomellus_pruinatus	model	EDIBLE_WITH_CAUTION	3	DGfM-yenir,Klofac2018,Liu2021
 xerocomellus_zelleri	model	INEDIBLE	4	Klofac2018,Liu2021,MykoWeb,PNW-Key
 xerocomus_ferrugineus	model	EDIBLE_WITH_CAUTION	2	DGfM-yenir,Klofac2018
-xerocomus_subtomentosus	model	EDIBLE	5	DGfM-yenir,Harris2014,Klofac2018,MykoWeb,PNW-Key
-xeromphalina_campanella	model	INEDIBLE	5	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key
-xeromphalina_cauticinalis	model	INEDIBLE	4	Liu2021,MycoKey,MykoWeb,PNW-Key
+xerocomus_subtomentosus	model	EDIBLE	6	DGfM-yenir,Harris2014,Klofac2018,MykoWeb,PNW-Key,Sesli2005
+xeromphalina_campanella	model	INEDIBLE	6	Liu2021,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
+xeromphalina_cauticinalis	model	INEDIBLE	5	Liu2021,MycoKey,MykoWeb,PNW-Key,Sesli2005
 xeromphalina_kauffmanii	model	INEDIBLE	1	PNW-Key
-xerula_pudens	model	EDIBLE_WITH_CAUTION	1	Liu2021
+xerula_pudens	model	EDIBLE_WITH_CAUTION	2	Liu2021,Sesli2005
 xylaria_carpophila	model	INEDIBLE	2	Harris2014,Liu2021
 xylaria_cornu-damae	model	INEDIBLE	1	PNW-Key
 xylaria_filiformis	model	INEDIBLE	1	MycoKey
 xylaria_flabelliformis	E-11	INEDIBLE	1	Ohio
-xylaria_hypoxylon	model	INEDIBLE	6	Book1,Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key
+xylaria_hypoxylon	model	INEDIBLE	7	Book1,Harris2014,McKnight1987,MycoKey,MykoWeb,PNW-Key,Sesli2005
 xylaria_liquidambaris	E-11	INEDIBLE	0	
 xylaria_longipes	model	INEDIBLE	2	MycoKey,PNW-Key
 xylaria_magnoliae	E-11	INEDIBLE	0	
-xylaria_polymorpha	model	INEDIBLE	7	Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key
+xylaria_polymorpha	model	INEDIBLE	8	Hall2003,Harris2014,Liu2021,McKnight1987,MycoKey,Ohio,PNW-Key,Sesli2005
 xylaria_telfairii	model	INEDIBLE	0	
 xylaria_tentaculata	E-11	INEDIBLE	0	
-xylobolus_frustulatus	model	INEDIBLE	3	Liu2021,MycoKey,PNW-Key
+xylobolus_frustulatus	model	INEDIBLE	4	Liu2021,MycoKey,PNW-Key,Sesli2005
 xylobolus_subpileatus	E-11	INEDIBLE	2	Ohio,PNW-Key
 xylodon_flaviporus	model	INEDIBLE	1	Liu2021
 xylodon_radula	kayit	INEDIBLE	0	
