@@ -1,0 +1,43 @@
+name: Deneme APK'sı (aday dalın modeli, güncel uygulama)
+on:
+  workflow_dispatch:
+    inputs:
+      dal: {description: "Modelin alınacağı aday dal", default: "aday-E11b"}
+      ulkeler: {description: "Bölge etkisi ölçülecek ülkeler", default: "TR DE US JP AU"}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aday modeli al
+        run: |
+          git fetch --depth=1 origin ${{ inputs.dal }}
+          for f in model.tflite labels.txt temperature.txt model_bilgi.tsv; do git show FETCH_HEAD:app/src/main/assets/$f > app/src/main/assets/$f; done
+          wc -l app/src/main/assets/labels.txt
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Bölge etkisi ölçümü
+        run: |
+          pip install -q ai-edge-litert pillow numpy
+          python training/regresyon_bolge.py ${{ inputs.ulkeler }} | tee bolge_olcum.txt
+      - name: Ayrı uygulama olarak ayarla
+        run: |
+          sed -i 's/applicationId = "com.burakbaybas.mantartanima"/applicationId = "com.burakbaybas.mantartanima.deneme"/' app/build.gradle.kts
+          sed -i 's|<string name="app_name">[^<]*</string>|<string name="app_name">FungiLens Deneme</string>|' app/src/main/res/values/strings.xml
+          grep -n applicationId app/build.gradle.kts
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: "17"}
+      - uses: gradle/actions/setup-gradle@v4
+        with: {cache-read-only: true}
+      - run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
+          cp app/build/outputs/apk/debug/app-debug.apk FungiLens-Deneme.apk
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          NOTES="Deneme modeli (${{ inputs.dal }}). Mevcut uygulamanın yanına ayrıca kurulur."
+          gh release view deneme-surum >/dev/null 2>&1 || gh release create deneme-surum --title "Deneme sürümü" --notes "$NOTES" --prerelease
+          gh release upload deneme-surum FungiLens-Deneme.apk bolge_olcum.txt --clobber
+          gh release edit deneme-surum --notes "$NOTES" --prerelease
