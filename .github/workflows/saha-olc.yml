@@ -5,6 +5,7 @@ on:
       klasor: {default: "training/saha_ornek/hericium"}
       dallar: {default: "aday-E10c aday-E11b"}
       ulkeler: {default: "TR US"}
+      # Fotoğraflar depoya kalıcı konmaz: geçici dalda çalıştırılır, dal sonra silinir
 jobs:
   olc:
     runs-on: ubuntu-latest

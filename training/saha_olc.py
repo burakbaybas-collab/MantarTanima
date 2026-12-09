@@ -47,9 +47,52 @@ g /= g.sum()
 yaz("üç foto (geometrik ort.)", g)
 a = np.mean(ps, axis=0)
 yaz("üç foto (aritmetik ort.)", a)
+# Uygulamadaki Season.kt ile aynı mantık
+MEVSIM = {"erken ilkbahar": (2, 4), "sıcak mevsim": (5, 9), "ilkbahar": (3, 5), "yaz": (6, 8), "sonbahar": (9, 11), "kış": (12, 2)}
+season = {r[0]: r[rows[0].index("season")] for r in rows[1:]}
+
+
+def aylar(text):
+    t = text.replace("İ", "i").lower().replace("\u0307", "")
+    if not t.strip() or "yıl boyu" in t or "kültür" in t or "iç mekân" in t:
+        return None
+    core = t.split("(")[0].split(",")[0].split(";")[0].strip()
+    res = set()
+    for part in core.split(" ve "):
+        ends = [e.strip() for e in part.replace("-", "–").split("–") if e.strip()]
+        if not ends:
+            continue
+        def sinir(term, first):
+            ad = next((k for k in MEVSIM if term.startswith(k)), None)
+            if ad is None:
+                return None
+            x, y = MEVSIM[ad]
+            return y if "sonu" in term else x if "başı" in term else x if first else y
+        st, en = sinir(ends[0], True), sinir(ends[-1], False)
+        if st is None or en is None:
+            return None
+        m = st
+        while True:
+            res.add(m)
+            if m == en:
+                break
+            m = m % 12 + 1
+    return res or None
+
+
+def mevsim_w(l, ay):
+    ms = aylar(season.get(l, ""))
+    if ms is None:
+        return 1.0
+    w = 1.0 if ay in ms else 0.6 if ((ay + 10) % 12 + 1) in ms or (ay % 12 + 1) in ms else 0.3
+    return max(w, 0.7) if edib.get(l) in ("POISONOUS", "DEADLY") else w
+
+
+AY = int(os.environ.get("AY", "12"))
+sw = np.array([mevsim_w(l, AY) for l in labels])
 for c in ulkeler:
-    b = bolge[c]
+    b = bolge.get(c, {})
     w = np.array([max({"2": 1.0, "1": 0.4, "0": 0.08}.get(b.get(l, "2"), 1.0), 0.7 if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])
-    q = a * w
-    yaz(f"{c} ağırlıklı", q / q.sum())
-    print("   bölge değeri:", {l: b.get(l) for l in labels if l.startswith("hericium")})
+    for ad, q in ((f"{c} yalnız bölge", g * w), (f"{c} UYGULAMA (ay {AY}: mevsim × bölge)", g * w * sw)):
+        yaz(ad, q / q.sum())
+print("   mevsim ağırlığı:", {l: float(sw[i]) for i, l in enumerate(labels) if l.startswith("hericium")})
