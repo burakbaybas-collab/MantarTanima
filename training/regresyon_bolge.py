@@ -1,6 +1,6 @@
 """Bölge önceliğinin etkisini ölçer: uygulamadaki modeli örnek fotoğraflarla çalıştırır ve her ülke için,
 o ülkede "görülür" (bolge.tsv değeri 2) türlerin fotoğraflarında doğruluğu bölge ağırlığı OLMADAN ve İLE karşılaştırır.
-Uygulamadaki RegionPrior ile aynı ağırlıklar: 2 -> 1.0, 1 -> 0.6, 0 -> 0.3; zehirli/ölümcül türlerde alt sınır 0.7.
+Uygulamadaki RegionPrior ile aynı ağırlıklar: 2 -> 1.0, 1 -> 0.4, 0 -> 0.08; zehirli/ölümcül türlerde alt sınır 0.7.
 Kullanım: python training/regresyon_bolge.py TR DE US JP"""
 import collections, json, os, sys
 import numpy as np
@@ -79,7 +79,7 @@ bir = np.ones(len(labels))
 print(f"Model: {len(labels)} etiket, örnek fotoğrafı olan {len(P)} tür")
 print("TÜMÜ (bölgesiz):", json.dumps(olc(list(P), bir), ensure_ascii=False))
 # Ağırlık kümeleri (görülür, az, yok): uygulamadaki değer ilk sıradadır; diğerleri karşılaştırma içindir
-KUME = [(1.0, 0.6, 0.3), (1.0, 0.5, 0.15), (1.0, 0.4, 0.08), (1.0, 0.3, 0.03)]
+KUME = [(1.0, 0.4, 0.08), (1.0, 0.6, 0.3), (1.0, 0.5, 0.15), (1.0, 0.3, 0.03)]
 for c in sys.argv[1:]:
     b = bolge[c]
     yerel = [sp for sp in P if b.get(sp) == "2"]

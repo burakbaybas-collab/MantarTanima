@@ -68,8 +68,8 @@ object Region {
  */
 object RegionPrior {
     const val IN = 1.0f
-    const val NEAR = 0.6f
-    const val OUT = 0.3f
+    const val NEAR = 0.4f
+    const val OUT = 0.08f  // 2026-12-09 ölçümü: 0.3 ile TR üç foto %98,3; 0.08 ile %98,7 (regresyon_bolge.py)
     const val DANGEROUS_FLOOR = 0.7f
 
     private var loadedFor: String? = null
