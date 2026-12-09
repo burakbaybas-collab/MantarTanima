@@ -785,6 +785,38 @@ def main():
         kw["spores"] = (kw.get("spores", "").rstrip() + " Sporlar " + r["sporlar"] + " (MykoWeb, Kaliforniya örnekleri).").strip()
         onceki = kaynak.get(r["id"], "")
         kaynak[r["id"]] = (onceki + ", " if onceki else "") + "MykoWeb – California Fungi (Wood & Stevens)"
+    # Wikipedia Mycomorphbox: kalıp kartlarda lamel bağlanışı, halka/volva ve spor izi rengi (yapısal değerler; metin alınmaz)
+    LAMEL = {"adnate": "sapa bitişik", "adnexed": "sapa dar bitişik", "decurrent": "sapa inen", "subdecurrent": "sapa hafif inen",
+             "emarginate": "çentikli", "sinuate": "çentikli (girintili)", "free": "serbest", "seceding": "saptan ayrılan"}
+    SAP = {"bare": "Halka ve volva yok.", "ring": "Sapta halka var; volva yok.", "volva": "Tabanda volva var; halka yok.",
+           "ring and volva": "Sapta halka, tabanda volva var.", "cortina": "Gençken örümcek ağı gibi örtü (kortina) bulunur."}
+    RENK = {"white": "beyaz", "cream": "krem", "buff": "devetüyü", "yellow": "sarı", "yellow-orange": "sarı-turuncu", "yellow-brown": "sarı-kahve",
+            "ochre": "okra", "tan": "açık kahve", "brown": "kahve", "reddish-brown": "kızıl kahve", "pinkish-brown": "pembemsi kahve",
+            "pink": "pembe", "salmon": "somon", "olive": "zeytin", "olive-brown": "zeytin kahvesi", "green": "yeşil", "purple": "mor",
+            "purple-brown": "mor-kahve", "purple-black": "mor-siyah", "blackish-brown": "siyahımsı kahve", "black": "siyah"}
+    n_morf = 0
+    for r in csv.DictReader(open(os.path.join(ROOT, "training/kaynak/mycomorphbox.tsv"), encoding="utf-8"), delimiter="\t"):
+        kw = K.get(r["id"])
+        if kw is None or kw.get("_durum") != "kalip":
+            continue
+        ek = []
+        lam = [LAMEL[x] for x in r["whichGills"].split("/") if x in LAMEL]
+        if lam and "gills" in r["hymeniumType"]:
+            ek.append(("gills", "Lamel bağlanışı: " + " veya ".join(lam) + "."))
+        sap = [SAP[x] for x in r["stipeCharacter"].split("/") if x in SAP]
+        if len(sap) == 1:
+            ek.append(("ring", sap[0]))
+        rk = [RENK[x] for x in r["sporePrintColor"].split("/") if x in RENK]
+        if rk and "Spor izi" not in kw.get("spores", ""):
+            ek.append(("spores", "Spor izi: " + " ile ".join(rk) + " arası." if len(rk) > 1 else "Spor izi: " + rk[0] + "."))
+        if not ek:
+            continue
+        for alan, metin in ek:
+            kw[alan] = (kw.get(alan, "").rstrip() + " " + metin).strip()
+        onceki = kaynak.get(r["id"], "")
+        kaynak[r["id"]] = (onceki + ", " if onceki else "") + "Wikipedia (Mycomorphbox, CC BY-SA 4.0)"
+        n_morf += 1
+    print("Mycomorphbox eklenen kalıp kart:", n_morf)
     import mikoloji_otomatik
     n_ozet = mikoloji_otomatik.ekle(K)
     out = os.path.join(ROOT, "app/src/main/assets/mikoloji.tsv")

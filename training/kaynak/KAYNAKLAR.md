@@ -27,6 +27,10 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
 - Web (indirme: `.github/workflows/kaynak-indir.yml`, robots.txt'e uyarak): **PNW Key Council** (svims.ca/council), **MykoWeb** Kaliforniya anahtarları
   (Thiers bolet anahtarı dahil), **MycoKey** cins tanımları. mycodb.fr robots.txt ile kapalı olduğundan kullanılmaz.
 
+- **Mycomorphbox** – İngilizce Wikipedia tür sayfalarındaki yapısal özellik kutusu (himenyum tipi, şapka biçimi, lamel bağlanışı, halka/volva,
+  spor izi rengi, yaşam biçimi, yenebilirlik); 887 türde var (`training/kaynak/mycomorphbox.tsv`, `mycomorphbox_getir.py`). İçerik CC BY-SA 4.0:
+  yalnızca yapısal değerler kullanılır ve kartta kaynak gösterilir. Yenebilirlik değeri KARAR için kullanılmaz, yalnızca çelişki denetimi için.
+
 ### Türkiye kayıtları
 - **Sesli2005** – Sesli, E. & Denchev, C.M. 2005, *Checklists of the myxomycetes and macromycetes in Turkey*, Mycologia Balcanica 2: 119–160.
   1915–2005 arası 294 yayından 1.778 tür (177 miksomiset, 1.601 makromantar) ve eş anlamlılar dizini. Uygulamadaki 800 türle eşleşti
