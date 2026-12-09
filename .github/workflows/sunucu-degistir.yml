@@ -1,0 +1,16 @@
+name: Eğitim sunucusunu değiştir (yavaş sunucu)
+# Çalışan runpod-pc işine "gpuyok" işareti bırakır: iş 2 dk içinde sunucuyu kapatıp başka sunucu açar.
+on:
+  workflow_dispatch:
+    inputs:
+      etiket: {description: "Eğitim işinin sürüm etiketi (runpod-pc-<run id>)", required: true}
+permissions:
+  contents: write
+jobs:
+  isaret:
+    runs-on: ubuntu-latest
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          echo "elle: sunucu yavaş, başka sunucu istendi" > gpuyok.txt
+          gh release upload "${{ inputs.etiket }}" gpuyok.txt -R "$GITHUB_REPOSITORY" --clobber
