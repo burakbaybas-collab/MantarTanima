@@ -1,0 +1,18 @@
+name: Bölge ağırlığı ölçümü (aday dalın modeli)
+on:
+  workflow_dispatch:
+    inputs:
+      dal: {default: "aday-E11b"}
+      ulkeler: {default: "TR US JP"}
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch --depth=1 origin ${{ inputs.dal }}
+          for f in model.tflite labels.txt temperature.txt; do git show FETCH_HEAD:app/src/main/assets/$f > app/src/main/assets/$f; done
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q ai-edge-litert pillow numpy && python training/regresyon_bolge.py ${{ inputs.ulkeler }}

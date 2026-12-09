@@ -78,9 +78,17 @@ def olc(turler, w):
 bir = np.ones(len(labels))
 print(f"Model: {len(labels)} etiket, örnek fotoğrafı olan {len(P)} tür")
 print("TÜMÜ (bölgesiz):", json.dumps(olc(list(P), bir), ensure_ascii=False))
+# Ağırlık kümeleri (görülür, az, yok): uygulamadaki değer ilk sıradadır; diğerleri karşılaştırma içindir
+KUME = [(1.0, 0.6, 0.3), (1.0, 0.5, 0.15), (1.0, 0.4, 0.08), (1.0, 0.3, 0.03)]
 for c in sys.argv[1:]:
     b = bolge[c]
-    w = np.array([max({"2": 1.0, "1": 0.6, "0": 0.3}.get(b.get(l, "2"), 1.0), 0.7 if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])
     yerel = [sp for sp in P if b.get(sp) == "2"]
     print(f"{c} yerel türler, bölgesiz:", json.dumps(olc(yerel, bir), ensure_ascii=False))
-    print(f"{c} yerel türler, bölge ağırlıklı:", json.dumps(olc(yerel, w), ensure_ascii=False))
+    for g, az, yok in KUME:
+        for taban in (0.7, 0.5):
+            w = np.array([max({"2": g, "1": az, "0": yok}.get(b.get(l, "2"), 1.0), taban if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])
+            print(f"{c} ağırlık {g}/{az}/{yok} zehirli tabanı {taban}:", json.dumps(olc(yerel, w), ensure_ascii=False))
+    if "hericium_coralloides" in P:
+        for g, az, yok in KUME:
+            w = np.array([max({"2": g, "1": az, "0": yok}.get(b.get(l, "2"), 1.0), 0.7 if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])
+            print(f"  {c} Hericium coralloides {g}/{az}/{yok}:", json.dumps(olc(["hericium_coralloides"], w), ensure_ascii=False))
