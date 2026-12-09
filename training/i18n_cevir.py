@@ -151,8 +151,9 @@ def translate(a):
 def assemble(a):
     sp_src, dt_src, dh, _ = source(a.hedef)
     out = {}
-    for p in glob.glob(f"ceviri_{a.hedef}_*.json") + glob.glob(f"**/ceviri_{a.hedef}_*.json", recursive=True):
-        out.update(json.load(open(p)))
+    if not a.ingilizce:  # --ingilizce: makine çevirisi kullanılmaz, metinler İngilizce kalır (yalnız sözlük ve "X species" kalıbı çevrilir)
+        for p in glob.glob(f"ceviri_{a.hedef}_*.json") + glob.glob(f"**/ceviri_{a.hedef}_*.json", recursive=True):
+            out.update(json.load(open(p)))
     print(len(out), "çeviri")
 
     li = LANGS.index(a.hedef) if a.hedef in LANGS else -1
@@ -186,5 +187,6 @@ if __name__ == "__main__":
     ap.add_argument("--birlestir", action="store_true")
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
+    ap.add_argument("--ingilizce", action="store_true")
     a = ap.parse_args()
     assemble(a) if a.birlestir else translate(a)
