@@ -56,7 +56,7 @@ jobs:
           print(json.dumps({"name": "fungilens-" + os.environ["GITHUB_RUN_ID"],
             "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404", "cloud": sys.argv[2],
             "gpu": {"id": sys.argv[1], "count": int(sys.argv[3]), "minRamPerGpu": 32, "minVcpuCountPerGpu": 16, "minCudaVersion": "12.8"},
-            "disk": 220, "entrypoint": ["bash", "-c"], "cmd": [os.environ["START_CMD"]],
+            "disk": 300, "entrypoint": ["bash", "-c"], "cmd": [os.environ["START_CMD"]],
             "env": {k: os.environ[k] for k in ("RUN_TAG", "GH_TOKEN", "RP_KEY", "DEADLINE", "DENEME", "ISLEM")} | {"REPO": os.environ["GITHUB_REPOSITORY"]}}))
           PY
           }
