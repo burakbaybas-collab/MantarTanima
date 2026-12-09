@@ -15,6 +15,17 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
    ve 5 puan düşüren 18 tür + 3 grup. DGfM ile aynı öncelikte kullanılır. Karşılaştırma (2026-12-09): listedeki 34 türün 30.u uygulamada var, 29.u zehirli/ölümcül;
    tek fark Caloboletus radicans (bizde yenmez). Uygulamada olmayanlar: Inocybe fibrosa, Tricholoma filamentosum,
    Imperator torosus, Paralepistopsis amoenolens.
+   **Madrid-RD30/2009** – Comunidad de Madrid, *Setas no comercializables* (Real Decreto 30/2009'a göre satılamayan 88 tür/cins).
+   Karşılaştırma (2026-12-09): uygulamada olan türlerin hiçbiri bizde yenir değil; 7'si bizde "yenmez" (Clitocybe nebularis, Conocybe apala,
+   Pholiota squarrosa, Stropharia cyanea, Coprinopsis romagnesiana, Hypholoma lateritium, Protostropharia semiglobata). Liste "satılamaz"
+   listesidir, hepsi zehirli demek değildir. Uygulamada olmayan zehirliler: Paralepistopsis amoenolens ve P. acromelalga, Chlorophyllum
+   venenatum, Tricholoma filamentosum ve T. josserandii, Amanita porrinensis, Rubroboletus pulchrotinctus, Entoloma niphoides.
+   **NAMA2018-2020** – Beug, M.W. 2021, *Summary of the Poisoning Reports in the NAMA Mushroom Poisoning Case Registry: 2018 through 2020*,
+   McIlvainea 30. Vaka kayıtlarıdır (tek vaka = tek kişinin tepkisi olabilir): yenir türlerde bile çiğ/az pişmiş/alkolle/bozulmuş tüketimde
+   şikâyet bildirilmiştir. Etiket değiştirmek için değil, kartlardaki "iyi pişirin / alkolle almayın / tazeyken tüketin" uyarıları için kullanılır.
+   **ÇinCDC2024** – Li vd. 2025, *Mushroom Poisoning Outbreaks — China, 2024*, China CDC Weekly 7(19): 645–649. Doğu Asya zehirli türleri;
+   adı geçen 22 türün 5'i uygulamada var ve hepsi zehirli/ölümcül. Asya genişletmesi için aday: Amanita exitialis, A. subpallidorosea,
+   A. molliuscula, Galerina sulciceps, Russula subnigricans, Amanita oberwinklerana, A. pseudoporphyria.
 2. **BfR2005** – Liebenow, Hahn & Michalak, *Risiko Pilze – Einschätzung und Hinweise*, BfR. Sendromlar, gecikme süreleri, ilk yardım.
 3. **Graeme2014** – Graeme, K.A. 2014, *Mycetism: a review of the recent literature*, J. Med. Toxicol. Yeni sendromlar (Proxima/A. smithiana, eritromelalji, Trogia, R. subnigricans).
 4. **Liu2021** – Liu vd., *Reviewing the World's Edible Mushroom Species* (Ek 1, küresel liste). YALNIZCA uyarı için: "P/U" sonucu yenir türü düşürmeye
@@ -39,6 +50,11 @@ Hiçbir kaynakta geçmeyen türler: `training/kaynak/kaynaksiz_turler.tsv`.
 - **FungalTraits** – Põlme vd. 2020, *FungalTraits: a user-friendly traits database of fungi and fungus-like stramenopiles*, Fungal Diversity
   105: 1–16 (doi:10.1007/s13225-020-00466-2). Cins düzeyinde yaşam biçimi, çürüklük tipi, meyve gövdesi ve himenyum tipi; uygulamadaki 686 cinsin
   631'i bulundu (`training/kaynak/fungaltraits_cins.tsv`). Cins düzeyi bilgidir: kartta "cins düzeyinde" diye belirtilir; tür düzeyi kaynak varsa o geçerlidir.
+
+- **Cins monografileri ve anahtarlar** (zor cinslerde tür ayrımı ve ölçüler için): hebeloma.org (135 güncel Hebeloma türü, tür tanımları ve
+  dağılım); Funga Nordica *Russula* anahtarı (Knudsen, Ruotsalainen & Vauras 2008: spor izi renk kodları, tat, koku, kimyasal tepkiler);
+  De Lange vd. 2023, *Russula subgenus Compactae in Europe revised*, Persoonia 51: 152–193 (R. nigricans grubu: yeni türler ve eş anlamlılar);
+  Russulales News (muse.it: Lactarius sect. Deliciosi ve K. Amerika Russula anahtarları).
 
 ### Türkiye kayıtları
 - **Sesli2005** – Sesli, E. & Denchev, C.M. 2005, *Checklists of the myxomycetes and macromycetes in Turkey*, Mycologia Balcanica 2: 119–160.
