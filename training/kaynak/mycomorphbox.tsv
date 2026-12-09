@@ -1,0 +1,888 @@
+id	sayfa	hymeniumType	capShape	whichGills	stipeCharacter	sporePrintColor	ecologicalType	howEdible
+abortiporus_biennis	Abortiporus biennis	pores	flat/depressed	decurrent	bare/na	white	saprotrophic	unknown
+agaricus_arvensis	Agaricus arvensis	gills	convex	free	ring	brown/blackish-brown	saprotrophic	choice
+agaricus_augustus	Agaricus augustus	gills	convex	free	ring	brown	saprotrophic	choice
+agaricus_bernardii	Agaricus bernardii	gills	convex/flat	free	ring	brown	saprotrophic	choice
+agaricus_bisporus	Agaricus bisporus	gills	convex	free	ring	brown	saprotrophic	choice
+agaricus_bitorquis	Agaricus bitorquis	gills	convex/flat	free	ring	brown	saprotrophic	choice
+agaricus_campestris	Agaricus campestris	gills	convex	free	ring	brown	saprotrophic	choice
+agaricus_crocodilinus	Agaricus crocodilinus	gills	convex	free	ring	brown		edible
+agaricus_deardorffensis	Agaricus deardorffensis	gills	convex/flat	free	ring	brown		poisonous
+agaricus_deserticola	Agaricus deserticola	gills	convex	free	bare	purple-black	saprotrophic	unknown
+agaricus_diminutivus	Agaricus diminutivus	gills	ovate/flat	free	ring/bare	brown		caution
+agaricus_dulcidulus	Agaricus dulcidulus	gills	convex/flat	free	ring	brown	saprotrophic	edible
+agaricus_impudicus	Agaricus impudicus	gills	convex	free	ring	brown	saprotrophic	unpalatable
+agaricus_litoralis	Agaricus litoralis	gills	convex/umbilicate		ring	brown	saprotrophic	
+agaricus_moelleri	Agaricus moelleri	gills	flat	free	ring	brown	saprotrophic	poisonous
+agaricus_semotus	Agaricus semotus	gills	convex/flat	free	ring	brown	saprotrophic	caution
+agaricus_sylvaticus	Agaricus silvaticus	gills	flat	na	ring	brown	saprotrophic	choice
+agaricus_sylvicola	Agaricus silvicola	gills	convex/flat	free	ring	brown	saprotrophic	edible/allergenic
+agaricus_xanthodermus	Agaricus xanthodermus	gills	convex	free	ring	brown	saprotrophic	poisonous
+agrocybe_pediades	Agrocybe pediades	gills	convex	adnate/adnexed	bare	brown	saprotrophic	edible/caution
+agrocybe_praecox	Agrocybe praecox	gills	convex	adnexed	ring	brown	saprotrophic	not recommended
+albatrellus_ovinus	Albatrellus ovinus	pores	convex/flat	decurrent	bare	white	mycorrhizal	edible
+albatrellus_subrubescens	Albatrellus subrubescens	pores	convex/flat	decurrent	bare	white	mycorrhizal	poisonous
+aleuria_aurantia	Aleuria aurantia	smooth	no	no	na	white	saprotrophic	edible
+aleurodiscus_oakesii	Aleurodiscus oakesii	smooth	depressed	no	na	cream	saprotrophic	inedible
+alloclavaria_purpurea	Alloclavaria purpurea	smooth	no	no	bare	white	saprotrophic	edible
+amanita_amerivirosa	Amanita amerivirosa	gills	convex/flat	free	ring and volva	white	mycorrhizal	deadly
+amanita_aprica	Amanita aprica	gills	flat/convex	free	ring and volva	white	mycorrhizal	poisonous
+amanita_basii	Amanita basii	gills	umbonate	free	volva	white	mycorrhizal	choice/caution
+amanita_bisporigera	Amanita bisporigera	gills	convex/flat	free	ring and volva	white	mycorrhizal	deadly
+amanita_brunnescens	Amanita brunnescens	gills	convex	free	ring and volva	white	mycorrhizal	unknown
+amanita_caesarea	Amanita caesarea	gills	convex	free	ring and volva	white	mycorrhizal	choice/caution
+amanita_ceciliae	Amanita ceciliae	gills	convex/flat	free	volva	white	mycorrhizal	edible/caution
+amanita_citrina	Amanita citrina	gills	flat	free	ring and volva	white	mycorrhizal	poisonous/psychoactive
+amanita_cokeri	Amanita cokeri	gills	convex	free	ring and volva	white	mycorrhizal	poisonous
+amanita_constricta	Amanita constricta	gills	convex/flat	adnexed	volva	white	mycorrhizal	not recommended
+amanita_crenulata	Amanita crenulata	gills	flat	adnate	ring	white	mycorrhizal	poisonous/psychoactive
+amanita_crocea	Amanita crocea	gills	flat/convex	free	volva	white	mycorrhizal	edible/caution
+amanita_daucipes	Amanita daucipes	gills	convex/flat	free	ring and volva	white	mycorrhizal	unknown
+amanita_echinocephala	Amanita echinocephala	gills	convex/flat	free	ring	white	mycorrhizal	caution
+amanita_eliae	Amanita eliae	gills	na	free	ring and volva	white	mycorrhizal	inedible
+amanita_elongata	Amanita elongata	gills	convex/flat	free	ring and volva	white	mycorrhizal	unknown
+amanita_excelsa	Amanita excelsa	gills	convex/flat	adnexed	ring and volva	white	mycorrhizal	inedible
+amanita_farinosa	Amanita farinosa	gills	flat/convex	free	bare	white	mycorrhizal	poisonous
+amanita_flavella	Amanita flavella	gills	convex/flat	free	ring and volva	white	mycorrhizal	unknown
+amanita_flavoconia	Amanita flavoconia	gills	flat	free	ring and volva	white	mycorrhizal	unknown
+amanita_franchetii	Amanita franchetii	gills	flat/convex	free	ring and volva	white	mycorrhizal	inedible
+amanita_fulva	Amanita fulva	gills	umbonate	free	volva	white	mycorrhizal	edible/caution
+amanita_gemmata	Amanita gemmata	gills	convex/flat	adnate/adnexed	ring	white	mycorrhizal	poisonous/psychoactive
+amanita_magniverrucata	Amanita magniverrucata	gills	convex/flat	free/adnate	ring and volva	white	mycorrhizal	unknown/poisonous
+amanita_muscaria	Amanita muscaria	gills	convex/flat	free	ring and volva	white	mycorrhizal	poisonous/psychoactive
+amanita_nehuta	Amanita nehuta	gills	flat/convex	free	volva	white	mycorrhizal	unknown
+amanita_nivalis	Amanita nivalis	gills	ovate/umbonate	free	volva	white	mycorrhizal	
+amanita_nothofagi	Amanita nothofagi	gills	flat/convex	free	ring and volva	white	mycorrhizal	unknown
+amanita_ovoidea	Amanita ovoidea	gills	convex/flat	free	ring and volva	white/cream	mycorrhizal	caution
+amanita_pachycolea	Amanita pachycolea	gills	campanulate	free/adnate	volva	white	mycorrhizal	caution
+amanita_pantherina	Amanita pantherina	gills	flat	free	ring and volva	white	mycorrhizal	poisonous/psychoactive
+amanita_pantherinoides	Amanita pantherinoides	gills	convex/flat	adnexed	ring and volva	white	mycorrhizal	poisonous/psychoactive
+amanita_phalloides	Amanita phalloides	gills	convex/flat	free	ring and volva	white	mycorrhizal	deadly
+amanita_polypyramis	Amanita polypyramis	gills	convex/flat	free	ring and volva	white	mycorrhizal	unknown
+amanita_porphyria	Amanita porphyria	gills	convex	free	ring and volva	white	mycorrhizal	inedible
+amanita_proxima	Amanita proxima	gills	flat/convex	free	ring and volva	white	mycorrhizal	poisonous
+amanita_pyramidifera	Amanita pyramidifera	gills	convex	free	bare	white	mycorrhizal	inedible
+amanita_regalis	Amanita regalis	gills	convex/flat	free	ring and volva	white	mycorrhizal	poisonous/psychoactive
+amanita_roseotincta	Amanita roseotincta	gills	convex	free	ring and volva	white	mycorrhizal	unknown
+amanita_smithiana	Amanita smithiana	gills	flat/convex	free	ring and volva	white	mycorrhizal	poisonous
+amanita_strobiliformis	Amanita strobiliformis	gills	flat	free		white	mycorrhizal	caution
+amanita_vaginata	Amanita vaginata	gills	umbonate/ovate	free	volva	white	mycorrhizal	edible/caution
+amanita_verna	Amanita verna	gills	convex/flat	free	ring and volva	white	mycorrhizal	deadly
+amanita_virosa	Amanita virosa	gills	convex/flat	free	ring and volva	white	mycorrhizal	deadly
+amanita_vittadinii	Saproamanita vittadinii	gills	convex	free	volva	white	saprotrophic	caution
+amanita_xylinivolva	Amanita xylinivolva	gills	convex	free/adnate	volva	white	mycorrhizal	poisonous/deadly
+ampulloclitocybe_clavipes	Ampulloclitocybe clavipes	gills	convex/depressed	decurrent	bare	white	saprotrophic/mycorrhizal	edible/caution
+armillaria_gallica	Armillaria gallica	gills	convex	adnate	ring	white	saprotrophic/parasitic	edible
+armillaria_lutea	Armillaria gallica	gills	convex	adnate	ring	white	saprotrophic/parasitic	edible
+armillaria_mellea	Armillaria mellea	gills	convex/flat	adnate/subdecurrent	ring	white	parasitic	edible/allergenic
+armillaria_ostoyae	Armillaria ostoyae	gills	campanulate/convex	decurrent	ring	white	parasitic	choice
+armillaria_sinapina	Armillaria sinapina	gills	convex/flat	adnate/decurrent	ring	white	parasitic/saprotrophic	edible/caution
+arrhenia_spathulata	Arrhenia spathulata	ridges	infundibuliform	decurrent	bare/na	white	saprotrophic	inedible
+artomyces_pyxidatus	Artomyces pyxidatus	smooth	no	no	na	white	saprotrophic	edible
+asterophora_lycoperdoides	Asterophora lycoperdoides	gills	convex	no	bare	white	parasitic	inedible
+astraeus_hygrometricus	Astraeus hygrometricus	gleba	no	na	na	brown	mycorrhizal	inedible
+astraeus_pteridis	Astraeus pteridis	gleba	no	na	na	brown	mycorrhizal	inedible
+atheniella_adonis	Atheniella adonis	gills	conical	adnate	bare	white	saprotrophic	inedible
+atheniella_flavoalba	Atheniella flavoalba	gills	conical	adnate	bare	white	saprotrophic	inedible
+aurantiporus_fissilis	Aurantiporus fissilis	pores	no	decurrent	na	white	parasitic/saprotrophic	inedible
+aureoboletus_flaviporus	Aureoboletus flaviporus	pores	convex	adnate	bare	olive-brown	mycorrhizal	edible
+aureoboletus_russellii	Aureoboletus russellii	pores	convex	adnate	bare	olive	mycorrhizal	edible
+auricularia_auricula_judae	Auricularia auricula-judae	smooth	no	na	na	white	saprotrophic/parasitic	edible
+auriscalpium_vulgare	Auriscalpium vulgare	teeth	offset	adnexed	bare	white	saprotrophic	inedible
+austrocortinarius_australiensis	Austrocortinarius australiensis	gills	convex	adnate	cortina	brown	mycorrhizal	unknown
+baeospora_myosura	Baeospora myosura	gills	convex	adnexed	bare	white/cream	saprotrophic	unknown
+baeospora_myriadophylla	Baeospora myriadophylla	gills	convex	adnate/emarginate	bare	white	saprotrophic	unknown/inedible
+baorangia_bicolor	Baorangia bicolor	pores	convex	adnate	bare	olive	mycorrhizal	edible/caution
+battarrea_phalloides	Battarrea phalloides	gleba	conical	na	volva	ochre	saprotrophic	inedible
+bjerkandera_adusta	Bjerkandera adusta	pores	no	no	na	white	saprotrophic	inedible
+bolbitius_titubans	Bolbitius titubans	gills	ovate/flat	adnate/free	bare	brown	saprotrophic	unpalatable
+boletellus_ananas	Boletellus ananas	pores	convex	adnate	bare	brown	mycorrhizal	edible/caution
+boletus_aereus	Boletus aereus	pores	convex	adnate	bare	olive-brown	mycorrhizal	choice
+boletus_auripes	Boletus auripes	pores	convex	adnate	bare	olive-brown	mycorrhizal	edible
+boletus_barrowsii	Boletus barrowsii	pores	convex	adnate	bare	olive	mycorrhizal	choice
+boletus_chippewaensis	Boletus edulis	pores	convex	adnate	bare	brown	mycorrhizal	choice
+boletus_edulis	Boletus edulis	pores	convex	adnate	bare	brown	mycorrhizal	choice
+boletus_fibrillosus	Boletus fibrillosus	pores	convex	adnexed	bare	olive-brown	mycorrhizal	edible
+boletus_pinophilus	Boletus pinophilus	pores	convex	adnexed	bare	olive-brown	mycorrhizal	choice
+boletus_regineus	Boletus regineus	pores	convex	adnate	bare	olive	mycorrhizal	choice
+boletus_reticulatus	Boletus reticulatus	pores	convex	adnate	bare	olive	mycorrhizal	choice
+boletus_rex-veris	Boletus rex-veris	pores	convex	adnexed	bare	olive-brown	mycorrhizal	choice
+boletus_rubriceps	Boletus rubriceps	pores	convex	adnate	bare	olive-brown	mycorrhizal	choice
+boletus_subluridellus	Boletus subluridellus	pores	convex	adnate	bare	olive-brown	mycorrhizal	unknown
+bovista_aestivalis	Bovista aestivalis	gleba	no	na	na	yellow-brown	saprotrophic	edible
+bovista_nigrescens	Bovista nigrescens	gleba	no	no	na	brown	saprotrophic	edible
+bovista_plumbea	Bovista plumbea	gleba	no	na	na	brown	saprotrophic	edible/inedible
+britzelmayria_multipedata	Britzelmayria multipedata	gills	conical/convex	adnate/adnexed	bare	purple-brown	saprotrophic	unknown
+bulgaria_inquinans	Bulgaria inquinans	na	depressed	na	na	blackish-brown	saprotrophic	inedible
+butyriboletus_appendiculatus	Butyriboletus appendiculatus	pores	convex	adnate	bare	olive-brown	mycorrhizal	choice
+butyriboletus_regius	Butyriboletus regius	pores	convex	adnexed	bare	olive-brown	mycorrhizal	choice
+callistosporium_luteoolivaceum	Callistosporium luteo-olivaceum	gills	convex	adnate/adnexed	bare	white	saprotrophic	unknown
+callistosporium_purpureomarginatum	Callistosporium purpureomarginatum	gills	convex/flat	adnate	bare	white	saprotrophic	unknown
+caloboletus_calopus	Caloboletus calopus	pores	convex	adnate	bare	olive-brown	mycorrhizal	poisonous
+caloboletus_conifericola	Caloboletus conifericola	pores	convex		bare	olive-brown	mycorrhizal	inedible
+caloboletus_radicans	Caloboletus radicans	pores	convex	adnexed	bare	olive-brown	mycorrhizal	poisonous
+caloboletus_rubripes	Caloboletus rubripes	pores	convex	adnate	bare	olive-brown	mycorrhizal	inedible
+calocera_cornea	Calocera cornea	smooth	no	no	bare	white	saprotrophic	inedible
+calocera_viscosa	Calocera viscosa	smooth	no	no	bare	white	saprotrophic	
+calocybe_carnea	Calocybe carnea	gills	convex/flat	adnexed/sinuate/free	bare	white	saprotrophic	not recommended
+calocybe_gambosa	Calocybe gambosa	gills	convex	sinuate	bare	white	mycorrhizal/saprotrophic	choice
+calostoma_cinnabarinum	Calostoma cinnabarinum	gleba	na	na	bare	yellow/buff	mycorrhizal	inedible
+calvatia_booniana	Calvatia booniana	gleba	no	no	na	white/brown	saprotrophic	choice/inedible
+calvatia_craniiformis	Calvatia craniiformis	gleba	no	na	na	yellow-brown/olive-brown	saprotrophic/mycorrhizal	edible/inedible
+calvatia_cyathiformis	Calvatia cyathiformis	gleba	no	na	na	purple/purple-brown	saprotrophic	edible/inedible
+calvatia_gigantea	Calvatia gigantea	gleba	no	na	na	brown	saprotrophic	choice/inedible
+calvatia_sculpta	Calvatia sculpta	gleba	no	na	na	brown	mycorrhizal	edible/inedible
+cantharellula_umbonata	Cantharellula umbonata	gills	umbonate	decurrent	bare	white	saprotrophic	caution
+cantharellus_appalachiensis	Cantharellus appalachiensis	ridges	infundibuliform	decurrent	bare	buff	mycorrhizal	choice
+cantharellus_californicus	Cantharellus californicus	ridges	infundibuliform	decurrent	bare	yellow	mycorrhizal	choice
+cantharellus_cascadensis	Cantharellus cascadensis	ridges	infundibuliform	decurrent	bare	white	mycorrhizal	choice
+cantharellus_cibarius	Cantharellus cibarius	ridges	infundibuliform	decurrent	bare	yellow/cream	mycorrhizal	choice
+cantharellus_cinnabarinus	Cantharellus cinnabarinus	ridges	infundibuliform	decurrent	bare	white/pink	mycorrhizal	edible
+cantharellus_enelensis	Cantharellus enelensis	ridges	infundibuliform	decurrent	bare	yellow-orange	mycorrhizal	edible
+cantharellus_formosus	Cantharellus formosus	ridges	infundibuliform	decurrent	bare	yellow/white	mycorrhizal	choice
+cantharellus_lateritius	Cantharellus lateritius	ridges	infundibuliform	decurrent	bare	cream/salmon	mycorrhizal	choice
+cantharellus_minor	Cantharellus minor	ridges	convex	decurrent	bare	yellow	mycorrhizal	edible
+cantharellus_pallens	Cantharellus pallens	gills	infundibuliform	seceding	bare	cream	mycorrhizal	choice
+cantharellus_roseocanus	Cantharellus roseocanus	ridges	convex/flat	decurrent	bare		mycorrhizal	choice
+cantharellus_subalbidus	Cantharellus subalbidus	ridges	infundibuliform	decurrent	bare	white	mycorrhizal	choice
+catathelasma_ventricosum	Catathelasma ventricosum	gills	convex/flat	decurrent	ring	white	mycorrhizal	edible
+cerioporus_leptocephalus	Cerioporus leptocephalus	pores	flat	decurrent	bare	white	saprotrophic	inedible
+cerioporus_squamosus	Cerioporus squamosus	pores	depressed/offset	decurrent	bare	white	saprotrophic/parasitic	edible/inedible
+cerrena_unicolor	Cerrena unicolor	pores	offset	na	na	white	saprotrophic/parasitic	inedible
+chalciporus_piperatus	Chalciporus piperatus	pores	convex	adnate	bare	brown	parasitic	edible/inedible
+chlorociboria_aeruginascens	Chlorociboria aeruginascens	smooth	no	no	bare		saprotrophic	
+chlorophyllum_agaricoides	Chlorophyllum agaricoides	gleba	conical	na	bare	olive-brown	saprotrophic	edible/inedible
+chlorophyllum_brunneum	Chlorophyllum brunneum	gills	convex/flat	free	ring	white	saprotrophic	caution
+chlorophyllum_hortense	Chlorophyllum hortense	gills	convex/umbonate	free	ring	white	saprotrophic	unknown
+chlorophyllum_molybdites	Chlorophyllum molybdites	gills	flat	free	ring	green	saprotrophic	poisonous
+chlorophyllum_olivieri	Shaggy parasol	gills	umbonate/convex	free	ring	white	saprotrophic	choice/caution
+chlorophyllum_rhacodes	Chlorophyllum rhacodes	gills	umbonate/convex	free	ring	white	saprotrophic	caution/choice
+chondrostereum_purpureum	Chondrostereum purpureum	smooth	no	na	na	white	saprotrophic/parasitic	unknown
+chroogomphus_ochraceus	Chroogomphus ochraceus	gills	conical/flat	decurrent	bare	black	parasitic	edible
+chroogomphus_tomentosus	Chroogomphus tomentosus	gills	convex/flat	decurrent	bare	blackish-brown	parasitic	edible
+chroogomphus_vinicolor	Chroogomphus vinicolor	gills	convex/depressed	decurrent/adnate	bare/ring	black	mycorrhizal/parasitic	edible
+clathrus_archeri	Clathrus archeri	gleba			na	olive-brown	saprotrophic	not recommended
+clathrus_chrysomycelinus	Clathrus chrysomycelinus	gleba	no	no	na	olive-brown	saprotrophic	
+clathrus_columnatus	Clathrus columnatus	gleba	no	na	na	olive-brown	saprotrophic	caution/unknown
+clathrus_ruber	Clathrus ruber	gleba	no	na	volva	olive/olive-brown	saprotrophic	inedible
+clavaria_fragilis	Clavaria fragilis	smooth	no	no	bare	white	saprotrophic	edible
+clavaria_fumosa	Clavaria fumosa	smooth	no	no	bare	white	saprotrophic	edible/inedible
+clavariadelphus_ligula	Clavariadelphus ligula	smooth	no	no	bare	white	mycorrhizal	unknown
+clavariadelphus_pistillaris	Clavariadelphus pistillaris	smooth	no	na	bare	white	mycorrhizal	edible/unpalatable
+clavariadelphus_truncatus	Clavariadelphus truncatus	smooth	no	no	bare	ochre	mycorrhizal	edible/choice
+claviceps_purpurea	Claviceps purpurea	na	na	na	na	na	parasitic	deadly/psychoactive
+clavogaster_virescens	Clavogaster virescens	gleba	ovate/conical	na	bare	reddish-brown	saprotrophic	inedible
+clavulina_cinerea	Clavulina cinerea	smooth	no	no	bare	white	mycorrhizal	edible
+clavulina_cristata	Clavulina cristata	smooth	no		bare	white	saprotrophic/mycorrhizal	edible
+clavulinopsis_corniculata	Clavulinopsis corniculata	smooth	no	no	bare	white	saprotrophic	unknown
+clavulinopsis_laeticolor	Clavulinopsis laeticolor	smooth	no	no	bare	white	saprotrophic	unknown/inedible
+clitocybe_fragrans	Clitocybe fragrans	gills	flat	decurrent	bare	white	saprotrophic	not recommended
+clitocybe_glacialis	Clitocybe glacialis	gills	convex	adnate/adnexed	bare	white	saprotrophic	unknown
+clitocybe_nebularis	Clitocybe nebularis	gills	convex/flat	decurrent	bare	cream	saprotrophic	edible/not recommended
+clitocybe_odora	Collybia odora	gills	flat	decurrent	bare	white	mycorrhizal	edible/caution
+clitocybe_phyllophila	Collybia phyllophila	gills	flat/depressed	adnate/decurrent	bare	buff/pink	saprotrophic	poisonous
+clitopilus_hobsonii	Clitopilus hobsonii	gills	convex	na	na	white	saprotrophic	unknown
+clitopilus_prunulus	Clitopilus prunulus	gills	convex	decurrent	bare	pink	saprotrophic	choice/caution
+collybia_cirrhata	Collybia cirrhata	gills	convex/flat	adnate	bare	white	saprotrophic	poisonous
+collybia_cookei	Collybia cookei	gills	convex/flat	adnate	bare	white	saprotrophic	unknown
+collybia_tuberosa	Collybia tuberosa	gills	convex/flat	adnate	bare	white	saprotrophic	inedible
+collybiopsis_confluens	Collybiopsis confluens	gills	convex/flat	adnate/free	bare	yellow/white	saprotrophic	unknown/inedible
+collybiopsis_peronata	Collybiopsis peronata	gills	convex	free	bare	white	saprotrophic	caution
+conocybe_apala	Conocybe apala	gills	conical	adnexed/free	bare	brown/reddish-brown	saprotrophic	unknown
+conocybe_aurea	Conocybe aurea	gills	conical/campanulate	adnexed	bare	brown	saprotrophic	unknown
+conocybe_rugosa	Conocybe rugosa	gills	conical/flat	adnexed	ring	brown/reddish-brown	saprotrophic	deadly
+coprinellus_disseminatus	Coprinellus disseminatus	gills	convex	adnate	bare	black	saprotrophic	edible
+coprinellus_domesticus	Coprinellus domesticus	gills	ovate/campanulate	adnexed/free	bare/ring	black	saprotrophic	caution
+coprinellus_flocculosus	Coprinellus flocculosus	gills	ovate/campanulate	adnexed/free	volva/bare	black	saprotrophic	unknown
+coprinellus_micaceus	Coprinellus micaceus	gills	conical/campanulate	adnexed	bare	black	saprotrophic	edible
+coprinopsis_atramentaria	Coprinopsis atramentaria	gills	ovate	free	bare	blackish-brown	saprotrophic	edible/poisonous
+coprinopsis_cinerea	Coprinopsis cinerea	gills	conical	free	bare	black	saprotrophic	edible
+coprinopsis_lagopus	Coprinopsis lagopus	gills	ovate	free	bare	black	saprotrophic	unknown
+coprinopsis_nivea	Coprinopsis nivea	gills	campanulate	adnate	bare	black	saprotrophic	unknown
+coprinopsis_picacea	Coprinopsis picacea	gills	conical	free	bare	black	saprotrophic	poisonous
+coprinopsis_stercorea	Coprinopsis stercorea	gills	ovate/flat	adnexed	bare		saprotrophic	unknown
+coprinopsis_variegata	Coprinopsis variegata	gills	conical	free	ring	black	saprotrophic	allergenic
+coprinus_comatus	Coprinus comatus	gills	conical	free	ring	black	saprotrophic	choice
+cordyceps_militaris	Cordyceps militaris	smooth	no	no	bare		parasitic	edible/inedible
+cortinarius_alboviolaceus	Cortinarius alboviolaceus	gills	conical/umbonate	adnexed/adnate	cortina	brown	mycorrhizal	unknown
+cortinarius_anomalus	Cortinarius anomalus	gills	convex/flat	adnate/emarginate	bare		mycorrhizal	inedible
+cortinarius_armillatus	Cortinarius armillatus	gills	campanulate/convex	adnate/sinuate	cortina	brown	mycorrhizal	caution
+cortinarius_austrovenetus	Cortinarius austrovenetus	gills	convex	adnate	cortina	brown	mycorrhizal	unknown
+cortinarius_camphoratus	Cortinarius camphoratus	gills	convex	adnate/adnexed	cortina	reddish-brown	mycorrhizal	unknown
+cortinarius_canarius	Cortinarius canarius	gills	convex/umbonate	emarginate/decurrent	ring/cortina	yellow/brown	mycorrhizal	unknown
+cortinarius_caperatus	Cortinarius caperatus	gills	convex/umbonate	adnate	ring	ochre/brown	mycorrhizal	choice
+cortinarius_cinnamomeus	Cortinarius cinnamomeus	gills	convex	emarginate	bare		mycorrhizal	caution
+cortinarius_collinitus	Cortinarius collinitus	gills	convex/flat	adnexed	cortina	reddish-brown	mycorrhizal	inedible
+cortinarius_delibutus	Cortinarius delibutus	gills	convex	adnate	bare	reddish-brown	mycorrhizal	inedible
+cortinarius_elatior	Cortinarius elatior	gills	conical/umbonate	adnate	cortina	reddish-brown	mycorrhizal	unknown
+cortinarius_evernius	Cortinarius evernius	gills	campanulate/flat	adnate/sinuate	cortina	brown	mycorrhizal	unknown
+cortinarius_flexipes	Cortinarius flexipes	gills	umbonate	adnate	cortina	reddish-brown	mycorrhizal	inedible
+cortinarius_gentilis	Cortinarius gentilis	gills	convex	adnexed	cortina	reddish-brown	mycorrhizal	unknown/deadly
+cortinarius_glaucopus	Phlegmacium glaucopus	gills	convex	adnate/free	cortina	reddish-brown	mycorrhizal	inedible
+cortinarius_hemitrichus	Cortinarius hemitrichus	gills	convex	emarginate	bare		mycorrhizal	inedible
+cortinarius_infractus	Cortinarius infractus	gills	convex	adnate	bare	reddish-brown	mycorrhizal	inedible
+cortinarius_iodes	Cortinarius iodes	gills	convex	adnate	bare	purple	mycorrhizal	unknown
+cortinarius_laniger	Cortinarius laniger	gills	conical/flat	adnate/adnexed	cortina	reddish-brown	mycorrhizal	unknown
+cortinarius_lucorum	Cortinarius lucorum	gills	convex/flat	adnate	cortina	reddish-brown	mycorrhizal	unknown
+cortinarius_mucosus	Cortinarius mucosus	gills	conical	adnexed	cortina	ochre	mycorrhizal	inedible
+cortinarius_orellanus	Cortinarius orellanus	gills	flat	adnate	ring	reddish-brown	mycorrhizal	deadly
+cortinarius_rotundisporus	Cortinarius rotundisporus	gills	convex	adnate	bare	reddish-brown	mycorrhizal	unknown
+cortinarius_rubellus	Cortinarius rubellus	gills	conical/convex	adnate	bare	cream/yellow	mycorrhizal	deadly
+cortinarius_sanguineus	Cortinarius sanguineus	gills	convex	adnate	cortina	brown	mycorrhizal	unknown
+cortinarius_semisanguineus	Cortinarius semisanguineus	gills	campanulate/umbonate	adnate/sinuate	cortina	reddish-brown	mycorrhizal	unknown/not recommended
+cortinarius_traganus	Cortinarius traganus	gills	convex	adnate	bare		mycorrhizal	inedible
+cortinarius_trivialis	Cortinarius trivialis	gills	convex/flat	adnexed	cortina	reddish-brown	mycorrhizal	poisonous
+cortinarius_uliginosus	Cortinarius uliginosus	gills	conical/umbonate	adnate	cortina	reddish-brown	mycorrhizal	unknown
+cortinarius_violaceus	Cortinarius violaceus	gills	convex	adnate	bare	reddish-brown	mycorrhizal	caution
+craterellus_calicornucopioides	Craterellus calicornucopioides	ridges	infundibuliform	decurrent	bare	white	mycorrhizal	edible
+craterellus_cornucopioides	Craterellus cornucopioides	ridges	infundibuliform	decurrent	bare	cream/buff	mycorrhizal	choice
+craterellus_ignicolor	Craterellus ignicolor	ridges	infundibuliform	decurrent	bare	pink/yellow	mycorrhizal	edible
+craterellus_lutescens	Craterellus lutescens	ridges	infundibuliform	decurrent	bare	cream/salmon	mycorrhizal	edible
+craterellus_tubaeformis	Craterellus tubaeformis	ridges	infundibuliform	decurrent	bare	cream/salmon	mycorrhizal	choice
+crepidotus_applanatus	Crepidotus applanatus	gills	na	na	na	brown	parasitic	inedible
+crepidotus_cesatii	Crepidotus cesatii	gills	no	na	na	buff	saprotrophic	
+crepidotus_cinnabarinus	Crepidotus cinnabarinus	gills	convex	adnexed	na	buff	saprotrophic	inedible
+crepidotus_epibryus	Crepidotus epibryus	gills	convex	free	na	buff	saprotrophic	inedible
+crepidotus_mollis	Crepidotus mollis	gills	convex/flat	na	na	brown/yellow-brown	saprotrophic	unknown/inedible
+crepidotus_variabilis	Crepidotus variabilis	gills	convex	free	na	buff/pink	saprotrophic	unknown
+crinipellis_zonata	Crinipellis zonata	gills	convex/flat	free	bare	white	saprotrophic	unknown
+crucibulum_laeve	Crucibulum (fungus)	gleba	infundibuliform	na	na		saprotrophic	inedible
+cryptoporus_volvatus	Cryptoporus volvatus	pores	no	no	na	pink	saprotrophic/parasitic	too hard to eat
+cuphophyllus_pratensis	Cuphophyllus pratensis	gills	umbonate/depressed	decurrent	bare	white	mycorrhizal	choice/edible
+cuphophyllus_russocoriaceus	Cuphophyllus russocoriaceus	gills	convex/flat	decurrent	bare	white		unknown
+cuphophyllus_virgineus	Cuphophyllus virgineus	gills	convex/flat	decurrent	bare	white	debated-->	edible/caution
+cyanoboletus_pulverulentus	Cyanoboletus pulverulentus	pores	convex	adnate	bare	olive-brown	mycorrhizal	edible/caution
+cyathus_stercoreus	Cyathus stercoreus	gleba	no	no	na	blackish-brown/black	saprotrophic	inedible
+cyathus_striatus	Cyathus striatus	gleba	infundibuliform	na	na		saprotrophic	inedible
+cyclocybe_cylindracea	Cyclocybe aegerita	gills	convex/flat	adnate	ring	brown	saprotrophic	choice/caution
+cyclocybe_erebia	Cyclocybe erebia	gills	convex	decurrent/subdecurrent	ring	brown	saprotrophic	unknown
+cyclocybe_parasitica	Cyclocybe parasitica	gills	convex	adnate	ring	blackish-brown	parasitic	edible
+cyptotrama_asprata	Cyptotrama asprata	gills	convex	adnate/decurrent	ring/bare	white	saprotrophic	inedible
+cyptotrama_chrysopepla	Cyptotrama chrysopepla	gills	convex/flat		bare	white		unknown
+cystoderma_amianthinum	Cystoderma amianthinum	gills	convex/umbonate	adnexed	ring	white	saprotrophic	caution
+cystoderma_carcharias	Cystoderma carcharias	gills	convex/flat	adnate	ring	white	saprotrophic	inedible
+cystodermella_cinnabarina	Cystodermella cinnabarina	gills	convex/flat	emarginate/adnate	ring	white	saprotrophic	caution
+cystodermella_granulosa	Cystodermella granulosa	gills	convex/flat	adnexed	ring	white	saprotrophic	unknown
+cystolepiota_bucknallii	Cystolepiota bucknallii	gills	convex	free	bare	white	saprotrophic	inedible
+dacrymyces_chrysospermus	Dacrymyces chrysospermus	smooth				yellow	saprotrophic	edible
+daedaleopsis_confragosa	Daedaleopsis confragosa	pores	no	decurrent	na	white	parasitic	inedible
+daldinia_concentrica	Daldinia concentrica	gleba	no	na	na	black	saprotrophic	inedible
+deconica_coprophila	Deconica coprophila	gills	convex	adnate/decurrent	bare	purple-brown	saprotrophic	caution
+deconica_inquilina	Deconica inquilina	gills	convex/conical	adnate/sinuate	cortina	purple-brown	saprotrophic	unknown
+deconica_montana	Deconica montana	gills	convex	adnate	bare	purple-brown	saprotrophic	inedible
+desarmillaria_tabescens	Desarmillaria tabescens	gills	convex/flat	adnate/decurrent	bare	white	parasitic/saprotrophic	edible/caution
+disciotis_venosa	Disciotis venosa	smooth	infundibuliform	na	bare/na	cream/yellow	saprotrophic	edible/choice
+dissingia_leucomelaena	Dissingia leucomelaena	smooth	na	no	bare	white	saprotrophic	unknown
+echinoderma_asperum	Echinoderma asperum	gills	ovate/campanulate	free	ring	white	mycorrhizal	caution
+echinodontium_tinctorium	Echinodontium tinctorium	teeth	no	na	na	white	parasitic	inedible
+entocybe_nitida	Entocybe nitida	gills	conical/convex	adnexed	bare	salmon		unknown
+entoloma_abortivum	Entoloma abortivum	gills	depressed	adnexed	bare	pink	mycorrhizal/parasitic	edible/caution
+entoloma_bloxamii	Entoloma bloxamii	gills	convex	adnexed	bare	pink	saprotrophic	caution
+entoloma_ferruginans	Entoloma ferruginans	gills	convex	free/emarginate	bare	pink/salmon	saprotrophic	not recommended
+entoloma_formosum	Entoloma formosum	gills	convex/flat	adnexed	bare	salmon		unknown
+entoloma_hochstetteri	Entoloma hochstetteri	gills	convex	adnate	bare	pink	saprotrophic	unknown
+entoloma_medianox	Entoloma medianox	gills	umbonate/convex	adnexed/sinuate	bare	pink/salmon	unknown-->	caution/choice
+entoloma_murrayi	Entoloma murrayi	gills	conical	adnate	bare	salmon	saprotrophic	unknown
+entoloma_pleopodium	Entoloma pleopodium	gills	convex/flat	adnate/emarginate	bare	salmon	saprotrophic	unknown
+entoloma_sericellum	Entoloma sericellum	gills	convex	adnate/adnexed	bare	pink	saprotrophic	unknown/inedible
+entoloma_serrulatum	Entoloma serrulatum	gills	convex/umbonate	adnate/decurrent	bare	salmon	saprotrophic	unknown
+entoloma_sinuatum	Entoloma sinuatum	gills	convex	adnate	bare	pink	mycorrhizal	poisonous
+exsudoporus_floridanus	Exsudoporus floridanus	pores	convex/flat	adnate	bare	olive-brown	mycorrhizal	edible
+exsudoporus_frostii	Exsudoporus frostii	pores	convex/flat	adnate	bare	olive-brown	mycorrhizal	edible
+fistulina_hepatica	Fistulina hepatica	pores	flat/offset	decurrent	bare	pink	parasitic	edible/choice
+flammula_alnicola	Flammula alnicola	gills	conical/flat	adnate	bare	brown		unknown
+flammulina_populicola	Flammulina populicola	gills	convex/flat	adnexed/emarginate	bare	white	saprotrophic	edible
+flammulina_velutipes	Flammulina velutipes	gills	convex	adnate	bare	white	saprotrophic	choice/caution
+floccularia_albolanaripes	Floccularia albolanaripes	gills	convex/umbonate	adnexed	ring	white	mycorrhizal	edible
+fomes_fomentarius	Fomes fomentarius	pores	no	na	na	white	parasitic/saprotrophic	inedible
+fomitopsis_betulina	Fomitopsis betulina	pores	no	decurrent	na	white	parasitic	inedible
+fomitopsis_cajanderi	Rhodofomes cajanderi	pores	offset	na	na	white	parasitic/saprotrophic	inedible
+fomitopsis_mounceae	Fomitopsis mounceae	pores	no	no	na	white	saprotrophic/parasitic	inedible
+fomitopsis_officinalis	Laricifomes officinalis	pores	no	no	na		parasitic/saprotrophic	inedible
+fulvifomes_robiniae	Fulvifomes robiniae	pores	offset	na	na	yellow-brown	parasitic	inedible
+fuscoporia_gilva	Fuscoporia gilva	pores	no	no	na	yellow	parasitic/saprotrophic	unknown
+galerina_marginata	Galerina marginata	gills	convex	adnexed/adnate	ring/bare	brown	saprotrophic	deadly
+galerina_semilanceata	Galerina semilanceata	gills	conical/campanulate	adnate/adnexed	bare	brown		unknown
+galerina_vittiformis	Galerina vittiformis	gills	convex/conical	adnate	bare	reddish-brown	saprotrophic	unknown
+ganoderma_australe	Ganoderma australe	pores		na		brown	parasitic	unknown
+ganoderma_curtisii	Ganoderma curtisii	pores	offset	decurrent/subdecurrent	bare	brown	saprotrophic	
+ganoderma_lucidum	Ganoderma lucidum	pores	no/offset	no	bare/na	brown	parasitic	too hard to eat
+ganoderma_tsugae	Ganoderma tsugae	pores	flat	adnate	bare	brown	saprotrophic/parasitic	too hard to eat
+geastrum_campestre	Geastrum campestre	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_corollinum	Geastrum corollinum	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_coronatum	Geastrum coronatum	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_elegans	Geastrum elegans	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_fimbriatum	Geastrum fimbriatum	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_michelianum	Geastrum triplex	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_pectinatum	Geastrum pectinatum	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_saccatum	Geastrum saccatum	gleba	no	na	na	brown	saprotrophic	inedible
+geastrum_triplex	Geastrum triplex	gleba	no	na	na	brown	saprotrophic	inedible
+geopora_arenicola	Geopora arenicola	smooth	na	no	na	white	mycorrhizal	inedible/poisonous
+gerronema_atrialbum	Gerronema atrialbum	gills	convex/infundibuliform	subdecurrent/decurrent	bare	white		unknown
+gliophorus_psittacinus	Gliophorus psittacinus	gills	convex	adnate	bare	white	mycorrhizal	edible
+gliophorus_viridis	Gliophorus viridis	gills	conical	adnate	bare		mycorrhizal	inedible
+gloeophyllum_sepiarium	Gloeophyllum sepiarium	gills	no	no	na	white	saprotrophic	inedible
+glutinoglossum_glutinosum	Glutinoglossum glutinosum	smooth	no	no	bare		mycorrhizal	
+gomphidius_glutinosus	Gomphidius glutinosus	gills	flat/convex	decurrent	ring	blackish-brown	mycorrhizal/parasitic	edible/not recommended
+gomphidius_maculatus	Gomphidius maculatus	gills	convex	adnate	bare	olive/black	parasitic	not recommended/unpalatable
+gomphidius_oregonensis	Gomphidius oregonensis	gills	convex/depressed	decurrent	bare	black	parasitic	edible/not recommended
+gomphidius_roseus	Gomphidius roseus	gills	flat/convex	decurrent	ring	blackish-brown	parasitic	edible
+gomphidius_subroseus	Gomphidius subroseus	gills	convex/depressed	decurrent	bare/ring		parasitic	edible/not recommended
+gomphus_clavatus	Gomphus clavatus	ridges	infundibuliform	decurrent	bare	yellow	mycorrhizal	edible/allergenic
+grifola_frondosa	Grifola frondosa	pores	offset/no	decurrent	bare	white	parasitic	choice/allergenic
+guepiniopsis_alpina	Guepiniopsis alpina	smooth	no	no	bare		saprotrophic	unknown
+gymnopilus_aurantiophyllus	Gymnopilus aurantiophyllus	gills	convex	adnexed/adnate	cortina	brown	saprotrophic	inedible
+gymnopilus_dilepis	Gymnopilus dilepis	gills	convex/depressed	adnate/decurrent	bare/ring	ochre	saprotrophic	psychoactive
+gymnopilus_eucalyptorum	Gymnopilus eucalyptorum	gills	convex	adnexed/adnate			saprotrophic	
+gymnopilus_ferruginosus	Gymnopilus ferruginosus	gills	convex	adnexed/adnate			saprotrophic	
+gymnopilus_hybridus	Gymnopilus hybridus	gills	convex	adnexed/adnate			saprotrophic	
+gymnopilus_junonius	Gymnopilus junonius	gills	convex	adnate	ring	reddish-brown	saprotrophic	inedible
+gymnopilus_luteofolius	Gymnopilus luteofolius	gills	convex	adnate	ring	reddish-brown	saprotrophic	unknown
+gymnopilus_luteus	Gymnopilus luteus	gills	convex	adnexed/adnate	ring	yellow-orange	saprotrophic	inedible/psychoactive
+gymnopilus_penetrans	Gymnopilus sapineus	gills	convex	adnate	ring	reddish-brown	saprotrophic	inedible
+gymnopilus_picreus	Gymnopilus picreus	gills	convex	adnexed/adnate			saprotrophic	
+gymnopilus_purpuratus	Gymnopilus purpuratus	gills	convex/umbonate	adnate/adnexed	bare	yellow-orange	saprotrophic	psychoactive
+gymnopilus_sapineus	Gymnopilus sapineus	gills	convex	adnate	ring	reddish-brown	saprotrophic	inedible
+gymnopilus_ventricosus	Gymnopilus ventricosus	gills	convex	adnexed/adnate	ring	ochre	saprotrophic	inedible
+gymnopus_brassicolens	Gymnopus brassicolens	gills	convex/flat	emarginate/adnate	bare	white	saprotrophic	unknown
+gymnopus_dryophilus	Gymnopus dryophilus	gills	convex	adnexed/free	bare	white/cream	saprotrophic	caution/unknown
+gymnopus_fusipes	Gymnopus fusipes	gills	convex	adnate	bare	white	parasitic/saprotrophic	edible
+gyromitra_esculenta	Gyromitra esculenta	smooth	convex	na	bare	yellow/buff	saprotrophic/mycorrhizal	deadly/choice
+gyromitra_gigas	Discina gigas	smooth	convex	no	bare	yellow/buff	saprotrophic/mycorrhizal	caution
+gyromitra_infula	Paragyromitra infula	smooth	convex	na	bare	yellow/buff	saprotrophic/mycorrhizal	poisonous
+gyroporus_castaneus	Gyroporus castaneus	pores	convex/flat		bare	yellow	mycorrhizal	choice/caution
+gyroporus_cyanescens	Gyroporus cyanescens	pores	convex/flat	no	bare	cream/yellow	mycorrhizal	choice
+hapalopilus_rutilans	Hapalopilus rutilans	pores	convex	na	na	white	saprotrophic	poisonous
+hebeloma_cavipes	Hebeloma cavipes	gills	convex/umbonate	emarginate	bare	olive-brown	mycorrhizal	poisonous
+hebeloma_crustuliniforme	Hebeloma crustuliniforme	gills	umbonate	adnate	bare	brown	mycorrhizal	poisonous
+hebeloma_hiemale	Hebeloma hiemale	gills	convex/umbonate	sinuate	bare	brown	mycorrhizal	poisonous
+hebeloma_mesophaeum	Hebeloma mesophaeum	gills	convex/umbonate	adnate/sinuate	bare/cortina	brown	mycorrhizal	edible/poisonous
+hebeloma_sacchariolens	Hebeloma sacchariolens	gills	convex/umbonate	adnate/sinuate	bare	brown	mycorrhizal	poisonous
+hebeloma_sinapizans	Hebeloma sinapizans	gills	convex	adnexed	bare	brown	mycorrhizal	poisonous
+hebeloma_velutipes	Hebeloma velutipes	gills	convex/umbonate	adnate/sinuate	bare	brown	mycorrhizal	poisonous
+helvella_acetabulum	Helvella acetabulum	smooth	infundibuliform	na	bare		mycorrhizal	not recommended
+helvella_corium	Helvella corium	smooth	infundibuliform	na	bare		mycorrhizal	unknown
+helvella_crispa	Helvella crispa	smooth	convex	no	bare	white	saprotrophic/mycorrhizal	poisonous
+helvella_dryophila	Helvella dryophila	smooth	convex <!-- saddle? -->	na	bare	white	mycorrhizal	caution
+helvella_elastica	Helvella elastica	smooth	convex	na	bare	white	mycorrhizal	caution
+helvella_lacunosa	Helvella lacunosa	smooth	convex	na	bare	white	saprotrophic/mycorrhizal	caution
+hemileccinum_hortonii	Hemileccinum hortonii	pores	convex	adnate	bare	olive-brown	mycorrhizal	choice
+hemileccinum_impolitum	Hemileccinum impolitum	pores	convex/flat		bare	olive-brown	mycorrhizal	edible
+hericium_abietis	Hericium abietis	teeth	no		na	white	parasitic	choice
+hericium_coralloides	Hericium coralloides	teeth	no	na	na	white	saprotrophic	edible
+hericium_erinaceus	Hericium erinaceus	teeth	no	na	na	white	saprotrophic	choice
+heterobasidion_annosum	Heterobasidion annosum	pores	no/offset	no/decurrent	na/bare	white	parasitic	inedible
+hexagonia_hydnoides	Hexagonia hydnoides	pores	offset/flat	na	na	white	saprotrophic/parasitic	inedible
+hohenbuehelia_petaloides	Hohenbuehelia petaloides	gills	convex/depressed	decurrent	bare	white	saprotrophic	edible
+hortiboletus_rubellus	Hortiboletus rubellus	pores	convex/flat	adnate	bare	olive/brown		edible/caution
+humaria_hemisphaerica	Humaria hemisphaerica	smooth	na	na	na		mycorrhizal	inedible
+humidicutis_marginata	Humidicutis marginata	gills	umbonate	adnexed	bare	white	saprotrophic	not recommended
+hydnellum_aurantiacum	Hydnellum aurantiacum	teeth	flat/depressed		bare	brown	mycorrhizal	inedible
+hydnellum_caeruleum	Hydnellum caeruleum	teeth	flat	decurrent	bare	brown	mycorrhizal	inedible
+hydnellum_fuscoindicum	Hydnellum fuscoindicum	teeth	convex/depressed	decurrent	bare	brown	mycorrhizal	caution
+hydnellum_peckii	Hydnellum peckii	teeth	depressed/convex	na	na	brown	mycorrhizal	unpalatable
+hydnellum_scabrosum	Hydnellum scabrosum	teeth	convex/flat	subdecurrent/adnate	bare	brown	mycorrhizal	inedible
+hydnellum_scrobiculatum	Hydnellum scrobiculatum	teeth	flat/depressed		bare		mycorrhizal	inedible
+hydnellum_suaveolens	Hydnellum suaveolens	teeth	flat	decurrent	bare	brown	mycorrhizal	inedible
+hydnum_repandum	Hydnum repandum	teeth	depressed	decurrent	bare	white/cream	mycorrhizal	choice
+hydnum_umbilicatum	Hydnum umbilicatum	teeth	umbilicate	adnate	bare	white	mycorrhizal	edible
+hygrocybe_aurantiosplendens	Hygrocybe aurantiosplendens	gills	conical/umbonate	adnate	bare	white		unknown
+hygrocybe_ceracea	Hygrocybe ceracea	gills	convex/umbonate	adnate/decurrent	bare	white		unknown
+hygrocybe_coccinea	Hygrocybe coccinea	gills	convex	adnate	bare	white	mycorrhizal	edible/caution
+hygrocybe_conica	Hygrocybe conica	gills	conical	emarginate	bare	white		unknown
+hygrocybe_constans	Hygrocybe constans	gills	umbilicate	adnate	bare	white		edible
+hygrocybe_flavescens	Hygrocybe flavescens	gills	conical	adnexed	bare	white	mycorrhizal	edible
+hygrocybe_ingrata	Neohygrocybe ingrata	gills	convex/flat		bare	white		unknown
+hygrocybe_miniata	Hygrocybe miniata	gills	convex/depressed	adnate/decurrent	bare	white		unknown
+hygrocybe_nigrescens	Hygrocybe nigrescens	gills	conical	adnexed	bare	white	mycorrhizal	edible
+hygrocybe_punicea	Hygrocybe punicea	gills	conical/umbonate	adnexed/free	bare	white		not recommended
+hygrocybe_singeri	Hygrocybe singeri	gills	conical	adnexed	bare	white		not recommended
+hygrophoropsis_aurantiaca	Hygrophoropsis aurantiaca	gills	depressed/infundibuliform	decurrent	bare	white/cream	saprotrophic	caution/poisonous
+hygrophorus_agathosmus	Hygrophorus agathosmus	gills	convex/flat	adnate	bare	white	mycorrhizal	edible
+hygrophorus_camarophyllus	Hygrophorus camarophyllus	gills	convex/flat	adnate/decurrent	bare	white	mycorrhizal	edible
+hygrophorus_chrysodon	Hygrophorus chrysodon	gills	convex/flat	subdecurrent/decurrent	bare	white	mycorrhizal	edible/unpalatable
+hygrophorus_eburneus	Hygrophorus eburneus	gills	convex/flat	decurrent	bare	white	mycorrhizal	edible
+hygrophorus_hypothejus	Hygrophorus hypothejus	gills	convex/umbonate	decurrent/adnate	bare	white		edible
+hygrophorus_olivaceoalbus	Hygrophorus olivaceoalbus	gills	umbonate	adnate/decurrent	bare/ring	white	mycorrhizal	choice/caution
+hygrophorus_piceae	Hygrophorus piceae	gills	campanulate/flat	adnate/decurrent	bare	white	mycorrhizal	unpalatable
+hygrophorus_purpurascens	Hygrophorus purpurascens	gills	convex/flat	adnate/decurrent	bare	white	mycorrhizal	unpalatable
+hygrophorus_russula	Hygrophorus russula	gills	convex	adnate/decurrent	bare	white		choice/edible
+hygrophorus_speciosus	Hygrophorus speciosus	gills	convex/umbonate	adnate/decurrent	bare	white		edible
+hygrophorus_subalpinus	Hygrophorus subalpinus	gills	convex/flat	adnate/decurrent	bare/ring	white	mycorrhizal	edible
+hymenopellis_radicata	Hymenopellis radicata	gills	flat/umbonate		bare	white	saprotrophic	edible
+hypholoma_capnoides	Hypholoma capnoides	gills	convex	adnate	ring	purple-brown	saprotrophic	caution
+hypholoma_fasciculare	Hypholoma fasciculare	gills	convex	adnate	ring	purple-brown	saprotrophic	poisonous
+hypholoma_lateritium	Hypholoma lateritium	gills	convex	adnate	bare	purple-brown	saprotrophic	choice
+hypomyces_chrysospermus	Hypomyces chrysospermus	smooth	na	na	na	white/yellow	parasitic	inedible/poisonous
+hypomyces_lactifluorum	Hypomyces lactifluorum	smooth	na	decurrent	bare	white	parasitic	choice
+hypomyces_luteovirens	Hypomyces luteovirens	smooth	na		na		parasitic	not recommended
+hypsizygus_tessulatus	Hypsizygus tessulatus	gills	convex		bare	white/buff	saprotrophic	choice
+hypsizygus_ulmarius	Hypsizygus ulmarius	gills	convex/depressed	adnate/decurrent	bare	white/cream	saprotrophic/parasitic	edible
+ileodictyon_cibarium	Ileodictyon cibarium	gleba				olive-brown		
+imleria_badia	Imleria badia	pores	convex	adnate	bare	olive/olive-brown	mycorrhizal	choice
+imperator_rhodopurpureus	Imperator rhodopurpureus	pores	convex	adnate	bare		mycorrhizal	unknown
+infundibulicybe_gibba	Infundibulicybe gibba	gills	infundibuliform	decurrent	bare	white	saprotrophic	edible/caution
+inocybe_corydalina	Inocybe corydalina var. corydalina	gills	conical/convex	adnate	bare	brown	mycorrhizal	psychoactive
+inocybe_geophylla	Inocybe geophylla	gills	umbonate/conical	adnexed	bare	brown	mycorrhizal	poisonous
+inocybe_griseolilacina	Inocybe griseolilacina	gills	convex/flat	adnexed	cortina	brown	mycorrhizal	inedible
+inocybe_lacera	Inocybe lacera	gills	convex/umbonate	adnexed	bare	brown	mycorrhizal	poisonous
+inocybe_lanuginosa	Inocybe lanuginosa	gills	convex/flat	adnate/sinuate	cortina	brown	mycorrhizal	poisonous
+inocybe_pallidicremea	Inocybe pallidicremea	gills	conical/umbonate	adnate/sinuate	cortina	brown	mycorrhizal	poisonous
+inocybe_whitei	Inocybe whitei	gills	campanulate/conical	adnate/sinuate	bare	brown	mycorrhizal	poisonous
+inonotus_hispidus	Inonotus hispidus	pores	no	na	na	brown	parasitic	inedible
+inonotus_obliquus	Inonotus obliquus	smooth	no	na	na		parasitic	choice
+inosperma_calamistratum	Inosperma calamistratum	gills	campanulate/convex	adnate/free	bare	brown	mycorrhizal	unknown
+inosperma_erubescens	Inosperma erubescens	gills	campanulate/conical	adnate	bare	brown	mycorrhizal	poisonous/deadly
+inosperma_maculatum	Inosperma maculatum	gills	conical/umbonate	adnate/adnexed	bare	brown	mycorrhizal	poisonous
+ischnoderma_resinosum	Ischnoderma resinosum	pores	no	no	na	white	saprotrophic	edible/too hard to eat
+laccaria_amethysteo-occidentalis	Laccaria amethysteo-occidentalis	gills	convex/depressed	adnate/decurrent	bare	white	mycorrhizal	edible
+laccaria_amethystina	Laccaria amethystina	gills	convex/depressed	adnate/decurrent	bare	white	mycorrhizal	edible
+laccaria_bicolor	Laccaria bicolor	gills	convex/depressed	adnate	bare	white	mycorrhizal	edible
+laccaria_fraterna	Laccaria fraterna	gills	convex/depressed	adnate/decurrent	bare	white	mycorrhizal	unknown
+laccaria_laccata	Laccaria laccata	gills	convex/flat	adnate/decurrent	bare	white	mycorrhizal	edible/caution
+laccaria_nobilis	Laccaria nobilis	gills	convex/flat	sinuate	bare	white	mycorrhizal	edible
+laccaria_proxima	Laccaria proxima	gills	convex/depressed	adnate/decurrent	bare	white	mycorrhizal	edible
+lacrymaria_lacrymabunda	Lacrymaria lacrymabunda	gills	campanulate	adnate	bare	black	saprotrophic	caution
+lactarius_argillaceifolius	Lactarius argillaceifolius	gills	depressed	decurrent	bare	white/buff	mycorrhizal	unknown/poisonous
+lactarius_aurantiacus	Lactarius aurantiacus	gills	depressed	adnate	bare	cream	mycorrhizal	caution
+lactarius_blennius	Lactarius blennius	gills	convex	decurrent/adnate	bare	cream	mycorrhizal	inedible
+lactarius_camphoratus	Candy cap	gills	convex/flat	decurrent	bare	white/yellow	mycorrhizal	choice
+lactarius_chrysorrheus	Lactarius chrysorrheus	gills	flat/depressed	decurrent	bare	cream		poisonous
+lactarius_controversus	Lactarius controversus	gills	depressed	decurrent	bare	white	mycorrhizal	inedible
+lactarius_deliciosus	Lactarius deliciosus	gills	depressed	decurrent	bare	tan	mycorrhizal	choice
+lactarius_deterrimus	Lactarius deterrimus	gills	depressed/convex	decurrent	bare	tan	mycorrhizal	edible
+lactarius_fallax	Lactarius fallax	gills	depressed	decurrent	bare	cream/yellow	mycorrhizal	unknown
+lactarius_glyciosmus	Lactarius glyciosmus	gills	convex	decurrent	bare	cream	mycorrhizal	edible
+lactarius_indigo	Lactarius indigo	gills	depressed	adnate/decurrent	bare	yellow	mycorrhizal	edible
+lactarius_pallidus	Lactarius pallidus	gills	convex/depressed	decurrent	bare	ochre	mycorrhizal	edible
+lactarius_pseudomucidus	Lactarius pseudomucidus	gills	depressed	decurrent	bare	cream		unknown
+lactarius_pubescens	Lactarius pubescens	gills	depressed	decurrent	bare	cream	mycorrhizal	not recommended
+lactarius_pyrogalus	Lactarius pyrogalus	gills	flat	decurrent	bare	ochre	mycorrhizal	inedible
+lactarius_quietus	Lactarius quietus	gills	convex/flat	decurrent	bare	cream	mycorrhizal	unknown
+lactarius_repraesentaneus	Lactarius repraesentaneus	gills	depressed	decurrent	bare	yellow	mycorrhizal	poisonous
+lactarius_rubidus	Candy cap	gills	convex/flat	decurrent	bare	white/yellow	mycorrhizal	choice
+lactarius_rubrilacteus	Lactarius rubrilacteus	gills	convex	decurrent	bare	cream	mycorrhizal	edible
+lactarius_rufulus	Lactarius rufulus	gills	depressed	decurrent	bare	cream/yellow	mycorrhizal	edible
+lactarius_rufus	Lactarius rufus	gills	convex	decurrent	bare	white		not recommended
+lactarius_salmonicolor	Lactarius salmonicolor	gills	depressed/convex	decurrent	bare	yellow-orange	mycorrhizal	edible/choice
+lactarius_sanguifluus	Lactarius sanguifluus	gills	depressed	decurrent	bare	tan	mycorrhizal	choice
+lactarius_subdulcis	Lactarius subdulcis	gills	convex	adnate	bare	cream	mycorrhizal	edible
+lactarius_torminosus	Lactarius torminosus	gills	convex/depressed	decurrent	bare	cream/yellow	mycorrhizal	poisonous
+lactarius_turpis	Lactarius turpis	gills	depressed	decurrent	bare	cream	mycorrhizal	edible/caution
+lactarius_vietus	Lactarius vietus	gills	convex/infundibuliform	decurrent/adnate	bare	white/yellow	mycorrhizal	inedible/edible
+lactarius_vinaceorufescens	Lactarius vinaceorufescens	gills	depressed	decurrent	bare	white/yellow	mycorrhizal	poisonous
+lactarius_xanthogalactus	Lactarius xanthogalactus	gills	depressed	decurrent	bare	white/yellow	mycorrhizal	poisonous
+lactifluus_corrugis	Lactifluus corrugis	gills	convex/depressed	adnate	bare	white	mycorrhizal	choice
+lactifluus_piperatus	Lactifluus piperatus	gills	convex	decurrent	bare	white	mycorrhizal	edible/caution
+lactifluus_vellereus	Lactifluus vellereus	gills	depressed	decurrent	bare	white	mycorrhizal	inedible
+lactifluus_volemus	Lactifluus volemus	gills	convex	adnate/decurrent	bare	white	mycorrhizal	choice
+laetiporus_gilbertsonii	Laetiporus gilbertsonii	pores	offset/flat	na	na	white	saprotrophic/parasitic	edible/caution
+laetiporus_sulphureus	Laetiporus sulphureus	pores	flat	no	na	white	saprotrophic/parasitic	choice
+leccinellum_crocipodium	Leccinellum crocipodium	pores	convex	adnate	bare		mycorrhizal	edible
+leccinellum_lepidum	Leccinellum lepidum	pores	convex		bare	olive-brown	mycorrhizal	edible
+leccinellum_pseudoscabrum	Leccinellum pseudoscabrum	pores	convex	adnate	bare		mycorrhizal	edible
+leccinum_albostipitatum	Leccinum albostipitatum	pores	infundibuliform	adnexed	bare	ochre	mycorrhizal	edible
+leccinum_aurantiacum	Leccinum aurantiacum	pores	convex	adnate	bare	olive	mycorrhizal	edible/caution
+leccinum_duriusculum	Leccinum duriusculum	pores	convex	adnate	bare		mycorrhizal	edible
+leccinum_holopus	Leccinum holopus	pores	convex/depressed		bare	brown	mycorrhizal	edible
+leccinum_insigne	Leccinum insigne	pores	convex		bare	brown/yellow-brown	mycorrhizal	edible
+leccinum_manzanitae	Leccinum manzanitae	pores	convex	adnate	bare	brown	mycorrhizal	edible
+leccinum_scabrum	Leccinum scabrum	pores	convex	adnate	bare	olive	mycorrhizal	edible/caution
+leccinum_variicolor	Leccinum variicolor	pores	convex	adnate	bare		mycorrhizal	edible
+lentinellus_cochleatus	Lentinellus cochleatus	gills	infundibuliform	decurrent	bare	white	saprotrophic	inedible
+lentinellus_ursinus	Lentinellus ursinus	gills	convex	decurrent	bare/na	white	saprotrophic	inedible
+lentinus_arcularius	Lentinus arcularius	pores	convex/depressed	decurrent	bare	cream/white	saprotrophic	inedible
+lentinus_brumalis	Lentinus brumalis	pores	offset		bare	white	saprotrophic	inedible
+lentinus_sajor-caju	Lentinus sajor-caju	gills	infundibuliform	decurrent	ring	white	saprotrophic	choice
+lenzites_betulinus	Trametes betulina	gills	flat	no	na	white	saprotrophic	inedible
+leotia_lubrica	Leotia lubrica	smooth	convex	no	bare		saprotrophic/mycorrhizal	inedible/deadly
+lepiota_brunneoincarnata	Lepiota brunneoincarnata	gills	campanulate	free	bare	white	mycorrhizal	poisonous/deadly
+lepiota_castanea	Lepiota castanea	gills	campanulate/conical	adnexed	ring	white	saprotrophic	deadly
+lepiota_clypeolaria	Lepiota clypeolaria	gills	campanulate/convex	free	ring	white		unknown/poisonous
+lepiota_cristata	Lepiota cristata	gills	convex	free	ring	white/buff	saprotrophic	unknown/poisonous
+lepiota_ignivolvata	Lepiota ignivolvata	gills	convex/umbonate	free	ring	white		inedible
+lepiota_lilacea	Lepiota lilacea	gills	convex	free	ring		saprotrophic	deadly
+lepiota_magnispora	Lepiota magnispora	gills	ovate/flat	free	ring/bare	white		inedible
+lepiota_subincarnata	Lepiota subincarnata	gills	convex/flat	free	ring	white	mycorrhizal	deadly
+lepista_nuda	Collybia nuda	gills	convex/umbonate	emarginate	bare	buff	saprotrophic	choice
+lepista_saeva	Collybia personata	gills	convex/flat	emarginate	bare	pink	saprotrophic	choice
+leratiomyces_ceres	Leratiomyces ceres	gills	convex/flat	adnate	ring	purple-brown	saprotrophic	unknown
+leratiomyces_erythrocephalus	Leratiomyces erythrocephalus	gleba	convex	na	bare	white	saprotrophic	unknown
+leratiomyces_percevalii	Leratiomyces percevalii	gills	campanulate/umbonate	na/adnate	ring	purple-black	saprotrophic	unknown
+leratiomyces_squamosus	Leratiomyces squamosus	gills	convex	adnate	ring	purple-black	saprotrophic	unknown
+leucoagaricus_badhamii	Leucocoprinus badhamii	gills	ovate/flat	free	ring	white	saprotrophic	unknown/poisonous
+leucoagaricus_leucothites	Leucocoprinus leucothites	gills	convex/flat	free	ring	white	saprotrophic	unknown
+leucoagaricus_nympharum	Leucocoprinus nympharum	gills	convex/flat	free	ring	white	saprotrophic	unknown
+leucocoprinus_barssii	Leucocoprinus barssii	gills	convex/depressed	free	ring	white/cream	saprotrophic	edible
+leucocoprinus_birnbaumii	Leucocoprinus birnbaumii	gills	ovate/umbonate	free	ring	white	saprotrophic	poisonous
+leucocoprinus_brebissonii	Leucocoprinus brebissonii	gills	campanulate/flat	free	ring	white	saprotrophic	unknown
+leucocoprinus_brunneoluteus	Leucocoprinus brunneoluteus	gills	convex/flat	free	ring	white	saprotrophic	unknown
+leucocoprinus_cepistipes	Leucocoprinus cepistipes	gills	convex/umbonate	free	ring	white	saprotrophic	caution
+leucocoprinus_cretaceus	Leucocoprinus cretaceus	gills	convex/flat	free	ring	white/cream	saprotrophic	unknown
+leucocoprinus_fragilissimus	Leucocoprinus fragilissimus	gills	campanulate/convex	free	ring	white	saprotrophic	
+leucocoprinus_ianthinus	Leucocoprinus ianthinus	gills	campanulate/flat	free	ring	white	saprotrophic	unknown
+leucocybe_connata	Leucocybe connata	gills	convex	adnexed	bare	white	saprotrophic	not recommended
+leucopaxillus_albissimus	Leucopaxillus albissimus	gills	convex/flat	decurrent	bare	white	saprotrophic	inedible
+leucopaxillus_gentianeus	Leucopaxillus gentianeus	gills	convex/flat	adnate	bare	white	mycorrhizal	inedible
+leucopaxillus_giganteus	Aspropaxillus giganteus	gills	infundibuliform/flat	decurrent	bare	white	saprotrophic	choice/unpalatable
+leucopholiota_decorosa	Leucopholiota decorosa	gills	conical/flat	adnexed	ring	white	saprotrophic	unknown
+lycoperdon_curtisii	Lycoperdon curtisii	gleba	no	no	na	olive	saprotrophic	
+lycoperdon_echinatum	Lycoperdon echinatum	gleba			na	brown	saprotrophic	edible/inedible
+lycoperdon_mammiforme	Lycoperdon mammiforme	gleba	no	no	na		saprotrophic	inedible
+lycoperdon_marginatum	Lycoperdon marginatum	gleba	no	no	na	white/olive		edible/inedible
+lycoperdon_nigrescens	Lycoperdon nigrescens	gleba	no	no	na	olive	saprotrophic	unknown
+lycoperdon_perlatum	Lycoperdon perlatum	gleba	convex	no	bare	brown	saprotrophic	choice/inedible
+lyophyllum_decastes	Lyophyllum decastes	gills	convex	adnate/decurrent	bare	white		edible/choice
+lyophyllum_shimeji	Lyophyllum shimeji	gills	convex	adnate/decurrent	bare	white/buff	mycorrhizal	edible
+lysurus_cruciatus	Lysurus cruciatus	gleba	na	no	volva		saprotrophic	not recommended
+lysurus_mokusin	Lysurus mokusin	smooth	na	no	bare	olive-brown	saprotrophic	caution
+macrocybe_titans	Macrocybe titans	gills	convex	adnexed	bare	cream	saprotrophic	unknown
+macrolepiota_mastoidea	Macrolepiota mastoidea	gills	umbonate/flat	free	ring	white/cream	saprotrophic	edible
+macrolepiota_procera	Macrolepiota procera	gills	umbonate	free	ring	white	saprotrophic	choice
+marasmius_cohaerens	Marasmius cohaerens	gills	convex/campanulate	adnexed	bare	white	saprotrophic	inedible
+marasmius_elegans	Marasmius elegans	gills	convex	adnate	bare	white	saprotrophic	unknown
+marasmius_oreades	Marasmius oreades	gills	convex/umbonate	adnexed	bare	white	saprotrophic	choice
+marasmius_plicatulus	Marasmius plicatulus	gills	convex/campanulate	adnate/free	bare	white	saprotrophic	inedible
+marasmius_rotula	Marasmius rotula	gills	convex	free	bare	white	saprotrophic	inedible
+marasmius_wynneae	Marasmius wynneae	gills	convex/conical	adnexed	bare	white	saprotrophic	inedible
+melanoleuca_cognata	Melanoleuca cognata	gills	convex		bare	cream/yellow		edible
+melanoleuca_melaleuca	Melanoleuca melaleuca	gills	convex/umbonate	emarginate	bare	white	saprotrophic	unknown
+melanophyllum_haematospermum	Melanophyllum haematospermum	gills	convex/umbonate	free	ring/bare	olive		unknown
+meripilus_giganteus	Meripilus giganteus	pores	offset/no	decurrent	na	white	saprotrophic	edible
+montagnea_arenaria	Montagnea arenaria	gills	flat	no	volva			inedible
+morchella_elata	Morchella elata	smooth	conical	na	bare	cream	mycorrhizal/saprotrophic	choice/allergenic
+morchella_esculenta	Morchella esculenta	smooth	conical/ovate	no	bare	cream/yellow	mycorrhizal/saprotrophic	choice
+morchella_punctipes	Morchella punctipes	smooth	conical	na	bare	white/yellow-orange	saprotrophic/mycorrhizal	choice/allergenic
+morchella_rufobrunnea	Morchella rufobrunnea	smooth	conical/ovate		bare	cream/yellow	saprotrophic	choice
+morchella_semilibera	Morchella semilibera	smooth	conical/ovate	no	bare	cream/yellow	mycorrhizal/saprotrophic	choice/allergenic
+morchella_steppicola	Morchella steppicola	smooth	ovate	no	bare		saprotrophic/mycorrhizal	edible
+mucidula_mucida	Oudemansiella mucida	gills	umbonate/convex	adnexed	ring		saprotrophic	edible
+mutinus_caninus	Mutinus caninus	smooth	no		volva	olive-brown	saprotrophic	caution
+mutinus_elegans	Mutinus elegans	gleba	no		bare	olive	saprotrophic	caution
+mycena_acicula	Mycena acicula	gills	conical/campanulate	adnate	bare	white	saprotrophic	inedible
+mycena_aetites	Mycena aetites	gills	conical	adnate	bare	white	saprotrophic	inedible
+mycena_amicta	Mycena amicta	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_arcangeliana	Mycena arcangeliana	gills	conical/campanulate	adnexed	bare	white	saprotrophic	inedible
+mycena_aurantiomarginata	Mycena aurantiomarginata	gills	conical/campanulate	adnate	bare	white	saprotrophic	unknown
+mycena_chlorophos	Mycena chlorophos	gills	conical/flat	free/adnexed	bare	white	saprotrophic	unknown
+mycena_cinerella	Mycena cinerella	gills	conical	adnate	bare	white	saprotrophic	inedible
+mycena_crocata	Mycena crocata	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_crocea	Mycena crocea	gills	conical/convex	adnate	bare	white	saprotrophic	unknown
+mycena_cystidiosa	Mycena cystidiosa	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_epipterygia	Mycena epipterygia	gills		adnate	bare	white	saprotrophic	caution
+mycena_flavescens	Mycena flavescens	gills	conical/campanulate	adnexed	bare	white	saprotrophic	edible
+mycena_galericulata	Mycena galericulata	gills	conical	adnexed/sinuate	bare	white	saprotrophic	inedible
+mycena_galopus	Mycena galopus	gills	conical	adnate	bare	white	saprotrophic	inedible
+mycena_haematopus	Mycena haematopus	gills	conical/campanulate	adnate	bare	white	saprotrophic	caution
+mycena_inclinata	Mycena inclinata	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_interrupta	Mycena interrupta	gills	convex/depressed	adnate	bare	white	saprotrophic	unknown
+mycena_lazulina	Mycena lazulina	gills	convex	adnate	bare	white	saprotrophic	unknown
+mycena_leptocephala	Mycena leptocephala	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_maculata	Mycena maculata	gills	conical	adnate/sinuate	bare	white	saprotrophic	unknown
+mycena_metata	Mycena metata	gills	conical/campanulate	adnexed	bare	white	saprotrophic	inedible
+mycena_nargan	Mycena nargan	gills	conical	adnate	bare	white/cream	saprotrophic	unknown
+mycena_overholtsii	Mycena overholtsii	gills	convex	adnate/adnexed	bare	white	saprotrophic	unknown
+mycena_polygramma	Mycena polygramma	gills	conical	adnate	bare	white	saprotrophic	inedible
+mycena_pura	Mycena pura	gills	flat	adnexed	bare	white	saprotrophic	poisonous
+mycena_purpureofusca	Mycena purpureofusca	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_renati	Mycena renati	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_rosea	Mycena rosea	gills	conical	adnate	bare	white	saprotrophic	poisonous
+mycena_rosella	Mycena rosella	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_sanguinolenta	Mycena sanguinolenta	gills	conical/convex	adnate	bare	white	saprotrophic	unknown
+mycena_stylobates	Mycena stylobates	gills	conical	adnate	bare	white	saprotrophic	inedible
+mycena_tenerrima	Mycena adscendens	gills	conical	free/adnexed	bare	white	saprotrophic	unknown
+mycena_vinacea	Mycena vinacea	gills	conical	adnate	bare	white	saprotrophic	unknown
+mycena_vitilis	Mycena vitilis	gills	conical	adnate	bare	white	saprotrophic	inedible
+mycetinis_alliaceus	Mycetinis alliaceus	gills	convex	adnate	bare	white	saprotrophic	edible
+mycetinis_scorodonius	Mycetinis scorodonius	gills	convex	adnate/adnexed	bare	white	saprotrophic	edible
+myriostoma_coliforme	Myriostoma coliforme	gleba	no			brown		inedible
+myxarium_nucleatum	Myxarium nucleatum	smooth	no	na	na	white	saprotrophic	unknown
+naematelia_aurantia	Naematelia aurantia	smooth	no	na	na	white	parasitic	edible
+naucoria_escharioides	Alnicola escharioides	gills	convex/flat	adnate/decurrent	cortina	brown	mycorrhizal	unknown/inedible
+neofavolus_alveolaris	Neofavolus alveolaris	pores	offset	decurrent	bare	white	saprotrophic	edible/inedible
+neolentinus_lepideus	Neolentinus lepideus	gills	convex/flat	adnate/decurrent	ring	white	saprotrophic	edible
+neolentinus_ponderosus	Neolentinus ponderosus	gills	convex/depressed	decurrent	bare	white	saprotrophic	choice
+omphalotus_illudens	Omphalotus illudens	gills	infundibuliform	decurrent	bare	yellow	saprotrophic	poisonous
+omphalotus_nidiformis	Omphalotus nidiformis	gills	infundibuliform	decurrent	bare	white	saprotrophic/parasitic	poisonous
+omphalotus_olearius	Omphalotus olearius	gills	infundibuliform	decurrent	bare	yellow	saprotrophic	poisonous
+omphalotus_olivascens	Omphalotus olivascens	gills	infundibuliform	decurrent	bare	yellow	saprotrophic	poisonous
+omphalotus_subilludens	Omphalotus subilludens	gills	convex/depressed	decurrent	bare	white	saprotrophic	poisonous
+onnia_tomentosa	Onnia tomentosa	pores	convex/depressed	decurrent	bare			unknown
+otidea_onotica	Otidea onotica	smooth	no	no	na		mycorrhizal	poisonous
+oxyporus_corticola	Oxyporus corticola	pores	no	no	na	white	saprotrophic/parasitic	inedible
+panaeolina_foenisecii	Panaeolus foenisecii	gills	convex	adnexed	bare	blackish-brown	saprotrophic	inedible/unknown
+panaeolus_acuminatus	Panaeolus acuminatus	gills	convex	adnexed	bare	black	saprotrophic	unknown
+panaeolus_antillarum	Panaeolus antillarum	gills	convex	adnexed	bare	black	saprotrophic	edible
+panaeolus_cinctulus	Panaeolus cinctulus	gills	campanulate/convex	adnate/adnexed	bare	black	saprotrophic	psychoactive
+panaeolus_fimicola	Panaeolus fimicola	gills	convex	adnexed	bare	black	saprotrophic	psychoactive
+panellus_pusillus	Panellus pusillus	pores	convex	na	bare	white	saprotrophic	poisonous
+panellus_stipticus	Panellus stipticus	gills	convex/offset	free	bare	white	saprotrophic	inedible
+panus_conchatus	Panus conchatus	gills	convex/flat	decurrent	bare	white	saprotrophic	caution
+panus_fasciatus	Panus fasciatus	gills	infundibuliform	decurrent	bare	white	saprotrophic	unknown
+paralepista_flaccida	Paralepista flaccida	gills	depressed	decurrent	bare	white	saprotrophic	caution/edible
+parasola_auricoma	Parasola auricoma	gills	ovate/flat	free	bare	blackish-brown	saprotrophic	unknown
+parasola_plicatilis	Parasola plicatilis	gills	convex/depressed	free	bare	black	saprotrophic	inedible
+paxillus_involutus	Paxillus involutus	gills	depressed	decurrent	bare	brown	mycorrhizal	deadly
+peziza_varia	Peziza varia	smooth	na	na	na	white/cream	saprotrophic	inedible
+peziza_vesiculosa	Peziza vesiculosa	smooth	no	na	na	white	saprotrophic	poisonous
+phaeoclavulina_abietina	Phaeoclavulina abietina	smooth		no	bare			inedible
+phaeolus_schweinitzii	Phaeolus schweinitzii	pores	offset	decurrent	bare	white/yellow	saprotrophic/parasitic	inedible
+phaeotremella_foliacea	Phaeotremella foliacea	smooth	no	no	na	white	parasitic	edible
+phaeotremella_frondosa	Phaeotremella frondosa	smooth	no	na	na		parasitic	edible
+phallus_hadriani	Phallus hadriani	gleba	conical			olive	saprotrophic	edible/caution
+phallus_impudicus	Phallus impudicus	gleba	conical	na	bare		saprotrophic	unpalatable
+phallus_indusiatus	Phallus indusiatus	gleba	conical			olive	saprotrophic	choice
+phallus_ravenelii	Phallus ravenelii	gleba	conical		bare		saprotrophic	edible/caution
+phellinus_alni	Phellinus igniarius	pores	no	no	na		parasitic	inedible
+phellinus_igniarius	Phellinus igniarius	pores	no	no	na		parasitic	inedible
+phlebia_centrifuga	Phlebia centrifuga	smooth		no	na		saprotrophic	unknown
+phlebia_incarnata	Phlebia incarnata	pores	offset	na	na	white	saprotrophic	inedible
+phlebia_radiata	Phlebia radiata	pores	no	na	na	white	saprotrophic	inedible
+phlebopus_marginatus	Phlebopus marginatus	pores	convex	seceding	bare	brown	mycorrhizal	edible/caution
+phlegmacium_triumphans	Phlegmacium triumphans	gills	convex	adnate	ring	reddish-brown	mycorrhizal	unknown
+phloeomana_speirea	Phloeomana speirea	gills	convex/flat	decurrent/adnate	bare	white	saprotrophic	unknown
+pholiota_aurivella	Pholiota aurivella	gills	campanulate	adnate	ring	brown	saprotrophic	caution
+pholiota_flammans	Pholiota flammans	gills	convex	adnate	ring	brown/reddish-brown	saprotrophic	unknown
+pholiota_gummosa	Pholiota gummosa	gills	conical/flat	adnate	bare/ring	brown	saprotrophic	unknown
+pholiota_lignicola	Pholiota lignicola	gills	conical/flat	adnexed/sinuate	bare	brown		not recommended
+pholiota_nubigena	Pholiota nubigena	gleba	convex/depressed	na	bare		saprotrophic	unknown
+pholiota_populnea	Hemipholiota populnea	gills	convex	adnexed/notched	bare/ring	brown	saprotrophic	unknown
+pholiota_spumosa	Pholiota spumosa	gills	conical/flat	adnate/adnexed	bare	brown		unknown
+pholiota_squarrosa	Pholiota squarrosa	gills	convex/flat	adnate/sinuate	ring	brown	parasitic	caution/allergenic
+pholiota_subflammans	Pholiota subflammans	gills	convex/umbonate	adnate/adnexed	ring	brown	saprotrophic	inedible
+phylloporus_arenicola	Phylloporus arenicola	gills	convex/flat	sinuate/decurrent	bare	olive-brown	mycorrhizal	edible
+phylloporus_pelletieri	Phylloporus pelletieri	gills	flat	decurrent	bare		mycorrhizal	
+phylloporus_rhodoxanthus	Phylloporus rhodoxanthus	gills	convex/flat	adnate/decurrent	bare	brown/yellow	mycorrhizal	edible
+phyllotopsis_nidulans	Phyllotopsis nidulans	gills	convex	decurrent	bare/na	pink/pinkish-brown	saprotrophic	unknown/inedible
+picipes_badius	Picipes badius	pores	convex/umbilicate		bare	white	saprotrophic	inedible
+piptoporus_australiensis	Piptoporus australiensis	pores					parasitic	unknown
+pisolithus_arhizus	Pisolithus arhizus	gleba	no	no	na	brown	mycorrhizal	inedible
+pisolithus_tinctorius	Pisolithus arhizus	gleba	no	no	na	brown	mycorrhizal	inedible
+pleurotus_australis	Pleurotus australis	gills	offset	decurrent	bare/na	brown	saprotrophic	unknown
+pleurotus_calyptratus	Pleurotus calyptratus	gills	offset	decurrent		white	saprotrophic/parasitic	edible
+pleurotus_citrinopileatus	Pleurotus citrinopileatus	gills	flat/depressed	decurrent	bare	pink	saprotrophic	edible/choice
+pleurotus_cornucopiae	Pleurotus cornucopiae	gills	offset	decurrent	ring	white	saprotrophic/parasitic	edible
+pleurotus_djamor	Pleurotus djamor	gills	offset	decurrent	bare	pink	saprotrophic	choice
+pleurotus_dryinus	Pleurotus dryinus	gills	offset	decurrent	ring	white	saprotrophic/parasitic	edible
+pleurotus_eryngii	Pleurotus eryngii	gills	depressed/offset	decurrent	bare	white	saprotrophic	choice
+pleurotus_ostreatus	Pleurotus ostreatus	gills	offset	decurrent	bare	white	saprotrophic/parasitic	choice
+pleurotus_populinus	Pleurotus populinus	gills	offset	decurrent	bare	white	saprotrophic	edible
+pleurotus_pulmonarius	Pleurotus pulmonarius	gills	offset/convex	decurrent	bare	white	saprotrophic	choice
+plicaturopsis_crispa	Plicatura crispa	ridges	offset	na	na	white	saprotrophic	inedible
+pluteus_americanus	Pluteus americanus	gills	convex/flat	free	bare	pink	saprotrophic	psychoactive
+pluteus_cervinus	Pluteus cervinus	gills	flat/umbonate	free	bare	salmon/reddish-brown	saprotrophic	edible
+pluteus_exilis	Pluteus exilis	gills	campanulate/convex	free	bare	pinkish-brown	saprotrophic	unknown
+pluteus_leoninus	Pluteus leoninus	gills	convex	free	bare	salmon	saprotrophic	edible
+pluteus_plautus	Pluteus plautus	gills	convex/flat	free	bare	salmon		unknown
+pluteus_salicinus	Pluteus salicinus	gills	convex/flat	free	bare	pink	saprotrophic	psychoactive/edible
+podaxis_pistillaris	Podaxis pistillaris	gills	conical	seceding	ring	buff/reddish-brown	saprotrophic	edible/inedible
+polyporus_tuberaster	Polyporus tuberaster	pores	depressed/umbilicate		bare	white	saprotrophic	edible
+polyporus_umbellatus	Polyporus umbellatus	pores				white	saprotrophic	choice
+porodaedalea_pini	Porodaedalea pini	pores	no	no	bare/na	brown	parasitic	inedible
+porphyrellus_porphyrosporus	Porphyrellus porphyrosporus	pores	convex	adnate	bare	purple/brown	mycorrhizal	inedible
+porpolomopsis_calyptriformis	Porpolomopsis calyptriformis	gills	conical	adnate/free	bare	white		edible
+porpolomopsis_lewelliniae	Porpolomopsis lewelliniae	gills	umbonate	adnexed	bare	white	saprotrophic	unknown
+protostropharia_alcis	Protostropharia alcis	gills	convex	adnate	ring	purple-black	saprotrophic	unknown
+protostropharia_semiglobata	Protostropharia semiglobata	gills	convex	adnate	ring	purple-black	saprotrophic	unknown
+psathyrella_ammophila	Psathyrella ammophila	gills	campanulate/flat	adnate	bare	blackish-brown	saprotrophic	inedible
+psathyrella_bipellis	Psathyrella bipellis	gills	conical/convex	adnate	bare	purple-black	saprotrophic	unknown
+psathyrella_candolleana	Candolleomyces candolleanus	gills	conical/convex	adnate/seceding	bare/ring	purple-brown	saprotrophic	edible/caution
+psathyrella_corrugis	Psathyrella corrugis	gills	conical/campanulate	adnate/seceding		purple-brown		inedible
+psathyrella_longistriata	Psathyrella longistriata	gills	conical/campanulate	adnexed	ring	buff/brown	saprotrophic	unknown
+psathyrella_piluliformis	Psathyrella piluliformis	gills	convex	adnate	bare	brown/purple-brown	saprotrophic	edible/caution
+psathyrella_uliginicola	Coprinopsis uliginicola	gills	ovate/campanulate	adnexed/free	bare	blackish-brown	saprotrophic	unknown
+pseudoboletus_parasiticus	Pseudoboletus parasiticus	pores	flat		bare	yellow/olive	parasitic	caution/edible
+pseudoclitocybe_cyathiformis	Pseudoclitocybe cyathiformis	gills	infundibuliform/depressed	decurrent/adnate	bare	white	saprotrophic	edible/caution
+pseudohydnum_gelatinosum	Pseudohydnum gelatinosum	teeth	no	no	na		saprotrophic	edible
+pseudosperma_sororium	Pseudosperma sororium	gills	conical/umbonate	adnate/free	cortina	brown	mycorrhizal	poisonous
+psilocybe_alutacea	Psilocybe alutacea	gills	conical/convex	adnate	bare	purple-brown	saprotrophic	psychoactive
+psilocybe_aztecorum	Psilocybe aztecorum	gills	convex/campanulate	adnate/adnexed	bare	purple	saprotrophic	psychoactive
+psilocybe_coronilla	Stropharia coronilla	gills	convex/flat	adnexed	ring	blackish-brown	saprotrophic	poisonous
+psilocybe_cubensis	Psilocybe cubensis	gills	convex/flat	adnate/adnexed	ring	purple	saprotrophic	psychoactive
+psilocybe_cyanescens	Psilocybe cyanescens	gills	umbonate	adnate/subdecurrent	bare	blackish-brown/purple	saprotrophic	psychoactive
+psilocybe_fimetaria	Psilocybe fimetaria	gills	convex/umbonate	adnexed/free	cortina	blackish-brown/purple	saprotrophic	unknown
+psilocybe_hoogshagenii	Psilocybe hoogshagenii	gills	conical/convex	adnate/adnexed	bare	purple-brown	saprotrophic	psychoactive
+psilocybe_ovoideocystidiata	Psilocybe ovoideocystidiata	gills	convex/umbonate	adnate	ring	blackish-brown/purple	saprotrophic	psychoactive
+psilocybe_semilanceata	Psilocybe semilanceata	gills	conical/umbonate	adnate/adnexed	bare	brown/purple	saprotrophic	psychoactive
+psilocybe_serbica	Psilocybe serbica	gills	convex/conical	adnate/adnexed	cortina	blackish-brown/purple	saprotrophic	psychoactive
+psilocybe_subaeruginosa	Psilocybe subaeruginosa	gills	conical/umbonate	adnate/adnexed	bare	purple-brown	saprotrophic	psychoactive
+psilocybe_weraroa	Psilocybe weraroa	gleba	conical/ovate	na	bare/cortina	purple-brown	saprotrophic	psychoactive
+psilocybe_zapotecorum	Psilocybe zapotecorum	gills	conical/convex	adnate/sinuate	bare	purple-brown	saprotrophic	psychoactive
+pterula_multifida	Pterula multifida	smooth	na	na	na	white	saprotrophic	unknown
+pycnoporellus_fulgens	Pycnoporellus fulgens	pores	no	no	na	white/cream	saprotrophic	too hard to eat/unknown
+ramaria_araiospora	Ramaria araiospora	smooth	no	no	bare		mycorrhizal	
+ramaria_botrytis	Ramaria botrytis	smooth	no		bare	yellow	mycorrhizal	edible/caution
+ramaria_formosa	Ramaria formosa	smooth	no	no	bare	yellow	mycorrhizal	poisonous
+ramaria_sanguinea	Ramaria sanguinea	smooth	no	no	bare		mycorrhizal	unknown
+ramaria_stricta	Ramaria stricta	smooth	no	no	bare	yellow	mycorrhizal	inedible
+ramaria_subbotrytis	Ramaria subbotrytis	smooth	no		bare	brown	mycorrhizal	edible/caution
+ramariopsis_kunzei	Ramariopsis kunzei	smooth	no	no		white	mycorrhizal	edible
+rhizopogon_roseolus	Rhizopogon roseolus	gleba	no	na	na		mycorrhizal	choice
+rhodocollybia_butyracea	Rhodocollybia butyracea	gills	convex/flat	adnexed/free	bare	cream/buff	saprotrophic	edible
+rhodocollybia_maculata	Rhodocollybia maculata	gills	convex/flat	adnexed	bare	pink/cream	saprotrophic	unpalatable
+rhodophana_nitellina	Rhodophana nitellina	gills	convex/flat	adnexed	bare	pinkish-brown		unknown
+rickenella_fibula	Rickenella fibula	gills	depressed/infundibuliform	decurrent	bare	white	saprotrophic	unknown
+roridomyces_austrororidus	Roridomyces austrororidus	gills	convex/conical	adnate	bare	white	saprotrophic	inedible
+roridomyces_roridus	Roridomyces roridus	gills	conical	adnate	bare	white	saprotrophic	unknown
+rubroboletus_eastwoodiae	Rubroboletus eastwoodiae	pores	convex	adnate	bare	olive-brown	mycorrhizal	unknown
+rubroboletus_legaliae	Rubroboletus legaliae	pores	convex	adnate	bare	olive-brown	mycorrhizal	poisonous
+rubroboletus_lupinus	Rubroboletus lupinus	pores	convex	adnate	bare	olive-brown	mycorrhizal	unknown
+rubroboletus_rhodoxanthus	Rubroboletus rhodoxanthus	pores	convex	adnate	bare	olive-brown	mycorrhizal	poisonous
+rubroboletus_satanas	Rubroboletus satanas	pores	convex	adnate	bare	olive-brown	mycorrhizal	poisonous
+russula_aeruginea	Russula aeruginea	gills	convex/depressed	adnexed/adnate	bare	white	mycorrhizal	edible
+russula_albonigra	Russula albonigra	gills	convex/infundibuliform	decurrent	bare	white	mycorrhizal	caution
+russula_alutacea	Russula alutacea	gills	convex/depressed	adnate/adnexed	bare	yellow	mycorrhizal	unknown/not recommended
+russula_aurea	Russula aurea	gills	convex/depressed	free/adnexed	bare	white/cream	mycorrhizal	edible
+russula_betularum	Russula betularum	gills	convex/depressed	free/adnexed	bare	white		inedible
+russula_brevipes	Russula brevipes	gills	flat/infundibuliform	decurrent	bare	white	mycorrhizal	edible
+russula_caerulea	Russula caerulea	gills	convex/umbonate	adnexed/free	bare	ochre		edible
+russula_cerolens	Russula cerolens	gills	convex/depressed	adnate/adnexed	bare	white		unknown/poisonous
+russula_claroflava	Russula claroflava	gills	convex	free	bare	ochre	mycorrhizal	choice
+russula_cyanoxantha	Russula cyanoxantha	gills	flat/convex	adnate	bare	white	mycorrhizal	choice
+russula_decolorans	Russula decolorans	gills	convex/depressed	adnate/adnexed	bare	yellow/ochre	mycorrhizal	edible/caution
+russula_delica	Russula delica	gills	convex/depressed	decurrent	bare	white		edible
+russula_densifolia	Russula densifolia	gills	convex/depressed	adnate/decurrent	bare	white	mycorrhizal	poisonous
+russula_emetica	Russula emetica	gills	convex/flat	adnate/free	bare	white	mycorrhizal	poisonous
+russula_fellea	Russula fellea	gills	convex/flat	adnexed	bare	white		inedible
+russula_fragilis	Russula fragilis	gills	convex/flat	adnexed	bare	white		inedible
+russula_fragrantissima	Russula fragrantissima	gills	convex/depressed	adnate/free	bare	cream/yellow		inedible/poisonous
+russula_heterophylla	Russula heterophylla	gills	convex/flat	adnexed	bare	white		edible
+russula_integra	Russula integra	gills	convex/depressed	adnate/free	bare	yellow/ochre	mycorrhizal	edible/caution
+russula_maculata	Russula maculata	gills	convex/depressed	adnexed/free	bare	yellow/ochre	mycorrhizal	unknown
+russula_nigricans	Russula adusta	gills	convex/depressed	adnate	bare	white		poisonous
+russula_nobilis	Russula nobilis	gills	convex	free	bare	white	mycorrhizal	inedible
+russula_ochroleuca	Russula ochroleuca	gills	convex	free/adnexed	bare	white	mycorrhizal	unpalatable
+russula_paludosa	Russula paludosa	gills	convex	decurrent	bare	ochre	mycorrhizal	edible
+russula_queletii	Russula queletii	gills	convex/depressed	adnexed/adnate	bare	cream	mycorrhizal	not recommended/unknown
+russula_rhodocephala	Russula rhodocephala	gills	convex/depressed	adnate	bare	cream/yellow	mycorrhizal	not recommended
+russula_sanguinea	Russula sanguinaria	gills	convex/depressed	adnate/decurrent	bare	cream		inedible
+russula_sardonia	Russula sardonia	gills	convex/depressed	adnexed	bare	cream		inedible
+russula_turci	Russula turci	gills	convex/depressed	adnate	bare	ochre/yellow		edible
+russula_versicolor	Russula versicolor	gills	convex/depressed	adnate/free	bare	white/buff		not recommended
+russula_vesca	Russula vesca	gills	convex/flat	free	bare	white	mycorrhizal	edible
+russula_vinosa	Russula vinosa	gills	convex/depressed	free/adnexed	bare	yellow/cream	mycorrhizal	edible
+russula_virescens	Russula virescens	gills	convex/flat	adnate	bare	white/yellow	mycorrhizal	choice
+russula_xerampelina	Russula xerampelina	gills	convex/flat	free	bare	ochre	mycorrhizal	choice
+saproamanita_thiersii	Saproamanita thiersii	gills	convex	free	ring and volva	white	saprotrophic	poisonous
+sarcodon_imbricatus	Sarcodon imbricatus	teeth	flat	adnate	bare	brown	mycorrhizal	edible/caution
+sarcomyxa_serotina	Sarcomyxa serotina	gills	convex	adnate/decurrent	bare/na	yellow	saprotrophic	edible
+sarcoscypha_austriaca	Sarcoscypha austriaca	smooth	no	no	bare		saprotrophic	unknown
+sarcoscypha_coccinea	Sarcoscypha coccinea	smooth	no	no	na		saprotrophic	edible
+sarcoscypha_occidentalis	Sarcoscypha occidentalis	smooth	no	no	bare		saprotrophic	unknown
+schizophyllum_commune	Schizophyllum commune	gills	no	no	na/bare	white	saprotrophic/parasitic	edible
+scleroderma_areolatum	Scleroderma areolatum	gleba	no	na	na	purple-black/olive	mycorrhizal	poisonous
+scleroderma_cepa	Scleroderma cepa	gleba	no	no	na	white/purple-black	mycorrhizal	poisonous
+scleroderma_polyrhizum	Scleroderma polyrhizum	gleba	no	no	na			poisonous
+scutellinia_scutellata	Scutellinia scutellata	smooth	na	na	na	white	saprotrophic	inedible
+serpula_lacrymans	Serpula lacrymans	pores	na	na	na		saprotrophic	inedible
+sparassis_crispa	Sparassis crispa	smooth	no	no	na	white/cream	saprotrophic	choice
+spathularia_flavida	Spathularia flavida	smooth		na	bare	buff	saprotrophic	edible/unknown
+sphagnurus_paluster	Sphagnurus paluster	gills	conical/flat	adnate/sinuate	bare	white	parasitic	unknown
+stereum_complicatum	Stereum complicatum	smooth	offset/no			white	saprotrophic	inedible
+stereum_hirsutum	Stereum hirsutum	smooth	offset/no	decurrent	na	white	saprotrophic/parasitic	inedible
+stereum_sanguinolentum	Stereum sanguinolentum	smooth	no	no	na		saprotrophic/parasitic	unknown
+strobilomyces_strobilaceus	Strobilomyces strobilaceus	pores	convex	adnate	ring	blackish-brown/black	mycorrhizal	edible
+stropharia_aeruginosa	Stropharia aeruginosa	gills	convex/conical	adnate	bare	purple-brown		caution
+stropharia_ambigua	Stropharia ambigua	gills	convex	adnate	ring	purple-brown	saprotrophic	unknown
+stropharia_caerulea	Stropharia caerulea	gills	convex/conical	adnate/sinuate	ring	purple-brown		unknown
+stropharia_cyanea	Stropharia caerulea	gills	convex/conical	adnate/sinuate	ring	purple-brown		unknown
+stropharia_hornemannii	Stropharia hornemannii	gills	convex	adnate/seceding	ring	purple-brown/purple-black	saprotrophic	inedible/poisonous
+stropharia_pseudocyanea	Stropharia pseudocyanea	gills	convex/conical	adnate/sinuate		purple-brown		unknown
+stropharia_rugosoannulata	Stropharia rugosoannulata	gills	convex/flat	adnate	ring	purple-brown	saprotrophic	choice
+suillellus_luridus	Suillellus luridus	pores	convex	adnate	bare	olive-brown	mycorrhizal	edible/caution
+suillellus_queletii	Suillellus queletii	pores	convex	adnexed	bare		mycorrhizal	edible/caution
+suillus_americanus	Suillus americanus	pores	convex/flat	adnate/decurrent	bare	brown	mycorrhizal	edible
+suillus_bellinii	Suillus bellinii	pores	convex/flat	adnate/decurrent	bare	brown	mycorrhizal	edible
+suillus_bovinus	Suillus bovinus	pores	convex	adnate/decurrent	bare	olive-brown	mycorrhizal	edible
+suillus_brevipes	Suillus brevipes	pores	convex/flat	adnate/decurrent	bare	brown	mycorrhizal	choice
+suillus_cavipes	Suillus cavipes	pores	convex	adnate	bare		mycorrhizal	edible
+suillus_collinitus	Suillus collinitus	pores	convex/flat	decurrent	bare	brown	mycorrhizal	edible
+suillus_fuscotomentosus	Suillus fuscotomentosus	pores	convex/flat		bare	olive/brown	mycorrhizal	edible
+suillus_granulatus	Suillus granulatus	pores	flat/convex	adnate/decurrent	bare	brown	mycorrhizal	edible
+suillus_grevillei	Suillus grevillei	pores	convex	adnate	ring	ochre	mycorrhizal	edible
+suillus_kaibabensis	Suillus kaibabensis	pores	convex	adnate	bare	brown	mycorrhizal	edible
+suillus_luteus	Suillus luteus	pores	convex	adnate/subdecurrent	ring	brown	mycorrhizal	edible
+suillus_pseudobrevipes	Suillus pseudobrevipes	pores	convex		bare	brown	mycorrhizal	edible
+suillus_salmonicolor	Suillus salmonicolor	pores	convex/flat	adnate/decurrent	bare	brown	mycorrhizal	edible
+suillus_spraguei	Suillus spraguei	pores	convex	decurrent	ring	olive-brown	mycorrhizal	choice
+suillus_tomentosus	Suillus tomentosus	pores	convex/flat		bare	olive-brown	mycorrhizal	edible/caution
+suillus_variegatus	Suillus variegatus	pores	convex		bare	brown	mycorrhizal	edible
+suillus_weaverae	Suillus weaverae	pores	convex/flat		bare	brown/ochre	mycorrhizal	edible
+tapinella_atrotomentosa	Tapinella atrotomentosa	gills	depressed	decurrent	bare	buff	saprotrophic	inedible
+tapinella_panuoides	Tapinella panuoides	gills	no	decurrent	bare/na	yellow/brown	saprotrophic	poisonous
+tectella_patellaris	Tectella patellaris	gills	infundibuliform	free	bare/na	white	saprotrophic	inedible
+tephrocybe_rancida	Tephrocybe rancida	gills	convex/flat	free	bare	white	saprotrophic	unknown
+thaxterogaster_multiformis	Thaxterogaster multiformis	gills	convex	adnate/adnexed	cortina	reddish-brown	mycorrhizal	not recommended
+thaxterogaster_purpurascens	Thaxterogaster purpurascens	gills	convex	emarginate	bare	brown	mycorrhizal	edible
+thaxterogaster_talus	Thaxterogaster talus	gills	convex	adnate	cortina	reddish-brown	mycorrhizal	unknown
+thelephora_palmata	Thelephora palmata	smooth	no	na	bare	reddish-brown	mycorrhizal	inedible
+thelephora_terrestris	Thelephora terrestris	smooth	no	na	bare	purple-brown	mycorrhizal	inedible
+trametes_cinnabarina	Pycnoporus sanguineus	pores	convex	decurrent	bare	white	saprotrophic/parasitic	inedible
+trametes_elegans	Trametes elegans	pores	offset/no	decurrent	na	white	saprotrophic	inedible
+trametes_gibbosa	Trametes gibbosa	pores	offset	decurrent	na	white/cream	saprotrophic	inedible
+trametes_hirsuta	Trametes hirsuta	pores	no	na	na	white	saprotrophic	inedible
+trametes_ochracea	Trametes ochracea	pores	offset	decurrent	na	white	saprotrophic	too hard to eat
+trametes_sanguinea	Pycnoporus sanguineus	pores	convex	decurrent	bare	white	saprotrophic/parasitic	inedible
+trametes_versicolor	Trametes versicolor	pores	offset/no	decurrent	na	white/yellow	saprotrophic	too hard to eat
+tremella_fuciformis	Tremella fuciformis	smooth	no	na	na	white	parasitic	choice
+tremella_mesenterica	Tremella mesenterica	smooth	no	na	na	white/yellow	parasitic	edible
+tremellodendropsis_tuberosa	Tremellodendropsis tuberosa	smooth	no	no	bare	white		unknown
+trichaptum_abietinum	Trichaptum abietinum	pores	flat	na	na	white	saprotrophic	inedible
+trichaptum_biforme	Trichaptum biforme	teeth/pores # hymeniumtype2 doesn't exist but pores is slightly more accurate. this is a weird species whose pores grow into teeth over time -->	offset	na	na	white	saprotrophic	inedible
+trichoglossum_hirsutum	Trichoglossum hirsutum	smooth	no	no	bare		saprotrophic	
+tricholoma_aestuans	Tricholoma aestuans	gills	convex/flat	sinuate	bare	white	mycorrhizal	unknown/poisonous
+tricholoma_album	Tricholoma album	gills	convex/flat	adnexed	bare	white/cream	mycorrhizal	inedible
+tricholoma_apium	Tricholoma apium	gills	convex/flat	sinuate	bare	white	mycorrhizal	unknown
+tricholoma_argyraceum	Tricholoma argyraceum	gills	convex/flat	adnexed	bare	white/cream	mycorrhizal	edible
+tricholoma_arvernense	Tricholoma arvernense	gills	convex/umbonate	sinuate	bare	white	mycorrhizal	unknown
+tricholoma_atrosquamosum	Tricholoma atrosquamosum	gills	convex	adnate/free	bare	white	mycorrhizal	edible
+tricholoma_aurantium	Tricholoma aurantium	gills	convex/umbonate	adnate/adnexed	bare	white	mycorrhizal	inedible/unpalatable
+tricholoma_caligatum	Tricholoma caligatum	gills	convex	adnate	ring	white	mycorrhizal	edible/choice
+tricholoma_columbetta	Tricholoma columbetta	gills	convex	adnexed	bare	white	mycorrhizal	edible
+tricholoma_dryophilum	Tricholoma dryophilum	gills	convex/flat	sinuate/adnexed	bare	white	mycorrhizal	caution
+tricholoma_equestre	Tricholoma equestre	gills	flat	adnexed	bare	white	mycorrhizal	caution/poisonous
+tricholoma_focale	Tricholoma focale	gills	convex	adnexed/free	ring	white	mycorrhizal	inedible
+tricholoma_fracticum	Tricholoma fracticum	gills	convex	subdecurrent	ring	white	mycorrhizal	inedible
+tricholoma_fulvum	Tricholoma fulvum	gills	convex/umbonate	adnexed/sinuate	bare	white		not recommended
+tricholoma_imbricatum	Tricholoma imbricatum	gills	flat	na	bare	white		caution
+tricholoma_murrillianum	Tricholoma murrillianum	gills	convex	adnate/adnexed	ring	white	mycorrhizal	choice
+tricholoma_orirubens	Tricholoma orirubens	gills	convex	adnate	bare	white	mycorrhizal	edible
+tricholoma_pardinum	Tricholoma pardinum	gills	convex	free	bare	white	mycorrhizal	poisonous
+tricholoma_pessundatum	Tricholoma pessundatum	gills	convex	adnexed/free	bare	white	mycorrhizal	poisonous/allergenic
+tricholoma_populinum	Tricholoma populinum	gills	convex	adnexed	bare	white	mycorrhizal	edible
+tricholoma_portentosum	Tricholoma portentosum	gills	convex	adnate	bare	white	mycorrhizal	edible
+tricholoma_saponaceum	Tricholoma saponaceum	gills	convex	adnexed	bare	white	mycorrhizal	poisonous
+tricholoma_sejunctum	Tricholoma sejunctum	gills	convex	adnexed	bare	white	mycorrhizal	unknown
+tricholoma_sulphureum	Tricholoma sulphureum	gills	convex	adnexed	bare	white	mycorrhizal	poisonous
+tricholoma_terreum	Tricholoma terreum	gills	convex/flat	adnexed	bare	white/cream	mycorrhizal	caution
+tricholoma_triste	Tricholoma triste	gills	convex	sinuate	bare	white	mycorrhizal	
+tricholoma_ustaloides	Tricholoma ustaloides	gills	convex	adnexed/adnate	bare	white	mycorrhizal	inedible
+tricholoma_vaccinum	Tricholoma vaccinum	gills	convex/flat	adnate/sinuate	bare	white	mycorrhizal	caution
+tricholoma_virgatum	Tricholoma virgatum	gills	conical	adnexed	bare	white	mycorrhizal	inedible/poisonous
+tricholomopsis_decora	Tricholomopsis decora	gills	convex/depressed	adnate	bare	white	saprotrophic	unknown
+tricholomopsis_rutilans	Tricholomopsis rutilans	gills	convex	adnate	bare	cream	saprotrophic	unpalatable
+tubaria_conspersa	Tubaria conspersa	gills	convex/flat	adnate	bare	brown	saprotrophic	unknown/inedible
+tubaria_furfuracea	Tubaria furfuracea	gills	convex/flat	adnate/decurrent	bare/ring	brown	saprotrophic	unknown
+tuber_aestivum	Tuber aestivum	gleba	na	na	na	blackish-brown/brown	mycorrhizal	choice
+tuber_melanosporum	Tuber melanosporum	gleba	na	na	na	yellow	mycorrhizal	choice
+turbinellus_kauffmanii	Turbinellus kauffmanii	ridges	depressed	decurrent	bare		mycorrhizal	unknown/poisonous
+tylopilus_felleus	Tylopilus felleus	pores	convex	adnate	bare	buff/pink	mycorrhizal	unpalatable
+tylopilus_plumbeoviolaceus	Tylopilus plumbeoviolaceus	pores	convex	adnate	bare	buff/pink	mycorrhizal	inedible
+tyromyces_chioneus	Tyromyces chioneus	pores	no/convex	no	na	white	saprotrophic	unknown
+urnula_craterium	Urnula craterium	smooth	no	no	bare		parasitic/saprotrophic	inedible
+verpa_bohemica	Verpa bohemica	smooth	convex	na	bare	yellow	saprotrophic	edible/caution
+verpa_conica	Verpa conica	gleba	ovate	free	bare			edible/caution
+volvariella_bombycina	Volvariella bombycina	gills	conical/umbonate	free	volva	pink/salmon	saprotrophic	edible/choice
+volvariella_volvacea	Volvariella volvacea	gills	conical/umbonate	free	volva	salmon	saprotrophic	choice
+volvopluteus_gloiocephalus	Volvopluteus gloiocephalus	gills	ovate/flat	free	volva	pink/pinkish-brown	saprotrophic	edible/caution
+xerocomellus_chrysenteron	Xerocomellus chrysenteron	pores	convex/flat	no	bare	olive-brown	mycorrhizal	edible
+xerocomellus_diffractus	Xerocomellus diffractus	pores	convex/flat		bare	olive-brown	mycorrhizal	edible
+xerocomellus_dryophilus	Xerocomellus dryophilus	pores	convex/flat		bare	brown/olive-brown		edible
+xerocomellus_porosporus	Xerocomellus porosporus	pores	convex		bare	olive-brown		edible/unpalatable
+xerocomellus_zelleri	Xerocomellus zelleri	pores	convex/flat	adnate	bare	olive-brown	mycorrhizal	edible
+xerocomus_subtomentosus	Xerocomus subtomentosus	pores	convex	seceding	bare	olive-brown	mycorrhizal	edible
+xeromphalina_campanella	Xeromphalina campanella	gills	convex/depressed	decurrent	bare	white	saprotrophic	unknown/inedible
+xeromphalina_cauticinalis	Xeromphalina cauticinalis	gills	convex/flat	adnate/decurrent	bare	white	saprotrophic	inedible/unknown
+xylaria_hypoxylon	Xylaria hypoxylon	smooth	no	na	na	black/white		inedible
+xylaria_longipes	Xylaria longipes	smooth	no	na	na	blackish-brown/black	saprotrophic	inedible
+xylaria_polymorpha	Xylaria polymorpha	smooth	na	na	bare	black/blackish-brown	saprotrophic	inedible
