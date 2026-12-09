@@ -757,7 +757,7 @@ byssonectria_terrestris	Byssonectria terrestris	Toprak Turuncu Diski	INEDIBLE	K�
 chlorophyllum_olivieri	Chlorophyllum olivieri	Zeytin Pullu Şemsiye Mantarı	EDIBLE_WITH_CAUTION	Zeytin-kahve pullu iri şapka; kesince turuncu-kırmızılaşır. Bazı kişilerde rahatsızlık yapar.		Sonbahar	Orman ve park	Beyaz		
 trametes_cinnabarina	Trametes cinnabarina	Kızılkenet Mantarı	INEDIBLE	Parlak turuncu-kırmızı, sert raf.		Tüm yıl	Ölü yaprak döken odun	Beyaz		Kuzey Zincifre Gözenek Mantarı
 psilocybe_cyanescens	Psilocybe cyanescens	Sihirli Kek Mantarı	POISONOUS	Karamel rengi, kenarı dalgalı şapka; ezilince maviye döner. Psikoaktif.		Sonbahar	Talaş, malç	Mor-kahve		Dalgalı Başlıklı Mantar
-caloboletus_radicans	Caloboletus radicans	Ayıboku	INEDIBLE	Açık gri şapka, sarı gözenekler; maviye döner, çok acı.		Yaz–sonbahar	Meşe ve kayın	Zeytin-kahve		Köklü Bolet
+caloboletus_radicans	Caloboletus radicans	Ayıboku	POISONOUS	Açık gri şapka, sarı gözenekler; maviye döner, çok acı.		Yaz–sonbahar	Meşe ve kayın	Zeytin-kahve	Çok acıdır ve mide-bağırsak zehirlenmesi yapar; İsviçre resmî zehirli mantar listesindedir (VAPKO 2024). Yenmemelidir.	Köklü Bolet
 tricholoma_argyraceum	Tricholoma argyraceum	Beyazkarakız	EDIBLE_WITH_CAUTION	Gri, ince pullu şapka; un kokusu.		Sonbahar	Yaprak döken ve karışık orman	Beyaz		Gümüşi Şövalye Mantarı
 hypoxylon_fuscum	Hypoxylon fuscum	Fındık Odun Siğili	INEDIBLE	Ölü dallarda mor-kahve küçük yumrular.		Tüm yıl	Fındık ve kızılağaç dalları	Kahverengi		
 thaxterogaster_purpurascens	Thaxterogaster purpurascens	Mor Örümcek Mantarı	INEDIBLE	Kahve şapka, mor lameller ve sap; dokununca morarır.		Sonbahar	Karışık orman	Pas kahvesi		Morarağan Örümcek Mantarı
