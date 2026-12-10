@@ -130,15 +130,15 @@ fun MycologyCard(species: Species, startOpen: Boolean = false) {
                 if (v("status") == "kalip") {
                     Spacer(Modifier.height(6.dp))
                     Text(
-                        t("Kalıp kart: cins ve biçim bilgisiyle tür tablosundan derlendi; türe özgü ölçüler eklenecek."),
-                        fontSize = 11.sp, color = Color(0xFF8A5A00), lineHeight = 15.sp,
+                        t("Bilgiler cins ve biçim özelliklerinden derlenmiştir; türe özgü ayrıntılar sınırlıdır."),
+                        fontSize = 11.sp, color = Color(0xFF6B7280), lineHeight = 15.sp,
                     )
                 }
                 if (v("status") == "taslak") {
                     Spacer(Modifier.height(6.dp))
                     Text(
-                        t("Taslak: uzman kontrolü bekliyor. Ölçüler Avrupa literatüründeki genel aralıklardır."),
-                        fontSize = 11.sp, color = Color(0xFF8A5A00), lineHeight = 15.sp,
+                        t("Bilgiler Avrupa mikoloji literatüründen derlenmiştir; ölçüler genel aralıklardır."),
+                        fontSize = 11.sp, color = Color(0xFF6B7280), lineHeight = 15.sp,
                     )
                 }
             }
