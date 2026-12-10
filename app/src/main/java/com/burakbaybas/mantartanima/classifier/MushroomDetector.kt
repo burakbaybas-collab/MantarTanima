@@ -27,6 +27,13 @@ class MushroomDetector private constructor(private val interpreter: Interpreter)
         return if (inTop10) maxOf(fungiSum, PHOTO_THRESHOLD) else fungiSum
     }
 
+    /** Yalnızca ImageNet mantar sınıflarının toplam olasılığı (kırpma seçiminde kullanılır). */
+    fun rawFungiScore(bitmap: Bitmap): Float {
+        val output = Array(1) { FloatArray(1000) }
+        interpreter.run(toInput(bitmap), output)
+        return FUNGI_CLASSES.sumOf { output[0][it].toDouble() }.toFloat()
+    }
+
     fun looksLikeMushroom(bitmap: Bitmap): Boolean = fungiScore(bitmap) >= PHOTO_THRESHOLD
 
     fun close() = interpreter.close()

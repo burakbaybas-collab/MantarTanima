@@ -69,9 +69,40 @@ def main():
             p[idx[a]] = 0.0
         return p
 
+    # Uygulamadaki otomatik kırpma (TfliteClassifier.probabilitiesFor): KIRP=0 ile kapatılır
+    KIRP = os.environ.get("KIRP", "1") == "1" and os.path.exists(f"{A}/detector.tflite")
+    if KIRP:
+        de = Interpreter(model_path=f"{A}/detector.tflite", num_threads=os.cpu_count() or 2)
+        de.allocate_tensors()
+        di, do = de.get_input_details()[0], de.get_output_details()[0]
+        FUNGI = [947, 991, 992, 993, 994, 995, 996, 997]
+
+    def fungi(im):
+        de.set_tensor(di["index"], (np.asarray(im.resize((224, 224), Image.BILINEAR), dtype=np.float32) / 255.0)[None])
+        de.invoke()
+        q = de.get_tensor(do["index"])[0]
+        return float(sum(q[i] for i in FUNGI))
+
+    def crops(im):
+        w, h = im.size
+        out = [im]
+        for f, cs in ((0.75, ((0.5, 0.5),)), (0.55, ((0.5, 0.5), (0.3, 0.3), (0.7, 0.3), (0.3, 0.7), (0.7, 0.7)))):
+            cw, ch = max(int(w * f), 1), max(int(h * f), 1)
+            for cx, cy in cs:
+                x0 = int(min(max(cx * w - cw / 2, 0), w - cw)); y0 = int(min(max(cy * h - ch / 2, 0), h - ch))
+                out.append(im.crop((x0, y0, x0 + cw, y0 + ch)))
+        return out
+
     def probs(path):
-        img = Image.open(path).convert("RGB").resize((W, H), Image.BILINEAR)
+        orig = Image.open(path).convert("RGB")
+        img = orig.resize((W, H), Image.BILINEAR)
         p = probs1(img)
+        if KIRP:
+            cs = crops(orig)
+            sc = [fungi(c) for c in cs]
+            b = int(np.argmax(sc))
+            if b > 0 and sc[b] > 1.3 * sc[0] and sc[b] > 0.05:
+                p = (p + probs1(cs[b].resize((W, H), Image.BILINEAR))) / 2
         if TTA:
             p = (p + probs1(img.transpose(Image.FLIP_LEFT_RIGHT))) / 2
         return merge(p)
