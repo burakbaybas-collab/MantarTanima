@@ -135,9 +135,36 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun setPhoto(angle: PhotoAngle, uri: Uri) = _photos.update { it + (angle to uri) }
+    /** Seçilen fotoğrafların kalite uyarıları (bulanık, karanlık, aşırı parlak, mantar görünmüyor). */
+    private val _photoIssues = MutableStateFlow<Map<PhotoAngle, String>>(emptyMap())
+    val photoIssues: StateFlow<Map<PhotoAngle, String>> = _photoIssues.asStateFlow()
 
-    fun removePhoto(angle: PhotoAngle) = _photos.update { it - angle }
+    fun setPhoto(angle: PhotoAngle, uri: Uri) {
+        _photos.update { it + (angle to uri) }
+        _photoIssues.update { it - angle }
+        viewModelScope.launch {
+            val msg = withContext(Dispatchers.Default) {
+                runCatching {
+                    val b = decodeBitmap(uri) ?: return@runCatching null
+                    val q = com.burakbaybas.mantartanima.data.PhotoQuality.check(b)
+                    val P = com.burakbaybas.mantartanima.data.PhotoQuality.Issue
+                    when {
+                        P.DARK in q -> t("Fotoğraf çok karanlık.")
+                        P.BRIGHT in q -> t("Fotoğraf çok parlak, ayrıntılar kaybolmuş.")
+                        P.BLURRY in q -> t("Fotoğraf bulanık görünüyor.")
+                        detector != null && !detector.looksLikeMushroom(b) -> t("Fotoğrafta mantar seçilemiyor; mantara yaklaşın.")
+                        else -> null
+                    }
+                }.getOrNull()
+            }
+            if (_photos.value[angle] == uri) _photoIssues.update { if (msg == null) it - angle else it + (angle to msg) }
+        }
+    }
+
+    fun removePhoto(angle: PhotoAngle) {
+        _photos.update { it - angle }
+        _photoIssues.update { it - angle }
+    }
 
     /**
      * Bugünün ayına göre mevsim dışı, seçili ülkeye göre de o bölgede kaydı olmayan türlerin olasılığını azaltır
@@ -263,6 +290,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** Fotoğrafları temizleyip yeni tanıma başlatır. */
     fun startOver() {
         _photos.value = emptyMap()
+        _photoIssues.value = emptyMap()
         _state.value = UiState.Home
     }
 

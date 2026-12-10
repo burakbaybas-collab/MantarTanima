@@ -194,6 +194,7 @@ private fun MainContent(
         UiState.Home -> HomeScreen(
             onOpenTutorial = onOpenTutorial,
             photos = photos,
+            photoIssues = vm.photoIssues.collectAsState().value,
             isDemo = vm.isDemo,
             onPhotoSelected = vm::setPhoto,
             onPhotoRemoved = vm::removePhoto,

@@ -122,6 +122,7 @@ private fun PhotoAngle.cardHint() = when (this) {
 @Composable
 fun HomeScreen(
     photos: Map<PhotoAngle, Uri>,
+    photoIssues: Map<PhotoAngle, String> = emptyMap(),
     isDemo: Boolean,
     onPhotoSelected: (PhotoAngle, Uri) -> Unit,
     onPhotoRemoved: (PhotoAngle) -> Unit,
@@ -237,6 +238,18 @@ fun HomeScreen(
                         modifier = Modifier.weight(1f),
                     )
                 }
+            }
+            // Kalite uyarıları: fotoğraf seçilir seçilmez, tanımadan önce
+            PhotoAngle.entries.filter { photoIssues[it] != null && photos[it] != null }.forEach { angle ->
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    "⚠ " + angle.title + ": " + photoIssues[angle] + " " + t("Yeniden çekmeniz önerilir."),
+                    fontSize = 13.sp, lineHeight = 17.sp, color = Color(0xFF8A5A00),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(Color(0xFFFFF4E0), RoundedCornerShape(10.dp))
+                        .padding(horizontal = 10.dp, vertical = 6.dp),
+                )
             }
             Spacer(Modifier.height(16.dp))
 
