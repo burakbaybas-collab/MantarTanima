@@ -1,0 +1,20 @@
+name: Eşanlamlı tür taraması (GBIF)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python training/esanlam_tara.py | tee esanlam.txt
+      - name: Sonucu kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add training/esanlam_gbif.tsv
+          git commit -m "GBIF eşanlamlı taraması" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
