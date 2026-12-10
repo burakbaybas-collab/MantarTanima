@@ -1,0 +1,20 @@
+name: Kırpma kuralı regresyon karşılaştırması
+on: workflow_dispatch
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        v: ["1.3 9 0", "1.3 9 1", "2.0 9 1", "3.0 9 1", "1.3 0.3 1", "2.0 0.15 1"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q ai-edge-litert pillow numpy
+      - name: Regresyon (marj eşik güvenlik = ${{ matrix.v }})
+        continue-on-error: true
+        run: |
+          set -- ${{ matrix.v }}
+          KIRP_MARJ=$1 KIRP_ESIK=$2 KIRP_GUVENLIK=$3 python training/regresyon_test.py

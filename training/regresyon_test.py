@@ -71,6 +71,10 @@ def main():
 
     # Uygulamadaki otomatik kırpma (TfliteClassifier.probabilitiesFor): KIRP=0 ile kapatılır
     KIRP = os.environ.get("KIRP", "1") == "1" and os.path.exists(f"{A}/detector.tflite")
+    KM = float(os.environ.get("KIRP_MARJ", "1.3"))   # kırpıntı puanı > KM × tam görüntü puanı
+    KE = float(os.environ.get("KIRP_ESIK", "9"))     # tam görüntü puanı bunun altındaysa kırp
+    KG = os.environ.get("KIRP_GUVENLIK", "1") == "1"
+    BAD = {"POISONOUS", "DEADLY"}
     if KIRP:
         de = Interpreter(model_path=f"{A}/detector.tflite", num_threads=os.cpu_count() or 2)
         de.allocate_tensors()
@@ -101,8 +105,11 @@ def main():
             cs = crops(orig)
             sc = [fungi(c) for c in cs]
             b = int(np.argmax(sc))
-            if b > 0 and sc[b] > 1.3 * sc[0] and sc[b] > 0.05:
-                p = (p + probs1(cs[b].resize((W, H), Image.BILINEAR))) / 2
+            if b > 0 and sc[b] > KM * sc[0] and sc[b] > 0.05 and sc[0] < KE:
+                q = (p + probs1(cs[b].resize((W, H), Image.BILINEAR))) / 2
+                # Güvenlik: kırpma, zehirli/ölümcül bir ilk tahmini yenebilir bir türe çeviremez
+                if not (KG and edib.get(labels[int(np.argmax(p))], "") in BAD and edib.get(labels[int(np.argmax(q))], "") not in BAD):
+                    p = q
         if TTA:
             p = (p + probs1(img.transpose(Image.FLIP_LEFT_RIGHT))) / 2
         return merge(p)
