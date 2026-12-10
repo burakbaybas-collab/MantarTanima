@@ -57,7 +57,7 @@ def uzak(img, cx, cy):
     bg.paste(s, (int(cx * (w - s.size[0])), int(cy * (h - s.size[1]))))
     return bg
 
-V = ["tam", "kirp", "esik03", "esik015", "guven", "ortalama"]
+V = ["tam", "kirp", "esik03", "esik015", "guven", "ortalama", "ortalama015"]
 res = collections.Counter()
 for k, sp in enumerate(sps):
     f = ex[sp][0]; t = idx[sp]
@@ -73,6 +73,7 @@ for k, sp in enumerate(sps):
             "esik015": b if (use and sc0 < 0.15) else a,
             "guven": b if (use and b.max() > a.max()) else a,
             "ortalama": (a + b) / 2 if use else a,
+            "ortalama015": (a + b) / 2 if (use and sc0 < 0.15) else a,
         }
         res[name + "_n"] += 1
         for v in V: res[f"{name}_{v}"] += int(np.argmax(out[v]) == t)
