@@ -62,14 +62,12 @@ fun SettingsButton(tint: Color) {
     var open by remember { mutableStateOf(false) }
     Box(
         Modifier
-            .size(38.dp)
+            .size(46.dp)
             .clip(CircleShape)
-            .background(Color.White.copy(alpha = 0.85f))
-            .border(1.dp, SGreen.copy(alpha = 0.35f), CircleShape)
             .clickable(onClickLabel = t("Ayarlar")) { open = true },
         contentAlignment = Alignment.Center,
     ) {
-        Icon(Icons.Outlined.Settings, t("Ayarlar"), tint = tint, modifier = Modifier.size(22.dp))
+        Icon(Icons.Outlined.Settings, t("Ayarlar"), tint = tint, modifier = Modifier.size(30.dp))
     }
     if (open) SettingsDialog { open = false }
 }
@@ -81,6 +79,7 @@ fun SettingsDialog(onDismiss: () -> Unit) {
     Region.load(context)
     var langOpen by remember { mutableStateOf(false) }
     var countryOpen by remember { mutableStateOf(false) }
+    var aboutOpen by remember { mutableStateOf(false) }
     val langRow = I18n.LANGS.firstOrNull { it.first == I18n.lang }
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -112,9 +111,20 @@ fun SettingsDialog(onDismiss: () -> Unit) {
                         colors = SwitchDefaults.colors(checkedTrackColor = SGreen),
                     )
                 }
+                Text(
+                    t("Uygulama hakkında"),
+                    fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = SGreen,
+                    textDecoration = androidx.compose.ui.text.style.TextDecoration.Underline,
+                    modifier = Modifier
+                        .align(Alignment.CenterHorizontally)
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable { aboutOpen = true }
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                )
             }
         },
     )
+    if (aboutOpen) AboutDialog(onDismiss = { aboutOpen = false })
     if (langOpen) LanguageDialog { langOpen = false }
     if (countryOpen) CountryDialog { countryOpen = false }
 }
