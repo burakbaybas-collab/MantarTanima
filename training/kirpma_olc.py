@@ -45,10 +45,10 @@ def crops(img):
     return out
 
 MARGIN = float(os.environ.get("MARGIN", "1.5"))
-def smart(img):
+def best_crop(img):
     cs = crops(img); sc = [fungi(c) for c in cs]
     b = int(np.argmax(sc))
-    return cs[b] if b and sc[b] > MARGIN * sc[0] and sc[b] > 0.05 else img
+    return cs[b], sc[b], sc[0]
 
 def uzak(img, cx, cy):
     w, h = img.size
@@ -57,16 +57,26 @@ def uzak(img, cx, cy):
     bg.paste(s, (int(cx * (w - s.size[0])), int(cy * (h - s.size[1]))))
     return bg
 
+V = ["tam", "kirp", "esik03", "esik015", "guven", "ortalama"]
 res = collections.Counter()
 for k, sp in enumerate(sps):
     f = ex[sp][0]; t = idx[sp]
     img = Image.open(f).convert("RGB")
     for name, im in (("normal", img), ("uzak", uzak(img, random.random(), random.random()))):
-        a = cls(im); b = cls(smart(im))
+        c, sc, sc0 = best_crop(im)
+        a = cls(im); b = cls(c) if c is not im else a
+        use = sc > MARGIN * sc0 and sc > 0.05
+        out = {
+            "tam": a,
+            "kirp": b if use else a,
+            "esik03": b if (use and sc0 < 0.3) else a,
+            "esik015": b if (use and sc0 < 0.15) else a,
+            "guven": b if (use and b.max() > a.max()) else a,
+            "ortalama": (a + b) / 2 if use else a,
+        }
         res[name + "_n"] += 1
-        res[name + "_tam"] += int(np.argmax(a) == t)
-        res[name + "_kirp"] += int(np.argmax(b) == t)
-    if k % 100 == 0: print(k, dict(res), flush=True)
+        for v in V: res[f"{name}_{v}"] += int(np.argmax(out[v]) == t)
+    if k % 200 == 0: print(k, flush=True)
 for name in ("normal", "uzak"):
     n = res[name + "_n"]
-    print(f"{name}: tam %{100*res[name+'_tam']/n:.1f}  akıllı kırpma %{100*res[name+'_kirp']/n:.1f}  (n={n}, eşik x{MARGIN})")
+    print(name + ": " + "  ".join(f"{v} %{100*res[f'{name}_{v}']/n:.1f}" for v in V) + f"  (n={n}, eşik x{MARGIN})")
