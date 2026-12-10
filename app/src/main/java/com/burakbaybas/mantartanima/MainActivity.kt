@@ -211,6 +211,11 @@ private fun MainContent(
             onStartOver = vm::startOver,
             infoCard = if (s.note != null) ({ com.burakbaybas.mantartanima.ui.AnswerNoteCard(s.note) }) else null,
         )
+        is UiState.TraitQuestion -> com.burakbaybas.mantartanima.ui.TraitQuestionScreen(
+            s = s,
+            onAnswer = vm::answerTrait,
+            onBack = vm::backToHome,
+        )
         is UiState.Question -> com.burakbaybas.mantartanima.ui.QuestionScreen(
             s = s,
             onAnswer = vm::answerQuestion,

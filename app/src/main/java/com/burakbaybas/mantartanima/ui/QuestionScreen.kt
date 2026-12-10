@@ -137,3 +137,65 @@ fun AnswerNoteCard(note: String) {
         Text(note, color = Color(0xFF5C3300), style = MaterialTheme.typography.bodyMedium)
     }
 }
+
+/** Model emin değilken sorulan ayırt edici özellik sorusu. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun TraitQuestionScreen(s: UiState.TraitQuestion, onAnswer: (Int) -> Unit, onBack: () -> Unit) {
+    val names = s.candidates.take(3).map { SpeciesCatalog.find(it.label)?.displayName ?: it.label }
+    Scaffold(
+        containerColor = Color(0xFFFDFBF7),
+        topBar = {
+            TopAppBar(
+                title = { Text(t("Ayırt Edici Soru"), fontWeight = FontWeight.Bold) },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = t("Geri"))
+                    }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = Color(0xFFE6F0DC),
+                    titleContentColor = QGreen,
+                    navigationIconContentColor = QGreen,
+                ),
+            )
+        },
+    ) { padding ->
+        Column(
+            Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+        ) {
+            Text(
+                t("Model bu fotoğraflardan emin değil. Olası türler: {0}. Mantarınıza bakarak cevaplarsanız sonuç daralır.", names.joinToString(", ")),
+                color = Color(0xFF374151), style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.fillMaxWidth()
+                    .background(Color(0xFFF1F5EC), RoundedCornerShape(14.dp))
+                    .padding(14.dp),
+            )
+            if (s.asked.isNotEmpty()) {
+                Text(t("Soru {0} / {1}", s.asked.size + 1, com.burakbaybas.mantartanima.data.Traits.MAX_QUESTIONS),
+                    color = Color(0xFF4B5563), style = MaterialTheme.typography.labelLarge)
+            }
+            Text(
+                t(s.key.question),
+                fontSize = 22.sp, lineHeight = 30.sp, fontWeight = FontWeight.Bold, color = QGreen,
+                modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Start,
+            )
+            Spacer(Modifier.height(4.dp))
+            Button(
+                onClick = { onAnswer(0) },
+                modifier = Modifier.fillMaxWidth().height(54.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = QGreen),
+            ) { Text(t("Evet"), fontSize = 18.sp, fontWeight = FontWeight.Bold) }
+            Button(
+                onClick = { onAnswer(1) },
+                modifier = Modifier.fillMaxWidth().height(54.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = QGreen),
+            ) { Text(t("Hayır"), fontSize = 18.sp, fontWeight = FontWeight.Bold) }
+            OutlinedButton(
+                onClick = { onAnswer(2) },
+                modifier = Modifier.fillMaxWidth().height(50.dp),
+            ) { Text(t("Bilmiyorum"), fontSize = 16.sp) }
+        }
+    }
+}

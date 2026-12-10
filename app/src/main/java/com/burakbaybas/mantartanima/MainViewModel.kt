@@ -47,6 +47,13 @@ sealed interface UiState {
         val questions: List<com.burakbaybas.mantartanima.data.PairQuestion>, val index: Int = 0,
     ) : UiState
 
+    /** Model emin değil: ilk adaylar arasında ayırt edici özellik sorusu (halka, volva, lamel, odun). */
+    data class TraitQuestion(
+        val candidates: List<Prediction>, val isDemo: Boolean,
+        val key: com.burakbaybas.mantartanima.data.Traits.Key,
+        val asked: Set<com.burakbaybas.mantartanima.data.Traits.Key> = emptySet(),
+    ) : UiState
+
     /** Fotoğraflar farklı mantarlara ait görünüyor; her fotoğrafın kendi tahmini gösterilir. */
     data class Mismatch(val guesses: List<Prediction>) : UiState
 
@@ -208,7 +215,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 val result = withContext(Dispatchers.Default) {
                     val bitmaps = uris.map { decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
                     val hidden = com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(getApplication())
-                    val predictions = withSeason(classifier.classify(bitmaps, topK = Int.MAX_VALUE)).filterNot { it.label in hidden }.take(3)
+                    val candidates = withSeason(classifier.classify(bitmaps, topK = Int.MAX_VALUE)).filterNot { it.label in hidden }.take(8)
+                    val predictions = candidates.take(3)
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince
                     // eminse sonucu yine gösteririz; ikisi de emin değilse "mantar algılanamadı" deriz.
@@ -222,7 +230,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         UiState.Mismatch(classifier.lastPhotoGuesses)
                     } else {
                         if (!classifier.isDemo && predictions.isNotEmpty()) saveToHistory(predictions, uris, bitmaps)
-                        withQuestions(UiState.Result(predictions, classifier.isDemo))
+                        traitOrResult(candidates, classifier.isDemo, emptySet())
                     }
                 }
                 // Tarama ekranı en az ~4 sn görünsün
@@ -280,6 +288,28 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             }
             else -> _state.value = UiState.Result(s.predictions, s.isDemo)
         }
+    }
+
+    /** Model emin değilse ayırt edici soru; değilse (ya da soru kalmadıysa) sonuç ve gerekirse güvenlik sorusu. */
+    private fun traitOrResult(cands: List<Prediction>, isDemo: Boolean, asked: Set<com.burakbaybas.mantartanima.data.Traits.Key>, note: String? = null): UiState {
+        val T = com.burakbaybas.mantartanima.data.Traits
+        T.ensure(getApplication())
+        val top = cands.firstOrNull()?.confidence ?: 1f
+        if (!isDemo && top < T.UNSURE && asked.size < T.MAX_QUESTIONS) {
+            val k = T.best(cands, asked)
+            if (k != null) return UiState.TraitQuestion(cands, isDemo, k, asked)
+        }
+        return withQuestions(UiState.Result(cands.take(3), isDemo, note))
+    }
+
+    /** Ayırt edici soru cevabı: 0 = Evet, 1 = Hayır, 2 = Bilmiyorum. */
+    fun answerTrait(answer: Int) {
+        val s = _state.value as? UiState.TraitQuestion ?: return
+        val asked = s.asked + s.key
+        val cands = if (answer == 2) s.candidates else com.burakbaybas.mantartanima.data.Traits.apply(s.candidates, s.key, answer == 0)
+        val note = if (answer == 2 && s.asked.isEmpty()) null
+            else t("Sonuçlar cevaplarınıza göre yeniden sıralandı. Cevaplar tanımayı kesinleştirmez; yemeden önce mutlaka bir uzmana doğrulatın.")
+        _state.value = traitOrResult(cands, s.isDemo, asked, note)
     }
 
     /** Sonuçtan ana sayfaya döner; fotoğraflar korunur. */
