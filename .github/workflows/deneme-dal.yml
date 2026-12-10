@@ -33,11 +33,12 @@ jobs:
         with: {cache-read-only: true}
       - run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --stacktrace
+          VERSION_CODE=${{ github.run_number }} VERSION_NAME=1.0.${{ github.run_number }}-deneme ./gradlew assembleDebug --stacktrace
+          printf '%s\t1.0.%s-deneme\n' "${{ github.run_number }}" "${{ github.run_number }}" > surum.txt
           cp app/build/outputs/apk/debug/app-debug.apk FungiLens-Deneme.apk
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           NOTES="Deneme modeli (${{ inputs.dal }}). Mevcut uygulamanın yanına ayrıca kurulur."
           gh release view deneme-surum >/dev/null 2>&1 || gh release create deneme-surum --title "Deneme sürümü" --notes "$NOTES" --prerelease
-          gh release upload deneme-surum FungiLens-Deneme.apk bolge_olcum.txt --clobber
+          gh release upload deneme-surum FungiLens-Deneme.apk bolge_olcum.txt surum.txt --clobber
           gh release edit deneme-surum --notes "$NOTES" --prerelease

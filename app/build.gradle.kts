@@ -14,7 +14,7 @@ android {
         targetSdk = 36  // Google Play: yeni uygulamalar 31 Ağustos 2026'dan beri API 36 hedeflemeli
         // Play'e her yüklemede artmalı: CI'da GitHub çalışma numarası kullanılır
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
-        versionName = "1.0.0"
+        versionName = System.getenv("VERSION_NAME") ?: "1.0.0"
     }
 
     // Play yükleme anahtarı yalnızca GitHub gizli değişkenlerinden gelir (depoda anahtar yok)

@@ -30,6 +30,9 @@ jobs:
           cache-read-only: true
 
       - name: Testler ve debug APK
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          VERSION_NAME: 1.0.${{ github.run_number }}
         run: |
           chmod +x gradlew
           # Birim/veri testleri başarısız olursa APK yayınlanmaz
@@ -40,15 +43,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk FungiLens.apk
+          # Uygulamadaki "Güncellemeleri denetle" bu dosyayı okur: sürüm kodu <tab> sürüm adı
+          printf '%s\t1.0.%s\n' "${{ github.run_number }}" "${{ github.run_number }}" > surum.txt
           # Önceki yarım kalmış taslak sürümleri temizle
           for id in $(gh api repos/${{ github.repository }}/releases -q '.[] | select(.draft) | .id'); do
             gh api -X DELETE repos/${{ github.repository }}/releases/$id || true
           done
           NOTES="Otomatik derleme: ${GITHUB_SHA::7}. Telefondan indirip kurabilirsiniz."
           if gh release view son-surum >/dev/null 2>&1; then
-            gh release upload son-surum FungiLens.apk --clobber
+            gh release upload son-surum FungiLens.apk surum.txt --clobber
             gh release delete-asset son-surum MantarTanima.apk -y 2>/dev/null || true
             gh release edit son-surum --notes "$NOTES" --prerelease
           else
-            gh release create son-surum FungiLens.apk --title "Son sürüm (deneme)" --notes "$NOTES" --prerelease
+            gh release create son-surum FungiLens.apk surum.txt --title "Son sürüm (deneme)" --notes "$NOTES" --prerelease
           fi

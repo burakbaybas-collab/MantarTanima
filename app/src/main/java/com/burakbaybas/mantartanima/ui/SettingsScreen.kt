@@ -26,6 +26,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.VolumeUp
 import androidx.compose.material.icons.outlined.Public
 import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.outlined.SystemUpdate
 import androidx.compose.material.icons.outlined.Translate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -38,8 +39,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.platform.LocalUriHandler
+import com.burakbaybas.mantartanima.data.Update
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -80,6 +85,10 @@ fun SettingsDialog(onDismiss: () -> Unit) {
     var langOpen by remember { mutableStateOf(false) }
     var countryOpen by remember { mutableStateOf(false) }
     var aboutOpen by remember { mutableStateOf(false) }
+    var updateState by remember { mutableStateOf<Update.Result?>(null) }
+    var checking by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val uriHandler = LocalUriHandler.current
     val langRow = I18n.LANGS.firstOrNull { it.first == I18n.lang }
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -111,6 +120,41 @@ fun SettingsDialog(onDismiss: () -> Unit) {
                         colors = SwitchDefaults.colors(checkedTrackColor = SGreen),
                     )
                 }
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .background(Color.White, RoundedCornerShape(14.dp))
+                        .border(1.dp, Color(0xFFD7E3D0), RoundedCornerShape(14.dp))
+                        .clickable(enabled = !checking) {
+                            val st = updateState
+                            if (st is Update.Result.Available) {
+                                uriHandler.openUri(Update.apkUrl(context))
+                            } else {
+                                checking = true
+                                scope.launch { updateState = Update.check(context); checking = false }
+                            }
+                        }
+                        .padding(horizontal = 14.dp, vertical = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Icon(Icons.Outlined.SystemUpdate, null, tint = SGreen)
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        val st = updateState
+                        Text(
+                            if (st is Update.Result.Available) t("Yeni sürümü indir") else t("Güncellemeleri denetle"),
+                            fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF1F2A1F),
+                        )
+                        val sub = when {
+                            checking -> t("Denetleniyor…")
+                            st is Update.Result.Available -> t("Yeni sürüm var: {0}", st.name)
+                            st == Update.Result.UpToDate -> t("Güncel sürümü kullanıyorsunuz.")
+                            st == Update.Result.Failed -> t("Bağlantı kurulamadı. İnternet bağlantınızı denetleyin.")
+                            else -> null
+                        }
+                        if (sub != null) Text(sub, fontSize = 13.sp, color = if (st is Update.Result.Available) SGreen else Color(0xFF6B7280))
+                    }
+                }
                 Text(
                     t("Uygulama hakkında"),
                     fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = SGreen,
@@ -120,6 +164,11 @@ fun SettingsDialog(onDismiss: () -> Unit) {
                         .clip(RoundedCornerShape(8.dp))
                         .clickable { aboutOpen = true }
                         .padding(horizontal = 12.dp, vertical = 8.dp),
+                )
+                Text(
+                    t("Sürüm {0}", Update.versionName(context)),
+                    fontSize = 12.sp, color = Color(0xFF9CA3AF),
+                    modifier = Modifier.align(Alignment.CenterHorizontally),
                 )
             }
         },
