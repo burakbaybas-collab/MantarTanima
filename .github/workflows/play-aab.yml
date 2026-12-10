@@ -29,6 +29,7 @@ jobs:
           echo "$UPLOAD_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
           export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.jks"
           export VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
+          export VERSION_NAME="1.0.$VERSION_CODE"
           chmod +x gradlew
           ./gradlew testDebugUnitTest bundleRelease -PassetPack --stacktrace
           cp app/build/outputs/bundle/release/app-release.aab FungiLens.aab

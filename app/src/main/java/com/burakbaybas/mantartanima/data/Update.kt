@@ -18,6 +18,15 @@ object Update {
     fun apkUrl(c: Context) = if (trial(c)) "$BASE/deneme-surum/FungiLens-Deneme.apk" else "$BASE/son-surum/FungiLens.apk"
     private fun infoUrl(c: Context) = if (trial(c)) "$BASE/deneme-surum/surum.txt" else "$BASE/son-surum/surum.txt"
 
+    /** Google Play'den kurulduysa güncelleme Play üzerinden yapılır (GitHub APK'sı Play imzasıyla uyuşmaz). */
+    fun fromPlay(c: Context): Boolean = runCatching {
+        val installer = if (Build.VERSION.SDK_INT >= 30) c.packageManager.getInstallSourceInfo(c.packageName).installingPackageName
+        else @Suppress("DEPRECATION") c.packageManager.getInstallerPackageName(c.packageName)
+        installer == "com.android.vending"
+    }.getOrDefault(false)
+
+    fun playUrl(c: Context) = "https://play.google.com/store/apps/details?id=${c.packageName}"
+
     fun versionName(c: Context): String =
         runCatching { c.packageManager.getPackageInfo(c.packageName, 0).versionName }.getOrNull() ?: "?"
 

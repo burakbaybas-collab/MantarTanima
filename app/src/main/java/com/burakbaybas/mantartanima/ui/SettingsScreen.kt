@@ -127,7 +127,9 @@ fun SettingsDialog(onDismiss: () -> Unit) {
                         .border(1.dp, Color(0xFFD7E3D0), RoundedCornerShape(14.dp))
                         .clickable(enabled = !checking) {
                             val st = updateState
-                            if (st is Update.Result.Available) {
+                            if (Update.fromPlay(context)) {
+                                uriHandler.openUri(Update.playUrl(context))
+                            } else if (st is Update.Result.Available) {
                                 uriHandler.openUri(Update.apkUrl(context))
                             } else {
                                 checking = true
