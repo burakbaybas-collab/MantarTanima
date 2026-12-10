@@ -15,4 +15,8 @@ jobs:
           for f in model.tflite labels.txt temperature.txt; do git show FETCH_HEAD:app/src/main/assets/$f > app/src/main/assets/$f; done
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install -q ai-edge-litert pillow numpy && python training/regresyon_bolge.py ${{ inputs.ulkeler }}
+      - run: pip install -q ai-edge-litert pillow numpy
+      - name: Regresyon testi (eşikler)
+        continue-on-error: true
+        run: python training/regresyon_test.py
+      - run: python training/regresyon_bolge.py ${{ inputs.ulkeler }}
