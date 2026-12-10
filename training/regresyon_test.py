@@ -1,3 +1,4 @@
+import os
 """Model regresyon testi: uygulamadaki model.tflite'ı, uygulamadaki örnek fotoğraflarla (assets/examples) çalıştırır.
 
 Telefondakiyle aynı ön işleme (tüm fotoğraf HxW'ye bilineer küçültme, 0..1), sıcaklık kalibrasyonu ve
@@ -46,8 +47,9 @@ def main():
     inp, out = it.get_input_details()[0], it.get_output_details()[0]
     H, W = inp["shape"][1], inp["shape"][2]
 
-    def probs(path):
-        img = Image.open(path).convert("RGB").resize((W, H), Image.BILINEAR)
+    TTA = os.environ.get("TTA") == "1"  # 1: fotoğraf ve yatay aynası, olasılıkların ortalaması
+
+    def probs1(img):
         x = (np.asarray(img, dtype=np.float32) / 255.0)[None]
         it.set_tensor(inp["index"], x)
         it.invoke()
@@ -57,6 +59,13 @@ def main():
         z = raw / T
         e = np.exp(z - z.max())
         return e / e.sum()
+
+    def probs(path):
+        img = Image.open(path).convert("RGB").resize((W, H), Image.BILINEAR)
+        p = probs1(img)
+        if TTA:
+            p = (p + probs1(img.transpose(Image.FLIP_LEFT_RIGHT))) / 2
+        return p
 
     n1 = top1 = top3 = 0
     fused_n = fused_ok = 0

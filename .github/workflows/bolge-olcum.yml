@@ -19,4 +19,7 @@ jobs:
       - name: Regresyon testi (eşikler)
         continue-on-error: true
         run: python training/regresyon_test.py
+      - name: Regresyon testi, aynalı ikinci tahminle (TTA)
+        continue-on-error: true
+        run: TTA=1 python training/regresyon_test.py
       - run: python training/regresyon_bolge.py ${{ inputs.ulkeler }}
