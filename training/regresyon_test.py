@@ -71,8 +71,8 @@ def main():
 
     # Uygulamadaki otomatik kırpma (TfliteClassifier.probabilitiesFor): KIRP=0 ile kapatılır
     KIRP = os.environ.get("KIRP", "1") == "1" and os.path.exists(f"{A}/detector.tflite")
-    KM = float(os.environ.get("KIRP_MARJ", "1.3"))   # kırpıntı puanı > KM × tam görüntü puanı
-    KE = float(os.environ.get("KIRP_ESIK", "9"))     # tam görüntü puanı bunun altındaysa kırp
+    KM = float(os.environ.get("KIRP_MARJ", "2.0"))   # kırpıntı puanı > KM × tam görüntü puanı
+    KE = float(os.environ.get("KIRP_ESIK", "0.15"))     # tam görüntü puanı bunun altındaysa kırp
     KG = os.environ.get("KIRP_GUVENLIK", "1") == "1"
     BAD = {"POISONOUS", "DEADLY"}
     if KIRP:

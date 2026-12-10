@@ -51,6 +51,17 @@ class TfliteClassifier(
         }.toMap()
     }.getOrDefault(emptyMap())
 
+    /** Zehirli/ölümcül etiketler (species.tsv, edibility sütunu). */
+    private val dangerous: Set<String> = runCatching {
+        val lines = context.assets.open("species.tsv").bufferedReader().readLines()
+        val h = lines.first().split('\t')
+        val e = h.indexOf("edibility")
+        lines.drop(1).mapNotNull { l -> l.split('\t').takeIf { it.size > e && it[e] in setOf("POISONOUS", "DEADLY") }?.get(0) }.toSet()
+    }.getOrDefault(emptySet())
+
+    private fun isDangerous(i: Int) = labels.getOrNull(i) in dangerous
+    private fun argMax(a: FloatArray): Int = a.indices.maxByOrNull { a[it] } ?: 0
+
     private fun groupOf(label: String) = family[label] ?: label.substringBefore('_')
 
     override var lastPhotoGuesses: List<Prediction> = emptyList()
@@ -72,8 +83,8 @@ class TfliteClassifier(
     /**
      * Otomatik kırpma: tam görüntü + merkez (%75, %55) + 4 köşe (%55) adayları arasından mantar puanı
      * en yüksek olan seçilir. Kırpılan parça tam görüntüden belirgin biçimde daha "mantarlı" ise
-     * (puan > 1,3 × tam görüntü puanı ve > 0,05) iki tahminin ortalaması alınır; değilse tam görüntü kullanılır.
-     * 700 türde ölçüm: normal fotoğraf %94,3 → %94,4; uzaktan çekim %44,7 → %71,4.
+     * (tam görüntü puanı < 0,15; kırpıntı puanı > 2 × tam puan ve > 0,05) iki tahminin ortalaması alınır; değilse tam görüntü kullanılır.
+     * Regresyon (2.194 tür): ilk-1 %94,23, ilk-3 %98,77, tehlikeli hata 0.
      */
     private fun probabilitiesFor(bitmap: Bitmap): FloatArray {
         val full = runOnce(bitmap)
@@ -82,10 +93,12 @@ class TfliteClassifier(
             val cands = Crops.candidates(bitmap)
             val scores = cands.map { det.rawFungiScore(it) }
             val best = scores.indices.maxByOrNull { scores[it] } ?: 0
-            if (best == 0 || scores[best] <= CROP_MARGIN * scores[0] || scores[best] <= CROP_MIN) full
+            if (best == 0 || scores[best] <= CROP_MARGIN * scores[0] || scores[best] <= CROP_MIN || scores[0] >= CROP_FULL_MAX) full
             else {
                 val c = runOnce(cands[best])
-                FloatArray(full.size) { (full[it] + c[it]) / 2f }
+                val avg = FloatArray(full.size) { (full[it] + c[it]) / 2f }
+                // Güvenlik: kırpma, zehirli/ölümcül bir ilk tahmini başka (yenebilir sanılabilecek) bir türe çeviremez
+                if (isDangerous(argMax(full)) && !isDangerous(argMax(avg))) full else avg
             }
         }.getOrDefault(full)
     }
@@ -132,7 +145,9 @@ class TfliteClassifier(
         }
 
     companion object {
-        const val CROP_MARGIN = 1.3f
+        const val CROP_MARGIN = 2.0f
         const val CROP_MIN = 0.05f
+        /** Tam görüntünün mantar puanı bunun üstündeyse kırpma denenmez. */
+        const val CROP_FULL_MAX = 0.15f
     }
 }
