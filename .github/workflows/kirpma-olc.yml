@@ -1,0 +1,17 @@
+name: Akıllı kırpma ölçümü
+on:
+  workflow_dispatch:
+    inputs:
+      tur: {default: "700"}
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        margin: ["1.3", "2.0"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q ai-edge-litert pillow numpy && MARGIN=${{ matrix.margin }} python training/kirpma_olc.py ${{ inputs.tur }}
