@@ -60,12 +60,21 @@ def main():
         e = np.exp(z - z.max())
         return e / e.sum()
 
+    # Uygulamadaki gibi: aynı türün iki etiketi tek türde birleştirilir (assets/birlesik_turler.tsv)
+    birlesik = {r[0]: r[1] for r in tsv(f"{A}/birlesik_turler.tsv")[1] if len(r) >= 2 and r[0] in idx and r[1] in idx} if os.path.exists(f"{A}/birlesik_turler.tsv") else {}
+
+    def merge(p):
+        for a, c in birlesik.items():
+            p[idx[c]] += p[idx[a]]
+            p[idx[a]] = 0.0
+        return p
+
     def probs(path):
         img = Image.open(path).convert("RGB").resize((W, H), Image.BILINEAR)
         p = probs1(img)
         if TTA:
             p = (p + probs1(img.transpose(Image.FLIP_LEFT_RIGHT))) / 2
-        return p
+        return merge(p)
 
     n1 = top1 = top3 = 0
     fused_n = fused_ok = 0
@@ -77,7 +86,7 @@ def main():
     uyarili = []
     for k, (sp, files) in enumerate(sorted(photos.items())):
         ps = [probs(f) for f in files]
-        t = idx[sp]
+        t = idx[birlesik.get(sp, sp)]
         for f, p in zip(files, ps):
             order = np.argsort(-p)
             n1 += 1

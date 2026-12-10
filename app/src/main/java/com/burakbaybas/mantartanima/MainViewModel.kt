@@ -214,7 +214,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 val result = withContext(Dispatchers.Default) {
                     val bitmaps = uris.map { decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
                     val hidden = com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(getApplication())
-                    val candidates = withSeason(classifier.classify(bitmaps, topK = Int.MAX_VALUE)).filterNot { it.label in hidden }.take(8)
+                    val merged = com.burakbaybas.mantartanima.data.Merged.merge(getApplication(), classifier.classify(bitmaps, topK = Int.MAX_VALUE))
+                    val candidates = withSeason(merged).filterNot { it.label in hidden }.take(8)
                     val predictions = candidates.take(3)
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince

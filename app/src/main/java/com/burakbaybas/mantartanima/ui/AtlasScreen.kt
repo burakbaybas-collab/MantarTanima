@@ -67,7 +67,8 @@ fun AtlasScreen() {
     // Yalnızca yüklü modelin tanıdığı türler: örnek fotoğrafı hazır olsa da modelde olmayan türler listelenmez
     val all = remember {
         val labels = runCatching { context.assets.open("labels.txt").bufferedReader().useLines { l -> l.map { it.trim() }.filter { it.isNotEmpty() }.toSet() } }.getOrDefault(emptySet())
-        SpeciesCatalog.all.filter { (labels.isEmpty() || it.id in labels) && ExampleCatalog.forSpecies(context, it.id).isNotEmpty() }
+        val aliases = com.burakbaybas.mantartanima.data.Merged.aliases(context)
+        SpeciesCatalog.all.filter { (labels.isEmpty() || it.id in labels) && it.id !in aliases && ExampleCatalog.forSpecies(context, it.id).isNotEmpty() }
     }
     var query by remember { mutableStateOf("") }
     var filter by remember { mutableStateOf<Edibility?>(null) }
