@@ -850,7 +850,7 @@ def main():
                 tr = "Türkiye'den gözlem kaydı var (Mantarlı Yaşam)"
             if sid in tr_ek:
                 tr = (tr + ". " + tr_ek[sid]) if tr else tr_ek[sid]
-            tr = tr or "Türkiye kaydı bulunamadı; uzman kontrolü bekliyor"
+            tr = tr or "Türkiye kaydı bulunamadı"
             row = [kw.get(c, "") for c in COLS]
             for v in row:
                 assert "\t" not in v and "\n" not in v
