@@ -154,11 +154,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 runCatching {
                     val b = decodeBitmap(uri) ?: return@runCatching null
                     val q = com.burakbaybas.mantartanima.data.PhotoQuality.check(b)
-                    val P = com.burakbaybas.mantartanima.data.PhotoQuality.Issue
                     when {
-                        P.DARK in q -> t("Fotoğraf çok karanlık.")
-                        P.BRIGHT in q -> t("Fotoğraf çok parlak, ayrıntılar kaybolmuş.")
-                        P.BLURRY in q -> t("Fotoğraf bulanık görünüyor.")
+                        com.burakbaybas.mantartanima.data.PhotoQuality.Issue.DARK in q -> t("Fotoğraf çok karanlık.")
+                        com.burakbaybas.mantartanima.data.PhotoQuality.Issue.BRIGHT in q -> t("Fotoğraf çok parlak, ayrıntılar kaybolmuş.")
+                        com.burakbaybas.mantartanima.data.PhotoQuality.Issue.BLURRY in q -> t("Fotoğraf bulanık görünüyor.")
                         detector != null && !detector.looksLikeMushroom(b) -> t("Fotoğrafta mantar seçilemiyor; mantara yaklaşın.")
                         else -> null
                     }
