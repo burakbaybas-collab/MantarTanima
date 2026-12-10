@@ -113,9 +113,12 @@ else
       # Yalnız 400. adımdan sonraki hız satırları sayılır (adım 1/10/50 satırları ısınma nedeniyle yavaştır)
       # (E-10b dersi: yavaş sunucuda 8 satır birikmesi saatler sürüyordu; artık 3 satır yeter)
       tr '\r' '\n' < "$LOG" | grep -oE "adım [0-9]+/[0-9]+ +[0-9]+ foto/sn" | awk '{split($2,a,"/"); if (a[1]>=400) print $3}' > /work/hiz.txt
+      # Çok yavaş sunucu (50 foto/sn altı) 200. adımda tek ölçümle bırakılır (E-11c dersi: 13 foto/sn'de 400. adıma ulaşmak 20 dk sürdü)
+      C=$(tr '\r' '\n' < "$LOG" | grep -oE "adım [0-9]+/[0-9]+ +[0-9]+ foto/sn" | awk '{split($2,a,"/"); if (a[1]>=200) print $3}' | tail -n 1)
+      if [ -n "$C" ] && [ "$C" -lt 50 ]; then echo "Sunucu çok yavaş ($C foto/sn), başka sunucu isteniyor"; pkill -f train_fungi.py; pkill -f egit_pc.py; finish gpuyok; fi
       N=$(wc -l < /work/hiz.txt); [ "$N" -ge 3 ] || continue
       H=$(tail -n 3 /work/hiz.txt | awk '{s+=$1} END {print int(s/NR)}')
       if [ "$H" -lt 150 ]; then echo "Sunucu yavaş ($H foto/sn), başka sunucu isteniyor"; pkill -f train_fungi.py; pkill -f egit_pc.py; finish gpuyok; fi
     done ) &
-  python egit_pc.py && finish basarili || { grep -q "Sunucu yavaş" "$LOG" && sleep 900; finish hata; }
+  python egit_pc.py && finish basarili || { grep -q "Sunucu yavaş\|Sunucu çok yavaş" "$LOG" && sleep 900; finish hata; }
 fi
