@@ -159,7 +159,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         com.burakbaybas.mantartanima.data.PhotoQuality.Issue.DARK in q -> t("Fotoğraf çok karanlık.")
                         com.burakbaybas.mantartanima.data.PhotoQuality.Issue.BRIGHT in q -> t("Fotoğraf çok parlak, ayrıntılar kaybolmuş.")
                         com.burakbaybas.mantartanima.data.PhotoQuality.Issue.BLURRY in q -> t("Fotoğraf bulanık görünüyor.")
-                        detector != null && !detector.looksLikeMushroom(b) -> t("Fotoğrafta mantar seçilemiyor; mantara yaklaşın.")
+                        // Genel algılayıcı raf mantarlarını (ör. Trametes) ve kâse mantarlarını tanımayabilir:
+                        // tür modeli fotoğraftan yeterince eminse uyarı verilmez
+                        detector != null && !detector.looksLikeMushroom(b) && classifier.singleTop(b) < CLASSIFIER_OVERRIDE ->
+                            t("Fotoğrafta mantar seçilemiyor; mantara yaklaşın.")
                         else -> null
                     }
                 }.getOrNull()

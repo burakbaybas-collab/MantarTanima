@@ -28,6 +28,9 @@ interface MushroomClassifier {
      */
     val photosDisagree: Boolean get() = false
 
+    /** Tek fotoğrafın en olası türünün olasılığı (kırpmasız, hızlı); fotoğraf uyarısında kullanılır. */
+    fun singleTop(bitmap: Bitmap): Float = 0f
+
     fun close() {}
 }
 

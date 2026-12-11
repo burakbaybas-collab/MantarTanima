@@ -69,6 +69,10 @@ class TfliteClassifier(
     override var photosDisagree: Boolean = false
         private set
 
+    @Synchronized
+    override fun singleTop(bitmap: Bitmap): Float = runOnce(bitmap).maxOrNull() ?: 0f
+
+    @Synchronized
     override fun classify(bitmaps: List<Bitmap>, topK: Int): List<Prediction> {
         if (bitmaps.isEmpty()) return emptyList()
         val r = Fusion.fuse(bitmaps.map { probabilitiesFor(it) }, labels, ::groupOf, topK)
