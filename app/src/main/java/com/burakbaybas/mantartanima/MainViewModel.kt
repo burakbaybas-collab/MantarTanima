@@ -180,7 +180,11 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
      * Bugünün ayına göre mevsim dışı, seçili ülkeye göre de o bölgede kaydı olmayan türlerin olasılığını azaltır
      * ve yeniden normalleştirir. Hiçbir türü gizlemez; zehirli türlerde alt sınır vardır.
      */
+    /** Son tanımada bölge ayarının geriye ittiği, modelin çok emin olduğu tür hakkında not (yoksa null). */
+    private var regionHint: String? = null
+
     private fun withSeason(all: List<Prediction>): List<Prediction> {
+        regionHint = null
         if (all.isEmpty()) return all
         val app = getApplication<android.app.Application>()
         com.burakbaybas.mantartanima.data.Region.load(app)
@@ -192,6 +196,15 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         }
         val sum = weighted.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return all
         val out = weighted.map { it.copy(confidence = it.confidence / sum) }.sortedByDescending { it.confidence }
+        // Bölge ayarı, modelin çok emin olduğu türü geriye ittiyse kullanıcıya söylenir (yurtdışı fotoğrafları)
+        regionHint = all.maxByOrNull { it.confidence }?.let { raw ->
+            val sp = SpeciesCatalog.find(raw.label)
+            if (raw.confidence >= 0.5f && out.firstOrNull()?.label != raw.label &&
+                com.burakbaybas.mantartanima.data.RegionPrior.weight(sp, raw.label) < 0.99f
+            ) t("Fotoğraflar, seçili bölgede kaydı olmayan {0} türüne çok benziyor (bölge ayarı uygulanmadan %{1}). Mantar başka bir ülkede çekildiyse Ayarlar'dan bölgeyi değiştirin.",
+                sp?.latinName ?: raw.label, (raw.confidence * 100).toInt())
+            else null
+        }
         if (app.packageName.endsWith(".deneme")) {
             val RP = com.burakbaybas.mantartanima.data.RegionPrior
             val fin = out.associate { it.label to it.confidence }
@@ -236,7 +249,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         UiState.Mismatch(classifier.lastPhotoGuesses)
                     } else {
                         if (!classifier.isDemo && predictions.isNotEmpty()) saveToHistory(predictions, uris, bitmaps)
-                        traitOrResult(candidates, classifier.isDemo, emptySet())
+                        traitOrResult(candidates, classifier.isDemo, emptySet(), regionHint)
                     }
                 }
                 // Tarama ekranı en az ~4 sn görünsün
@@ -315,7 +328,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         val cands = if (answer == 2) s.candidates else com.burakbaybas.mantartanima.data.Traits.apply(s.candidates, s.key, answer == 0)
         val note = if (answer == 2 && s.asked.isEmpty()) null
             else t("Sonuçlar cevaplarınıza göre yeniden sıralandı. Cevaplar tanımayı kesinleştirmez; yemeden önce mutlaka bir uzmana doğrulatın.")
-        _state.value = traitOrResult(cands, s.isDemo, asked, note)
+        _state.value = traitOrResult(cands, s.isDemo, asked, listOfNotNull(note, regionHint).joinToString("\n\n").ifEmpty { null })
     }
 
     /** Sonuçtan ana sayfaya döner; fotoğraflar korunur. */
