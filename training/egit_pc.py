@@ -33,12 +33,13 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-11d"
+EGITIM = "E-11e"
 OUT = WORK / "out_E08"
 TURLER = "training/turler_E11c.txt"    # E-11c: E-11 yeni türlerinin seçilmiş ilk yarısı (292): eski türlerle karışmayan ve kendi doğruluğu >=%55 olanlar + zehirliler; kalan 244 tür e11c_ikinci_asama.txt. Önceki not, E-11: E-10c (1.918) + 536 küresel yeni tür (e11_ids.txt içinden iNaturalist fotoğrafı >=150 olanlar; 16 az fotoğraflı tür e11_az_foto.txt). Önceki not, E-10c: E-10 listesinden 12 bitki/liken patojeni çıkarıldı
 TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
+TUR_AGIRLIK = "agaricus_arvensis:2"   # E-11e: arvensis doğruluğu %40, en çok crocodilinus ile karışıyor
 TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum,inocybe_curvipes,paxillus_cuprinus,inocybe_insinuata,scleroderma_bovista"  # regresyonda yenebilir sanılan zehirliler (E-09c: + Inocybe curvipes; E-10: + Paxillus cuprinus -> Suillus viscidus %64; E-10b: + Inocybe insinuata -> Hygrophorus piceae %84, Scleroderma bovista -> Bovista aestivalis %61)
-INIT = ("pc-egitim", "best_model.pt")   # E-11d: E-11c modelinden (2.194 tür, aynı liste) devam. E-11c: E-11b modelinden (2.438 tür) başlar; listeden çıkan türlerin son katman satırları atılır. Önceki not, E-11b: E-11 modelinden (2.438 tür, 2 tur, %75,3; yavaş sunucu yüzünden yarım kaldı) devam. Önceki not, E-11: E-10c modelinden sıcak başlangıç
+INIT = ("pc-egitim", "best_model.pt")   # E-11e: E-11d modelinden devam (A. crocodilinus temizliği + A. arvensis ağırlığı x2). E-11d: E-11c modelinden (2.194 tür, aynı liste) devam. E-11c: E-11b modelinden (2.438 tür) başlar; listeden çıkan türlerin son katman satırları atılır. Önceki not, E-11b: E-11 modelinden (2.438 tür, 2 tur, %75,3; yavaş sunucu yüzünden yarım kaldı) devam. Önceki not, E-11: E-10c modelinden sıcak başlangıç
 HEAD_EPOCHS, LR = 0, 1e-5              # E-11d: düşük oranla 2 ek ince ayar turu (eşiklere 0,1-0,3 puan kalmıştı). E-11c: sınıflandırıcı turu gerekmez (tüm türler E-11b'de öğrenildi); 2e-5 ile ince ayar. Önceki not, E-11b: sınıflandırıcı turu E-11'de yapıldı; 3e-5 ile ince ayar sürüyor
 TUR_TABLOSU = "training/species_E11.tsv"  # E-10 tablosu + E-11 yeni türler
 YENI = "training/yeni_ids_e05.txt"      # Avrupa sınırı yalnız E-05 türlerinde; E-11 küresel türleri bu listede yok (GBIF tüm dünyadan)
@@ -247,7 +248,7 @@ def step_train():
         "--data", str(DATA), "--df20", str(DATA_FT), "--own", "training/own", "--gbif", str(DATA_GBIF),
         "--exclude", "training/haric.csv",
         "--model", MODEL, "--img", str(IMG), "--batch", str(BATCH),
-        "--limit-per-class", str(PER_SPECIES), "--head-epochs", str(HEAD_EPOCHS), "--lr", str(LR), "--danger-penalty", str(TEHLIKE_CEZA), "--danger-boost", TEHLIKE_TURLER,
+        "--limit-per-class", str(PER_SPECIES), "--head-epochs", str(HEAD_EPOCHS), "--lr", str(LR), "--danger-penalty", str(TEHLIKE_CEZA), "--danger-boost", TEHLIKE_TURLER, "--class-boost", TUR_AGIRLIK,
         "--max-epochs", str(EPOCHS), "--patience", "3", "--hours", f"{hours:.2f}", "--per-epoch", str(PER_EPOCH),
         "--out", str(OUT), "--report", str(OUT / "rapor_fungi.md"), "--ckpt", str(ckpt),
         "--final", "--no-export",
