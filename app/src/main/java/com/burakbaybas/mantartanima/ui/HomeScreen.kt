@@ -9,6 +9,7 @@ import androidx.compose.material.icons.outlined.HelpOutline
 import androidx.compose.material.icons.outlined.Quiz
 
 import android.Manifest
+import kotlinx.coroutines.launch
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 
@@ -499,7 +500,11 @@ private fun AnalyzeButton(enabled: Boolean, label: String, onClick: () -> Unit) 
     }
     // Gerçek düğme hissi: basılıyken küçülür ve gölgesi iner, bırakınca yaylanarak geri gelir
     val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
-    val pressed by interaction.collectIsPressedAsState()
+    val held by interaction.collectIsPressedAsState()
+    // Kısa dokunuşta da basılma görünsün: tıklanınca düğme ~0,2 sn basılı kalır, sonra ekran geçer
+    var clicked by remember { mutableStateOf(false) }
+    val pressed = held || clicked
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
     val scale by androidx.compose.animation.core.animateFloatAsState(
         if (pressed && enabled) 0.93f else 1f,
         androidx.compose.animation.core.spring(dampingRatio = 0.45f, stiffness = 900f), label = "dugme",
@@ -515,9 +520,14 @@ private fun AnalyzeButton(enabled: Boolean, label: String, onClick: () -> Unit) 
             .background(brush)
             .then(if (pressed && enabled) Modifier.background(Color.Black.copy(alpha = 0.12f)) else Modifier)
             .border(2.dp, Color.White.copy(alpha = 0.35f), shape)
-            .clickable(interactionSource = interaction, indication = androidx.compose.material3.ripple(color = Color.White), enabled = enabled) {
+            .clickable(interactionSource = interaction, indication = androidx.compose.material3.ripple(color = Color.White), enabled = enabled && !clicked) {
                 haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
-                onClick()
+                clicked = true
+                scope.launch {
+                    kotlinx.coroutines.delay(220)
+                    clicked = false
+                    onClick()
+                }
             },
         contentAlignment = Alignment.Center,
     ) {
