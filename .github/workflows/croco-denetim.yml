@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       tur: {description: "Latince ad", default: "Agaricus crocodilinus"}
+permissions:
+  contents: write
 jobs:
   denetim:
     runs-on: ubuntu-latest
@@ -13,5 +15,8 @@ jobs:
         with: {python-version: "3.11"}
       - run: pip install -q requests pillow
       - run: python training/croco_denetim.py "${{ inputs.tur }}"
-      - uses: actions/upload-artifact@v4
-        with: {name: denetim, path: denetim/, retention-days: 7}
+      - name: Sonuçları denetim sürümüne yükle
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd denetim && zip -q -r ../croco_denetim.zip . && cd ..
+          gh release upload denetim croco_denetim.zip --clobber -R ${{ github.repository }}

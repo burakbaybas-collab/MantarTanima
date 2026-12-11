@@ -392,6 +392,7 @@ def main():
     ap.add_argument("--danger-penalty", type=float, default=0.0,
                     help="Zehirli/ölümcül fotoğrafta yenebilir türlere verilen toplam olasılığa ek ceza (0 = kapalı)")
     ap.add_argument("--danger-boost", default="", help="Ağırlığı 3 katına çıkarılacak zehirli türler (virgülle)")
+    ap.add_argument("--class-boost", default="", help="Tür ağırlığı çarpanları, ör. agaricus_arvensis:2,agaricus_campestris:1.5")
     ap.add_argument("--no-export", action="store_true",
                     help="TFLite dışa aktarmayı atla (GPU sunucusunda; dışa aktarma export_model.py ile yapılır)")
     args = ap.parse_args()
@@ -511,6 +512,11 @@ def main():
         if sid in classes:
             weights[classes.index(sid)] *= 3.0
             print(f"Tehlike ağırlığı x3: {sid}", flush=True)
+    for item in filter(None, args.class_boost.split(",")):
+        sid, _, fac = item.partition(":")
+        if sid in classes:
+            weights[classes.index(sid)] *= float(fac or 2)
+            print(f"Tür ağırlığı x{fac}: {sid}", flush=True)
     ce = nn.CrossEntropyLoss(weight=weights.to(DEVICE), label_smoothing=0.1)
     with open(args.species, encoding="utf-8") as f:
         edib = {r["id"]: (r.get("edibility") or "") for r in csv.DictReader(f, delimiter="\t")}
