@@ -147,13 +147,19 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     private val _photoIssues = MutableStateFlow<Map<PhotoAngle, String>>(emptyMap())
     val photoIssues: StateFlow<Map<PhotoAngle, String>> = _photoIssues.asStateFlow()
 
+    /** Fotoğraf eklenirken çözülen görüntüler; Tanımla'da dosya yeniden açılmaz (galeri sağlayıcısı
+     *  ikinci açılışta zaman zaman "open failed: EFAULT" hatası verebiliyor). */
+    private val decoded = java.util.concurrent.ConcurrentHashMap<Uri, Bitmap>()
+
     fun setPhoto(angle: PhotoAngle, uri: Uri) {
+        _photos.value[angle]?.let { if (it != uri) decoded.remove(it) }
         _photos.update { it + (angle to uri) }
         _photoIssues.update { it - angle }
         viewModelScope.launch {
             val msg = withContext(Dispatchers.Default) {
                 runCatching {
                     val b = decodeBitmap(uri) ?: return@runCatching null
+                    decoded[uri] = b
                     val q = com.burakbaybas.mantartanima.data.PhotoQuality.check(b)
                     when {
                         com.burakbaybas.mantartanima.data.PhotoQuality.Issue.DARK in q -> t("Fotoğraf çok karanlık.")
@@ -172,6 +178,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun removePhoto(angle: PhotoAngle) {
+        _photos.value[angle]?.let { decoded.remove(it) }
         _photos.update { it - angle }
         _photoIssues.update { it - angle }
     }
@@ -231,7 +238,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             kotlinx.coroutines.delay(120)
             try {
                 val result = withContext(Dispatchers.Default) {
-                    val bitmaps = uris.map { decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
+                    val bitmaps = uris.map { decoded[it] ?: decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
                     val hidden = com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(getApplication())
                     val merged = com.burakbaybas.mantartanima.data.Merged.merge(getApplication(), classifier.classify(bitmaps, topK = Int.MAX_VALUE))
                     val candidates = withSeason(merged).filterNot { it.label in hidden }.take(8)
@@ -267,7 +274,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 }
                 _state.value = result
             } catch (e: Exception) {
-                _state.value = UiState.Error(e.message ?: t("Bilinmeyen hata"))
+                val m = e.message.orEmpty()
+                _state.value = UiState.Error(
+                    if (m.contains("open failed") || m.contains("EFAULT") || e is java.io.IOException || e is SecurityException)
+                        t("Fotoğraf okunamadı. Fotoğrafı yeniden ekleyip tekrar deneyin.")
+                    else m.ifEmpty { t("Bilinmeyen hata") }
+                )
             }
         }
     }
@@ -339,12 +351,23 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** Fotoğrafları temizleyip yeni tanıma başlatır. */
     fun startOver() {
         _photos.value = emptyMap()
+        decoded.clear()
         _photoIssues.value = emptyMap()
         _state.value = UiState.Home
     }
 
     /** Büyük fotoğrafları belleği doldurmadan küçülterek açar. */
+    /** Galeri sağlayıcısındaki geçici açılma hatalarına karşı birkaç kez dener. */
     private fun decodeBitmap(uri: Uri, maxSide: Int = 1024): Bitmap? {
+        var last: Exception? = null
+        repeat(3) { i ->
+            try { return decodeOnce(uri, maxSide) } catch (e: java.io.IOException) { last = e } catch (e: android.system.ErrnoException) { last = e }
+            Thread.sleep(150L * (i + 1))
+        }
+        throw last ?: java.io.IOException("open failed")
+    }
+
+    private fun decodeOnce(uri: Uri, maxSide: Int): Bitmap? {
         val resolver = getApplication<Application>().contentResolver
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
