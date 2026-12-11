@@ -351,7 +351,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         var sample = 1
         while (bounds.outWidth / sample > maxSide || bounds.outHeight / sample > maxSide) sample *= 2
         val opts = BitmapFactory.Options().apply { inSampleSize = sample }
-        return resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, opts) }
+        val b = resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, opts) } ?: return null
+        // Ekran görüntüsüyse uygulama arayüzünü (üst/alt çubuklar, yazılar) kırp
+        return runCatching { com.burakbaybas.mantartanima.data.ScreenshotTrim.trim(b) }.getOrDefault(b)
     }
 
     override fun onCleared() {
