@@ -190,7 +190,9 @@ object SpeciesCatalog {
             habitat = c.getOrElse(7) { "" }.trim(),
             sporePrint = c.getOrElse(8) { "" }.trim(),
             note = c.getOrElse(9) { "" }.trim(),
-            otherNames = c.getOrElse(10) { "" }.trim(),
+            // Ana adın yalnızca yazım farkı olan tekrarları (ğ/g, â/a, büyük-küçük harf) gösterilmez
+            otherNames = c.getOrElse(10) { "" }.split(',').map { it.trim() }
+                .filter { it.isNotEmpty() && plainName(it) != plainName(c.getOrElse(2) { "" }) }.joinToString(", "),
         )
     }
 
@@ -209,3 +211,8 @@ object SpeciesCatalog {
         return byLatin[name] ?: byId[name.replace(' ', '_')]
     }
 }
+
+/** Türkçe ad karşılaştırması için sadeleştirme: küçük harf, ı→i, aksan ve boşluk yok. */
+internal fun plainName(x: String): String =
+    java.text.Normalizer.normalize(x.lowercase(java.util.Locale.ROOT).replace('ı', 'i'), java.text.Normalizer.Form.NFD)
+        .replace(Regex("\\p{Mn}+"), "").replace(" ", "")
