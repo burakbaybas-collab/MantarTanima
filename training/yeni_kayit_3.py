@@ -327,7 +327,7 @@ def ekle_hepsi():
         "Minuscoli tubetti bianchi fitti sotto il legno marcio.", "Diminutos tubitos blancos apretados bajo la madera podrida.",
         "腐木下面密集的白色微小管状体。", "Густые белые крошечные трубочки на нижней стороне гнилой древесины.",
         "Gęste białe drobne rureczki na spodzie butwiejącego drewna.", "Густі білі крихітні трубочки на нижній стороні гнилої деревини."))
-    t("hericium_americanum", "Amerikan Aslan Yelesi Mantarı", "E", ["odun_yaprak", "canli_agac", "dogu_kn_amerika"], "YS", "beyaz", "Hericium coralloides; Hericium erinaceus", "Russulales", "Hericiaceae",
+    t("hericium_americanum", "Amerikan Dede Sakalı Mantarı", "E", ["odun_yaprak", "canli_agac", "dogu_kn_amerika"], "YS", "beyaz", "Hericium coralloides; Hericium erinaceus", "Russulales", "Hericiaceae",
       L("Beyaz, dallanan gövdeden sarkan uzun diken demetleri; yapraklı ağaç odununda.", "White branched body with clusters of long hanging spines; on hardwood.",
         "Weißer verzweigter Fruchtkörper mit Büscheln langer hängender Stacheln; an Laubholz.", "Corps blanc ramifié portant des touffes de longs aiguillons pendants ; sur feuillus.",
         "Corpo bianco ramificato con ciuffi di lunghi aculei pendenti; su latifoglie.", "Cuerpo blanco ramificado con mechones de largas púas colgantes; sobre frondosas.",
