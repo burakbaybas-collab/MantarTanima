@@ -262,6 +262,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     val merged = com.burakbaybas.mantartanima.data.Merged.merge(getApplication(), classifier.classify(bitmaps, topK = Int.MAX_VALUE))
                     val ranked = withSeason(merged).filterNot { it.label in hidden }
                     genusHint = genusOf(ranked)
+                    if (getApplication<Application>().packageName.endsWith(".deneme")) {
+                        val tot = ranked.sumOf { it.confidence.toDouble() }.takeIf { it > 0 } ?: 1.0
+                        val g = ranked.groupBy { it.label.substringBefore('_') }
+                            .mapValues { (_, v) -> v.sumOf { it.confidence.toDouble() } / tot }
+                            .entries.sortedByDescending { it.value }.take(5)
+                            .joinToString(" · ") { "%s %%%.0f".format(java.util.Locale.ROOT, it.key, it.value * 100) }
+                        com.burakbaybas.mantartanima.data.Diagnostics.text += "\nCİNS: $g → not: ${genusHint?.first ?: "yok"}"
+                    }
                     val candidates = ranked.take(8)
                     val predictions = candidates.take(3)
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }

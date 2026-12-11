@@ -661,6 +661,11 @@ private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null) {
                 fontSize = 14.sp, lineHeight = 19.sp, color = Color(0xFF4B5563),
             )
             GenusNote(genus)
+            val d = com.burakbaybas.mantartanima.data.Diagnostics.text
+            if (d.isNotEmpty() && LocalContext.current.packageName.endsWith(".deneme")) {
+                Spacer(Modifier.height(8.dp))
+                Text(d, fontSize = 10.sp, lineHeight = 13.sp, color = Color(0xFF6B7280), fontFamily = androidx.compose.ui.text.font.FontFamily.Monospace)
+            }
             return@Column
         }
         // Tür adı ve oran
