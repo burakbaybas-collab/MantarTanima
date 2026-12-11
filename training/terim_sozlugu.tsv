@@ -1,0 +1,49 @@
+en	tr	ja	pt	cs	ko	nl	sv	fi	hu	ro	bg	el	az	ka
+cap	şapka	傘	chapéu	klobouk	갓	hoed	hatt	lakki	kalap	pălărie	шапка	καπέλο	papaq	ქუდი
+stem	sap	柄	pé	třeň	대	steel	fot	jalka	tönk	picior	пънче	στύπος	ayaq	ფეხი
+gill	lamel	ひだ	lamela	lupen	주름살	plaat	skiva	heltta	lemez	lamelă	пластинка	έλασμα	lövhə	ფირფიტა
+gills (true)	gerçek lamel	本物のひだ	lamelas verdadeiras	pravé lupeny	진짜 주름살	echte plaatjes	äkta skivor	aidot heltat	valódi lemezek	lamele adevărate	истински пластинки	πραγματικά ελάσματα	həqiqi lövhələr	ნამდვილი ფირფიტები
+pores / tubes	gözenek / tüp	管孔	poros / tubos	rourky (póry)	관공	buisjes (poriën)	rör (porer)	pillit (huokoset)	csövek (pórusok)	tuburi (pori)	тръбици (пори)	σωληνίσκοι (πόροι)	borucuqlar (məsamələr)	მილაკები (ფორები)
+spines	diken	針	acúleos	ostny	침	stekels	taggar	piikit	tüskék	țepi	шипчета	άκανθες	tikanlar	ეკლები
+ring	halka	つば	anel	prsten	턱받이	ring	ring	rengas	gallér	inel	пръстен	δακτύλιος	həlqə	რგოლი
+volva	volva	つぼ	volva	pochva	대주머니	beurs	strumpa	tuppi	bocskor	volvă	волва	βόλβα	volva	ვოლვა
+universal veil	dış zar	外被膜	véu universal	plachetka	외피막	algemeen velum	hylle	yleisverho	burok	văl universal	общо покривало	καθολικό πέπλο	ümumi örtük	საერთო საფარველი
+partial veil	iç zar	内被膜	véu parcial	závoj	내피막	gedeeltelijk velum	delhylle	osaverho	részleges burok	văl parțial	частично покривало	μερικό πέπλο	daxili örtük	ნაწილობრივი საფარველი
+cortina	kortina	クモの巣膜	cortina	pavučinka	거미줄막	cortina	spindelvävshylle	seitikalvo	kortina	cortină	паяжинообразно покривало	κορτίνα	kortina	კორტინა
+warts	siğil	いぼ	verrugas	bradavice	사마귀점	wratten	vårtor	syylät	szemölcsök	negi	брадавици	κονδυλώματα	ziyillər	მეჭეჭები
+spore print	spor izi	胞子紋	esporada	výtrusný prach	포자문	sporenprint	sporavtryck	itiöpöly	spórapor	amprentă de spori	споров отпечатък	αποτύπωμα σπορίων	spor izi	სპორის ანაბეჭდი
+fruiting body	meyvemsi	子実体	corpo frutífero	plodnice	자실체	vruchtlichaam	fruktkropp	itiöemä	termőtest	corp fructifer	плодно тяло	καρποφόρο σώμα	meyvə cismi	ნაყოფსხეული
+mycelium	miselyum	菌糸体	micélio	podhoubí	균사체	mycelium	mycel	rihmasto	micélium	miceliu	мицел	μυκήλιο	miselium	მიცელიუმი
+mycorrhiza	mikoriza	菌根	micorriza	mykorhiza	균근	mycorrhiza	mykorrhiza	sienijuuri	mikorrhiza	micoriză	микориза	μυκόρριζα	mikoriza	მიკორიზა
+umbo	tepecik	中丘	umbo	hrbol	중앙 돌기	umbo	puckel	kohouma	púp	umbo	гърбица	ομφαλός	təpəcik	კოპი
+decurrent	sapa uzanan	垂生	decorrente	sbíhavý	내린주름	aflopend	nedlöpande	johteinen	lefutó	decurent	низбягващ	κατερχόμενο	ayağa enən	ჩამავალი
+hygrophanous	kuruyunca rengi değişen	吸水性	higrófano	hygrofánní	흡수성	hygrofaan	hygrofan	vesiläiskäinen	higrofán	higrofan	хигрофанен	υγρόφανο	hiqrofan	ჰიგროფანული
+gleba	gleba	グレバ	gleba	gleba	기본체	gleba	gleba	gleba	gléba	glebă	глеба	γκλέμπα	qleba	გლება
+milk / latex	süt	乳液	látex	mléko	유액	melksap	mjölksaft	maitiaisneste	tej	lapte	млечен сок	γαλακτώδης χυμός	süd	რძე
+acrid	keskin, yakıcı	辛い	acre	pálivý	매운	scherp	skarp	kirpeä	csípős	iute	лютив	καυστικός	acı	მწვავე
+slimy	sümüksü	粘性のある	viscoso	slizký	점액질의	slijmerig	slemmig	limainen	nyálkás	vâscos	лигав	γλοιώδης	selikli	ლორწოვანი
+wood-inhabiting	odunda yaşayan	木材生の	lenhícola	dřevní	목재생	houtbewonend	vedlevande	puulla kasvava	fán élő	lignicol	дървесен	ξυλόφιλο	oduncaqda yaşayan	მერქანზე მოზარდი
+slime mould	cıvık mantar (miksomiset)	変形菌	mixomiceto	hlenka	점균	slijmzwam	slemsvamp	limasieni	nyálkagomba	mixomicet	слузеста гъба	μυξομύκητας	selikli göbələk	ლორწოვანი სოკო
+sac fungus (ascomycete)	askomiset	子嚢菌	ascomiceto	vřeckovýtrusná houba	자낭균	zakjeszwam	sporsäcksvamp	kotelosieni	tömlősgomba	ascomicet	торбеста гъба	ασκομύκητας	kisəli göbələk	ჩანთოსანი სოკო
+edible	yenir	食用	comestível	jedlá	식용	eetbaar	ätlig	syötävä	ehető	comestibil	ядлива	βρώσιμο	yeməli	საჭმელი
+inedible	yenmez	食不適	não comestível	nejedlá	식용 불가	oneetbaar	oätlig	syötäväksi kelpaamaton	nem ehető	necomestibil	негодна за ядене	μη βρώσιμο	yeməli deyil	უვარგისი საჭმელად
+poisonous	zehirli	有毒	venenoso	jedovatá	독버섯	giftig	giftig	myrkyllinen	mérgező	otrăvitor	отровна	δηλητηριώδες	zəhərli	შხამიანი
+deadly poisonous	ölümcül zehirli	猛毒	mortalmente venenoso	smrtelně jedovatá	맹독성	dodelijk giftig	dödligt giftig	tappavan myrkyllinen	halálosan mérgező	mortal	смъртоносно отровна	θανατηφόρο	ölümcül zəhərli	სასიკვდილოდ შხამიანი
+gastrointestinal poisoning	mide-bağırsak zehirlenmesi	胃腸系中毒	intoxicação gastrointestinal	gastrointestinální otrava	위장관 중독	maag-darmvergiftiging	mag-tarmförgiftning	maha-suolistomyrkytys	gyomor-bélrendszeri mérgezés	intoxicație gastrointestinală	стомашно-чревно отравяне	γαστρεντερική δηλητηρίαση	mədə-bağırsaq zəhərlənməsi	კუჭ-ნაწლავის მოწამვლა
+amatoxin	amatoksin	アマトキシン	amatoxina	amatoxin	아마톡신	amatoxine	amatoxin	amatoksiini	amatoxin	amatoxină	аматоксин	αματοξίνη	amatoksin	ამატოქსინი
+orellanine	orellanin	オレラニン	orelanina	orelanin	오렐라닌	orellanine	orellanin	orellaniini	orellanin	orelanină	ореланин	ορελλανίνη	orellanin	ორელანინი
+muscarine	muskarin	ムスカリン	muscarina	muskarin	무스카린	muscarine	muskarin	muskariini	muszkarin	muscarină	мускарин	μουσκαρίνη	muskarin	მუსკარინი
+ibotenic acid / muscimol	ibotenik asit / muskimol	イボテン酸 / ムシモール	ácido ibotênico / muscimol	kyselina ibotenová / muscimol	이보텐산 / 무시몰	iboteenzuur / muscimol	ibotensyra / muscimol	iboteenihappo / muskimoli	iboténsav / muszcimol	acid ibotenic / muscimol	иботенова киселина / мусцимол	ιβοτενικό οξύ / μουσκιμόλη	ibotenik turşu / muskimol	იბოტენის მჟავა / მუსციმოლი
+gyromitrin	jiromitrin	ジロミトリン	giromitrina	gyromitrin	지로미트린	gyromitrine	gyromitrin	gyromitriini	giromitrin	giromitrină	жиромитрин	γυρομιτρίνη	giromitrin	გირომიტრინი
+psilocybin	psilosibin	シロシビン	psilocibina	psilocybin	실로시빈	psilocybine	psilocybin	psilosybiini	pszilocibin	psilocibină	псилоцибин	ψιλοκυβίνη	psilosibin	ფსილოციბინი
+coprine	koprin	コプリン	coprina	koprin	코프린	coprine	koprin	kopriini	koprin	coprină	коприн	κοπρίνη	koprin	კოპრინი
+fly agaric	sinek mantarı	ベニテングタケ	amanita-mata-moscas	muchomůrka červená	광대버섯	vliegenzwam	röd flugsvamp	punakärpässieni	légyölő galóca	muscariță	червена мухоморка	ζουρλομανίταρο	milçəkqıran	წითელი შხამასოკო
+death cap	köygöçüren	タマゴテングタケ	cicuta-verde	muchomůrka zelená	알광대버섯	groene knolamaniet	lömsk flugsvamp	kavalakärpässieni	gyilkos galóca	buretele viperei	зелена мухоморка	θανατίτης	solğun milçəkqıran	ფერმკრთალი შხამასოკო
+false morel	kuzugöbeği taklidi (Gyromitra)	シャグマアミガサタケ	falsa-morela	ucháč	마귀곰보버섯	voorjaarskluifzwam	stenmurkla	korvasieni	redőzött papsapkagomba	zbârciog gras	гиромитра	ψευδομορχέλλη	yalançı quzugöbələyi	გირომიტრა
+little brown mushrooms	küçük kahverengi mantarlar	小さな茶色のきのこ	pequenos cogumelos castanhos	malé hnědé houby	작은 갈색 버섯	kleine bruine paddenstoelen	små bruna svampar	pienet ruskeat sienet	kis barna gombák	ciuperci mici maronii	малки кафяви гъби	μικρά καφέ μανιτάρια	kiçik qəhvəyi göbələklər	პატარა ყავისფერი სოკოები
+Amanita egg	Amanita yumurtası	テングタケの幼菌（卵）	ovo de Amanita	vajíčko muchomůrky	광대버섯 알	amanita-ei	flugsvampsägg	kärpässienen muna	galóca tojás	ou de Amanita	яйце на мухоморка	αυγό αμανίτη	Amanita yumurtası	ამანიტას კვერცხი
+milkcap (Lactarius)	sütlü mantar (Lactarius)	チチタケ属	lactário	ryzec	젖버섯	melkzwam	riska	rousku	tejelőgomba	lăptucă	млечница	λακτάριος	südlü göbələk	რძიანა
+brittlegill (Russula)	kırılgan lamelli (Russula)	ベニタケ属	rússula	holubinka	무당버섯	russula	kremla	hapero	galambgomba	vinețică	гълъбка	ρούσσουλα	russula	რუსულა
+webcap (Cortinarius)	örümcek ağlı (Cortinarius)	フウセンタケ属	cortinário	pavučinec	끈적버섯	gordijnzwam	spindling	seitikki	pókhálósgomba	cortinarius	паяжинка	κορτινάριος	kortinarius	კორტინარიუსი
+legally controlled	yasal olarak denetimli	法規制の対象	substância controlada	právně regulovaná	법적 규제 대상	wettelijk gereguleerd	narkotikaklassad	laissa säännelty	jogszabály által ellenőrzött	reglementat legal	законово контролирана	ελεγχόμενη ουσία	qanunla nəzarət olunan	კანონით კონტროლირებადი
+expert confirmation	uzman onayı	専門家による確認	confirmação por especialista	potvrzení odborníkem	전문가 확인	bevestiging door een deskundige	bekräftelse av expert	asiantuntijan varmistus	szakértői megerősítés	confirmarea unui expert	потвърждение от специалист	επιβεβαίωση από ειδικό	mütəxəssis təsdiqi	ექსპერტის დადასტურება

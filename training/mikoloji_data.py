@@ -536,7 +536,7 @@ kart("mycena_pura", author="(Pers.) P. Kumm.",
      tox_note="Leylak renkli yenir Laccaria amethystina ve Lepista türleriyle karıştırılabilir; turp kokusu ayırt edicidir.")
 
 kart("scleroderma_citrinum", author="Pers.",
-     cap="5–10 cm, patates biçimli yumru meyve gövdesi; sarımsı-okr, kalın sert kabuklu, kaba pullu-çatlaklı.",
+     cap="5–10 cm, patates biçimli yumru meyvemsi; sarımsı-okr, kalın sert kabuklu, kaba pullu-çatlaklı.",
      gills="Lamel yok; içi (gleba) önce beyaz, kısa sürede mor-siyah ve beyaz damarlı mermer görünümlü.",
      stem="Sap yok; tabanda kök gibi miselyum kordonları.",
      ring=YOK, volva=YOK,
@@ -549,7 +549,7 @@ kart("scleroderma_citrinum", author="Pers.",
      tox_note="Mide-bağırsak zehirlenmesi yapar. Genç puf mantarları (içi tamamen beyaz ve yumuşak) ve trüf ile karıştırılır.")
 
 kart("ramaria_formosa", author="(Pers.) Quél.",
-     cap="10–20 cm, mercan gibi çok dallı meyve gövdesi; dallar pembemsi-turuncu – somon, uçları limon sarısı.",
+     cap="10–20 cm, mercan gibi çok dallı meyvemsi; dallar pembemsi-turuncu – somon, uçları limon sarısı.",
      gills="Lamel yok; sporlar dal yüzeyinde oluşur.",
      stem="Ortak kalın taban, beyazımsı.",
      ring=YOK, volva=YOK,

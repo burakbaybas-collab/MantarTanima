@@ -339,7 +339,7 @@ def ekle(kart):
     kart("claviceps_purpurea", author="(Fr.) Tul.",
          cap="Mantar gövdesi değil: çavdar ve buğday gibi otların başaklarında 1–3 cm, mor-siyah, boynuz biçimli sert yumrular (sklerot).",
          gills="Lamel yok; ilkbaharda yere düşen sklerotlardan topuz başlı, saplı küçük meyve gövdeleri çıkar.",
-         stem="Meyve gövdesi 1–2 cm, ince, mor-pembe saplı.", ring=YOK, volva=YOK,
+         stem="Meyvemsi 1–2 cm, ince, mor-pembe saplı.", ring=YOK, volva=YOK,
          flesh="Sklerot içi beyaz-pembemsi.",
          spores="Askosporlar iplik gibi ince ve uzun.",
          lifestyle="Bitki paraziti", hosts="Çavdar, buğday, arpa ve yabani buğdaygiller", phenology="Haziran–Ağustos (sklerot)",

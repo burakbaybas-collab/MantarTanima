@@ -1,0 +1,496 @@
+k	en	adet	yenilebilirlik
+0	Contains amatoxins. Symptoms start 6–24 hours later, followed by an apparent recovery and then liver and kidney failure. Cooking does not destroy the toxin.	1	DEADLY
+1	Contains amatoxins; as dangerous as the death cap (Amanita phalloides). Causes poisonings when confused with white Agaricus species.	1	DEADLY
+2	Contains amatoxins. Symptoms start late; causes liver failure.	1	DEADLY
+3	Contains amatoxins; causes liver failure like the death cap. Small scaly-capped mushrooms should never be collected.	1	DEADLY
+4	Contains amatoxins; causes liver failure like the death cap. Do not collect small brown mushrooms on stumps.	1	DEADLY
+5	Contains gyromitrin; causes liver damage and nervous system poisoning. Even the cooking vapour is harmful.	1	DEADLY
+6	Contains orellanine. Symptoms start 2–20 days later and can lead to permanent kidney failure.	1	DEADLY
+7	Contains orellanine; causes late-onset kidney failure. Can be confused with Craterellus tubaeformis.	1	DEADLY
+8	Even if eaten for years without problems, repeated consumption can cause a potentially fatal immune reaction (destruction of blood cells).	1	DEADLY
+9	May contain gyromitrin; risk of fatal poisoning.	1	DEADLY
+10	Contains amatoxins; deadly like the death cap. Small Lepiotas must never be eaten.	1	DEADLY
+11	Reported to contain amatoxins. No small Lepiota species should be eaten.	1	DEADLY
+12	Contains amatoxins; has caused fatal poisonings.	1	DEADLY
+13	Small Lepiota species may contain deadly amatoxins; none of them should be eaten.	1	DEADLY
+14	Contains amatoxins; symptoms begin 6–24 hours later and lead to liver and kidney failure. Cooking does not destroy the toxin.	1	DEADLY
+15	Deadly: contains amatoxins. Cooking, drying or freezing does not destroy them.	1	DEADLY
+16	Contains amatoxins; deadly. Symptoms begin after 6–24 hours, causing liver and kidney failure.	1	DEADLY
+17	Causes gastrointestinal poisoning.	36	POISONOUS
+18	Amanitas can be confused with deadly species; leave them to experts.	36	EDIBLE_WITH_CAUTION,INEDIBLE,POISONOUS
+19	Some species of Cortinarius and related genera contain orellanine, which destroys the kidneys; mushrooms of this group must not be eaten.	28	POISONOUS
+20	Relatives of Cortinarius include deadly orellanine species; eat none.	20	POISONOUS
+21	Reported to contain psilocybin; causes hallucinations and confusion; legally controlled.	18	POISONOUS
+22	Contains muscarine; causes sweating, salivation, watery eyes and gastrointestinal symptoms.	13	POISONOUS
+23	No pink-spored Entoloma should be eaten; they cause gastrointestinal poisoning.	13	POISONOUS
+24	Most Entoloma species are poisonous; pink-spored mushrooms must not be eaten without expert confirmation.	10	INEDIBLE,POISONOUS
+25	Acrid-milked Lactarius species cause gastrointestinal poisoning when eaten raw or insufficiently processed.	8	INEDIBLE,POISONOUS
+26	Acrid (burning) taste; acrid Russula species cause gastrointestinal poisoning.	8	POISONOUS
+27	A relative of the fly agaric; contains ibotenic acid and muscimol.	7	POISONOUS
+28	Considered poisonous.	6	POISONOUS
+29	Considered poisonous. Some Cortinarius species contain orellanine, which destroys the kidneys; mushrooms of this genus should not be eaten.	6	POISONOUS
+30	Galerina includes deadly amatoxin species (G. marginata); never eat little brown mushrooms.	6	POISONOUS
+31	Similar Ramaria species cause diarrhoea and abdominal cramps; coral fungi must not be eaten without expert confirmation.	5	INEDIBLE,POISONOUS
+32	Most Entoloma species are poisonous.	4	POISONOUS
+33	Some small Lepiota species contain deadly amatoxins; none should be eaten.	4	POISONOUS
+34	Most Inocybe species contain muscarine (sweating, salivation, blurred vision); eat none.	4	POISONOUS
+35	Poisonous raw; eating Helvella species is not advised even cooked.	4	POISONOUS
+36	Helvella species are poisonous raw; do not eat.	3	INEDIBLE,POISONOUS
+37	Causes severe vomiting; do not confuse these clustered wood-growing species with chanterelles.	3	POISONOUS
+38	Reported as possibly poisonous; do not eat.	2	POISONOUS
+39	Reported to cause stomach upset.	2	INEDIBLE,POISONOUS
+40	Emetic.	2	POISONOUS
+41	Some small Lepiota species are deadly; none should be eaten.	2	POISONOUS
+42	Paxillus syndrome: repeated consumption can cause a potentially fatal immune reaction.	2	POISONOUS
+43	Can cause gastrointestinal poisoning.	2	POISONOUS
+44	Some Galerina species contain deadly amatoxins; do not eat.	2	POISONOUS
+45	Some Conocybe species contain amatoxins; do not eat.	2	POISONOUS
+46	Contains muscarine; causes sweating, salivation, tearing and gastrointestinal symptoms.	2	POISONOUS
+47	Some Galerina species contain deadly amatoxins; little brown mushrooms must never be eaten.	2	POISONOUS
+48	May contain hallucinogenic psilocybin; subject to legal restrictions and causes poisoning.	2	POISONOUS
+49	Considered to contain gyromitrin; do not eat. Can be mistaken for morels.	2	POISONOUS
+50	Red-pored, blue-staining boletes should not be eaten; may cause gastrointestinal poisoning.	2	POISONOUS
+51	Acrid, peppery Russulas cause gastrointestinal poisoning.	2	POISONOUS
+52	Contains ibotenic acid and muscimol. Within 30 minutes to 3 hours causes confusion, drunkenness, hallucinations and vomiting.	1	POISONOUS
+53	Contains the same toxins as the fly agaric at higher levels; causes serious nervous system poisoning.	1	POISONOUS
+54	Contains bufotenine; causes gastrointestinal poisoning, especially raw (DGfM 2026). Can be confused with the deadly death cap.	1	POISONOUS
+55	Contains an amino acid that damages the kidneys; symptoms start 8–14 hours later.	1	POISONOUS
+56	Contains phenol; causes vomiting, diarrhoea and abdominal pain. Cut the stem base and check for yellowing and an ink smell.	1	POISONOUS
+57	Causes severe vomiting and diarrhoea. The greenish spore print is distinctive.	1	POISONOUS
+58	Causes gastrointestinal poisoning; can be confused with deadly small Lepiota species.	1	POISONOUS
+59	Causes severe vomiting and diarrhoea raw or cooked. Stay away from red-pored boletes that turn blue when cut.	1	POISONOUS
+60	Very bitter and causes gastrointestinal poisoning (DGfM 2026).	1	POISONOUS
+61	Causes severe vomiting and diarrhoea. Differs from the chanterelle by its true gills and by growing in clusters on wood.	1	POISONOUS
+62	Causes gastrointestinal poisoning raw or poorly prepared. The woolly cap margin is distinctive.	1	POISONOUS
+63	Very acrid; causes vomiting and diarrhoea.	1	POISONOUS
+64	Very bitter; causes severe gastrointestinal poisoning. Can be confused with the honey fungus.	1	POISONOUS
+65	Causes stomach upset in some people, especially with alcohol; considered inedible. Banned from sale in Spain (RD 30/2009); can cause gastrointestinal poisoning. Do not eat.	1	POISONOUS
+66	Confused with morels; can cause gastrointestinal upset and loss of coordination.	1	POISONOUS
+67	Poisonous raw and may contain gyromitrin-like substances; eating it is not recommended.	1	POISONOUS
+68	Contains coprine. If alcohol is drunk within 2–3 days before or after the meal, it causes facial flushing, palpitations and vomiting.	1	POISONOUS
+69	Causes gastrointestinal upset in many people; eating it is not recommended. Contains cytotoxic nebularine; suspected carcinogen (DGfM 2026). Banned from sale in Spain (RD 30/2009); can cause gastrointestinal poisoning. Do not eat.	1	POISONOUS
+70	Contains muscarine; within 15–30 minutes causes sweating, salivation, watery eyes and a slow pulse.	1	POISONOUS
+71	Eaten for several meals in a row it can cause muscle breakdown (rhabdomyolysis); its sale is banned in many countries.	1	POISONOUS
+72	Causes severe vomiting and diarrhoea lasting for hours.	1	POISONOUS
+73	Causes severe gastrointestinal poisoning and liver involvement. The pink spore print is distinctive.	1	POISONOUS
+74	Contains high levels of muscarine; causes sweating, salivation and a slow pulse. Confused with St George's mushroom.	1	POISONOUS
+75	The radish smell is typical; causes gastrointestinal poisoning.	1	POISONOUS
+76	Contains muscarine; can cause sweating and increased salivation. The radish smell is typical.	1	POISONOUS
+77	Causes gastrointestinal poisoning. It differs from puffballs by darkening inside early.	1	POISONOUS
+78	May contain ibotenic acid and muscimol; causes nervous system poisoning.	1	POISONOUS
+79	Contains phenol; causes gastrointestinal poisoning.	1	POISONOUS
+80	Considered poisonous; its appearance in flower pots does not harm the plant.	1	POISONOUS
+81	Causes poisoning, especially when eaten with alcohol.	1	POISONOUS
+82	Causes diarrhoea and abdominal cramps.	1	POISONOUS
+83	The acrid milk causes gastrointestinal upset.	1	POISONOUS
+84	Acrid; causes gastrointestinal upset.	1	POISONOUS
+85	Reported to contain a mutagenic substance; do not eat.	1	POISONOUS
+86	Contains muscarine; causes sweating, salivation and a slow pulse.	1	POISONOUS
+87	Contains muscarine.	1	POISONOUS
+88	Bitter; some specimens may contain substances affecting the nervous system.	1	POISONOUS
+89	Poisoning affecting the kidneys and nervous system has been reported.	1	POISONOUS
+90	Poisonous raw; eating it is not recommended.	1	POISONOUS
+91	Contains muscarine; causes sweating, salivation and gastrointestinal symptoms.	1	POISONOUS
+92	Most Inocybe species contain muscarine.	1	POISONOUS
+93	Poisonous raw; can accumulate arsenic from the soil. Eating it is not recommended.	1	POISONOUS
+94	Listed by the DGfM (2026) as poisonous: causes gastrointestinal poisoning; do not eat.	1	POISONOUS
+95	Considered poisonous; causes root rot in conifers.	1	POISONOUS
+96	Suspected to contain muscarine; do not eat.	1	POISONOUS
+97	Can cause gastrointestinal upset.	1	POISONOUS
+98	May contain muscarine.	1	POISONOUS
+99	May contain psilocybin.	1	POISONOUS
+100	May cause intoxication; reports on its psilocybin content conflict (DGfM 2026).	1	POISONOUS
+101	Contains the hallucinogen psilocybin; subject to legal restrictions.	1	POISONOUS
+102	The genus Cortinarius includes deadly species.	1	POISONOUS
+103	Linked to fatal encephalopathy cases in Japan; do not collect it thinking it is an oyster mushroom.	1	POISONOUS
+104	Do not eat, as it may contain gyromitrin.	1	POISONOUS
+105	The acrid milk causes gastrointestinal poisoning.	1	POISONOUS
+106	Acrid Russulas cause gastrointestinal poisoning.	1	POISONOUS
+107	Eaten in some regions, but very easily confused with poisonous Entoloma species.	1	POISONOUS
+108	Considered poisonous; do not eat.	1	POISONOUS
+109	Very bitter and causes gastrointestinal poisoning; on the official Swiss list of poisonous mushrooms (VAPKO 2024). Do not eat.	1	POISONOUS
+110	Eaten with alcohol it can cause coprine-like poisoning (facial flushing, palpitations, nausea).	1	POISONOUS
+111	May contain hydrogen cyanide; gastrointestinal poisonings have been reported.	1	POISONOUS
+112	Suspected to contain a gyromitrin-like substance.	1	POISONOUS
+113	Causes vomiting and diarrhoea when eaten raw or undercooked.	1	POISONOUS
+114	Can cause Paxillus syndrome (immune-mediated haemolysis); must never be eaten.	1	POISONOUS
+115	Contains muscarine; within 15–30 minutes causes sweating, salivation, watery eyes and a slow pulse. Deaths have been reported. Confused with the edible fairy ring champignon (Marasmius oreades).	1	POISONOUS
+116	Reported to contain the kidney toxin orellanine; not edible.	1	POISONOUS
+117	Suspected to contain muscarine; not edible.	1	POISONOUS
+118	Very similar to the deadly Cortinarius rubellus. Some species of Cortinarius and related genera contain orellanine, which destroys the kidneys; mushrooms of this group must not be eaten.	1	POISONOUS
+119	Eaten in Northern Europe after lengthy processing; poisonous raw or if poorly processed. Acrid-milked Lactarius species cause gastrointestinal poisoning when eaten raw or insufficiently processed.	1	POISONOUS
+120	Gastrointestinal poisoning has been reported when eaten undercooked or raw; not recommended.	1	POISONOUS
+121	Causes severe gastrointestinal poisoning; often mistaken for chanterelles.	1	POISONOUS
+122	Contains psilocybin; causes hallucinations and altered consciousness.	1	POISONOUS
+123	Blamed for poisonings with liver damage in Japan.	1	POISONOUS
+124	Suspected poisonous; resembles deadly species.	1	POISONOUS
+125	Gastrointestinal poisoning has been reported; may react with alcohol.	1	POISONOUS
+126	A relative of Mycena pura; contains muscarine.	1	POISONOUS
+127	A false morel relative; may contain gyromitrin; do not eat.	1	POISONOUS
+128	A red-pored, bluing bolete; causes gastrointestinal poisoning.	1	POISONOUS
+129	A wood-inhabiting species of no food value.	101	INEDIBLE
+130	Small and thin-fleshed; of no food value.	78	INEDIBLE
+131	Reported as edible; collect only when identified with certainty and cook well.	72	EDIBLE_WITH_CAUTION
+132	Inedible.	61	INEDIBLE
+133	Very small; of no food value.	50	INEDIBLE
+134	A slime mould (myxomycete); not edible.	23	INEDIBLE
+135	Not eaten because of its tough texture.	17	INEDIBLE
+136	Edible; do not confuse with poisonous Omphalotus (true gills, clustered on wood) or Hygrophoropsis.	17	EDIBLE_WITH_CAUTION
+137	Edible with care: peel the slimy cap skin; may cause diarrhoea in some people.	16	EDIBLE_WITH_CAUTION
+138	Some Cortinarius species contain orellanine, which destroys the kidneys; mushrooms of this genus should not be eaten.	13	INEDIBLE
+139	Of no food value; not eaten because it can be confused with similar species.	12	INEDIBLE
+140	Considered edible but can be confused with similar species; expert confirmation required.	9	EDIBLE_WITH_CAUTION
+141	Mild-tasting, but Russula species are hard to tell apart and can be confused with acrid and poisonous species. Expert confirmation required.	9	EDIBLE_WITH_CAUTION,INEDIBLE
+142	Must be cooked well.	8	EDIBLE_WITH_CAUTION
+143	A milkcap of no food value or with an acrid or unpleasant taste.	7	INEDIBLE
+144	Peel the cap skin.	6	EDIBLE,EDIBLE_WITH_CAUTION
+145	The mushroom it grows on must not be eaten.	6	INEDIBLE
+146	Not eaten because of its bitter taste.	6	INEDIBLE
+147	One of the "little brown mushrooms"; not eaten because it can be confused with deadly species.	6	INEDIBLE
+148	Only young ones, white and firm throughout, are edible; cut in half to rule out Amanita eggs.	6	EDIBLE_WITH_CAUTION
+149	Parasitic on insects; not used as food.	6	INEDIBLE
+150	Edible but poisonous raw or undercooked; cook thoroughly. Must be hollow inside; do not confuse with Gyromitra.	6	EDIBLE_WITH_CAUTION
+151	Poisonous raw or undercooked; must be cooked well.	5	EDIBLE_WITH_CAUTION
+152	A rare species that deserves protection.	5	INEDIBLE
+153	Acrid.	5	INEDIBLE
+154	Must not be eaten unless well cooked; undercooked, it can cause stomach upset.	5	EDIBLE_WITH_CAUTION
+155	Edible with care: cook thoroughly; raw or undercooked it may upset the stomach.	5	EDIBLE_WITH_CAUTION
+156	Inedible because of its acrid taste.	4	INEDIBLE
+157	Can be confused with poisonous white Clitocybe species.	4	EDIBLE_WITH_CAUTION,INEDIBLE
+158	Tough; inedible.	4	INEDIBLE
+159	Only young specimens that are pure white and featureless inside are eaten; cut in half and check the inside.	4	EDIBLE_WITH_CAUTION
+160	Not eaten because of its unpleasant smell.	4	INEDIBLE
+161	Edible with care: collect only large specimens with a movable ring and patterned stem; confused with poisonous Chlorophyllum molybdites (green spores).	4	EDIBLE_WITH_CAUTION
+162	Edible; turns purplish when cooked. A North American species, collect only if well known.	4	EDIBLE_WITH_CAUTION
+163	Hard and woody; used as tea or extract, not as food.	3	INEDIBLE
+164	Inedible; smells of rotting meat.	2	INEDIBLE
+165	Rare and protected in many countries.	2	EDIBLE
+166	Can cause stomach upset in some people; must be cooked well.	2	EDIBLE_WITH_CAUTION
+167	Small and of no value.	2	INEDIBLE
+168	Edible only while completely white inside.	2	EDIBLE_WITH_CAUTION
+169	Smells bad.	2	INEDIBLE
+170	Do not eat, because of the risk of confusion among Amanita species.	2	INEDIBLE
+171	Very small.	2	INEDIBLE
+172	Bitter.	2	INEDIBLE
+173	The genus Cortinarius includes deadly species; do not eat.	2	INEDIBLE
+174	Only young ones completely white inside are edible.	2	EDIBLE_WITH_CAUTION
+175	A rare species; take care to protect it when collecting.	2	EDIBLE
+176	Belongs to the saffron milk cap group.	2	EDIBLE,EDIBLE_WITH_CAUTION
+177	Cut the stem base and check for yellowing and an ink smell.	2	EDIBLE_WITH_CAUTION
+178	Do not eat, because of similar muscarine-containing Clitocybe species.	2	INEDIBLE
+179	Some individuals may be bitter.	2	EDIBLE_WITH_CAUTION
+180	Not a true fungus but a slime mould (Myxomycetes).	2	INEDIBLE
+181	A rare species of no food value.	2	INEDIBLE
+182	A rare species; it should not be collected.	2	INEDIBLE
+183	The sticky cap skin should be peeled; of low food value.	2	EDIBLE_WITH_CAUTION
+184	Not eaten because of its bitter taste; can be confused with deadly Galerina.	2	INEDIBLE
+185	Suspected to be poisonous; not edible.	2	INEDIBLE
+186	The sticky cap skin should be peeled; can cause diarrhoea in some people.	2	EDIBLE_WITH_CAUTION
+187	Known as edible; a North American species, collect only if well known.	2	EDIBLE_WITH_CAUTION
+188	Edible; peel off the slimy cap skin. A North American species, collect only if well known.	2	EDIBLE_WITH_CAUTION
+189	Edible with care: one of the red-orange latex milkcaps; do not confuse with white, acrid-milked species.	2	EDIBLE_WITH_CAUTION
+190	Widely eaten young in tropical countries; older ones are tough.	2	EDIBLE
+191	A prized edible species, but at the egg stage it can be confused with deadly Amanitas. Do not pick it without cutting the egg open and seeing the yellow cap.	1	EDIBLE
+192	Raw, it contains a substance that damages red blood cells; it must be cooked well. Not recommended because of the risk of confusion with the panther cap.	1	EDIBLE_WITH_CAUTION
+193	Poisonous raw. Because the risk of confusion with deadly Amanitas is high, it should only be collected by experts.	1	EDIBLE_WITH_CAUTION
+194	In white mushrooms collected in the wild, always check whether there is a volva at the stem base; if there is, it may be a deadly Amanita.	1	EDIBLE
+195	If the stem base turns yellow when cut or smells of phenol, it may be the poisonous yellow stainer (Agaricus xanthodermus).	1	EDIBLE
+196	The aniseed smell is typical. If the stem base quickly turns bright yellow when cut, it is the poisonous yellow stainer.	1	EDIBLE
+197	Can accumulate heavy metals; do not collect it along roads or in polluted areas.	1	EDIBLE
+198	Can cause mild stomach upset in some people; must be eaten cooked.	1	EDIBLE
+199	Fleshy and tasty; specimens from towns and roadsides may contain heavy metals.	1	EDIBLE
+200	Only the cap is eaten; the stem is tough. Similar species with caps smaller than 10 cm may be deadly Lepiotas.	1	EDIBLE_WITH_CAUTION
+201	Causes gastrointestinal upset in some people; first-time eaters should try a small amount.	1	EDIBLE_WITH_CAUTION
+202	The pores do not turn blue when pressed. Can be confused with the bitter Tylopilus felleus.	1	EDIBLE
+203	One of the most prized relatives of the cep.	1	EDIBLE
+204	Appears early in the season; prone to maggots.	1	EDIBLE
+205	The blueing of the pores is normal; a good edible.	1	EDIBLE
+206	Old specimens decay and go mouldy quickly; collect young ones.	1	EDIBLE
+207	The slimy cap skin causes diarrhoea in some people; peel it.	1	EDIBLE_WITH_CAUTION
+208	Peel the cap skin; can cause sensitivity in some people.	1	EDIBLE_WITH_CAUTION
+209	Edible but of average flavour.	1	EDIBLE
+210	Poisonous raw; must be cooked thoroughly. Can be confused with the devil's bolete.	1	EDIBLE_WITH_CAUTION
+211	Must be cooked well; undercooked it can cause stomach upset.	1	EDIBLE_WITH_CAUTION
+212	Not poisonous but very bitter; a single piece makes a whole dish inedible.	1	INEDIBLE
+213	It has ridges running down the stem instead of true gills. Orange species with true gills (jack-o'-lantern, Omphalotus) are poisonous.	1	EDIBLE
+214	Very good for drying.	1	EDIBLE
+215	Can grow in the same places as the deadly Cortinarius rubellus; pay attention to the stem and gill structure.	1	EDIBLE
+216	Has spines instead of gills under the cap; there are no poisonous look-alikes. Old ones become bitter.	1	EDIBLE
+217	Not poisonous, but stomach upset and hallucinations have been reported in some people; considered inedible.	1	INEDIBLE
+218	The orange milk and carrot-coloured staining are typical. It can colour urine red; this is harmless.	1	EDIBLE
+219	The most sought-after milk cap in Mediterranean countries.	1	EDIBLE
+220	May be slightly bitter; must be cooked well.	1	EDIBLE
+221	The gills are flexible, not brittle. Among Russulas, avoid those with an acrid taste.	1	EDIBLE
+222	Its green cap means it can be confused with the death cap; there must be no volva at the stem base and no ring on the stem.	1	EDIBLE
+223	Tastes of hazelnut; a good edible.	1	EDIBLE
+224	Inedible. Turns from red to black when cut; its look-alike Russula subnigricans (Asia) is deadly.	1	INEDIBLE
+225	Smells bad and is acrid; causes stomach upset.	1	INEDIBLE
+226	Easy to cultivate. Dense spores in growing rooms can cause respiratory allergy in some people.	1	EDIBLE
+227	A valuable species whose cultivation is spreading.	1	EDIBLE
+228	The warmth-loving relative of the oyster mushroom; cultivated.	1	EDIBLE
+229	Edible; differs from the oyster mushroom by its funnel shape and the net of gills running down the stem.	1	EDIBLE
+230	Specimens escaped from cultivation can also be found in the wild.	1	EDIBLE
+231	Eaten raw or undercooked, it causes an itchy, streak-like skin rash (shiitake dermatitis) in some people.	1	EDIBLE
+232	Do not eat raw. Can grow on the same stumps as the deadly Galerina marginata; the spore print must be white (rusty brown in Galerina).	1	EDIBLE
+233	Cultivated; wild specimens are protected in many countries.	1	EDIBLE
+234	Cultivated; must be cooked well.	1	EDIBLE
+235	Only the young, soft edges are eaten, thoroughly cooked. Causes allergy in some people; those growing on yew are poisonous.	1	EDIBLE_WITH_CAUTION
+236	Has a sourish taste; can be soaked in water beforehand because of tannins.	1	EDIBLE
+237	Inedible; traditionally used as a tea.	1	INEDIBLE
+238	Inedible. Historically used as tinder ('amadou') for lighting fires.	1	INEDIBLE
+239	Inedible; rarely causes infections in people with weak immunity.	1	INEDIBLE
+240	Must be cooked thoroughly. May need caution in people taking blood thinners.	1	EDIBLE
+241	Cultivated; eaten cooked.	1	EDIBLE
+242	Easily grown in gardens on straw or wood chips.	1	EDIBLE
+243	At the egg stage it resembles deadly Amanitas; do not collect in the wild. Its spore print is pink (white in deadly Amanitas); this confusion has caused many poisonings in Southeast Asia (Mortimer et al. 2014).	1	EDIBLE
+244	Soil and needles get stuck between the lobes; clean it well.	1	EDIBLE
+245	Causes gastrointestinal poisoning raw or undercooked; cook for at least 15–20 minutes.	1	EDIBLE_WITH_CAUTION
+246	Grows in almost the same places as, and looks almost the same as, the deadly Galerina marginata; non-experts should not collect it.	1	EDIBLE_WITH_CAUTION
+247	Poisonous raw and undercooked; must be cooked thoroughly. Can cause dizziness with alcohol in some people.	1	EDIBLE_WITH_CAUTION
+248	Must always be cooked. It must be hollow from top to bottom; if the inside is filled with cottony tissue it may be a false morel.	1	EDIBLE_WITH_CAUTION
+249	Inedible; causes stomach upset if eaten raw.	1	INEDIBLE
+250	Not poisonous but has no food value.	1	INEDIBLE
+251	Turns black within a few hours of picking; cook immediately. The common ink cap is poisonous with alcohol; do not confuse them.	1	EDIBLE_WITH_CAUTION
+252	Contains small amounts of coprine: with alcohol in the days before or after the meal it may cause flushing and palpitations (DGfM 2026). Small and perishable; cook young ones at once.	1	EDIBLE_WITH_CAUTION
+253	The mealy smell is typical. Can be confused with the poisonous Inosperma erubescens and Entoloma sinuatum appearing in the same season.	1	EDIBLE
+254	Causes stomach upset raw; must be cooked. Can be confused with purple Cortinarius species (their spore print is rusty brown).	1	EDIBLE_WITH_CAUTION
+255	Must be cooked; can cause allergy in some people.	1	EDIBLE_WITH_CAUTION
+256	Only young caps are eaten; the stem is tough.	1	EDIBLE
+257	Can be confused with the grey-scaled Tricholoma pardinum.	1	EDIBLE
+258	Can be confused with poisonous small white Clitocybe species growing in the same lawn.	1	EDIBLE
+259	Being small, many must be collected; mild flavour.	1	EDIBLE
+260	Can accumulate arsenic; do not collect it in polluted areas.	1	EDIBLE
+261	Although said to be non-toxic, NAMA records include reports of illness and it has little culinary value; not recommended for eating. Growing on wood and having free pink gills are distinctive.	1	INEDIBLE
+262	Because of its volva it resembles deadly white Amanitas; do not collect it without confirming a pink spore print.	1	EDIBLE_WITH_CAUTION
+263	Edible only while completely white and uniform inside. If the outline of a mushroom is seen in cross-section, it is a young Amanita.	1	EDIBLE_WITH_CAUTION
+264	Cut it in half and check that the inside is completely white and shows no mushroom outline.	1	EDIBLE_WITH_CAUTION
+265	Inedible. Its smell attracts flies, which spread its spores.	1	INEDIBLE
+266	Poisonous raw. As an Amanita, it should not be collected by non-experts.	1	EDIBLE_WITH_CAUTION
+267	Although reported as edible, it is not recommended because of the risk of confusion with deadly white Amanitas.	1	INEDIBLE
+268	To avoid confusion with small Lepiota species, do not collect caps smaller than 8 cm.	1	EDIBLE_WITH_CAUTION
+269	The risk of confusion with deadly white Amanitas is very high; eating it is not recommended.	1	EDIBLE_WITH_CAUTION
+270	A prized relative of the cep growing in pine forests.	1	EDIBLE
+271	The carbolic smell of the stem base disappears with cooking.	1	EDIBLE
+272	Poisonous raw; can cause discomfort with alcohol. Can be confused with the devil's bolete.	1	EDIBLE_WITH_CAUTION
+273	Must be cooked thoroughly.	1	EDIBLE_WITH_CAUTION
+274	Collect young specimens.	1	EDIBLE
+275	Being small, many must be collected.	1	EDIBLE
+276	Must be cooked thoroughly; undercooked it causes stomach upset.	1	EDIBLE_WITH_CAUTION
+277	Can cause stomach upset in some people; must be cooked well. Complaints after eating this species are recorded in the North American poisoning registry (NAMA 2018–2020): cook thoroughly, eat only a little the first time and avoid alcohol with it.	1	EDIBLE_WITH_CAUTION
+278	Inedible because of its hot taste; used only in tiny amounts as a spice.	1	INEDIBLE
+279	Peel the slimy skin.	1	EDIBLE
+280	Turns purplish-wine coloured when cooked; this is harmless.	1	EDIBLE
+281	Good for drying.	1	EDIBLE
+282	Has no poisonous look-alikes; old ones become bitter.	1	EDIBLE
+283	Old ones are bitter; young specimens are dried and used as a seasoning.	1	EDIBLE_WITH_CAUTION
+284	Because it can be confused with poisonous Ramaria species, it should only be collected by experts.	1	EDIBLE_WITH_CAUTION
+285	Not poisonous but tasteless; do not collect specimens darkened by a parasitic fungus.	1	INEDIBLE
+286	Bitterish; protected in many countries.	1	INEDIBLE
+287	Considered tasteless.	1	INEDIBLE
+288	Inedible because it is very acrid.	1	INEDIBLE
+289	Edible but of poor flavour; discard acrid ones.	1	EDIBLE_WITH_CAUTION
+290	It must taste mild; acrid Russulas are poisonous.	1	EDIBLE
+291	It must taste mild.	1	EDIBLE
+292	The fishy smell disappears with cooking.	1	EDIBLE
+293	With green-capped mushrooms, make sure there is no volva and no ring.	1	EDIBLE
+294	Acrid; can cause stomach upset.	1	INEDIBLE
+295	Slightly acrid; considered of no value.	1	INEDIBLE
+296	Very acrid; causes stomach upset.	1	INEDIBLE
+297	Can be confused with poisonous grey Tricholoma species.	1	EDIBLE
+298	There is a risk of confusion with white poisonous species.	1	EDIBLE
+299	Some grey Tricholomas are poisonous; expert checking is needed.	1	EDIBLE
+300	Inedible because of its soapy smell and taste.	1	INEDIBLE
+301	To avoid confusion with poisonous clustered species, the spore print must be white.	1	EDIBLE
+302	Its smell is strong; used in small amounts like a spice.	1	EDIBLE
+303	Must be cooked; do not confuse with purple Cortinarius species.	1	EDIBLE_WITH_CAUTION
+304	Can be confused with poisonous white Clitocybe species; expert checking is needed.	1	EDIBLE_WITH_CAUTION
+305	Old ones may become bitter.	1	EDIBLE
+306	Rare and protected; do not collect.	1	INEDIBLE
+307	Rare; do not eat, because the genus Cortinarius includes deadly species.	1	INEDIBLE
+308	Because Cortinarius includes deadly species, it should only be collected by experts.	1	EDIBLE_WITH_CAUTION
+309	Do not eat.	1	INEDIBLE
+310	Do not eat, because it is confused with the poisonous sulphur tuft.	1	INEDIBLE
+311	Occasionally causes gastrointestinal upset (DGfM 2026). Discard bitter ones.	1	EDIBLE_WITH_CAUTION
+312	Very fragile and of no value.	1	INEDIBLE
+313	Watch out for children eating it on lawns; do not eat.	1	INEDIBLE
+314	High risk of confusion with poisonous Entoloma species; expert checking is needed.	1	EDIBLE_WITH_CAUTION
+315	Growing on wood and a pink spore print are distinctive.	1	EDIBLE
+316	Young specimens are edible; old ones are tough.	1	EDIBLE
+317	Young specimens are edible.	1	EDIBLE
+318	Tough; of no value except when young.	1	INEDIBLE
+319	The slime is removed by washing.	1	EDIBLE
+320	Only the cap is eaten.	1	EDIBLE
+321	Causes stomach upset in some people.	1	EDIBLE_WITH_CAUTION
+322	Tasteless.	1	INEDIBLE
+323	Very small and of no value.	1	INEDIBLE
+324	Disappears within a few hours.	1	INEDIBLE
+325	Of no value; can be confused with the deadly Galerina.	1	INEDIBLE
+326	Bitter and tough.	1	INEDIBLE
+327	Only the very young, soft edges are eaten; must be cooked well.	1	EDIBLE_WITH_CAUTION
+328	Only young edges are eaten; causes stomach upset in some people.	1	EDIBLE_WITH_CAUTION
+329	Inedible; historically used as a plaster for wounds.	1	INEDIBLE
+330	Inedible; causes rot in trees.	1	INEDIBLE
+331	Not poisonous but tasteless.	1	INEDIBLE
+332	European specimens are tough and inedible. Young, white-fleshed Asian relatives (A. odoratus, A. asiaticus) are popular edibles in Southeast Asia (Mortimer et al. 2014); they are hard to tell apart.	1	INEDIBLE
+333	Considered inedible.	1	INEDIBLE
+334	Poisonous raw; must be cooked thoroughly.	1	EDIBLE_WITH_CAUTION
+335	Forms underground; found with dogs.	1	EDIBLE
+336	Inedible; historically used for lighting fires.	1	INEDIBLE
+337	Inedible; the green-stained wood is used in decorative woodwork.	1	INEDIBLE
+338	The cultivated product is used as a supplement; rare in the wild.	1	EDIBLE
+339	Very small; no food value.	1	INEDIBLE
+340	Among Russulas, avoid those with an acrid taste.	1	EDIBLE_WITH_CAUTION
+341	A few millimetres in size.	1	INEDIBLE
+342	Although reported as edible, it is of poor quality and can cause stomach upset.	1	INEDIBLE
+343	Causes wood rot in fruit trees.	1	INEDIBLE
+344	Hard and woody; inedible.	1	INEDIBLE
+345	Small and thin-fleshed.	1	EDIBLE_WITH_CAUTION
+346	The member of the saffron milk cap group that grows under fir.	1	EDIBLE
+347	Tough.	1	INEDIBLE
+348	Can be confused with poisonous small brown-spored species.	1	INEDIBLE
+349	Causes 'silver leaf' disease in fruit trees.	1	INEDIBLE
+350	Reported to be bitterish and to cause mild stomach upset.	1	INEDIBLE
+351	Woody; causes root and trunk rot in trees.	1	INEDIBLE
+352	Eating it is not recommended because of similar poisonous Clitocybe species.	1	INEDIBLE
+353	Do not eat, because of the risk of confusion with poisonous Amanita species.	1	INEDIBLE
+354	Easily recognised by its colour.	1	INEDIBLE
+355	Has a bitter taste.	1	INEDIBLE
+356	Edible when young; of poor quality.	1	EDIBLE_WITH_CAUTION
+357	Edible but tough.	1	EDIBLE_WITH_CAUTION
+358	Can be confused with deadly Galerina species.	1	INEDIBLE
+359	Some Conocybe species are deadly poisonous; do not eat.	1	INEDIBLE
+360	Has a bitter, astringent taste.	1	INEDIBLE
+361	An early spring mushroom.	1	EDIBLE
+362	Abundant white milk and a fishy smell are typical; not acrid.	1	EDIBLE
+363	A late autumn mushroom.	1	EDIBLE_WITH_CAUTION
+364	Acrid and mildly poisonous.	1	INEDIBLE
+365	Has a bitterish taste; causes discomfort in some people.	1	INEDIBLE
+366	Must be cooked well; can be confused with poisonous red-pored Boletus species.	1	EDIBLE_WITH_CAUTION
+367	Very acrid; although eaten after processing in some regions, it is not recommended.	1	INEDIBLE
+368	Causes heart rot in pines.	1	INEDIBLE
+369	Used as a seasoning; small.	1	EDIBLE_WITH_CAUTION
+370	Morels are poisonous raw; must be cooked well. Do not confuse with the false morel.	1	EDIBLE_WITH_CAUTION
+371	Eating it is not recommended because poisonings have been reported in similar species.	1	INEDIBLE
+372	Only young ones that are completely white and structureless inside are edible; cut in half to check.	1	EDIBLE_WITH_CAUTION
+373	Causes dangerous root rot in trees.	1	INEDIBLE
+374	Similar Coprinopsis species cause poisoning with alcohol; eating it is not recommended.	1	INEDIBLE
+375	It has veins instead of true gills; do not confuse with the poisonous jack-o'-lantern (Omphalotus).	1	EDIBLE
+376	The cap skin may be bitter.	1	EDIBLE_WITH_CAUTION
+377	Very bitter.	1	INEDIBLE
+378	Poisonous raw or undercooked; must be cooked well. A forest pest.	1	EDIBLE_WITH_CAUTION
+379	Edible when young.	1	EDIBLE_WITH_CAUTION
+380	Used as a seasoning.	1	EDIBLE_WITH_CAUTION
+381	Can be confused with the poisonous Amanita proxima and deadly white Amanita species; do not eat.	1	INEDIBLE
+382	Poisonous raw; do not eat, because of the risk of confusion among Amanita species.	1	INEDIBLE
+383	Easily confused with the poisonous panther cap; do not eat.	1	INEDIBLE
+384	Peziza species may be poisonous raw.	1	INEDIBLE
+385	Causes stomach upset if eaten raw or unprocessed.	1	INEDIBLE
+386	Used as a tea in some regions; inedible.	1	INEDIBLE
+387	Can be confused with the green-capped deadly death cap; there must be no volva at the stem base.	1	EDIBLE_WITH_CAUTION
+388	Can be confused with deadly white Amanita species; there must be no volva at the stem base and the gills must be pink-brown.	1	EDIBLE_WITH_CAUTION
+389	Poisonous raw; must be cooked well.	1	EDIBLE_WITH_CAUTION
+390	Can be confused with poisonous Tricholoma species. Complaints after eating this species are recorded in the North American poisoning registry (NAMA 2018–2020): cook thoroughly, eat only a little the first time and avoid alcohol with it.	1	EDIBLE_WITH_CAUTION
+391	Causes serious root rot in conifers.	1	INEDIBLE
+392	Very acrid.	1	INEDIBLE
+393	Has a burning taste.	1	INEDIBLE
+394	Causes brown rot in wood.	1	INEDIBLE
+395	A small pored fungus that can also appear in winter.	1	INEDIBLE
+396	Easily recognised by its strong aniseed smell.	1	INEDIBLE
+397	Smells of roasted fenugreek when dried.	1	INEDIBLE
+398	Causes root and trunk rot in old trees.	1	INEDIBLE
+399	Very similar to reishi; it grows on conifers and is darker.	1	INEDIBLE
+400	May be bitter; a rare species, it is better not to collect it.	1	EDIBLE_WITH_CAUTION
+401	May be poisonous raw; inedible.	1	INEDIBLE
+402	Poisonous raw; inedible.	1	INEDIBLE
+403	Only young specimens that are pure white and uniform inside; do not confuse with Scleroderma.	1	EDIBLE_WITH_CAUTION
+404	Only young specimens that are pure white inside; cut and check the inside.	1	EDIBLE_WITH_CAUTION
+405	The purple-scaled relative of the chanterelle.	1	EDIBLE
+406	A small and rare species.	1	EDIBLE
+407	Blackening when cut or bruised is typical.	1	EDIBLE
+408	Inedible because of its hot taste.	1	INEDIBLE
+409	Peel the skin and cook.	1	EDIBLE_WITH_CAUTION
+410	Peel the skin and cook; can cause diarrhoea in sensitive people.	1	EDIBLE
+411	Turns purple when cooked.	1	EDIBLE
+412	Inedible because of its acrid milk.	1	INEDIBLE
+413	Inedible because of its bitter taste. Some Cortinarius species contain orellanine, which destroys the kidneys; mushrooms of this genus should not be eaten.	1	INEDIBLE
+414	Eaten in Europe, but it can be confused with Cortinarius species containing orellanine, which destroys the kidneys; expert confirmation is essential.	1	EDIBLE_WITH_CAUTION
+415	Can be confused with white Amanitas; make sure there is no volva at the stem base.	1	EDIBLE_WITH_CAUTION
+416	Inedible because of its bitter taste.	1	INEDIBLE
+417	Can be confused with the poisonous sulphur tuft and the deadly Galerina; expert confirmation is needed.	1	EDIBLE_WITH_CAUTION
+418	Poisonous raw. High risk of confusion with deadly Amanitas; not recommended.	1	EDIBLE_WITH_CAUTION
+419	Do not eat, as some Amanita species are deadly.	1	INEDIBLE
+420	Can be confused with muscarine-containing Clitocybe species.	1	EDIBLE_WITH_CAUTION
+421	Must be cooked well; do not confuse with purple Cortinarius species.	1	EDIBLE_WITH_CAUTION
+422	Can be confused with the poisonous Tricholoma pardinum.	1	EDIBLE_WITH_CAUTION
+423	Bitter; can cause gastrointestinal upset.	1	INEDIBLE
+424	Can be confused with white poisonous species.	1	EDIBLE_WITH_CAUTION
+425	A prized edible species.	1	EDIBLE
+426	Do not confuse with poisonous white Clitocybe species.	1	EDIBLE
+427	A lichen-forming fungus.	1	INEDIBLE
+428	Has a sweetish taste.	1	EDIBLE
+429	Although reported as edible, some compiled consumption records report poisoning (Liu et al. 2021); not recommended for eating.	1	INEDIBLE
+430	Edible only when young, with a firm white–cream interior; cut it open to check.	1	EDIBLE_WITH_CAUTION
+431	Very similar to the butter cap (Rhodocollybia butyracea).	1	EDIBLE_WITH_CAUTION
+432	The similar Ischnoderma resinosum grows on broadleaf trees.	1	INEDIBLE
+433	A rare species.	1	INEDIBLE
+434	Do not collect, as the genus Cortinarius includes deadly species.	1	INEDIBLE
+435	Must be cooked well; undercooked Leccinum species can cause stomach upset.	1	EDIBLE_WITH_CAUTION
+436	Similar yellow Ramaria species can cause diarrhoea; telling the species apart is difficult.	1	EDIBLE_WITH_CAUTION
+437	Native to North America; spreading in Europe and Turkey.	1	INEDIBLE
+438	Differs from turkey tail (Trametes versicolor) by having no pores on the underside.	1	INEDIBLE
+439	A plant pathogen. In Mexico the young galls are eaten as "huitlacoche"; mature, powdery galls are not eaten.	1	EDIBLE_WITH_CAUTION
+440	Some blueing boletes are poisonous; do not eat without expert confirmation.	1	EDIBLE_WITH_CAUTION
+441	Can accumulate heavy metals; do not collect from polluted areas.	1	EDIBLE_WITH_CAUTION
+442	Of little value because it is small and thin-fleshed; may cause discomfort in some people.	1	INEDIBLE
+443	Can be confused with poisonous yellow-staining Agaricus species.	1	EDIBLE_WITH_CAUTION
+444	Can be confused with poisonous yellow-staining Agaricus species; do not eat if the stem base turns yellow when cut.	1	EDIBLE_WITH_CAUTION
+445	Gastrointestinal upset has been reported; not edible.	1	INEDIBLE
+446	Should not be collected because it can be confused with deadly white Amanita species.	1	INEDIBLE
+447	Poisonous raw; not recommended because of the risk of confusion with deadly Amanita species.	1	INEDIBLE
+448	One of the small Lepiota-like species; not eaten because it can be confused with deadly species.	1	INEDIBLE
+449	Not edible; can be confused with small poisonous species.	1	INEDIBLE
+450	Not recommended because of similar small brown mushrooms.	1	INEDIBLE
+451	The similar Hygrocybe conica has been reported as poisonous; not edible.	1	INEDIBLE
+452	Can be confused with white poisonous species; expert confirmation required.	1	EDIBLE_WITH_CAUTION
+453	A member of the bolete group; like other boletes it must be well cooked.	1	EDIBLE_WITH_CAUTION
+454	Of no food value because of its tough texture.	1	INEDIBLE
+455	A rare species in need of protection; it should not be collected.	1	INEDIBLE
+456	Not edible; can be confused with small Lepiota species.	1	INEDIBLE
+457	A lichenised fungus living in partnership with algae.	1	INEDIBLE
+458	One of the little brown mushrooms; not eaten because it can be confused with deadly Galerina species.	1	INEDIBLE
+459	Poisonous raw; must be well cooked. Can be confused with the Devil's bolete.	1	EDIBLE_WITH_CAUTION
+460	May be poisonous raw; not edible.	1	INEDIBLE
+461	Not edible because similar Ramaria species can cause diarrhoea.	1	INEDIBLE
+462	Causes root rot in conifer seedlings; not edible.	1	INEDIBLE
+463	Causes brown rot in construction timber.	1	INEDIBLE
+464	Soil between the folds must be cleaned well; must be well cooked.	1	EDIBLE_WITH_CAUTION
+465	Parasitises mosses; not edible.	1	INEDIBLE
+466	Not edible because it is tough and bitterish; a rare species.	1	INEDIBLE
+467	Not edible because of similar poisonous species.	1	INEDIBLE
+468	Not edible because it can be confused with the poisonous Tricholoma pardinum.	1	INEDIBLE
+469	Causes brown rot in building timber.	1	INEDIBLE
+470	A plant pathogen causing bark canker on poplar and willow.	1	INEDIBLE
+471	Not edible; it is not a true truffle.	1	INEDIBLE
+472	An important forest pathogen causing root and butt rot in spruce.	1	INEDIBLE
+473	The host mushroom underneath cannot be identified, so caution is needed; expert confirmation required. Complaints after eating this species are recorded in the North American poisoning registry (NAMA 2018–2020): cook thoroughly, eat only a little the first time and avoid alcohol with it.	1	EDIBLE_WITH_CAUTION
+474	Acrid taste; acrid milkcaps cause gastrointestinal poisoning.	1	INEDIBLE
+475	Causes bark disease in beech.	1	INEDIBLE
+476	Causes root rot in rubber and other tropical trees.	1	INEDIBLE
+477	Causes severe dry rot in buildings; consult a specialist if found.	1	INEDIBLE
+478	Not edible because it can be confused with poisonous Tricholoma and Inocybe species.	1	INEDIBLE
+479	Reported to upset some people; best not eaten.	1	INEDIBLE
+480	Edible in the literature but confused with the deadly A. phalloides; leave to experts.	1	INEDIBLE
+481	American Caesar's mushroom; known as edible but confused with fly agaric; leave to experts.	1	INEDIBLE
+482	Fruits alongside the deadly A. ocreata; do not eat.	1	INEDIBLE
+483	Australian honey fungus; eat only well cooked, may upset some people.	1	EDIBLE_WITH_CAUTION
+484	A good edible of western North America; collect only if well known.	1	EDIBLE_WITH_CAUTION
+485	Told from the bitter Tylopilus felleus by its white-yellow (not pink) pores and mild taste.	1	EDIBLE
+486	Known as edible when young, but listed as inedible here because it can be confused with poisonous Scleroderma (earthballs); never eat unless white and firm inside.	1	INEDIBLE
+487	Like its relative C. nebularis it may upset the stomach; do not eat.	1	INEDIBLE
+488	The genus Conocybe includes deadly amatoxin species; do not eat.	1	INEDIBLE
+489	Grows on the same wood and looks like the deadly Galerina marginata; do not eat.	1	INEDIBLE
+490	Only young soft edges, well cooked, are eaten; those on eucalyptus or conifers may cause upsets.	1	EDIBLE_WITH_CAUTION
+491	Small scaly Lepiota relatives include deadly species; do not eat.	1	INEDIBLE
+492	Only young, tender edges are eaten, well cooked.	1	EDIBLE_WITH_CAUTION
+493	Rare and protected in Europe; do not collect.	1	INEDIBLE
+494	Edible young and well cooked; clean thoroughly as soil gets trapped.	1	EDIBLE_WITH_CAUTION
