@@ -11,7 +11,7 @@ amanita_vaginata	菌盖灰色，边缘有条纹，无菌环，有菌托。生食
 amanita_proxima	白色，菌托带橙色；损害肾脏。	Amanita ovoidea	秋季	地中海气候下的栎树和松树下	白色	含有损害肾脏的氨基酸；症状在 8–14 小时后出现。
 agaricus_bisporus	菌盖白色或褐色；菌褶由粉红色变为深褐色，无菌托。	Amanita phalloides（幼体）; Agaricus xanthodermus	全年（栽培）；野生于夏–秋季	施肥土壤、堆肥；人工栽培	深巧克力褐色	野外采集白色蘑菇时，务必检查菌柄基部是否有菌托；如果有，可能是致命的鹅膏。
 agaricus_campestris	生于草地：菌盖白色，菌褶先粉红后褐色，菌环薄。	Amanita verna; Agaricus xanthodermus	夏末–秋季，雨后	草地、牧场、草原	深巧克力褐色	如果切开后菌柄基部变黄或有苯酚味，可能是有毒的黄斑蘑菇（Agaricus xanthodermus）。
-agaricus_arvensis	菌盖大而白，有茴香味，双层菌环。	Agaricus xanthodermus; Amanita virosa	夏季–秋季	草地和林缘	深巧克力褐色	茴香味是典型特征。如果切开后菌柄基部迅速变亮黄色，则是有毒的黄斑蘑菇。
+agaricus_arvensis	菌盖大而白，有茴香味，双层菌环。	Agaricus crocodilinus; Agaricus urinascens; Agaricus xanthodermus; Amanita virosa	夏季–秋季	草地和林缘	深巧克力褐色	具典型的茴香气味；受伤变黄，菌环下表面有齿轮状纹。极相似的大孢蘑菇（A. crocodilinus、A. urinascens）更大（15–30厘米），菌盖常龟裂具鳞片，有杏仁气味，也可食用。若切开后菌柄基部迅速变成亮黄色并有墨水味，则是有毒的黄斑蘑菇。
 agaricus_augustus	菌盖大，有褐色鳞片，有杏仁味。	Agaricus xanthodermus	夏季–秋季	林缘、公园、针叶树下	深巧克力褐色	可能富集重金属；不要在路边或污染地区采集。
 agaricus_sylvaticus	生于林中：菌盖有褐色鳞片，菌肉变红。		夏末–秋季	针叶林	深巧克力褐色	少数人食用后会有轻微胃部不适；必须煮熟食用。
 agaricus_bitorquis	菌盖白色、肉厚，菌柄上有双层菌环，生于压实的土壤中。	Agaricus xanthodermus	春季–秋季	压实的土壤、路边、公园	深巧克力褐色	肉厚味美；城镇和路边的子实体可能含有重金属。
@@ -907,7 +907,7 @@ tricholoma_matsutake	菌盖褐色纤维状，菌柄粗；有非常浓烈的辛�
 cortinarius_malicorius	菌盖橄榄褐色，菌柄橙色；菌肉带绿色。		秋季	针叶林	锈褐色	
 entoloma_cetratum	菌盖小，蜜褐色，有条纹。		夏季–秋季	针叶林	粉色	
 climacodon_septentrionalis	大型白至奶油色、分层的檐状子实体；下面有齿。		夏季–秋季	老槭树和山毛榉	白色	
-agaricus_crocodilinus	很大的白色菌盖，表面像鳄鱼皮一样龟裂。		夏季–秋季	沿海草地和牧场	褐色	
+agaricus_crocodilinus	很大的白色菌盖，表面像鳄鱼皮一样龟裂。	Agaricus arvensis; Agaricus urinascens; Agaricus xanthodermus	夏季–秋季	沿海草地和牧场	褐色	又名 A. urinascens、A. macrosporus。与野蘑菇（A. arvensis）极相似；以更大的个体（15–30厘米）、龟裂具鳞片的菌盖、杏仁气味（老后有尿味）及显微镜下明显更大的孢子相区别。二者均可食用。若切开后菌柄基部迅速变成亮黄色并有墨水味，则是有毒的黄斑蘑菇。
 leccinum_leucopodium	菌盖橙色，菌柄有白色鳞片；切开后变深。必须彻底煮熟。		夏季–秋季	杨树下	褐色	
 agaricus_langei	菌盖有褐色鳞片；切开后菌肉变红。		夏季–秋季	针叶林	褐色	
 lactarius_helvus	菌盖褐粉色毡状；乳汁水样，有干葫芦巴味。		夏季–秋季	潮湿的针叶林	奶油色	
@@ -1102,7 +1102,7 @@ metatrichia_floriformis	黏菌：腐木上成簇的深红褐色有柄小孢子�
 agaricus_bohusii	菌盖大，具褐色鳞片；簇生；菌肉切开后变红。	Agaricus sylvaticus	夏季–秋季	阔叶林和公园	深褐色	可富集重金属；不要在污染地区采集。
 agaricus_semotus	菌盖小，白色，中央紫褐色；有杏仁气味。	Agaricus属物种	夏季–秋季	落叶层，公园	深褐色	个体小、肉薄，价值不大；部分人食后可能不适。
 agaricus_subperonatus	菌盖褐色，具纤维状鳞片；菌柄有靴状菌环套；生于堆肥上。	Agaricus属物种	夏季–秋季	堆肥，施肥地	深褐色	易与变黄的有毒蘑菇属物种混淆。
-agaricus_urinascens	菌盖很大，白色至奶油色；有杏仁气味；菌环厚。	Agaricus arvensis; Agaricus xanthodermus	夏季–秋季	草地和放牧地	深褐色	易与变黄的有毒蘑菇属物种混淆；切开后菌柄基部变黄者不可食用。
+agaricus_urinascens	菌盖很大，白色至奶油色；有杏仁气味；菌环厚。	Agaricus arvensis; Agaricus crocodilinus; Agaricus xanthodermus	夏季–秋季	草地和放牧地	深褐色	又名 A. crocodilinus、A. macrosporus。与野蘑菇（A. arvensis）极相似；以更大的个体（15–30厘米）、龟裂具鳞片的菌盖、杏仁气味（老后有尿味）及显微镜下明显更大的孢子相区别。若切开后菌柄基部迅速变成亮黄色并有墨水味，则是有毒的黄斑蘑菇，不可食用。
 agrocybe_dura	菌盖奶油白色，干时龟裂；菌柄有菌环。	Agrocybe praecox	春季–夏季	草地和花园	深褐色	无食用价值；易与相似物种混淆，不可食用。
 albatrellus_subrubescens	菌盖奶油橙色，肉质，具菌孔；老后变红；生于松树下。	Albatrellus ovinus	夏季–秋季	松树下，钙质土	白色	有引起胃肠不适的报告；不可食用。
 aleurodiscus_amorphus	生于冷杉树皮上的橙粉色小盘状壳，边缘白色。	Peniophora属物种	全年	冷杉枝条	白色	生于木材上，无食用价值。

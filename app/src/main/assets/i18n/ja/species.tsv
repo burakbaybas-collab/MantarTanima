@@ -11,7 +11,7 @@ amanita_vaginata	Grey cap with a striate margin, no ring, with a volva. Poisonou
 amanita_proxima	White, with an orangish volva; causes kidney damage.	Amanita ovoidea	秋	Under oak and pine in a Mediterranean climate	白色	腎臓を傷つけるアミノ酸を含む。症状は8〜14時間後に現れる。
 agaricus_bisporus	White or brown cap; gills turn from pink to dark brown, no volva.	Amanita phalloides (young); Agaricus xanthodermus	All year (cultivated); in the wild summer–autumn	Manured soil, compost; cultivated	濃いチョコレート褐色	In white mushrooms collected in the wild, always check whether there is a volva at the stem base; if there is, it may be a deadly Amanita.
 agaricus_campestris	In meadows: white cap, pink then brown gills, thin ring.	Amanita verna; Agaricus xanthodermus	Late summer–autumn, after rain	Meadows, pastures, grassland	濃いチョコレート褐色	If the stem base turns yellow when cut or smells of phenol, it may be the poisonous yellow stainer (Agaricus xanthodermus).
-agaricus_arvensis	Large white cap, smell of aniseed, double ring.	Agaricus xanthodermus; Amanita virosa	夏〜秋	Meadows and woodland edges	濃いチョコレート褐色	The aniseed smell is typical. If the stem base quickly turns bright yellow when cut, it is the poisonous yellow stainer.
+agaricus_arvensis	Large white cap, smell of aniseed, double ring.	Agaricus crocodilinus; Agaricus urinascens; Agaricus xanthodermus; Amanita virosa	夏〜秋	Meadows and woodland edges	濃いチョコレート褐色	アニスの香りが特徴。傷つくと黄変し、つばの下面に歯車状の模様がある。よく似た大胞子のハラタケ類（A. crocodilinus、A. urinascens）はより大きく（15〜30 cm）、傘がひび割れて鱗片状になることが多く、アーモンドの香りがする。こちらも食用。柄の基部を切ってすぐ鮮やかな黄色になりインクのようなにおいがすれば、有毒の Agaricus xanthodermus である。
 agaricus_augustus	Large cap with brown scales, smell of almonds.	Agaricus xanthodermus	夏〜秋	Woodland edges, parks, under conifers	濃いチョコレート褐色	Can accumulate heavy metals; do not collect it along roads or in polluted areas.
 agaricus_sylvaticus	In woods: cap with brown scales, flesh reddens.		晩夏〜秋	Conifer woods	濃いチョコレート褐色	Can cause mild stomach upset in some people; must be eaten cooked.
 agaricus_bitorquis	Thick-fleshed white cap, double ring on the stem, in compacted soil.	Agaricus xanthodermus	春〜秋	Compacted soil, roadsides, parks	濃いチョコレート褐色	Fleshy and tasty; specimens from towns and roadsides may contain heavy metals.
@@ -907,7 +907,7 @@ tricholoma_matsutake	Brown fibrous cap, thick stem; very strong, spicy smell.		�
 cortinarius_malicorius	Olive-brown cap, orange stem; greenish flesh.		秋	Conifer forest	さび褐色	
 entoloma_cetratum	Small honey-brown, striate cap.		夏〜秋	Conifer forest	ピンク色	
 climacodon_septentrionalis	Large white-cream tiered bracket; teeth underneath.		夏〜秋	Old maple and beech	白色	
-agaricus_crocodilinus	Very large white cap with a surface cracking like crocodile skin.		夏〜秋	Coastal meadows and pastures	褐色	
+agaricus_crocodilinus	Very large white cap with a surface cracking like crocodile skin.	Agaricus arvensis; Agaricus urinascens; Agaricus xanthodermus	夏〜秋	Coastal meadows and pastures	褐色	A. urinascens、A. macrosporus とも呼ばれる。Agaricus arvensis によく似るが、より大きな子実体（15〜30 cm）、ひび割れた鱗片状の傘、アーモンド臭（古くなると尿臭）、顕微鏡で明らかに大きい胞子で区別できる。どちらも食用。柄の基部を切ってすぐ鮮やかな黄色になりインクのようなにおいがすれば、有毒の Agaricus xanthodermus である。
 leccinum_leucopodium	Orange cap, stem with white scales; darkens when cut. Must be cooked well.		夏〜秋	Under poplar	褐色	
 agaricus_langei	Cap with brown scales; flesh reddens when cut.		夏〜秋	Conifer forest	褐色	
 lactarius_helvus	Brown-pink felty cap; watery milk, smell of dried fenugreek.		夏〜秋	Damp conifer forest	クリーム色	
@@ -1102,7 +1102,7 @@ metatrichia_floriformis	Slime mould: clusters of small dark red-brown stalked sp
 agaricus_bohusii	Large cap with brown scales; grows in clusters; flesh turns red when cut.	Agaricus sylvaticus	夏〜秋	Broadleaf forests and parks	暗褐色	Can accumulate heavy metals; do not collect from polluted areas.
 agaricus_semotus	Small white cap with a purple-brown centre; almond smell.	Agaricus属の種	夏〜秋	Leaf litter, parks	暗褐色	Of little value because it is small and thin-fleshed; may cause discomfort in some people.
 agaricus_subperonatus	Brown, fibrous-scaly cap; boot-like sheath on the stem; on compost.	Agaricus属の種	夏〜秋	Compost, manured places	暗褐色	Can be confused with poisonous yellow-staining Agaricus species.
-agaricus_urinascens	Very large white to cream cap; almond smell; thick ring.	Agaricus arvensis; Agaricus xanthodermus	夏〜秋	Meadows and grazing land	暗褐色	Can be confused with poisonous yellow-staining Agaricus species; do not eat if the stem base turns yellow when cut.
+agaricus_urinascens	Very large white to cream cap; almond smell; thick ring.	Agaricus arvensis; Agaricus crocodilinus; Agaricus xanthodermus	夏〜秋	Meadows and grazing land	暗褐色	A. crocodilinus、A. macrosporus とも呼ばれる。Agaricus arvensis によく似るが、より大きな子実体（15〜30 cm）、ひび割れた鱗片状の傘、アーモンド臭（古くなると尿臭）、顕微鏡で明らかに大きい胞子で区別できる。柄の基部を切ってすぐ鮮やかな黄色になりインクのようなにおいがすれば、有毒の Agaricus xanthodermus であり、食べてはならない。
 agrocybe_dura	Cream-white cap that cracks when dry; ring on the stem.	Agrocybe praecox	春〜夏	Grassland and gardens	暗褐色	食用価値はない。似た種と間違えやすいため食べない。
 albatrellus_subrubescens	Cream-orange, fleshy, pored cap; reddens with age; under pines.	Albatrellus ovinus	夏〜秋	Under pine, calcareous soil	白色	Gastrointestinal upset has been reported; not edible.
 aleurodiscus_amorphus	Small orange-pink, disc-shaped crusts with a white margin on fir bark.	Peniophora属の種	通年	Fir branches	白色	木材に生える種で、食用価値はない。
