@@ -194,13 +194,16 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** Son tanımada olasılığın toplandığı cins (tür belirsizken gösterilir). */
     private var genusHint: Pair<String, Float>? = null
 
-    /** Tüm türlerin olasılığını cinslere toplar; en olası cins %50'yi geçiyorsa döner. */
+    /** Tüm türlerin olasılığını cinslere toplar. En olası cins %30'u geçiyor ve ikinci cinsin en az
+     *  1,5 katıysa döner (olasılık birçok türe dağıldığında cins yine de belirgin olabilir). */
     private fun genusOf(ranked: List<Prediction>): Pair<String, Float>? {
         val total = ranked.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return null
-        val best = ranked.groupBy { it.label.substringBefore('_') }
+        val byGenus = ranked.groupBy { it.label.substringBefore('_') }
             .mapValues { (_, v) -> v.sumOf { it.confidence.toDouble() }.toFloat() / total }
-            .maxByOrNull { it.value } ?: return null
-        return if (best.value >= 0.5f) best.key to best.value else null
+            .entries.sortedByDescending { it.value }
+        val best = byGenus.firstOrNull() ?: return null
+        val second = byGenus.getOrNull(1)?.value ?: 0f
+        return if (best.value >= 0.3f && best.value >= 1.5f * second) best.key to best.value else null
     }
 
     /** Son tanımada bölge ayarının geriye ittiği, modelin çok emin olduğu tür hakkında not (yoksa null). */
