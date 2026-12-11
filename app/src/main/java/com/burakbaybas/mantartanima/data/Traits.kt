@@ -4,7 +4,7 @@ import android.content.Context
 import com.burakbaybas.mantartanima.classifier.Prediction
 
 /**
- * Model emin değilken ilk adaylar arasında ayırt edici soru (assets/ozellikler.tsv: halka, volva, lamel, odun).
+ * Model emin değilken ilk adaylar arasında ayırt edici soru (assets/ozellikler.tsv: halka, volva, lamel, odun, sari).
  * Bir soru, adayların olasılık kütlesini en dengeli ikiye bölen özellikten seçilir. Cevap adayları yeniden
  * ağırlıklandırır; hiçbir aday silinmez ve zehirli / ölümcül adaylar yarıdan aşağı düşürülmez.
  */
@@ -15,6 +15,8 @@ object Traits {
         HALKA("Sapın üst kısmında zar ya da etek biçiminde bir halka var mı?"),
         VOLVA("Sapın dibinde, toprağın içinde torba biçiminde bir volva var mı?"),
         ODUN("Mantar odun, kütük ya da ağaç gövdesi üzerinde mi büyüyor?"),
+        /** Yalnızca Agaricus adayları arasında: zehirli Xanthodermatei seksiyonunu yenen türlerden ayırır */
+        SARI("Sapın dibini kesin: kesik yüzey hemen parlak sarıya dönüyor ve mürekkep gibi kokuyor mu?"),
     }
 
     private var table: Map<String, Map<Key, Boolean>> = emptyMap()
@@ -30,7 +32,7 @@ object Traits {
                     val p = l.split('\t')
                     if (p.size < 5) return@mapNotNull null
                     val m = mutableMapOf<Key, Boolean>()
-                    listOf(Key.HALKA to p[1], Key.VOLVA to p[2], Key.LAMEL to p[3], Key.ODUN to p[4]).forEach { (k, v) ->
+                    listOf(Key.HALKA to p[1], Key.VOLVA to p[2], Key.LAMEL to p[3], Key.ODUN to p[4], Key.SARI to p.getOrElse(5) { "" }).forEach { (k, v) ->
                         if (v == "1") m[k] = true else if (v == "0") m[k] = false
                     }
                     p[0] to m

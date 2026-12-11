@@ -19,6 +19,14 @@ def var_yok(t):
     if t.startswith("yok") or t.startswith("halka yok") or t.startswith("bulunmaz"): return "0"
     return "1"
 
+# Agaricus: kesilince hemen krom sarısına dönen, fenol/mürekkep kokulu Xanthodermatei seksiyonu (zehirli) = 1,
+# diğer Agaricus türleri = 0; Agaricus dışı türler boş (soru yalnızca Agaricus adayları arasında anlamlı)
+SARI_ZEHIRLI = {"agaricus_xanthodermus", "agaricus_hondensis", "agaricus_californicus", "agaricus_moelleri",
+                "agaricus_placomyces", "agaricus_iodosmus", "agaricus_deardorffensis"}
+def sari(l):
+    if not l.startswith("agaricus_"): return ""
+    return "1" if l in SARI_ZEHIRLI else "0"
+
 def odun(r):
     h = (r.get("habitat", "") + " " + mk.get(r["id"], {}).get("hosts", "")).lower()
     w = re.search(r"odun|kütük|gövde|dal(lar)?[ıi]? |dal üzerinde|kabuk|ölü ağaç|ağaç üzerinde|talaş|çürük ağaç", h)
@@ -41,10 +49,10 @@ for l in labels:
     ht = b.get("hymeniumType", "")
     if ht: lamel = "1" if ht in ("gills", "ridges") and ht == "gills" else ("0" if ht in ("pores", "teeth", "smooth", "gleba", "ridges") else lamel)
     if lamel == "0": halka = halka if bc in ("bolet",) else (halka or ""); volva = volva if bc in ("bolet", "kokarca") else (volva or "0")
-    rows.append((l, halka, volva, lamel, odun(r)))
+    rows.append((l, halka, volva, lamel, odun(r), sari(l)))
 with open(f"{A}/ozellikler.tsv", "w", encoding="utf-8") as f:
-    f.write("id\thalka\tvolva\tlamel\todun\n")
+    f.write("id\thalka\tvolva\tlamel\todun\tsari\n")
     for x in rows: f.write("\t".join(x) + "\n")
 import collections
-for i, k in enumerate(("halka", "volva", "lamel", "odun"), 1):
+for i, k in enumerate(("halka", "volva", "lamel", "odun", "sari"), 1):
     print(k, collections.Counter(x[i] or "?" for x in rows))
