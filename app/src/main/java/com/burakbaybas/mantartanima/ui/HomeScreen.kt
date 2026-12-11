@@ -9,6 +9,8 @@ import androidx.compose.material.icons.outlined.HelpOutline
 import androidx.compose.material.icons.outlined.Quiz
 
 import android.Manifest
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 
 import android.content.Context
 import android.net.Uri
@@ -495,15 +497,28 @@ private fun AnalyzeButton(enabled: Boolean, label: String, onClick: () -> Unit) 
     } else {
         Brush.verticalGradient(listOf(Color(0xFF9DB39F), Color(0xFF86A08A)))
     }
+    // Gerçek düğme hissi: basılıyken küçülür ve gölgesi iner, bırakınca yaylanarak geri gelir
+    val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+    val pressed by interaction.collectIsPressedAsState()
+    val scale by androidx.compose.animation.core.animateFloatAsState(
+        if (pressed && enabled) 0.93f else 1f,
+        androidx.compose.animation.core.spring(dampingRatio = 0.45f, stiffness = 900f), label = "dugme",
+    )
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
     Box(
         Modifier
             .fillMaxWidth(0.85f)
             .height(60.dp)
-            .shadow(if (enabled) 10.dp else 0.dp, shape, spotColor = DeepGreen)
+            .graphicsLayer { scaleX = scale; scaleY = scale }
+            .shadow(if (enabled) (if (pressed) 3.dp else 10.dp) else 0.dp, shape, spotColor = DeepGreen)
             .clip(shape)
             .background(brush)
+            .then(if (pressed && enabled) Modifier.background(Color.Black.copy(alpha = 0.12f)) else Modifier)
             .border(2.dp, Color.White.copy(alpha = 0.35f), shape)
-            .clickable(enabled = enabled, onClick = onClick),
+            .clickable(interactionSource = interaction, indication = androidx.compose.material3.ripple(color = Color.White), enabled = enabled) {
+                haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
+                onClick()
+            },
         contentAlignment = Alignment.Center,
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {

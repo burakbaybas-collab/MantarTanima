@@ -75,6 +75,15 @@ private val Deep = Color(0xFF17502A)
 private val Fresh = Color(0xFF4E9A2F)
 
 /** Modelin tanıdığı tür sayısı (labels.txt satır sayısı). */
+/** examples/ klasöründeki ~7.000 dosyanın adı. assets.list() ana iş parçacığında saniyeler sürebildiği için
+ *  uygulama açılırken arka planda bir kez okunur; tarama ekranı bekletilmez. */
+internal object ExampleFiles {
+    @Volatile var list: List<String>? = null; private set
+    fun load(context: android.content.Context): List<String> = list ?: runCatching {
+        context.assets.list("examples")?.toList().orEmpty()
+    }.getOrDefault(emptyList()).also { list = it }
+}
+
 internal object ModelSpecies {
     @Volatile private var n = 0
     fun count(context: android.content.Context): Int {
@@ -99,7 +108,10 @@ fun ScanScreen(photos: Map<PhotoAngle, Uri>, found: String? = null) {
     val nSp = remember { ModelSpecies.count(context) }
     val steps = remember { stepTexts(nSp) }
     // Uygulamadaki türlerin örnek fotoğrafları hızla akar (aranıyor görüntüsü)
-    val files = remember { runCatching { context.assets.list("examples")?.toList().orEmpty() }.getOrDefault(emptyList()).shuffled() }
+    var files by remember { mutableStateOf(ExampleFiles.list?.shuffled() ?: emptyList()) }
+    LaunchedEffect(Unit) {
+        if (files.isEmpty()) files = withContext(Dispatchers.IO) { ExampleFiles.load(context).shuffled() }
+    }
     var frame by remember { mutableStateOf<Pair<ImageBitmap, String>?>(null) }
     LaunchedEffect(files, found) {
         if (found != null) {

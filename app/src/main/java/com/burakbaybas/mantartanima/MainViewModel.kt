@@ -90,6 +90,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     init {
         viewModelScope.launch(Dispatchers.IO) { _history.value = HistoryStore.load(app) }
+        viewModelScope.launch(Dispatchers.IO) { com.burakbaybas.mantartanima.ui.ExampleFiles.load(app) }
     }
 
     fun openHistory() {
@@ -210,6 +211,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         _state.value = UiState.Analyzing()
         viewModelScope.launch {
             val t0 = android.os.SystemClock.elapsedRealtime()
+            // Tarama ekranının ilk kareleri çizilsin; model işlemciyi doldurmadan önce ekran hemen değişir
+            kotlinx.coroutines.delay(120)
             try {
                 val result = withContext(Dispatchers.Default) {
                     val bitmaps = uris.map { decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
