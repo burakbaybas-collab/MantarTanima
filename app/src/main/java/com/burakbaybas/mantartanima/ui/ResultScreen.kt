@@ -112,6 +112,8 @@ fun ResultScreen(
     infoCard: (@Composable () -> Unit)? = null,
     /** Geçmiş ayrıntısında "Fotoğrafları değiştir" düğmesi gizlenir. */
     fromHistory: Boolean = false,
+    /** Tür belirsizken olasılığın toplandığı cins ve oranı. */
+    genus: Pair<String, Float>? = null,
 ) {
     Scaffold(
         containerColor = Color.Transparent,
@@ -141,7 +143,7 @@ fun ResultScreen(
         ) {
             if (noMushroom == null && mismatch == null && !isDemo && !predictions.isNullOrEmpty()) {
                 item {
-                    VerdictHeader(verdictOf(predictions.filterIndexed { i, p -> i == 0 || p.confidence >= MIN_SHOWN }))
+                    VerdictHeader(verdictOf(predictions.filterIndexed { i, p -> i == 0 || p.confidence >= MIN_SHOWN }), genus)
                 }
             }
             item {
@@ -638,7 +640,7 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
 
 /** En üstte: tür adı, Latince adı, oran ve çubuk. */
 @Composable
-private fun VerdictHeader(v: Verdict) {
+private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null) {
     Column(
         Modifier
             .fillMaxWidth()
@@ -658,6 +660,7 @@ private fun VerdictHeader(v: Verdict) {
                 t("Fotoğraftaki mantar veri tabanında olmayabilir ya da bu bir mantar olmayabilir. Mantarı yakından, iyi ışıkta ve kadrajı dolduracak şekilde yeniden çekin. Tanınmayan mantarı yemeyin."),
                 fontSize = 14.sp, lineHeight = 19.sp, color = Color(0xFF4B5563),
             )
+            GenusNote(genus)
             return@Column
         }
         // Tür adı ve oran
@@ -886,3 +889,36 @@ internal object CoverageWarnings {
 
 /** Bir cinste listede olmayan türlerin payı bundan fazlaysa sonuç kartında uyarı gösterilir. */
 private const val GENUS_WARN_SHARE = 0.25f
+
+/** Ölümcül ya da ağır zehirli türler içeren cinsler: cins notu uyarı olarak gösterilir. */
+private val DANGER_GENERA = setOf(
+    "amanita", "galerina", "lepiota", "cortinarius", "conocybe", "pholiotina", "gyromitra", "inocybe",
+    "clitocybe", "entoloma", "hebeloma", "omphalotus", "paxillus", "podostroma", "trogia",
+)
+
+/** Tür belirlenemediğinde olasılığın toplandığı cins ("Cins düzeyinde: büyük olasılıkla Amanita (%71)"). */
+@Composable
+private fun GenusNote(genus: Pair<String, Float>?) {
+    val (g, p) = genus ?: return
+    val name = g.replaceFirstChar { it.uppercase() }
+    val danger = g in DANGER_GENERA
+    val fg = if (danger) Color(0xFF8B1E1E) else Color(0xFF1F4D2B)
+    Spacer(Modifier.height(10.dp))
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .background(if (danger) Color(0xFFFBE4E4) else Color(0xFFE8F1EA), RoundedCornerShape(12.dp))
+            .padding(horizontal = 12.dp, vertical = 10.dp),
+    ) {
+        Text(t("Cins düzeyinde: büyük olasılıkla {0} (%{1})", name, (p * 100).toInt()), fontWeight = FontWeight.Bold, fontSize = 15.sp,
+            fontStyle = FontStyle.Normal, color = fg)
+        Text(
+            when {
+                g == "amanita" -> t("Bu cinste ölümcül türler bulunur. Volvalı ve beyaz lamelli mantarları kesinlikle yemeyin.")
+                danger -> t("Bu cinste ölümcül ya da ağır zehirli türler bulunur. Tanınmayan mantarı kesinlikle yemeyin.")
+                else -> t("Tür belirlenemedi; fotoğraftaki mantar bu cinsin listede olmayan bir türü olabilir.")
+            },
+            fontSize = 13.sp, lineHeight = 18.sp, color = fg,
+        )
+    }
+}

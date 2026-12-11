@@ -39,7 +39,11 @@ sealed interface UiState {
     data object Home : UiState
     /** [found]: tarama sonunda gösterilecek bulunan tür (sonuç sayfasına geçmeden hemen önce). */
     data class Analyzing(val found: String? = null) : UiState
-    data class Result(val predictions: List<Prediction>, val isDemo: Boolean, val note: String? = null) : UiState
+    data class Result(
+        val predictions: List<Prediction>, val isDemo: Boolean, val note: String? = null,
+        /** Tür belirsizken olasılığın toplandığı cins ve toplam olasılığı (ör. "amanita" to 0.71). */
+        val genus: Pair<String, Float>? = null,
+    ) : UiState
 
     /** Fotoğrafta ayırt edilemeyen zehirli eş için sonuçtan önce sorulan soru (assets/uyari_ciftleri.tsv). */
     data class Question(
@@ -187,6 +191,18 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
      * Bugünün ayına göre mevsim dışı, seçili ülkeye göre de o bölgede kaydı olmayan türlerin olasılığını azaltır
      * ve yeniden normalleştirir. Hiçbir türü gizlemez; zehirli türlerde alt sınır vardır.
      */
+    /** Son tanımada olasılığın toplandığı cins (tür belirsizken gösterilir). */
+    private var genusHint: Pair<String, Float>? = null
+
+    /** Tüm türlerin olasılığını cinslere toplar; en olası cins %50'yi geçiyorsa döner. */
+    private fun genusOf(ranked: List<Prediction>): Pair<String, Float>? {
+        val total = ranked.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return null
+        val best = ranked.groupBy { it.label.substringBefore('_') }
+            .mapValues { (_, v) -> v.sumOf { it.confidence.toDouble() }.toFloat() / total }
+            .maxByOrNull { it.value } ?: return null
+        return if (best.value >= 0.5f) best.key to best.value else null
+    }
+
     /** Son tanımada bölge ayarının geriye ittiği, modelin çok emin olduğu tür hakkında not (yoksa null). */
     private var regionHint: String? = null
 
@@ -241,7 +257,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     val bitmaps = uris.map { decoded[it] ?: decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
                     val hidden = com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(getApplication())
                     val merged = com.burakbaybas.mantartanima.data.Merged.merge(getApplication(), classifier.classify(bitmaps, topK = Int.MAX_VALUE))
-                    val candidates = withSeason(merged).filterNot { it.label in hidden }.take(8)
+                    val ranked = withSeason(merged).filterNot { it.label in hidden }
+                    genusHint = genusOf(ranked)
+                    val candidates = ranked.take(8)
                     val predictions = candidates.take(3)
                     val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince
@@ -287,7 +305,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** "Mantar algılanamadı" ekranında kullanıcı yine de tür tahminini görmek isterse. */
     fun showAnyway() {
         val s = _state.value as? UiState.NoMushroom ?: return
-        if (s.predictions.isNotEmpty()) _state.value = withQuestions(UiState.Result(s.predictions, false))
+        if (s.predictions.isNotEmpty()) _state.value = withQuestions(UiState.Result(s.predictions, false, genus = genusHint))
     }
 
     /** En olası tür, fotoğrafta zehirli eşinden ayrılamayan bir yenir türse sonuçtan önce soru sorulur. */
@@ -317,7 +335,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     t("Cevabınız \"Hayır\" olsa da zehirli {0} ile karışma olasılığı tamamen ortadan kalkmaz. Yemeden önce mutlaka bir uzmana doğrulatın.",
                         s.questions.mapNotNull { SpeciesCatalog.find(it.poisonousId)?.displayName }.distinct().joinToString(", ")))
             }
-            else -> _state.value = UiState.Result(s.predictions, s.isDemo)
+            else -> _state.value = UiState.Result(s.predictions, s.isDemo, genus = genusHint)
         }
     }
 
@@ -330,7 +348,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val k = T.best(cands, asked)
             if (k != null) return UiState.TraitQuestion(cands, isDemo, k, asked)
         }
-        return withQuestions(UiState.Result(cands.take(3), isDemo, note))
+        return withQuestions(UiState.Result(cands.take(3), isDemo, note, genusHint))
     }
 
     /** Ayırt edici soru cevabı: 0 = Evet, 1 = Hayır, 2 = Bilmiyorum. */
