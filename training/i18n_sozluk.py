@@ -392,3 +392,6 @@ SPECIES.update({"ru": "виды рода {g}", "pl": "gatunki z rodzaju {g}", "u
 SPECIES.update({"ja": "{g}属の種", "pt": "espécies de {g}", "cs": "druhy rodu {g}", "ko": "{g}속 종", "nl": "{g}-soorten",
                 "sv": "{g}-arter", "fi": "{g}-suvun lajit", "hu": "{g}-fajok", "ro": "specii de {g}", "bg": "видове от род {g}",
                 "el": "είδη του γένους {g}", "az": "{g} cinsinin növləri", "ka": "{g}-ის გვარის სახეობები"})
+
+# 2026-12 Türk dilleri
+SPECIES.update({"uz": "{g} turkumi turlari", "kk": "{g} туысының түрлері", "ky": "{g} уруусунун түрлөрү", "tk": "{g} urugynyň görnüşleri"})

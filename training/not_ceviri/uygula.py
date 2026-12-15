@@ -4,7 +4,7 @@ app/src/main/assets/i18n/<dil>/species.tsv 'note' sütununa yazar. Kaynak: kayna
 import csv, glob, os
 D = os.path.dirname(os.path.abspath(__file__)); A = os.path.join(D, "../../app/src/main/assets/i18n")
 src = {r[0]: r[1] for r in csv.reader(open(f"{D}/kaynak.tsv", encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE)}
-for lang in ["ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka"]:
+for lang in ["ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka", "uz", "kk", "ky", "tk"]:
     tr = {}
     for f in sorted(glob.glob(f"{D}/{lang}_*.tsv")):
         for line in open(f, encoding="utf-8"):

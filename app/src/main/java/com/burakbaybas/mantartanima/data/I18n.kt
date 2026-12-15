@@ -7,7 +7,7 @@ import androidx.compose.runtime.setValue
 
 /**
  * Uygulama dili. Arayüz metinleri kaynakta Türkçe yazılır ve [t] ile çevrilir:
- * assets/i18n/ui.tsv (sütunlar: tr ve LANGS sırasındaki 22 dil). Çevirisi olmayan metin Türkçe kalır.
+ * assets/i18n/ui.tsv (sütunlar: tr ve LANGS sırasındaki 26 dil). Çevirisi olmayan metin Türkçe kalır.
  * Metin içindeki {0}, {1} … yer tutucuları [t]'nin ek bağımsız değişkenleriyle doldurulur.
  */
 object I18n {
@@ -35,6 +35,10 @@ object I18n {
         Triple("el", "Ελληνικά", "🇬🇷"),
         Triple("az", "Azərbaycanca", "🇦🇿"),
         Triple("ka", "ქართული", "🇬🇪"),
+        Triple("uz", "Oʻzbekcha", "🇺🇿"),
+        Triple("kk", "Қазақша", "🇰🇿"),
+        Triple("ky", "Кыргызча", "🇰🇬"),
+        Triple("tk", "Türkmençe", "🇹🇲"),
     )
     private const val PREFS = "ayarlar"
     private const val KEY = "dil"

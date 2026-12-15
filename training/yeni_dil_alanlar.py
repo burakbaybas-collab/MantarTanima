@@ -1,4 +1,4 @@
-"""13 yeni dilde tür kartlarının kısa, tekrar eden alanları: mevsim (19 ifade) ve spor izi (22 renk).
+"""Yeni dillerde tür kartlarının kısa, tekrar eden alanları: mevsim (19 ifade) ve spor izi (22 renk).
 Serbest metin (tanım, habitat, not) bu betiğin kapsamında değil; İngilizce kalır."""
 import csv, os
 A = "app/src/main/assets/i18n"
@@ -36,6 +36,14 @@ T = {
        ["Ağ", "Qəhvəyi", "Spor izi yoxdur (kisəli göbələk)", "Krem", "Pas-qəhvəyi", "Çəhrayı", "Zeytuni-qəhvəyi", "Qara", "Bənövşəyi-qəhvəyi", "Saralan", "Sporlar daxildə toz şəklində", "Tünd qəhvəyi", "Çəhrayımtıl", "Sarı", "Oxra", "Çəhrayımtıl krem", "Tünd şokolad-qəhvəyi", "Şokolad-qəhvəyi", "Ağ–krem", "Qəhvəyi toz", "Krem–oxra", "Qaramtıl"]),
 "ka": (["ზაფხული–შემოდგომა", "შემოდგომა", "მთელი წელი", "შემოდგომა–ზამთარი", "გაზაფხული", "წვიმების სეზონი (ტროპიკები)", "გაზაფხული–შემოდგომა", "გაზაფხული–ზაფხული", "ზაფხული", "მთელი წელი (მრავალწლიანი)", "გვიანი ზაფხული–შემოდგომა", "ზამთარი–გაზაფხული", "შემოდგომა–გაზაფხული", "გვიანი ზამთარი–გაზაფხული", "შემოდგომა–ადრეული ზამთარი", "გაზაფხული–ადრეული ზაფხული", "გვიანი გაზაფხული–ზაფხული", "ზამთარი", "ადრეული გაზაფხული"],
        ["თეთრი", "ყავისფერი", "სპორის ანაბეჭდი არ აქვს (ჩანთოსანი სოკო)", "კრემისფერი", "ჟანგისფერ-ყავისფერი", "ვარდისფერი", "ზეთისხილისფერ-ყავისფერი", "შავი", "იისფერ-ყავისფერი", "მოყვითალო", "სპორები შიგნით ფხვნილის სახით", "მუქი ყავისფერი", "მოვარდისფრო", "ყვითელი", "ოხრა", "მოვარდისფრო კრემისფერი", "მუქი შოკოლადისფერ-ყავისფერი", "შოკოლადისფერ-ყავისფერი", "თეთრი–კრემისფერი", "ყავისფერი ფხვნილი", "კრემისფერი–ოხრა", "მოშავო"]),
+"uz": (["Yoz–kuz", "Kuz", "Yil boʻyi", "Kuz–qish", "Bahor", "Yomgʻirli mavsum (tropiklar)", "Bahor–kuz", "Bahor–yoz", "Yoz", "Yil boʻyi (koʻp yillik)", "Yoz oxiri–kuz", "Qish–bahor", "Kuz–bahor", "Qish oxiri–bahor", "Kuz–qish boshi", "Bahor–yoz boshi", "Bahor oxiri–yoz", "Qish", "Erta bahor"],
+       ["Oq", "Jigarrang", "Spora izi yoʻq (xaltali zamburugʻ)", "Krem", "Zang-jigarrang", "Pushti", "Zaytun-jigarrang", "Qora", "Binafsha-jigarrang", "Sargʻish", "Sporalar ichida kukun holida", "Toʻq jigarrang", "Pushtirang", "Sariq", "Oxra", "Pushtirang krem", "Toʻq shokolad-jigarrang", "Shokolad-jigarrang", "Oq–krem", "Jigarrang kukun", "Krem–oxra", "Qoramtir"]),
+"kk": (["Жаз–күз", "Күз", "Жыл бойы", "Күз–қыс", "Көктем", "Жаңбыр маусымы (тропиктер)", "Көктем–күз", "Көктем–жаз", "Жаз", "Жыл бойы (көпжылдық)", "Жаздың соңы–күз", "Қыс–көктем", "Күз–көктем", "Қыстың соңы–көктем", "Күз–қыстың басы", "Көктем–жаздың басы", "Көктемнің соңы–жаз", "Қыс", "Ерте көктем"],
+       ["Ақ", "Қоңыр", "Спора ізі жоқ (қапшықты саңырауқұлақ)", "Кремді", "Тот-қоңыр", "Қызғылт", "Зәйтүн-қоңыр", "Қара", "Күлгін-қоңыр", "Сарғыш", "Споралар ішінде ұнтақ түрінде", "Қою қоңыр", "Қызғылттау", "Сары", "Охра", "Қызғылт кремді", "Қою шоколад-қоңыр", "Шоколад-қоңыр", "Ақ–кремді", "Қоңыр ұнтақ", "Кремді–охра", "Қарамтыл"]),
+"ky": (["Жай–күз", "Күз", "Жыл бою", "Күз–кыш", "Жаз", "Жамгыр мезгили (тропиктер)", "Жаз–күз", "Жаз–жай", "Жай", "Жыл бою (көп жылдык)", "Жайдын аягы–күз", "Кыш–жаз", "Күз–жаз", "Кыштын аягы–жаз", "Күз–кыштын башы", "Жаз–жайдын башы", "Жаздын аягы–жай", "Кыш", "Эрте жаз"],
+       ["Ак", "Күрөң", "Спора изи жок (капчыктуу козу карын)", "Крем түстүү", "Дат-күрөң", "Кызгылт", "Зайтун-күрөң", "Кара", "Кызгылт көк-күрөң", "Саргыч", "Споралар ичинде күкүм түрүндө", "Кочкул күрөң", "Кызгылтым", "Сары", "Охра", "Кызгылт крем", "Кочкул шоколад-күрөң", "Шоколад-күрөң", "Ак–крем", "Күрөң күкүм", "Крем–охра", "Карамтык"]),
+"tk": (["Tomus–güýz", "Güýz", "Ýyl boýy", "Güýz–gyş", "Ýaz", "Ýagyş möwsümi (tropikler)", "Ýaz–güýz", "Ýaz–tomus", "Tomus", "Ýyl boýy (köpýyllyk)", "Tomsuň ahyry–güýz", "Gyş–ýaz", "Güýz–ýaz", "Gyşyň ahyry–ýaz", "Güýz–gyşyň başy", "Ýaz–tomsuň başy", "Ýazyň ahyry–tomus", "Gyş", "Irki ýaz"],
+       ["Ak", "Goňur", "Spora yzy ýok (haltaly kömelek)", "Krem", "Pas-goňur", "Gülgüne", "Zeýtun-goňur", "Gara", "Benewşe-goňur", "Saryjymtyl", "Sporalar içinde tozan görnüşinde", "Goýy goňur", "Gülgünräk", "Sary", "Ohra", "Gülgüne krem", "Goýy şokolad-goňur", "Şokolad-goňur", "Ak–krem", "Goňur tozan", "Krem–ohra", "Garamtyl"]),
 }
 tot = 0
 for lang, (ss, pp) in T.items():

@@ -17,8 +17,8 @@ NLLB = {"tr": "tur_Latn", "en": "eng_Latn", "zh": "zho_Hans", "ru": "rus_Cyrl", 
         # 2026-12 eklenen diller (hepsi NLLB-200 1.3B; sözlük D bu dillerde yok, kısa ifadeler de makineyle çevrilir)
         "ja": "jpn_Jpan", "pt": "por_Latn", "cs": "ces_Latn", "ko": "kor_Hang", "nl": "nld_Latn", "sv": "swe_Latn",
         "fi": "fin_Latn", "hu": "hun_Latn", "ro": "ron_Latn", "bg": "bul_Cyrl", "el": "ell_Grek", "az": "azj_Latn",
-        "ka": "kat_Geor"}
-YENI_DILLER = ("ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka")
+        "ka": "kat_Geor", "uz": "uzn_Latn", "kk": "kaz_Cyrl", "ky": "kir_Cyrl", "tk": "tuk_Latn"}
+YENI_DILLER = ("ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka", "uz", "kk", "ky", "tk")
 
 # Türkçe kaynakta terimleri sabitle (çeviri öncesi), İngilizce çıktıda düzelt
 EN_FIX = [(r"\b[Mm]ascaras?\b", "gills"), (r"\b[Ll]amell(a|ae|as)\b", "gills"), (r"\b[Bb]lades\b", "gills"),

@@ -11,7 +11,7 @@ import java.io.File
  */
 class AssetsTest {
     private val assets = File("src/main/assets")
-    private val langs = listOf("en", "de", "fr", "it", "es", "zh", "ru", "pl", "uk", "ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka")
+    private val langs = listOf("en", "de", "fr", "it", "es", "zh", "ru", "pl", "uk", "ja", "pt", "cs", "ko", "nl", "sv", "fi", "hu", "ro", "bg", "el", "az", "ka", "uz", "kk", "ky", "tk")
 
     private fun tsv(path: String): List<List<String>> =
         File(assets, path).readLines(Charsets.UTF_8).filter { it.isNotEmpty() }.map { it.split('\t') }
