@@ -1321,9 +1321,9 @@ tricholoma_guldeniae	Tricholoma guldeniae
 tricholoma_fucatum	Tricholoma fucatum									
 macrolepiota_fuliginosa	Macrolepiota fuliginosa									
 sparassis_brevipes	Sparassis brevipes									
-tuber_puberulum	Tuber puberulum									
+tuber_puberulum	Tuber puberulum	Mozaiktrüf Mantarı								
 albatrellus_subrubescens	Albatrellus subrubescens									
-sarcodon_leucopus	Sarcodon leucopus									
+sarcodon_leucopus	Sarcodon leucopus	Yaban Balaban Mantarı								
 postia_ptychogaster	Postia ptychogaster									
 fomitiporia_punctata	Fomitiporia punctata									
 mycena_acicula	Mycena acicula									
@@ -1411,7 +1411,7 @@ psilocybe_serbica	Psilocybe serbica
 mycena_cinerella	Mycena cinerella									
 tulostoma_melanocyclum	Tulostoma melanocyclum									
 thelephora_wakefieldiae	Thelephora wakefieldiae									
-clavaria_acuta	Clavaria acuta									
+clavaria_acuta	Clavaria acuta	Sivriçomak Mantarı								
 mycena_clavicularis	Mycena clavicularis									
 pluteus_semibulbosus	Pluteus semibulbosus									
 hypholoma_elongatum	Hypholoma elongatum									
@@ -1522,11 +1522,11 @@ hygrophoropsis_pallida	Hygrophoropsis pallida
 hydnellum_compactum	Hydnellum compactum									
 rhytisma_acerinum	Rhytisma acerinum									
 stereum_complicatum	Stereum complicatum									
-omphalotus_illudens	Omphalotus illudens									
+omphalotus_illudens	Omphalotus illudens	Sık Ağulumantar								
 hypomyces_lactifluorum	Hypomyces lactifluorum									
 trametes_coccinea	Trametes coccinea									
 ganoderma_tsugae	Ganoderma tsugae									
-lactarius_indigo	Lactarius indigo									
+lactarius_indigo	Lactarius indigo	Mavi Kanlıca								
 cryptoporus_volvatus	Cryptoporus volvatus									
 hexagonia_hydnoides	Hexagonia hydnoides									
 calycina_citrina	Calycina citrina									
@@ -1650,7 +1650,7 @@ podosphaera_erigerontis_canadensis	Podosphaera erigerontis-canadensis
 golovinomyces_sonchicola	Golovinomyces sonchicola									
 arcyria_denudata	Arcyria denudata									
 zythia_resinae	Zythia resinae									
-lepista_personata	Lepista personata									
+lepista_personata	Lepista personata	Mor Bacak Mantarı								
 vuilleminia_comedens	Vuilleminia comedens									
 epichloe_typhina	Epichloe typhina									
 hypoxylon_howeanum	Hypoxylon howeanum									
@@ -1813,7 +1813,7 @@ scytinostroma_hemidichophyticum	Scytinostroma hemidichophyticum
 peniophora_lycii	Peniophora lycii									
 antrodiella_serpula	Antrodiella serpula									
 serpula_lacrymans	Serpula lacrymans									
-tricholoma_cedretorum	Tricholoma cedretorum									
+tricholoma_cedretorum	Tricholoma cedretorum	Kamalak Mantarı								
 tricholoma_inocybeoides	Tricholoma inocybeoides									
 lactarius_resimus	Lactarius resimus									
 didymium_melanospermum	Didymium melanospermum									
@@ -2116,7 +2116,7 @@ craterellus_odoratus	Craterellus odoratus
 melanoleuca_alboflavida	Melanoleuca alboflavida									
 russula_lepida	Russula lepida									
 sebacina_grisea	Sebacina grisea									
-amanita_jacksonii	Amanita jacksonii									
+amanita_jacksonii	Amanita jacksonii	Amerikan Sezar Mantarı								
 armillaria_luteobubalina	Armillaria luteobubalina									
 coprinellus_saccharinus	Coprinellus saccharinus									
 fomes_graveolens	Fomes graveolens									
@@ -2191,9 +2191,9 @@ gymnopilus_dilepis	Gymnopilus dilepis
 agaricus_hondensis	Agaricus hondensis									
 femsjonia_peziziformis	Femsjonia peziziformis									
 agaricus_californicus	Agaricus californicus									
-fomitopsis_ochracea	Fomitopsis ochracea									
+fomitopsis_ochracea	Fomitopsis ochracea	Amerikan Kızılağlayanı Mantarı								
 cantharellus_appalachiensis	Cantharellus appalachiensis									
-lactarius_chelidonium	Lactarius chelidonium									
+lactarius_chelidonium	Lactarius chelidonium	Melez Sütlüce Mantarı								
 cordyceps_tenuipes	Cordyceps tenuipes									
 russula_cremoricolor	Russula cremoricolor									
 hemileccinum_hortonii	Hemileccinum hortonii									
@@ -2203,17 +2203,17 @@ neogyromitra_caroliniana	Neogyromitra caroliniana		POISONOUS	Beyin gibi kıvrım
 fomitopsis_mounceae	Fomitopsis mounceae		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: kızıl kahve, turuncu, krem. Belirgin özellikler: parlak cilalı yüzey, bantlı (halkalı desenli) üst yüz, sert odunsu yapı.	Fomitopsis pinicola	Yıl boyu	İğne yapraklı ağaçların ölü odunu, Kuzey Amerika	Beyaz		
 desarmillaria_caespitosa	Desarmillaria caespitosa		EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: bej, sarımsı kahve. Belirgin özellikler: öbek hâlinde çıkar, sapa inen lameller.	Desarmillaria tabescens; Galerina marginata	Yaz–sonbahar	Yapraklı ağaçların ölü odunu, Kuzey Amerika	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 trametes_sanguinea	Trametes sanguinea		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: turuncu, kırmızı. Belirgin özellikler: sert odunsu yapı, alt yüzde gözenekler.	Trametes coccinea	Yıl boyu	Çürük odun, Tropik ve subtropik ormanlar	Beyaz		
-omphalotus_olivascens	Omphalotus olivascens		POISONOUS	Lamelli şapkalı mantar. Renk: turuncu, zeytin yeşili. Belirgin özellikler: öbek hâlinde çıkar, sapa inen lameller, karanlıkta ışık saçar.	Cantharellus californicus	Sonbahar–kış	Meşe altında, Yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Krem	Şiddetli kusma yapar; kütükte öbek hâlinde çıkan turuncu türler cantharellus ile karıştırılmamalıdır.	
+omphalotus_olivascens	Omphalotus olivascens	Yaş Ağulumantar	POISONOUS	Lamelli şapkalı mantar. Renk: turuncu, zeytin yeşili. Belirgin özellikler: öbek hâlinde çıkar, sapa inen lameller, karanlıkta ışık saçar.	Cantharellus californicus	Sonbahar–kış	Meşe altında, Yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Krem	Şiddetli kusma yapar; kütükte öbek hâlinde çıkan turuncu türler cantharellus ile karıştırılmamalıdır.	
 tremella_fuciformis	Tremella fuciformis		EDIBLE_WITH_CAUTION	Jelatinimsi mantar. Renk: beyaz. Belirgin özellikler: jelatinimsi doku, odun üzerinde.	Exidia	Yağışlı dönem (tropik)	Yapraklı ağaçların ölü odunu, Tropik ve subtropik ormanlar, Doğu ve Güney Asya	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 bondarzewia_berkeleyi	Bondarzewia berkeleyi		EDIBLE_WITH_CAUTION	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: krem, bej. Belirgin özellikler: iri ve etli, öbek hâlinde çıkar, alt yüzde gözenekler.	Meripilus sumstinei; Grifola frondosa	Yaz–sonbahar	Meşe altında, Kuzey Amerika'nın doğusu	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 fuscoporia_gilva	Fuscoporia gilva		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: sarımsı kahve, kahverengi. Belirgin özellikler: sert odunsu yapı, odun üzerinde.		Yıl boyu	Yapraklı ağaçların ölü odunu, Kuzey Amerika, Tropik ve subtropik ormanlar	Beyaz		
 stropharia_ambigua	Stropharia ambigua		INEDIBLE	Lamelli şapkalı mantar. Renk: sarı, krem. Belirgin özellikler: halka, yapışkan şapka.	Stropharia hornemannii	Sonbahar	İğne yapraklı orman, Kuzey Amerika'nın batısı	Mor-kahve		
-omphalotus_nidiformis	Omphalotus nidiformis		POISONOUS	Lamelli şapkalı mantar. Renk: krem, kahverengi. Belirgin özellikler: karanlıkta ışık saçar, öbek hâlinde çıkar, sapa inen lameller.	Pleurotus	Sonbahar	Çürük odun, Okaliptüs altında (Avustralya), Avustralya ve Yeni Zelanda	Beyaz	Şiddetli kusma yapar; kütükte öbek hâlinde çıkan turuncu türler cantharellus ile karıştırılmamalıdır.	
-morchella_americana	Morchella americana		EDIBLE_WITH_CAUTION	Petekli başlıklı kuzugöbeği. Renk: krem, sarı. Belirgin özellikler: petek gibi çukurlu başlık.	Morchella esculenta; Gyromitra	İlkbahar	Yapraklı orman, Kuzey Amerika	Krem	Yenir ama çiğ ya da az pişmiş yenirse zehirlidir; iyi pişirilmelidir. İçi tek boşluklu olmalıdır; Gyromitra ile karıştırılmamalıdır.	
+omphalotus_nidiformis	Omphalotus nidiformis	Ağulu hayalet Mantarı	POISONOUS	Lamelli şapkalı mantar. Renk: krem, kahverengi. Belirgin özellikler: karanlıkta ışık saçar, öbek hâlinde çıkar, sapa inen lameller.	Pleurotus	Sonbahar	Çürük odun, Okaliptüs altında (Avustralya), Avustralya ve Yeni Zelanda	Beyaz	Şiddetli kusma yapar; kütükte öbek hâlinde çıkan turuncu türler cantharellus ile karıştırılmamalıdır.	
+morchella_americana	Morchella americana	El kuzugöbeği Mantarı	EDIBLE_WITH_CAUTION	Petekli başlıklı kuzugöbeği. Renk: krem, sarı. Belirgin özellikler: petek gibi çukurlu başlık.	Morchella esculenta; Gyromitra	İlkbahar	Yapraklı orman, Kuzey Amerika	Krem	Yenir ama çiğ ya da az pişmiş yenirse zehirlidir; iyi pişirilmelidir. İçi tek boşluklu olmalıdır; Gyromitra ile karıştırılmamalıdır.	
 pleurotus_levis	Pleurotus levis		EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: krem, bej. Belirgin özellikler: kaba tüylü yüzey, sapa inen lameller.	Pleurotus ostreatus	Yaz–sonbahar	Yapraklı ağaçların ölü odunu, Kuzey Amerika	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 psilocybe_subaeruginosa	Psilocybe subaeruginosa		POISONOUS	Lamelli şapkalı mantar. Renk: kahverengi, bej. Belirgin özellikler: eti ya da gözenekleri maviye döner, küçük ve narin.	Galerina	Sonbahar	Çürük odun, Avustralya ve Yeni Zelanda, Yeni Zelanda	Mor-kahve	Psilosibin içerdiği bildirilir; halüsinasyon ve bilinç bozukluğu yapar, yasal düzenlemeye tabidir.	
 favolus_brasiliensis	Favolus brasiliensis		INEDIBLE	Saplı gözenekli mantar. Renk: krem, beyaz. Belirgin özellikler: alt yüzde gözenekler, sapsız ya da yan saplı.		Yağışlı dönem (tropik)	Tropik ormanlarda çürük odun, Güney Amerika, Meksika ve Orta Amerika	Beyaz		
-cortinarius_iodes	Cortinarius iodes		POISONOUS	Lamelli şapkalı mantar. Renk: mor, leylak. Belirgin özellikler: yapışkan şapka.	Cortinarius iodeoides	Yaz–sonbahar	Yapraklı orman, Kuzey Amerika'nın doğusu	Pas kahvesi	Cortinarius akrabalarında ölümcül orellaninli türler bulunur; hiçbiri yenmemelidir.	
+cortinarius_iodes	Cortinarius iodes	Menekşe Örümcekmantarı	POISONOUS	Lamelli şapkalı mantar. Renk: mor, leylak. Belirgin özellikler: yapışkan şapka.	Cortinarius iodeoides	Yaz–sonbahar	Yapraklı orman, Kuzey Amerika'nın doğusu	Pas kahvesi	Cortinarius akrabalarında ölümcül orellaninli türler bulunur; hiçbiri yenmemelidir.	
 annulohypoxylon_thouarsianum	Annulohypoxylon thouarsianum		INEDIBLE	Odun üzerinde sert, koyu renkli keseli mantar. Renk: siyah. Belirgin özellikler: sert odunsu yapı, odun üzerinde.		Yıl boyu	Yapraklı ağaçların ölü odunu, Kuzey Amerika	Siyah		
 calostoma_cinnabarinum	Calostoma cinnabarinum		INEDIBLE	Saplı puf mantarı. Renk: kırmızı, turuncu. Belirgin özellikler: jelatinimsi doku.		Yaz–sonbahar	Yapraklı orman, Kuzey Amerika'nın doğusu, Meksika ve Orta Amerika	İçte toz hâlinde spor kütlesi		
 ganoderma_oregonense	Ganoderma oregonense		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: kızıl kahve. Belirgin özellikler: parlak cilalı yüzey, iri ve etli.	Ganoderma tsugae	Yıl boyu	İğne yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Kahverengi		
@@ -2222,7 +2222,7 @@ laccaria_amethysteo-occidentalis	Laccaria amethysteo-occidentalis		EDIBLE_WITH_C
 cantharellus_formosus	Cantharellus formosus		EDIBLE_WITH_CAUTION	Huni biçimli, alt yüzü damarlı mantar. Renk: turuncu, sarı. Belirgin özellikler: alt yüzde kalın damarlar.	Hygrophoropsis aurantiaca; Omphalotus olivascens	Sonbahar–kış	İğne yapraklı orman, Kuzey Amerika'nın batısı	Krem	Yenir; zehirli Omphalotus (gerçek lamelli, odunda öbek hâlinde) ve Hygrophoropsis ile karıştırılmamalıdır.	
 laetiporus_conifericola	Laetiporus conifericola		EDIBLE_WITH_CAUTION	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: turuncu, sarı. Belirgin özellikler: öbek hâlinde çıkar, odun üzerinde.	Laetiporus sulphureus	Yaz–sonbahar	İğne yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 trametes_lactinea	Trametes lactinea		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: beyaz, krem. Belirgin özellikler: sert odunsu yapı.		Yıl boyu	Çürük odun, Tropik ve subtropik ormanlar, Doğu ve Güney Asya	Beyaz		
-psilocybe_cubensis	Psilocybe cubensis		POISONOUS	Lamelli şapkalı mantar. Renk: altın sarısı, kahverengi. Belirgin özellikler: halka, eti ya da gözenekleri maviye döner.	Panaeolus	Yağışlı dönem (tropik)	Gübre ve gübreli toprak, Tropik ve subtropik ormanlar	Mor-kahve	Psilosibin içerdiği bildirilir; halüsinasyon ve bilinç bozukluğu yapar, yasal düzenlemeye tabidir.	
+psilocybe_cubensis	Psilocybe cubensis	Sihirli (Magic) Mantar	POISONOUS	Lamelli şapkalı mantar. Renk: altın sarısı, kahverengi. Belirgin özellikler: halka, eti ya da gözenekleri maviye döner.	Panaeolus	Yağışlı dönem (tropik)	Gübre ve gübreli toprak, Tropik ve subtropik ormanlar	Mor-kahve	Psilosibin içerdiği bildirilir; halüsinasyon ve bilinç bozukluğu yapar, yasal düzenlemeye tabidir.	
 retiboletus_ornatipes	Retiboletus ornatipes		INEDIBLE	Gözenekli bolet. Renk: sarı, gri. Belirgin özellikler: sapta ağ deseni, sarı sap, acı tat.		Yaz–sonbahar	Meşe altında, Kuzey Amerika'nın doğusu	Zeytin kahvesi		
 leucocoprinus_fragilissimus	Leucocoprinus fragilissimus		POISONOUS	Lamelli şapkalı mantar. Renk: sarı. Belirgin özellikler: küçük ve narin, kenarı çizgili şapka.	Leucocoprinus birnbaumii	Yaz–sonbahar	Yaprak ve iğne yaprak çöpü, Tropik ve subtropik ormanlar, Kuzey Amerika'nın doğusu	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
 biscogniauxia_atropunctata	Biscogniauxia atropunctata		INEDIBLE	Odun üzerinde sert, koyu renkli keseli mantar. Renk: gri, siyah. Belirgin özellikler: sert odunsu yapı, odun üzerinde.		Yıl boyu	Meşe altında, Kuzey Amerika	Siyah		
@@ -2243,16 +2243,16 @@ humidicutis_marginata	Humidicutis marginata		INEDIBLE	Lamelli şapkalı mantar. 
 ganoderma_brownii	Ganoderma brownii		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: kahverengi, beyaz. Belirgin özellikler: sert odunsu yapı, bantlı (halkalı desenli) üst yüz.	Ganoderma applanatum	Yıl boyu	Yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Kahverengi		
 cortinarius_rotundisporus	Cortinarius rotundisporus		POISONOUS	Lamelli şapkalı mantar. Renk: mor, leylak. Belirgin özellikler: yapışkan şapka.		Sonbahar–kış	Okaliptüs altında (Avustralya), Avustralya ve Yeni Zelanda	Pas kahvesi	Cortinarius akrabalarında ölümcül orellaninli türler bulunur; hiçbiri yenmemelidir.	
 lactifluus_hygrophoroides	Lactifluus hygrophoroides		EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: turuncu, kızıl kahve. Belirgin özellikler: kesilince süt akıtır, kadifemsi şapka.	Lactifluus volemus	Yaz–sonbahar	Meşe altında, Kuzey Amerika'nın doğusu	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
-lactarius_rubidus	Lactarius rubidus		EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: kızıl kahve, turuncu. Belirgin özellikler: kesilince süt akıtır, belirgin koku.	Lactarius rufus; Galerina	Sonbahar–kış	İğne yapraklı orman, Meşe altında, Kuzey Amerika'nın batısı	Krem	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
+lactarius_rubidus	Lactarius rubidus	Şekerşapkası Mantarı	EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: kızıl kahve, turuncu. Belirgin özellikler: kesilince süt akıtır, belirgin koku.	Lactarius rufus; Galerina	Sonbahar–kış	İğne yapraklı orman, Meşe altında, Kuzey Amerika'nın batısı	Krem	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 psilocybe_ovoideocystidiata	Psilocybe ovoideocystidiata		POISONOUS	Lamelli şapkalı mantar. Renk: kahverengi. Belirgin özellikler: eti ya da gözenekleri maviye döner, halka.	Galerina	İlkbahar–sonbahar	Çürük odun, Kuzey Amerika'nın doğusu	Mor-kahve	Psilosibin içerdiği bildirilir; halüsinasyon ve bilinç bozukluğu yapar, yasal düzenlemeye tabidir.	
 nidula_niveotomentosa	Nidula niveotomentosa		INEDIBLE	Kuş yuvası mantarı (içinde yumurta gibi tanecikler). Renk: beyaz. Belirgin özellikler: içinde yumurta gibi tanecikler, küçük ve narin.		Sonbahar–kış	Çürük odun, Kuzey Amerika'nın batısı	—		
 hygrocybe_singeri	Hygrocybe singeri		INEDIBLE	Lamelli şapkalı mantar. Renk: kırmızı, turuncu. Belirgin özellikler: yapışkan şapka, küçük ve narin.		Sonbahar–kış	Yosun arasında, İğne yapraklı orman, Kuzey Amerika'nın batısı	Beyaz		
 neolentinus_ponderosus	Neolentinus ponderosus		INEDIBLE	Lamelli şapkalı mantar. Renk: krem, kahverengi. Belirgin özellikler: iri ve etli, sert odunsu yapı.		İlkbahar–yaz	İğne yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Beyaz		
-entoloma_hochstetteri	Entoloma hochstetteri		POISONOUS	Lamelli şapkalı mantar. Renk: mavi. Belirgin özellikler: küçük ve narin.		Sonbahar–kış	Orman toprağı, Yeni Zelanda	Pembe	Pembe spor izli Entoloma'ların hiçbiri yenmemelidir; mide-bağırsak zehirlenmesi yapar.	
+entoloma_hochstetteri	Entoloma hochstetteri	Mavi Mantar	POISONOUS	Lamelli şapkalı mantar. Renk: mavi. Belirgin özellikler: küçük ve narin.		Sonbahar–kış	Orman toprağı, Yeni Zelanda	Pembe	Pembe spor izli Entoloma'ların hiçbiri yenmemelidir; mide-bağırsak zehirlenmesi yapar.	
 leratiomyces_erythrocephalus	Leratiomyces erythrocephalus		INEDIBLE	Lamelli şapkalı mantar. Renk: kırmızı. Belirgin özellikler: küçük ve narin.		Sonbahar–kış	Çürük odun, Yeni Zelanda, Avustralya ve Yeni Zelanda	Mor-kahve		
 scytinotus_longinquus	Scytinotus longinquus		INEDIBLE	Lamelli şapkalı mantar. Renk: beyaz, krem. Belirgin özellikler: sapsız ya da yan saplı, küçük ve narin.		Sonbahar–kış	Çürük odun, Yeni Zelanda, Avustralya ve Yeni Zelanda	Beyaz		
 sparassis_radicata	Sparassis radicata		EDIBLE_WITH_CAUTION	Mercan ya da topuz biçimli mantar. Renk: krem, bej. Belirgin özellikler: iri ve etli.	Sparassis crispa	Sonbahar	İğne yapraklı orman, Kuzey Amerika'nın batısı	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
-phallus_indusiatus	Phallus indusiatus		EDIBLE_WITH_CAUTION	Kokarca mantarı (pis kokulu, yapışkan spor kütleli). Renk: beyaz. Belirgin özellikler: sapı saran dantel etek, kötü koku.		Yağışlı dönem (tropik)	Tropik ve subtropik ormanlar, Doğu ve Güney Asya, Güney Amerika	—	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
+phallus_indusiatus	Phallus indusiatus	Duvaklı Kokar Boynuz Mantarı	EDIBLE_WITH_CAUTION	Kokarca mantarı (pis kokulu, yapışkan spor kütleli). Renk: beyaz. Belirgin özellikler: sapı saran dantel etek, kötü koku.		Yağışlı dönem (tropik)	Tropik ve subtropik ormanlar, Doğu ve Güney Asya, Güney Amerika	—	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 morchella_punctipes	Morchella punctipes		EDIBLE_WITH_CAUTION	Petekli başlıklı kuzugöbeği. Renk: kahverengi, krem. Belirgin özellikler: petek gibi çukurlu başlık.	Morchella semilibera	İlkbahar	Yapraklı orman, Kuzey Amerika'nın doğusu	Krem	Yenir ama çiğ ya da az pişmiş yenirse zehirlidir; iyi pişirilmelidir. İçi tek boşluklu olmalıdır; Gyromitra ile karıştırılmamalıdır.	
 tylopilus_rubrobrunneus	Tylopilus rubrobrunneus		INEDIBLE	Gözenekli bolet. Renk: kızıl kahve, mor. Belirgin özellikler: acı tat.	Tylopilus felleus	Yaz–sonbahar	Yapraklı orman, Kuzey Amerika'nın doğusu	Pembe		
 harrya_chromipes	Harrya chromipes		EDIBLE_WITH_CAUTION	Gözenekli bolet. Renk: pembe, kahverengi. Belirgin özellikler: sarı sap.		Yaz–sonbahar	Karışık orman, Kuzey Amerika, Doğu ve Güney Asya	Kahverengi	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
@@ -2321,7 +2321,7 @@ xerocomellus_diffractus	Xerocomellus diffractus		EDIBLE_WITH_CAUTION	Gözenekli 
 rhizomarasmius_pyrrhocephalus	Rhizomarasmius pyrrhocephalus		INEDIBLE	Lamelli şapkalı mantar. Renk: kızıl kahve. Belirgin özellikler: küçük ve narin.		Yaz–sonbahar	Yapraklı orman, Kuzey Amerika'nın doğusu	Beyaz		
 fomes_fasciatus	Fomes fasciatus		INEDIBLE	Odun üzerinde raf ya da konsol biçimli gözenekli mantar. Renk: gri, kahverengi. Belirgin özellikler: bantlı (halkalı desenli) üst yüz, sert odunsu yapı.	Fomes fomentarius	Yıl boyu	Yapraklı ağaçların ölü odunu, Kuzey Amerika'nın doğusu, Meksika ve Orta Amerika	Beyaz		
 hericium_abietis	Hericium abietis		EDIBLE_WITH_CAUTION	Alt yüzü dikenli mantar. Renk: beyaz, krem. Belirgin özellikler: alt yüzde dikenler, iri ve etli.		Sonbahar	İğne yapraklı ağaçların ölü odunu, Kuzey Amerika'nın batısı	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
-morchella_angusticeps	Morchella angusticeps		EDIBLE_WITH_CAUTION	Petekli başlıklı kuzugöbeği. Renk: siyah, kahverengi. Belirgin özellikler: petek gibi çukurlu başlık.	Morchella elata	İlkbahar	Yapraklı orman, Kuzey Amerika	Krem	Yenir ama çiğ ya da az pişmiş yenirse zehirlidir; iyi pişirilmelidir. İçi tek boşluklu olmalıdır; Gyromitra ile karıştırılmamalıdır.	
+morchella_angusticeps	Morchella angusticeps	Köşeligöbek Mantarı	EDIBLE_WITH_CAUTION	Petekli başlıklı kuzugöbeği. Renk: siyah, kahverengi. Belirgin özellikler: petek gibi çukurlu başlık.	Morchella elata	İlkbahar	Yapraklı orman, Kuzey Amerika	Krem	Yenir ama çiğ ya da az pişmiş yenirse zehirlidir; iyi pişirilmelidir. İçi tek boşluklu olmalıdır; Gyromitra ile karıştırılmamalıdır.	
 lactifluus_corrugis	Lactifluus corrugis		EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: kızıl kahve. Belirgin özellikler: kesilince süt akıtır, kadifemsi şapka.	Lactifluus volemus	Yaz	Meşe altında, Kuzey Amerika'nın doğusu	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 entoloma_medianox	Entoloma medianox		POISONOUS	Lamelli şapkalı mantar. Renk: gri, kahverengi. Belirgin özellikler: yapışkan şapka.		Sonbahar–kış	İğne yapraklı orman, Kuzey Amerika'nın batısı	Pembe	Pembe spor izli Entoloma'ların hiçbiri yenmemelidir; mide-bağırsak zehirlenmesi yapar.	
 russula_persanguinea	Russula persanguinea		INEDIBLE	Lamelli şapkalı mantar. Renk: kırmızı. Belirgin özellikler: yakıcı biberli tat.		Sonbahar–kış	Okaliptüs altında (Avustralya), Avustralya ve Yeni Zelanda	Beyaz		
@@ -2424,7 +2424,7 @@ perenniporia_ohiensis	Perenniporia ohiensis		INEDIBLE	Odun üzerinde raf ya da k
 rubroboletus_eastwoodiae	Rubroboletus eastwoodiae		POISONOUS	Gözenekli bolet. Renk: kırmızı, kahverengi. Belirgin özellikler: kırmızı-turuncu gözenekler, eti ya da gözenekleri maviye döner, iri ve etli.	Rubroboletus pulcherrimus	Sonbahar–kış	Meşe altında, Kuzey Amerika'nın batısı	Zeytin kahvesi	Kırmızı gözenekli ve maviye dönen boletler yenmemelidir; mide-bağırsak zehirlenmesi yapabilir.	
 cyttaria_hariotii	Cyttaria hariotii		EDIBLE_WITH_CAUTION	Toprak altında ya da yarı gömülü yumru biçimli mantar. Renk: turuncu, beyaz. Belirgin özellikler: odun üzerinde.		İlkbahar–yaz	Güney kayını (Nothofagus) altında, Güney Amerika	Spor izi alınmaz (keseli mantar)	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 amanita_constricta	Amanita constricta		POISONOUS	Lamelli şapkalı mantar. Renk: gri, kahverengi. Belirgin özellikler: kenarı çizgili şapka, tabanda volva (kese).	Amanita vaginata	Sonbahar–kış	İğne yapraklı orman, Kuzey Amerika'nın batısı	Beyaz	Amanita türleri ölümcül türlerle karışabildiği için uzman dışında toplanmamalıdır.	
-albatrellopsis_flettii	Albatrellopsis flettii		EDIBLE_WITH_CAUTION	Saplı gözenekli mantar. Renk: mavi, turuncu. Belirgin özellikler: alt yüzde gözenekler, iri ve etli.		Sonbahar	İğne yapraklı orman, Kuzey Amerika'nın batısı	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
+albatrellopsis_flettii	Albatrellopsis flettii	Çam Delikligevrek Mantarı	EDIBLE_WITH_CAUTION	Saplı gözenekli mantar. Renk: mavi, turuncu. Belirgin özellikler: alt yüzde gözenekler, iri ve etli.		Sonbahar	İğne yapraklı orman, Kuzey Amerika'nın batısı	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 laccaria_trullisata	Laccaria trullisata		EDIBLE_WITH_CAUTION	Lamelli şapkalı mantar. Renk: mor, kahverengi. Belirgin özellikler: küçük ve narin.		Sonbahar	Kumlu toprak ve kumul, Kuzey Amerika	Beyaz	Yenir olarak bilinir; yalnızca kesin tanınırsa toplanmalı ve iyi pişirilmelidir.	
 panellus_luxfilamentus	Panellus luxfilamentus		INEDIBLE	Lamelli şapkalı mantar. Renk: beyaz. Belirgin özellikler: karanlıkta ışık saçar, küçük ve narin.		Yağışlı dönem (tropik)	Çürük odun, Doğu ve Güney Asya	Beyaz		
 hygrocybe_astatogala	Hygrocybe astatogala		INEDIBLE	Lamelli şapkalı mantar. Renk: turuncu, kırmızı. Belirgin özellikler: küçük ve narin.		Sonbahar–kış	Orman toprağı, Avustralya ve Yeni Zelanda, Yeni Zelanda	Beyaz		
@@ -2614,7 +2614,7 @@ heterotextus_miltinus	Heterotextus miltinus		INEDIBLE	Jelatinimsi mantar. Renk: 
 gymnopilus_hybridus	Gymnopilus hybridus		INEDIBLE	Lamelli şapkalı mantar. Renk: turuncu. Belirgin özellikler: öbek hâlinde çıkar, odun üzerinde.		Sonbahar	İğne yapraklı ağaçların ölü odunu	Pas kahvesi		
 mycena_carmeliana	Mycena carmeliana		INEDIBLE	Lamelli şapkalı mantar. Renk: pembe, gri. Belirgin özellikler: küçük ve narin.		Sonbahar–kış	Çürük odun, Avustralya ve Yeni Zelanda	Beyaz		
 galerina_badipes	Galerina badipes		POISONOUS	Lamelli şapkalı mantar. Renk: kahverengi. Belirgin özellikler: küçük ve narin, odun üzerinde.		Sonbahar	Çürük odun	Pas kahvesi	Galerina cinsinde ölümcül amatoksinli türler (G. marginata) bulunur; küçük kahverengi mantarların hiçbiri yenmemelidir.	
-chlorophyllum_hortense	Chlorophyllum hortense		POISONOUS	Lamelli şapkalı mantar. Renk: beyaz, kahverengi. Belirgin özellikler: halka.	Chlorophyllum molybdites	Yaz–sonbahar	Park, bahçe, malç, Sera ve saksı toprağı, Tropik ve subtropik ormanlar	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
+chlorophyllum_hortense	Chlorophyllum hortense	Sapıkızaran Şemsiye Mantarı	POISONOUS	Lamelli şapkalı mantar. Renk: beyaz, kahverengi. Belirgin özellikler: halka.	Chlorophyllum molybdites	Yaz–sonbahar	Park, bahçe, malç, Sera ve saksı toprağı, Tropik ve subtropik ormanlar	Beyaz	Mide-bağırsak zehirlenmesi yapar.	
 astraeus_smithii	Astraeus smithii		INEDIBLE	Toprak yıldızı. Renk: gri, kahverengi. Belirgin özellikler: nemle açılıp kapanan kollar.	Astraeus hygrometricus	Yıl boyu	Kumlu toprak ve kumul, Kuzey Amerika	İçte toz hâlinde spor kütlesi		
 anthracophyllum_discolor	Anthracophyllum discolor		INEDIBLE	Lamelli şapkalı mantar. Renk: turuncu, kahverengi. Belirgin özellikler: sapsız ya da yan saplı, küçük ve narin.		Yağışlı dönem (tropik)	Çürük odun, Güney Amerika, Avustralya ve Yeni Zelanda	Beyaz		
 amanita_nehuta	Amanita nehuta		POISONOUS	Lamelli şapkalı mantar. Renk: gri, kahverengi. Belirgin özellikler: şapkada pul ya da siğiller.		Sonbahar–kış	Güney kayını (Nothofagus) altında, Yeni Zelanda	Beyaz	Amanita türleri ölümcül türlerle karışabildiği için uzman dışında toplanmamalıdır.	

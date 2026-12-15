@@ -857,9 +857,15 @@ internal object CoverageWarnings {
     private var turkey: Map<String, List<String>>? = null
 
     private fun turkeyTable(context: android.content.Context) = turkey ?: runCatching {
+        // Model sonradan öğrendiyse tür listeden düşer (ör. "Amanita jacksonii" artık tanınıyor)
+        val known = context.assets.open("labels.txt").bufferedReader().readLines().map { it.trim() }.toSet()
         context.assets.open("tr_eksik.tsv").bufferedReader().readLines().drop(1).mapNotNull { l ->
             val c = l.split('\t')
-            if (c.size >= 2) c[0] to c[1].split("; ") else null
+            if (c.size < 2) return@mapNotNull null
+            val list = c[1].split("; ").filter { e ->
+                e.substringBefore(" (").trim().lowercase().replace(' ', '_') !in known
+            }
+            if (list.isEmpty()) null else c[0] to list
         }.toMap()
     }.getOrDefault(emptyMap()).also { turkey = it }
 
