@@ -902,7 +902,7 @@ internal object CoverageWarnings {
 private const val GENUS_WARN_SHARE = 0.25f
 
 /** Ölümcül ya da ağır zehirli türler içeren cinsler: cins notu uyarı olarak gösterilir. */
-private val DANGER_GENERA = setOf(
+internal val DANGER_GENERA = setOf(
     "amanita", "galerina", "lepiota", "cortinarius", "conocybe", "pholiotina", "gyromitra", "inocybe",
     "clitocybe", "entoloma", "hebeloma", "omphalotus", "paxillus", "podostroma", "trogia",
 )
@@ -921,7 +921,9 @@ private fun GenusNote(genus: Pair<String, Float>?) {
             .background(if (danger) Color(0xFFFBE4E4) else Color(0xFFE8F1EA), RoundedCornerShape(12.dp))
             .padding(horizontal = 12.dp, vertical = 10.dp),
     ) {
-        Text(t("Cins düzeyinde: büyük olasılıkla {0} (%{1})", name, (p * 100).toInt()), fontWeight = FontWeight.Bold, fontSize = 15.sp,
+        Text(
+            if (p >= 0.3f) t("Cins düzeyinde: büyük olasılıkla {0} (%{1})", name, (p * 100).toInt())
+            else t("Cins düzeyinde: {0} olabilir (%{1})", name, (p * 100).toInt()), fontWeight = FontWeight.Bold, fontSize = 15.sp,
             fontStyle = FontStyle.Normal, color = fg)
         Text(
             when {

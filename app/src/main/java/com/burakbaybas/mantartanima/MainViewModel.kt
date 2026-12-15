@@ -203,7 +203,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             .entries.sortedByDescending { it.value }
         val best = byGenus.firstOrNull() ?: return null
         val second = byGenus.getOrNull(1)?.value ?: 0f
-        return if (best.value >= 0.3f && best.value >= 1.5f * second) best.key to best.value else null
+        if (best.value >= 0.3f && best.value >= 1.5f * second) return best.key to best.value
+        // Güvenlik: cins net değil ama ilk tahmin ölümcül türler içeren bir cinsten ve o cinsin payı
+        // azımsanmayacak düzeydeyse yine de uyar ("Amanita olabilir").
+        val top = ranked.firstOrNull()?.label?.substringBefore('_') ?: return null
+        val share = byGenus.firstOrNull { it.key == top }?.value ?: return null
+        return if (top in com.burakbaybas.mantartanima.ui.DANGER_GENERA && share >= 0.15f) top to share else null
     }
 
     /** Son tanımada bölge ayarının geriye ittiği, modelin çok emin olduğu tür hakkında not (yoksa null). */
