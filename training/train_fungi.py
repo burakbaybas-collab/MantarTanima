@@ -389,6 +389,7 @@ def main():
     ap.add_argument("--lr", type=float, default=1.5e-4, help="Tam ince ayar öğrenme hızı")
     ap.add_argument("--calibrate-only", action="store_true", help="Eğitme; --init modelinin sıcaklığını ölç")
     ap.add_argument("--init", default="", help="Eğitilmiş bir modelden (best_model.pt) başla, ör. çözünürlük artırırken")
+    ap.add_argument("--init-ek", default="", help="--init modelinde olmayan türlerin son katman satırlarını bu modelden al (ör. daha önce öğrenilmiş türler geri eklenirken)")
     ap.add_argument("--danger-penalty", type=float, default=0.0,
                     help="Zehirli/ölümcül fotoğrafta yenebilir türlere verilen toplam olasılığa ek ceza (0 = kapalı)")
     ap.add_argument("--danger-boost", default="", help="Ağırlığı 3 katına çıkarılacak zehirli türler (virgülle)")
@@ -462,6 +463,22 @@ def main():
                             prm[j].copy_(src[idx_old[c]])
             kept = sum(c in idx_old for c in classes)
             print(f"Tür listesi farklı: {kept}/{len(classes)} türün son katmanı eski modelden aktarıldı", flush=True)
+            if args.init_ek and os.path.exists(args.init_ek):
+                ek = torch.load(args.init_ek, map_location="cpu", weights_only=False)
+                esd, ecl = ek["state_dict"], ek["classes"]
+                ehk = [k for k in esd if esd[k].ndim >= 1 and esd[k].shape[0] == len(ecl)]
+                eidx = {c: i for i, c in enumerate(ecl)}
+                n_ek = 0
+                with torch.no_grad():
+                    for name, prm in head.named_parameters():
+                        full = [k for k in ehk if k.endswith(name)]
+                        if not full or esd[full[0]].shape[1:] != prm.shape[1:]:
+                            continue
+                        for j, c in enumerate(classes):
+                            if c not in idx_old and c in eidx:
+                                prm[j].copy_(esd[full[0]][eidx[c]])
+                                n_ek += name.endswith("weight")
+                print(f"Ek model ({args.init_ek}): {n_ek} yeni türün son katmanı oradan alındı", flush=True)
         print(f"Başlangıç ağırlıkları: {args.init} (önceki doğruluk %{init.get('accuracy', 0) * 100:.1f})", flush=True)
     model.to(DEVICE)
 
