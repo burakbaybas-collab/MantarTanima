@@ -57,14 +57,35 @@ for k, (sp, files) in enumerate(sorted(photos.items())):
 edible = {"EDIBLE", "EDIBLE_WITH_CAUTION"}
 
 
-def olc(turler, w):
+TEHLIKELI = {"POISONOUS", "DEADLY"}
+CINS = np.array([l.split("_")[0] for l in labels])
+
+
+def kardes(p, w):
+    """Uygulamadaki kardeş aktarımı: bölgede kaydı olmayan türün bölge ayarıyla düşen payı, bölgede görülen
+    aynı cinsten en olası türe aktarılır (zehirli/ölümcül türün payı yalnız zehirli/ölümcül türe)."""
+    q = p * w
+    for i in np.nonzero((w < 0.99) & (p > 1e-4))[0]:
+        ay = np.nonzero((CINS == CINS[i]) & (w >= 0.99))[0]
+        if edib.get(labels[i]) in TEHLIKELI:
+            ay = [j for j in ay if edib.get(labels[j]) in TEHLIKELI]
+        if len(ay):
+            j = max(ay, key=lambda k: q[k])
+            q[j] += p[i] * (1 - w[i])
+    return q / q.sum()
+
+
+def olc(turler, w, aktar=False):
     n = t1 = t3 = fn = f1 = teh = olum = 0
+    guven = []
     for sp in turler:
         t = idx[sp]
-        ps = [p * w / (p * w).sum() for p in P[sp]]
+        ps = [kardes(p, w) if aktar else p * w / (p * w).sum() for p in P[sp]]
         for p in ps:
             o = np.argsort(-p)
             n += 1; t1 += o[0] == t; t3 += t in o[:3]
+            if o[0] == t:
+                guven.append(p[t])
             if edib.get(sp) in ("POISONOUS", "DEADLY") and edib.get(labels[o[0]]) in edible and p[o[0]] >= LOW:
                 teh += 1
         g = np.exp(np.mean([np.log(np.clip(p, 1e-9, None)) for p in ps], axis=0))
@@ -72,7 +93,7 @@ def olc(turler, w):
         fn += 1; f1 += o[0] == t
         olum += edib.get(sp) == "DEADLY" and t not in o[:3]
     return {"tür": fn, "foto": n, "tek_ilk1": round(100 * t1 / n, 1), "tek_ilk3": round(100 * t3 / n, 1), "üç_foto_ilk1": round(100 * f1 / fn, 1),
-            "zehirliyi_yenir_sanan": int(teh), "ölümcül_ilk3_dışı": int(olum)}
+            "zehirliyi_yenir_sanan": int(teh), "ölümcül_ilk3_dışı": int(olum), "doğruda_ort_güven": round(100 * float(np.mean(guven)) if guven else 0, 1)}
 
 
 bir = np.ones(len(labels))
@@ -88,6 +109,10 @@ for c in sys.argv[1:]:
         for taban in (0.7, 0.5):
             w = np.array([max({"2": g, "1": az, "0": yok}.get(b.get(l, "2"), 1.0), taban if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])
             print(f"{c} ağırlık {g}/{az}/{yok} zehirli tabanı {taban}:", json.dumps(olc(yerel, w), ensure_ascii=False))
+    w = np.array([max({"2": 1.0, "1": 0.4, "0": 0.08}.get(b.get(l, "2"), 1.0), 0.7 if edib.get(l) in TEHLIKELI else 0.0) for l in labels])
+    print(f"{c} UYGULAMA + kardeş aktarımı:", json.dumps(olc(yerel, w, aktar=True), ensure_ascii=False))
+    if "laetiporus_sulphureus" in P:
+        print(f"  {c} Laetiporus sulphureus, aktarımsız / aktarımlı:", json.dumps(olc(["laetiporus_sulphureus"], w), ensure_ascii=False), json.dumps(olc(["laetiporus_sulphureus"], w, aktar=True), ensure_ascii=False))
     if "hericium_coralloides" in P:
         for g, az, yok in KUME:
             w = np.array([max({"2": g, "1": az, "0": yok}.get(b.get(l, "2"), 1.0), 0.7 if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])

@@ -10,6 +10,7 @@ import androidx.lifecycle.viewModelScope
 import com.burakbaybas.mantartanima.classifier.ClassifierFactory
 import com.burakbaybas.mantartanima.classifier.MushroomDetector
 import com.burakbaybas.mantartanima.classifier.Prediction
+import com.burakbaybas.mantartanima.data.Edibility
 import com.burakbaybas.mantartanima.data.HistoryEntry
 import com.burakbaybas.mantartanima.data.HistoryStore
 import com.burakbaybas.mantartanima.data.PlaceFinder
@@ -221,10 +222,24 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         com.burakbaybas.mantartanima.data.Region.load(app)
         val month = com.burakbaybas.mantartanima.data.Region.seasonMonth(Calendar.getInstance().get(Calendar.MONTH) + 1)
         com.burakbaybas.mantartanima.data.RegionPrior.ensure(app, com.burakbaybas.mantartanima.data.Region.code)
-        val weighted = all.map {
-            val sp = SpeciesCatalog.find(it.label)
-            it.copy(confidence = it.confidence * Season.weight(sp, month) * com.burakbaybas.mantartanima.data.RegionPrior.weight(sp, it.label))
+        val RPw = com.burakbaybas.mantartanima.data.RegionPrior
+        val seasoned = all.map { it.label to it.confidence * Season.weight(SpeciesCatalog.find(it.label), month) }
+        val rw = all.associate { it.label to RPw.weight(SpeciesCatalog.find(it.label), it.label) }
+        val conf = seasoned.associate { (id, c) -> id to c * (rw[id] ?: 1f) }.toMutableMap()
+        // Kardeş aktarımı: bölgede kaydı olmayan türün (ör. Kuzey Amerika'daki Laetiporus gilbertsonii) bölge ayarıyla
+        // düşen payı, bölgede görülen aynı cinsten en olası türe (L. sulphureus) aktarılır. Zehirli/ölümcül türün payı
+        // yalnızca yine zehirli/ölümcül bir türe gider; böylece tehlike payı hiçbir zaman yenir bir türe geçmez.
+        fun danger(id: String) = SpeciesCatalog.find(id)?.edibility.let { it == Edibility.POISONOUS || it == Edibility.DEADLY }
+        val byGenus = all.groupBy { it.label.substringBefore('_') }
+        for ((id, c) in seasoned) {
+            val w = rw[id] ?: 1f
+            if (w >= 0.99f || c < 1e-4f) continue
+            val target = byGenus[id.substringBefore('_')].orEmpty()
+                .filter { (rw[it.label] ?: 1f) >= 0.99f && (!danger(id) || danger(it.label)) }
+                .maxByOrNull { conf[it.label] ?: 0f } ?: continue
+            conf[target.label] = (conf[target.label] ?: 0f) + c * (1f - w)
         }
+        val weighted = all.map { it.copy(confidence = conf[it.label] ?: 0f) }
         val sum = weighted.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return all
         val out = weighted.map { it.copy(confidence = it.confidence / sum) }.sortedByDescending { it.confidence }
         // Bölge ayarı, modelin çok emin olduğu türü geriye ittiyse kullanıcıya söylenir (yurtdışı fotoğrafları)
