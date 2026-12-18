@@ -33,22 +33,22 @@ CODE = WORK / "kod"
 DATA = WORK / "data"
 DATA_FT = WORK / "data_ft"
 DATA_GBIF = WORK / "data_gbif"
-EGITIM = "E-13"
+EGITIM = "E-13b"
 OUT = WORK / "out_E08"
-TURLER = "training/turler_E13.txt"     # E-13: E-12 listesi + 164 yeni tür (e13_ids.txt, ≥250 fotoğraf; 14ü E-12 listesinde vardı ama fotoğrafı yetmemişti). Önceki not, E-12: E-12: E-11c listesi + ikinci aşama 244 tür (e11c_ikinci_asama.txt), toplam ~2.438. Önceki not, E-11c: E-11c: E-11 yeni türlerinin seçilmiş ilk yarısı (292): eski türlerle karışmayan ve kendi doğruluğu >=%55 olanlar + zehirliler; kalan 244 tür e11c_ikinci_asama.txt. Önceki not, E-11: E-10c (1.918) + 536 küresel yeni tür (e11_ids.txt içinden iNaturalist fotoğrafı >=150 olanlar; 16 az fotoğraflı tür e11_az_foto.txt). Önceki not, E-10c: E-10 listesinden 12 bitki/liken patojeni çıkarıldı
+TURLER = "training/turler_E13b.txt"    # E-13b: E-13 listesinden eski türleri bozan 5 kardeş çıkarıldı (M. fuliginosa, H. carolinense, P. inyoensis, M. elegans, M. korfii). Önceki not, E-13: E-13: E-12 listesi + 164 yeni tür (e13_ids.txt, ≥250 fotoğraf; 14ü E-12 listesinde vardı ama fotoğrafı yetmemişti). Önceki not, E-12: E-12: E-11c listesi + ikinci aşama 244 tür (e11c_ikinci_asama.txt), toplam ~2.438. Önceki not, E-11c: E-11c: E-11 yeni türlerinin seçilmiş ilk yarısı (292): eski türlerle karışmayan ve kendi doğruluğu >=%55 olanlar + zehirliler; kalan 244 tür e11c_ikinci_asama.txt. Önceki not, E-11: E-10c (1.918) + 536 küresel yeni tür (e11_ids.txt içinden iNaturalist fotoğrafı >=150 olanlar; 16 az fotoğraflı tür e11_az_foto.txt). Önceki not, E-10c: E-10 listesinden 12 bitki/liken patojeni çıkarıldı
 TEHLIKE_CEZA = 0.5                     # E-08c: zehirli fotoğrafta yenebilir türlere verilen olasılığa ceza
 TUR_AGIRLIK = "agaricus_arvensis:2"   # E-11e: arvensis doğruluğu %40, en çok crocodilinus ile karışıyor
 TEHLIKE_TURLER = "clitocybe_fragrans,entoloma_sericeum,inocybe_curvipes,paxillus_cuprinus,inocybe_insinuata,scleroderma_bovista"  # regresyonda yenebilir sanılan zehirliler (E-09c: + Inocybe curvipes; E-10: + Paxillus cuprinus -> Suillus viscidus %64; E-10b: + Inocybe insinuata -> Hygrophorus piceae %84, Scleroderma bovista -> Bovista aestivalis %61)
 INIT = ("pc-egitim", "best_model.pt")   # E-12: E-11e modelinden; 244 geri eklenen türün son katmanı E-11b modelinden (INIT_EK). Önceki not: E-11e: E-11d modelinden devam (A. crocodilinus temizliği + A. arvensis ağırlığı x2). E-11d: E-11c modelinden (2.194 tür, aynı liste) devam. E-11c: E-11b modelinden (2.438 tür) başlar; listeden çıkan türlerin son katman satırları atılır. Önceki not, E-11b: E-11 modelinden (2.438 tür, 2 tur, %75,3; yavaş sunucu yüzünden yarım kaldı) devam. Önceki not, E-11: E-10c modelinden sıcak başlangıç
 INIT_EK = None  # E-13: yeni türlerin son katmanı sınıflandırıcı turunda öğrenilir. Önceki: E-11b (pc-egitim/best_model_2026-12-09T1530.pt)
-HEAD_EPOCHS, LR = 1, 2e-5              # E-12: 1 sınıflandırıcı turu (aktarılan satırlar gövdeye uysun) + 2e-5 ile ince ayar. Önceki not, E-11e/d: E-11d: düşük oranla 2 ek ince ayar turu (eşiklere 0,1-0,3 puan kalmıştı). E-11c: sınıflandırıcı turu gerekmez (tüm türler E-11b'de öğrenildi); 2e-5 ile ince ayar. Önceki not, E-11b: sınıflandırıcı turu E-11'de yapıldı; 3e-5 ile ince ayar sürüyor
+HEAD_EPOCHS, LR = 0, 1e-5              # E-13b: E-13 modelinden kısa düzeltme. Önceki not, E-12/E-13: E-12: 1 sınıflandırıcı turu (aktarılan satırlar gövdeye uysun) + 2e-5 ile ince ayar. Önceki not, E-11e/d: E-11d: düşük oranla 2 ek ince ayar turu (eşiklere 0,1-0,3 puan kalmıştı). E-11c: sınıflandırıcı turu gerekmez (tüm türler E-11b'de öğrenildi); 2e-5 ile ince ayar. Önceki not, E-11b: sınıflandırıcı turu E-11'de yapıldı; 3e-5 ile ince ayar sürüyor
 TUR_TABLOSU = "training/species_E11.tsv"  # E-10 tablosu + E-11 yeni türler
 YENI = "training/yeni_ids_e05.txt"      # Avrupa sınırı yalnız E-05 türlerinde; E-11 küresel türleri bu listede yok (GBIF tüm dünyadan)
 FT_SHARE = "0.4"                        # kaynak dengesi (protokol, E-04 değişiklik 1)
 FOTOLAR = ROOT / "fotograflar"   # kendi fotoğraflarınız: fotograflar\Amanita virosa\*.jpg
 
 MODEL = "hf-hub:BVRA/tf_efficientnet_b3.in1k_ft_df20_299"
-IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 4, 4.5  # E-13: 1 sınıflandırıcı + 3 ince ayar turu, 4,5 saat sınırı. Önceki not, E-12: E-12: 1 sınıflandırıcı + 3 ince ayar turu; bakiye ~7,5 USD olduğu için süre üst sınırı 4 saat. Önceki not, E-11e: E-11d: 2 tur. E-11c: 3 ince ayar turu. Önceki not, E-11b: 4 ince ayar turu (E-11 yalnız 1 sınıflandırıcı + 1 ince ayar turu yapabildi; ortak türlerde %84,7 -> %81,2)
+IMG, BATCH, PER_SPECIES, PER_EPOCH, EPOCHS, HOURS = 384, 20, 1000, 400, 2, 3.0  # E-13b: 2 ince ayar turu, 3 saat sınırı. Önceki not, E-13: E-13: 1 sınıflandırıcı + 3 ince ayar turu, 4,5 saat sınırı. Önceki not, E-12: E-12: 1 sınıflandırıcı + 3 ince ayar turu; bakiye ~7,5 USD olduğu için süre üst sınırı 4 saat. Önceki not, E-11e: E-11d: 2 tur. E-11c: 3 ince ayar turu. Önceki not, E-11b: 4 ince ayar turu (E-11 yalnız 1 sınıflandırıcı + 1 ince ayar turu yapabildi; ortak türlerde %84,7 -> %81,2)
 DENEME = "--deneme" in sys.argv
 
 
