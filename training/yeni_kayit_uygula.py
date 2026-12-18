@@ -43,7 +43,8 @@ def yaz(path, rows):
 
 def topla():
     out = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "training/yeni_kayit_[0-9]*.py"))):
+    desen = sys.argv[1] if len(sys.argv) > 1 else "[0-9]*"  # ör. "13": yalnız o partiyi yaz (eski satırlara dokunma)
+    for p in sorted(glob.glob(os.path.join(ROOT, f"training/yeni_kayit_{desen}.py"))):
         m = importlib.import_module(os.path.basename(p)[:-3])
         m.T.clear()
         m.ekle_hepsi()

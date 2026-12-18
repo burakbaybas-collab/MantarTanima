@@ -55,8 +55,6 @@ entoloma_atrocoeruleum
 entoloma_indigoferum
 entoloma_viridomarginatum
 ephemerocybe_impatiens
-exidia_crenata
-fistulina_americana
 fomitopsis_dickinsii
 fomitopsis_juniperina
 fomitopsis_madronae
@@ -92,7 +90,6 @@ lanzia_lanaripes
 leccinum_leucopodium
 lentinus_concavus
 lenzites_betulinus
-leucoagaricus_rubrotinctoides
 leucocoprinus_atrodiscus
 leucopaxillus_eucalyptorum
 lichenomphalia_umbellifera
@@ -129,7 +126,6 @@ paraeutypella_decorticata
 penttilamyces_olivascens
 phaeoclavulina_myceliosa
 phaeolepiota_aurea
-phaeolus_hispidoides
 phellinus_arctostaphyli
 phillipsia_subpurpurea
 phlebia_tremellosa
@@ -146,7 +142,6 @@ pseudohydnum_tasmanicum
 psilocybe_neoxalapensis
 rhizocybe_albirhiza
 rhodocollybia_eucalyptorum
-rhodotus_reticeps
 ripartites_tricholoma
 rubroboletus_pulcherrimus
 russula_amerorecondita
@@ -161,7 +156,6 @@ stereopsis_hiscens
 stropharia_cyanea
 suillus_asiaticus
 suillus_ochraceoroseus
-trametes_aesculi
 tricholoma_viridiolivaceum
 tricholomopsis_ornaticeps
 tubaria_punicea
