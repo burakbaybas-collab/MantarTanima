@@ -66,7 +66,7 @@ jobs:
             for TRY in 1 2 3; do
             # İlk iki denemede istenen GPU sayısı, sonra tek GPU'ya düş
             N=$GPU_COUNT; [ $TRY -ge 3 ] && N=1
-            for CLOUD in COMMUNITY SECURE; do for GPU in "${GPUS[@]}"; do
+            for CLOUD in SECURE COMMUNITY; do for GPU in "${GPUS[@]}"; do
               RESP=$(curl -sS -w '\n%{http_code}' -X POST https://api.runpod.io/v2/pods -H "Authorization: Bearer $RP_KEY" \
                 -H "Content-Type: application/json" --data "$(body "$GPU" $CLOUD $N)")
               CODE=$(echo "$RESP" | tail -n1); B=$(echo "$RESP" | sed '$d')
