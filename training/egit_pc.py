@@ -233,8 +233,17 @@ def step_own():
         print(f"  Tanınmayan klasör adları (Latince adı kontrol edin): {unknown}", flush=True)
 
 
+def check_species_table():
+    """Tür listesindeki her tür eğitim tablosunda olmalı; yoksa sessizce düşer (E-13'ün ilk denemesinde 137 tür böyle kayboldu)."""
+    tablo = {l.split("\t")[0] for l in open(TUR_TABLOSU, encoding="utf-8") if l.strip()}
+    eksik = [l.strip() for l in open(TURLER, encoding="utf-8") if l.strip() and l.strip() not in tablo]
+    if eksik:
+        raise SystemExit(f"{TUR_TABLOSU} içinde olmayan {len(eksik)} tür var (ör. {eksik[:5]}); önce tabloya ekleyin.")
+
+
 def step_train():
     print("== 3) Eğitim başlıyor ==", flush=True)
+    check_species_table()
     print(f"Eğitim {EGITIM}: {TURLER}, FungiTastic tavanı %{float(FT_SHARE) * 100:.0f}, kaynak stili silme açık, çıktı {OUT}", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONUTF8="1", HF_HUB_DISABLE_SYMLINKS_WARNING="1")
