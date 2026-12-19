@@ -235,11 +235,13 @@ fun HomeScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(Icons.Outlined.Info, t("İpuçları"), tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
-                        // Uzun dillerde iki satıra iner (kesilmez)
+                        // Tek satır: sığmazsa yazı küçülür (uzun dillerde kesilmez)
+                        var tipFont by remember(com.burakbaybas.mantartanima.data.I18n.lang) { mutableStateOf(13.sp) }
                         Text(
                             t("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın"),
-                            fontSize = 13.sp, lineHeight = 17.sp, color = Color(0xFF33373D), maxLines = 2,
+                            fontSize = tipFont, color = Color(0xFF33373D), maxLines = 1, softWrap = false,
                             modifier = Modifier.weight(1f),
+                            onTextLayout = { r -> if (r.hasVisualOverflow && tipFont.value > 8f) tipFont = (tipFont.value - 0.5f).sp },
                         )
                     }
                 }
