@@ -12,10 +12,12 @@ agaricus_butyreburneus
 agaricus_californicus
 agaricus_campestris
 agaricus_crocodilinus
+agaricus_cupreobrunneus
 agaricus_deardorffensis
 agaricus_deserticola
 agaricus_devoniensis
 agaricus_diminutivus
+agaricus_dulcidulus
 agaricus_hondensis
 agaricus_impudicus
 agaricus_iodosmus
@@ -27,6 +29,7 @@ agaricus_subperonatus
 agaricus_subrutilescens
 agaricus_sylvaticus
 agaricus_sylvicola
+agaricus_trisulphuratus
 agaricus_urinascens
 agaricus_xanthodermus
 agrocybe_acericola
@@ -45,6 +48,7 @@ albatrellus_subrubescens
 aleuria_aurantia
 aleurina_ferruginea
 aleurodiscus_amorphus
+aleurodiscus_berggrenii
 aleurodiscus_disciformis
 aleurodiscus_oakesii
 alloclavaria_purpurea
@@ -57,6 +61,8 @@ amanita_battarrae
 amanita_bisporigera
 amanita_brunnescens
 amanita_caesarea
+amanita_caesareoides
+amanita_calyptratoides
 amanita_calyptroderma
 amanita_canescens
 amanita_ceciliae
@@ -90,6 +96,7 @@ amanita_mairei
 amanita_marmorata
 amanita_multisquamosa
 amanita_muscaria
+amanita_mutabilis
 amanita_nehuta
 amanita_nivalis
 amanita_nothofagi
@@ -110,15 +117,20 @@ amanita_ponderosa
 amanita_porphyria
 amanita_proxima
 amanita_pyramidifera
+amanita_ravenelii
 amanita_regalis
 amanita_rhacopus
 amanita_roseotincta
 amanita_rubescens
+amanita_silvicola
 amanita_simulans
+amanita_sinicoflava
 amanita_smithiana
+amanita_solaniolens
 amanita_spreta
 amanita_strobiliformis
 amanita_submembranacea
+amanita_toxica
 amanita_vaginata
 amanita_velatipes
 amanita_velosa
@@ -131,6 +143,7 @@ amanita_xanthocephala
 amanita_xylinivolva
 ampulloclitocybe_clavipes
 amylocystis_lapponica
+amylostereum_chailletii
 amylostereum_laevigatum
 angelina_rufescens
 annulohypoxylon_annulatum
@@ -156,6 +169,7 @@ armillaria_limonea
 armillaria_lutea
 armillaria_luteobubalina
 armillaria_mellea
+armillaria_nabsnona
 armillaria_novae-zelandiae
 armillaria_ostoyae
 armillaria_sinapina
@@ -167,6 +181,7 @@ arrhenia_peltigerina
 arrhenia_retiruga
 arrhenia_rickenii
 arrhenia_spathulata
+artomyces_austropiperatus
 artomyces_microsporus
 artomyces_pyxidatus
 ascobolus_furfuraceus
@@ -181,6 +196,8 @@ astraeus_hygrometricus
 astraeus_morganii
 astraeus_pteridis
 astraeus_smithii
+athelia_arachnoidea
+athelia_epiphylla
 atheniella_adonis
 atheniella_aurantiidisca
 atheniella_flavoalba
@@ -208,6 +225,7 @@ auricularia_fuscosuccinea
 auricularia_mesenterica
 auricularia_nigricans
 auriscalpium_vulgare
+austeria_citrea
 austroboletus_gracilis
 austroboletus_lacunosus
 austroboletus_niveus
@@ -222,6 +240,7 @@ baeospora_myriadophylla
 baorangia_bicolor
 basidioradulum_radula
 battarrea_phalloides
+beenakia_dacostae
 berkcurtia_persicina
 bertia_moriformis
 biscogniauxia_atropunctata
@@ -232,6 +251,7 @@ biscogniauxia_repanda
 bjerkandera_adusta
 bjerkandera_fumosa
 bogbodia_uda
+bolbitius_coprophilus
 bolbitius_reticulatus
 bolbitius_titubans
 boletellus_ananas
@@ -256,7 +276,9 @@ boletus_separans
 boletus_smithii
 boletus_subluridellus
 boletus_variipes
+boletus_vermiculosoides
 bondarzewia_berkeleyi
+bondarzewia_guaitecasensis
 bondarzewia_occidentalis
 bonomyces_sinopicus
 botryobasidium_aureum
@@ -270,7 +292,9 @@ brefeldia_maxima
 brevicellicium_olivascens
 britzelmayria_multipedata
 buchwaldoboletus_lignicola
+buchwaldoboletus_sphaerocephalus
 bulgaria_inquinans
+butyriboletus_abieticola
 butyriboletus_appendiculatus
 butyriboletus_regius
 butyriboletus_subappendiculatus
@@ -281,10 +305,13 @@ byssonectria_terrestris
 calbovista_subsculpta
 calcipostia_guttulata
 callistosporium_luteoolivaceum
+callistosporium_pseudofelleum
 callistosporium_purpureomarginatum
 caloboletus_calopus
 caloboletus_conifericola
+caloboletus_firmus
 caloboletus_inedulis
+caloboletus_marshii
 caloboletus_radicans
 caloboletus_rubripes
 calocera_cornea
@@ -333,6 +360,7 @@ cantharellus_cibarius
 cantharellus_cinereus
 cantharellus_cinnabarinus
 cantharellus_coccolobae
+cantharellus_concinnus
 cantharellus_corallinus
 cantharellus_enelensis
 cantharellus_ferruginascens
@@ -355,6 +383,7 @@ ceratiomyxa_fruticulosa
 cerioporus_leptocephalus
 cerioporus_squamosus
 cerioporus_varius
+ceriporia_excelsa
 ceriporia_purpurea
 ceriporia_spissa
 cerrena_unicolor
@@ -369,6 +398,7 @@ chlorociboria_aeruginosa
 chlorophyllum_agaricoides
 chlorophyllum_brunneum
 chlorophyllum_hortense
+chlorophyllum_lilaceum
 chlorophyllum_molybdites
 chlorophyllum_olivieri
 chlorophyllum_rhacodes
@@ -377,6 +407,8 @@ chondrostereum_purpureum
 chorioactis_geaster
 chromelosporiopsis_coerulescens
 chromocyphella_muscicola
+chromosera_lilacifolia
+chromosera_loreleiae
 chroogomphus_helveticus
 chroogomphus_mediterraneus
 chroogomphus_ochraceus
@@ -393,6 +425,7 @@ cinereomyces_lindbladii
 clathrus_archeri
 clathrus_chrysomycelinus
 clathrus_columnatus
+clathrus_crispus
 clathrus_ruber
 clavaria_acuta
 clavaria_argillacea
@@ -448,6 +481,7 @@ clitopilus_geminus
 clitopilus_hobsonii
 clitopilus_prunulus
 clitopilus_scyphoides
+collybia_brunneocephala
 collybia_cirrhata
 collybia_cookei
 collybia_kurara
@@ -462,6 +496,7 @@ collybiopsis_subnuda
 collybiopsis_subpruinosa
 collybiopsis_vaillantii
 collybiopsis_villosipes
+coltricia_australica
 coltricia_cinnamomea
 coltricia_dependens
 coltricia_montagnei
@@ -482,8 +517,10 @@ conocybe_subpubescens
 conocybe_tenera
 contumyces_rosellus
 cookeina_colensoi
+cookeina_insititia
 cookeina_speciosa
 cookeina_tricholoma
+cookeina_venezuelae
 coprinellus_bipellis
 coprinellus_disseminatus
 coprinellus_domesticus
@@ -495,6 +532,7 @@ coprinellus_xanthothrix
 coprinopsis_atramentaria
 coprinopsis_cinerea
 coprinopsis_lagopus
+coprinopsis_longipes
 coprinopsis_melanthina
 coprinopsis_nivea
 coprinopsis_picacea
@@ -535,6 +573,7 @@ cortinarius_cotoneus
 cortinarius_croceus
 cortinarius_decipiens
 cortinarius_delibutus
+cortinarius_distans
 cortinarius_elatior
 cortinarius_evernius
 cortinarius_fibrillosus
@@ -561,6 +600,7 @@ cortinarius_olivaceofuscus
 cortinarius_orellanus
 cortinarius_persplendidus
 cortinarius_pholideus
+cortinarius_pinguis
 cortinarius_praestans
 cortinarius_purpureus
 cortinarius_raphanoides
@@ -571,6 +611,7 @@ cortinarius_salor
 cortinarius_sanguineus
 cortinarius_saniosus
 cortinarius_saturninus
+cortinarius_seidliae
 cortinarius_semisanguineus
 cortinarius_sinapicolor
 cortinarius_smithii
@@ -590,6 +631,7 @@ cortinarius_vernus
 cortinarius_violaceus
 cosmospora_arxii
 cotylidia_aurantiaca
+crassisporium_funariophilum
 craterellus_calicornucopioides
 craterellus_cornucopioides
 craterellus_ignicolor
@@ -605,6 +647,8 @@ crepidotus_cesatii
 crepidotus_cinnabarinus
 crepidotus_crocophyllus
 crepidotus_epibryus
+crepidotus_luteolus
+crepidotus_malachius
 crepidotus_mollis
 crepidotus_nephrodes
 crepidotus_variabilis
@@ -614,10 +658,12 @@ crucibulum_crucibuliforme
 crucibulum_laeve
 crucibulum_simile
 cruentomycena_viscidocruenta
+cryptomarasmius_corbariensis
 cryptoporus_volvatus
 cudonia_circinans
 cudoniella_acicularis
 cudoniella_clavus
+cuphophyllus_cheelii
 cuphophyllus_colemannianus
 cuphophyllus_flavipes
 cuphophyllus_fornicatus
@@ -716,6 +762,7 @@ elaphomyces_muricatus
 encoelia_furfuracea
 endothia_gyrosa
 entocybe_nitida
+entocybe_turbida
 entoloma_abortivum
 entoloma_aprile
 entoloma_araneosum
@@ -739,6 +786,7 @@ entoloma_hochstetteri
 entoloma_holoconiotum
 entoloma_incanum
 entoloma_incarnatofuscescens
+entoloma_indigoferum
 entoloma_infula
 entoloma_jubatum
 entoloma_lividoalbum
@@ -766,7 +814,9 @@ entoloma_subserrulatum
 entoloma_undatum
 entoloma_vernum
 entoloma_virescens
+entoloma_viridomarginatum
 entonaema_liquescens
+ephemerocybe_impatiens
 eriopezia_caesia
 etheirodon_fimbriatum
 eutypa_spinosa
@@ -815,7 +865,10 @@ fomitiporia_punctata
 fomitiporia_robusta
 fomitopsis_betulina
 fomitopsis_cajanderi
+fomitopsis_dickinsii
+fomitopsis_juniperina
 fomitopsis_lilacinogilva
+fomitopsis_madronae
 fomitopsis_mounceae
 fomitopsis_ochracea
 fomitopsis_officinalis
@@ -880,7 +933,6 @@ geastrum_rufescens
 geastrum_saccatum
 geastrum_striatum
 geastrum_triplex
-geoglossum_cookeanum
 geoglossum_fallax
 geoglossum_umbratile
 geopora_arenicola
@@ -899,9 +951,12 @@ gloeophyllum_abietinum
 gloeophyllum_odoratum
 gloeophyllum_sepiarium
 gloeophyllum_trabeum
+gloeoporus_pannocinctus
 gloeosoma_vitellinum
 gloiodon_strigosus
 gloiothele_citrina
+gloiothele_lactescens
+gloioxanthomyces_chromolimoneus
 gloioxanthomyces_nitidus
 gloioxanthomyces_vitellinus
 glutinoglossum_glutinosum
@@ -909,8 +964,10 @@ gomphidius_glutinosus
 gomphidius_maculatus
 gomphidius_oregonensis
 gomphidius_roseus
+gomphidius_smithii
 gomphidius_subroseus
 gomphus_clavatus
+grifola_colensoi
 grifola_frondosa
 guepinia_helvelloides
 guepiniopsis_alpina
@@ -926,6 +983,7 @@ gymnopilus_luteofolius
 gymnopilus_luteus
 gymnopilus_penetrans
 gymnopilus_picreus
+gymnopilus_punctifolius
 gymnopilus_purpuratus
 gymnopilus_sapineus
 gymnopilus_suberis
@@ -953,6 +1011,7 @@ gyroporus_borealis
 gyroporus_castaneus
 gyroporus_cyanescens
 gyroporus_purpurinus
+handkea_fumosa
 hapalopilus_rutilans
 harrya_chromipes
 hebeloma_cavipes
@@ -967,6 +1026,7 @@ hebeloma_sacchariolens
 hebeloma_sinapizans
 hebeloma_theobrominum
 hebeloma_velutipes
+hebeloma_victoriense
 heimiomyces_fulvipes
 heimiomyces_tenuipes
 heimiomyces_velutipes
@@ -992,6 +1052,7 @@ hemileccinum_hortonii
 hemileccinum_impolitum
 hemileccinum_rubropunctum
 hemileccinum_subglabripes
+hemileucoglossum_elongatum
 hemimycena_candida
 hemimycena_lactea
 hemistropharia_albocrenulata
@@ -1065,6 +1126,7 @@ hygrocybe_conica
 hygrocybe_conicoides
 hygrocybe_constans
 hygrocybe_cuspidata
+hygrocybe_flavescens
 hygrocybe_glutinipes
 hygrocybe_helobia
 hygrocybe_ingrata
@@ -1121,9 +1183,11 @@ hymenochaete_cruenta
 hymenochaete_microcycla
 hymenochaete_rubiginosa
 hymenopellis_radicata
+hymenoscyphus_berggrenii
 hymenoscyphus_calyculus
 hymenoscyphus_fructigenus
 hymenoscyphus_scutula
+hymenoscyphus_serotinus
 hymenotorrendiella_clelandii
 hymenotorrendiella_eucalypti
 hyphoderma_setigerum
@@ -1168,6 +1232,7 @@ imperator_rhodopurpureus
 infundibulicybe_geotropa
 infundibulicybe_gibba
 infundibulicybe_squamulosa
+inocutis_dryophila
 inocutis_rheades
 inocutis_tamaricis
 inocybe_asterospora
@@ -1184,6 +1249,7 @@ inocybe_grammata
 inocybe_griseolilacina
 inocybe_hirtella
 inocybe_insinuata
+inocybe_ionocephala
 inocybe_lacera
 inocybe_lanuginosa
 inocybe_mixtilis
@@ -1230,10 +1296,14 @@ laccaria_macrocystidiata
 laccaria_nobilis
 laccaria_ochropurpurea
 laccaria_proxima
+laccaria_striatula
 laccaria_tortilis
 laccaria_trullisata
 lachnella_alboviolascens
 lachnellula_arida
+lachnellula_occidentalis
+lachnellula_subtilissima
+lachnum_impudicum
 lachnum_virgineum
 lacrymaria_asperospora
 lacrymaria_lacrymabunda
@@ -1246,6 +1316,7 @@ lactarius_argillaceifolius
 lactarius_atlanticus
 lactarius_atroviridis
 lactarius_aurantiacus
+lactarius_aurantiosordidus
 lactarius_azonites
 lactarius_badiosanguineus
 lactarius_blennius
@@ -1292,6 +1363,7 @@ lactarius_quieticolor
 lactarius_quietus
 lactarius_repraesentaneus
 lactarius_resimus
+lactarius_romagnesii
 lactarius_rubidus
 lactarius_rubrilacteus
 lactarius_rubrocinctus
@@ -1307,6 +1379,8 @@ lactarius_spinosulus
 lactarius_subdulcis
 lactarius_subplinthogalus
 lactarius_subpurpureus
+lactarius_subvernalis
+lactarius_subviscidus
 lactarius_tabidus
 lactarius_torminosus
 lactarius_trivialis
@@ -1319,6 +1393,7 @@ lactarius_xanthogalactus
 lactarius_zonarioides
 lactarius_zonarius
 lactifluus_corrugis
+lactifluus_deceptivus
 lactifluus_gerardii
 lactifluus_hygrophoroides
 lactifluus_piperatus
@@ -1330,6 +1405,9 @@ laetiporus_gilbertsonii
 laetiporus_portentosus
 laetiporus_sulphureus
 lanmaoa_fragrans
+lanmaoa_pseudosensibilis
+lanmaoa_rubissima
+lanzia_lanaripes
 lasiosphaeria_ovina
 laternea_pusilla
 laxitextum_bicolor
@@ -1360,6 +1438,7 @@ lentinula_edodes
 lentinus_arcularius
 lentinus_berteroi
 lentinus_brumalis
+lentinus_concavus
 lentinus_crinitus
 lentinus_flexipes
 lentinus_sajor-caju
@@ -1402,6 +1481,7 @@ leucoagaricus_badhamii
 leucoagaricus_leucothites
 leucoagaricus_nympharum
 leucoagaricus_rubrotinctus
+leucocoprinus_atrodiscus
 leucocoprinus_barssii
 leucocoprinus_birnbaumii
 leucocoprinus_brebissonii
@@ -1415,6 +1495,7 @@ leucocybe_candicans
 leucocybe_connata
 leucogyrophana_mollusca
 leucopaxillus_albissimus
+leucopaxillus_eucalyptorum
 leucopaxillus_gentianeus
 leucopaxillus_giganteus
 leucopholiota_decorosa
@@ -1429,6 +1510,7 @@ lycoperdon_compactum
 lycoperdon_curtisii
 lycoperdon_echinatum
 lycoperdon_excipuliforme
+lycoperdon_fuligineum
 lycoperdon_lividum
 lycoperdon_mammiforme
 lycoperdon_marginatum
@@ -1438,6 +1520,7 @@ lycoperdon_perlatum
 lycoperdon_pratense
 lycoperdon_subincarnatum
 lycoperdon_umbrinum
+lyomyces_crustosus
 lyomyces_sambuci
 lyophyllum_decastes
 lyophyllum_shimeji
@@ -1450,14 +1533,17 @@ macrolepiota_capelariae
 macrolepiota_clelandii
 macrolepiota_dolichaula
 macrolepiota_excoriata
+macrolepiota_macilenta
 macrolepiota_mastoidea
 macrolepiota_procera
 macrolepiota_rhodosperma
+macropsalliota_americana
 macrotyphula_juncea
 mallocybe_unicolor
 marasmiellus_alliiodorus
 marasmiellus_candidus
 marasmiellus_luxurians
+marasmius_berteroi
 marasmius_bulliardii
 marasmius_calhouniae
 marasmius_capillaris
@@ -1469,6 +1555,7 @@ marasmius_epiphylloides
 marasmius_epiphyllus
 marasmius_haematocephalus
 marasmius_hudsonii
+marasmius_hymenogloeus
 marasmius_nigrodiscus
 marasmius_oreades
 marasmius_plicatulus
@@ -1481,6 +1568,7 @@ marasmius_torquescens
 marasmius_vagus
 marasmius_wettsteinii
 marasmius_wynneae
+maublancomyces_montanus
 megacollybia_platyphylla
 megacollybia_rodmanii
 melanoleuca_alboflavida
@@ -1496,7 +1584,9 @@ melastiza_cornubiensis
 melogramma_spiniferum
 mensularia_nodulosa
 meottomyces_dissimulans
+meripilus_crocatus
 meripilus_giganteus
+meripilus_lineatus
 meripilus_sumstinei
 merismodes_anomala
 merismodes_fasciculata
@@ -1516,6 +1606,7 @@ montagnea_arenaria
 morchella_americana
 morchella_angusticeps
 morchella_australiana
+morchella_brunnea
 morchella_deliciosa
 morchella_diminutiva
 morchella_elata
@@ -1533,6 +1624,7 @@ mucronella_calva
 mucronella_flava
 mucronella_pendula
 multiclavula_mucida
+mutinus_argentinus
 mutinus_caninus
 mutinus_elegans
 mutinus_ravenelii
@@ -1544,11 +1636,14 @@ mycena_arcangeliana
 mycena_aurantiomarginata
 mycena_austrofilopes
 mycena_belliae
+mycena_californiensis
 mycena_capillaripes
 mycena_capillaris
 mycena_carmeliana
 mycena_chlorantha
 mycena_chlorophos
+mycena_chusqueophila
+mycena_cinerella
 mycena_citrinomarginata
 mycena_clarkeana
 mycena_clavicularis
@@ -1561,15 +1656,18 @@ mycena_cystidiosa
 mycena_epipterygia
 mycena_erubescens
 mycena_filopes
+mycena_flavescens
 mycena_galericulata
 mycena_galopus
 mycena_haematopus
 mycena_inclinata
 mycena_interrupta
 mycena_juniperina
+mycena_kurramulla
 mycena_kuurkacea
 mycena_laevigata
 mycena_lazulina
+mycena_leana
 mycena_leptocephala
 mycena_maculata
 mycena_megaspora
@@ -1630,14 +1728,18 @@ nectria_cinnabarina
 nectriopsis_violacea
 nemania_serpens
 neoalbatrellus_caeruleoporus
+neoalbatrellus_subcaeruleoporus
 neoantrodia_serialis
 neoboletus_erythropus
+neoboletus_subvelutipes
 neoboletus_xanthopus
 neobulgaria_pura
+neocotylidia_diaphana
 neodasyscypha_cerina
 neofavolus_alveolaris
 neofavolus_americanus
 neofavolus_suavissimus
+neofomitella_hemitephra
 neogyromitra_caroliniana
 neohygrocybe_nitrata
 neohygrocybe_ovina
@@ -1646,6 +1748,7 @@ neolentinus_cyathiformis
 neolentinus_lepideus
 neolentinus_ponderosus
 neonectria_coccinea
+neoporphyrellus_alboater
 neottiella_rutilans
 nidula_candida
 nidula_niveotomentosa
@@ -1658,6 +1761,7 @@ omphalotus_nidiformis
 omphalotus_olearius
 omphalotus_olivascens
 omphalotus_subilludens
+onnia_subtriquetra
 onnia_tomentosa
 ophiocordyceps_camponoti-floridani
 ophiocordyceps_entomorrhiza
@@ -1675,8 +1779,10 @@ otidea_leporina
 otidea_onotica
 oudemansiella_australis
 oudemansiella_cubensis
+oudemansiella_exannulata
 oudemansiella_furfuracea
 oudemansiella_gigaspora
+oudemansiella_incognita
 oxyporus_corticola
 oxyporus_populinus
 pachyella_clypeata
@@ -1724,6 +1830,7 @@ peniophora_polygonia
 peniophora_quercina
 peniophora_rufa
 peniophorella_pubera
+penttilamyces_olivascens
 perenniporia_fraxinophila
 perenniporia_ohiensis
 peroneutypa_scoparia
@@ -1736,6 +1843,7 @@ peziza_vesiculosa
 phaeoclavulina_abietina
 phaeoclavulina_eumorpha
 phaeoclavulina_flaccida
+phaeoclavulina_myceliosa
 phaeohelotium_baileyanum
 phaeolepiota_aurea
 phaeolus_schweinitzii
@@ -1760,6 +1868,7 @@ phanerochaete_velutina
 phellinidium_ferrugineofuscum
 phellinopsis_conchata
 phellinus_alni
+phellinus_arctostaphyli
 phellinus_chrysoloma
 phellinus_igniarius
 phellinus_laevigatus
@@ -1778,6 +1887,7 @@ phellodon_violascens
 phellopilus_nigrolimitatus
 phellorinia_herculeana
 phillipsia_domingensis
+phillipsia_subpurpurea
 phlebia_centrifuga
 phlebia_coccineofulva
 phlebia_incarnata
@@ -1822,6 +1932,7 @@ pholiota_subflammans
 pholiota_terrestris
 pholiota_tuberculosa
 pholiota_velaglutinosa
+phylloporia_amplectens
 phylloporia_ribis
 phylloporus_arenicola
 phylloporus_leucomycelinus
@@ -1842,8 +1953,11 @@ pisolithus_arhizus
 pisolithus_tinctorius
 pithya_cupressina
 pithya_vulgaris
+plectania_chilensis
 plectania_melastoma
+plectania_rhytidia
 pleurocybella_porrigens
+pleuroflammula_subsulphurea
 pleurotus_australis
 pleurotus_calyptratus
 pleurotus_citrinopileatus
@@ -1873,6 +1987,7 @@ pluteus_nanus
 pluteus_petasatus
 pluteus_phlebophorus
 pluteus_plautus
+pluteus_podospileus
 pluteus_pouzarianus
 pluteus_romellii
 pluteus_salicinus
@@ -1897,6 +2012,7 @@ poronia_punctata
 porostereum_spadiceum
 porotheleum_fimbriatum
 porphyrellus_porphyrosporus
+porphyrellus_sordidus
 porpolomopsis_calyptriformis
 porpolomopsis_lewelliniae
 postia_pelliculosa
@@ -1904,6 +2020,7 @@ postia_ptychogaster
 postia_stiptica
 postia_tephroleuca
 propolis_farinosa
+protohydnum_album
 protostropharia_alcis
 protostropharia_semiglobata
 prunulus_diosmus
@@ -1924,6 +2041,7 @@ pseudoclitocybe_cyathiformis
 pseudoclitocybe_expallens
 pseudocolus_fusiformis
 pseudohydnum_gelatinosum
+pseudohydnum_tasmanicum
 pseudoinonotus_dryadeus
 pseudombrophila_guldeniae
 pseudomerulius_aureus
@@ -1944,6 +2062,7 @@ psilocybe_cyanescens
 psilocybe_fimetaria
 psilocybe_hoogshagenii
 psilocybe_mexicana
+psilocybe_neoxalapensis
 psilocybe_ovoideocystidiata
 psilocybe_pelliculosa
 psilocybe_semilanceata
@@ -1990,6 +2109,7 @@ retiboletus_ornatipes
 reticularia_lycoperdon
 rhizina_undulata
 rhizochaete_filamentosa
+rhizocybe_albirhiza
 rhizocybe_pruinosa
 rhizocybe_vermicularis
 rhizomarasmius_pyrrhocephalus
@@ -1998,6 +2118,7 @@ rhizopogon_occidentalis
 rhizopogon_roseolus
 rhodocollybia_asema
 rhodocollybia_butyracea
+rhodocollybia_eucalyptorum
 rhodocollybia_maculata
 rhodocollybia_prolixa
 rhodofomes_roseus
@@ -2009,6 +2130,7 @@ rickenella_swartzii
 rigidoporus_microporus
 rigidoporus_sanguinolentus
 rimbachia_bryophila
+ripartites_tricholoma
 roridomyces_austrororidus
 roridomyces_roridus
 rosellinia_corticium
@@ -2018,12 +2140,14 @@ rossbeevera_pachydermis
 rubroboletus_eastwoodiae
 rubroboletus_legaliae
 rubroboletus_lupinus
+rubroboletus_pulcherrimus
 rubroboletus_rhodoxanthus
 rubroboletus_satanas
 russula_acrifolia
 russula_adusta
 russula_aeruginea
 russula_albonigra
+russula_amerorecondita
 russula_amoenolens
 russula_aquosa
 russula_atropurpurea
@@ -2067,6 +2191,7 @@ russula_luteotacta
 russula_maculata
 russula_mariae
 russula_mustelina
+russula_mutabilis
 russula_nana
 russula_nauseosa
 russula_nigricans
@@ -2081,6 +2206,7 @@ russula_parvovirescens
 russula_pectinatoides
 russula_persanguinea
 russula_persicina
+russula_pseudointegra
 russula_puellaris
 russula_queletii
 russula_recondita
@@ -2134,6 +2260,7 @@ scleroderma_verrucosum
 scutellinia_crinita
 scutellinia_scutellata
 scutellinia_setosa
+scutiger_pes-caprae
 scytinostroma_hemidichophyticum
 scytinotus_longinquus
 sebacina_grisea
@@ -2143,6 +2270,8 @@ sebacina_sparassoidea
 serpula_himantioides
 sidera_vulgaris
 simocybe_centunculus
+simocybe_serrulata
+singerocybe_adirondackensis
 singerocybe_clitocyboides
 skeletocutis_amorpha
 skeletocutis_carneogrisea
@@ -2169,6 +2298,7 @@ steccherinum_ochraceum
 stemonitis_axifera
 stemonitis_fusca
 stemonitopsis_typhina
+stereopsis_hiscens
 stereum_complicatum
 stereum_gausapatum
 stereum_hirsutum
@@ -2191,6 +2321,7 @@ strobilurus_trullisatus
 stropharia_aeruginosa
 stropharia_ambigua
 stropharia_caerulea
+stropharia_cyanea
 stropharia_hardii
 stropharia_hornemannii
 stropharia_inuncta
@@ -2202,6 +2333,7 @@ suillellus_queletii
 suillus_acidus
 suillus_americanus
 suillus_ampliporus
+suillus_asiaticus
 suillus_bellinii
 suillus_bovinus
 suillus_brevipes
@@ -2217,6 +2349,7 @@ suillus_kaibabensis
 suillus_lakei
 suillus_luteus
 suillus_mediterraneensis
+suillus_ochraceoroseus
 suillus_paluster
 suillus_placidus
 suillus_ponderosus
@@ -2344,9 +2477,11 @@ tricholoma_ustaloides
 tricholoma_vaccinum
 tricholoma_virgatum
 tricholoma_viridilutescens
+tricholoma_viridiolivaceum
 tricholomella_constricta
 tricholomopsis_aurea
 tricholomopsis_decora
+tricholomopsis_ornaticeps
 tricholomopsis_rutilans
 tricholomopsis_sulfureoides
 trogia_cantharelloides
@@ -2357,6 +2492,7 @@ tubaria_confragosa
 tubaria_conspersa
 tubaria_dispersa
 tubaria_furfuracea
+tubaria_punicea
 tubaria_rufofulva
 tuber_aestivum
 tuber_melanosporum
@@ -2375,10 +2511,12 @@ tylopilus_formosus
 tylopilus_plumbeoviolaceus
 tylopilus_rhoadsiae
 tylopilus_rubrobrunneus
+tympanella_galanthina
 typhrasa_gossypina
 typhula_contorta
 typhula_erythropus
 typhula_fistulosa
+typhula_setipes
 tyromyces_chioneus
 tyromyces_galactinus
 tyromyces_lacteus
@@ -2427,6 +2565,7 @@ xylaria_hypoxylon
 xylaria_liquidambaris
 xylaria_longipes
 xylaria_magnoliae
+xylaria_poitei
 xylaria_polymorpha
 xylaria_telfairii
 xylaria_tentaculata
