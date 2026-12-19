@@ -73,6 +73,13 @@ def main():
     for a, d in alt.items():
         Na = float(sum(d.values()))
         palt[a] = {i: (d.get(i, 0) + K2 * pd[i]) / (Na + K2) for i in ids}
+    # GBIF'te kaydı olmayan (yeni adlı) türler için elle bölge: alt bölge listesi ya da "!avrupa" (Avrupa ve Batı Asya dışı)
+    elle = {}
+    ep = os.path.join(ROOT, "training/bolge/elle_bolge.tsv")
+    if os.path.exists(ep):
+        for r in csv.DictReader(open(ep, encoding="utf-8"), delimiter="\t"):
+            elle[r["id"]] = r["alt_bolgeler"].split()
+    AVRUPA = {"kuzey_avrupa", "bati_avrupa", "dogu_avrupa", "guney_avrupa", "bati_asya", "orta_asya"}
     ulkeler = sorted(set(ALT_OF) | {c for c in n if len(c) == 2 and c != "ZZ"})
     satirlar, ozet = [], []
     for c in ulkeler:
@@ -81,8 +88,15 @@ def main():
         on = palt.get(ALT_OF.get(c, ""), pd)
         kod = []
         for i in ids:
-            if dunya[i] == 0:      # GBIF'te hiç kaydı olmayan tür: bölge bilgisi yok, dokunma
-                kod.append("2"); continue
+            if dunya[i] == 0:      # GBIF'te hiç kaydı olmayan tür
+                e = elle.get(i)
+                if not e:          # bölge bilgisi yok: dokunma
+                    kod.append("2")
+                elif e == ["!avrupa"]:
+                    kod.append("0" if ALT_OF.get(c) in AVRUPA else "2")
+                else:
+                    kod.append("2" if ALT_OF.get(c) in e else "0")
+                continue
             lq = ((d.get(i, 0) + K * on[i]) / (Nc + K)) / pd[i]
             kod.append("2" if lq >= T2 or (c == "TR" and i in tr_var) else "1" if lq >= T1 else "0")
         s = "".join(kod)
