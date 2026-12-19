@@ -235,7 +235,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val w = rw[id] ?: 1f
             if (w >= 0.99f || c < 1e-4f) continue
             val target = byGenus[id.substringBefore('_')].orEmpty()
-                .filter { (rw[it.label] ?: 1f) >= 0.99f && (!danger(id) || danger(it.label)) }
+                .filter { (rw[it.label] ?: 1f) >= 0.99f && RPw.tier(it.label) != null && (!danger(id) || danger(it.label)) }
                 .maxByOrNull { conf[it.label] ?: 0f } ?: continue
             conf[target.label] = (conf[target.label] ?: 0f) + c * (1f - w)
         }
