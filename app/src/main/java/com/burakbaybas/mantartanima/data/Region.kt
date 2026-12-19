@@ -91,6 +91,11 @@ object RegionPrior {
     val size: Int get() = tiers.size
     fun tier(id: String): Char? = tiers[id]
 
+    /** Kardeş aktarımı için cins grubu: yakın zamanda ayrılmış cinsler tek grup sayılır
+     *  (Maublancomyces/Neogyromitra/Discina -> Gyromitra). Diğerlerinde cins adı. */
+    private val GROUP = mapOf("maublancomyces" to "gyromitra", "neogyromitra" to "gyromitra", "discina" to "gyromitra")
+    fun transferGroup(id: String): String = id.substringBefore('_').let { GROUP[it] ?: it }
+
     /** bolge.tsv satırlarından bir ülkenin tür -> rakam eşlemesini çıkarır (Android'siz; birim testte de kullanılır). */
     fun parse(lines: Sequence<String>, code: String): Map<String, Char> {
         var ids: List<String> = emptyList()
@@ -120,8 +125,11 @@ object RegionPrior {
         }
     }
 
+    /** Zehirli tabanı uygulanmamış bölge ağırlığı (kardeş aktarımında tehlike payı başka bir tehlikeli türe geçerken). */
+    fun rawWeight(id: String): Float = when (tiers[id]) { '0' -> OUT; '1' -> NEAR; else -> IN }
+
     fun weight(species: Species?, id: String): Float {
-        val w = when (tiers[id]) { '0' -> OUT; '1' -> NEAR; else -> IN }
+        val w = rawWeight(id)
         val dangerous = species?.edibility == Edibility.POISONOUS || species?.edibility == Edibility.DEADLY
         return if (dangerous) maxOf(w, DANGEROUS_FLOOR) else w
     }

@@ -58,20 +58,25 @@ edible = {"EDIBLE", "EDIBLE_WITH_CAUTION"}
 
 
 TEHLIKELI = {"POISONOUS", "DEADLY"}
-CINS = np.array([l.split("_")[0] for l in labels])
+GRUP = {"maublancomyces": "gyromitra", "neogyromitra": "gyromitra", "discina": "gyromitra"}  # uygulamadaki RegionPrior.transferGroup
+CINS = np.array([GRUP.get(l.split("_")[0], l.split("_")[0]) for l in labels])
 
 
 def kardes(p, w):
     """Uygulamadaki kardeş aktarımı: bölgede kaydı olmayan türün bölge ayarıyla düşen payı, bölgede görülen
-    aynı cinsten en olası türe aktarılır (zehirli/ölümcül türün payı yalnız zehirli/ölümcül türe)."""
+    aynı cins grubundan en olası türe aktarılır (zehirli/ölümcül türün payı yalnız zehirli/ölümcül türe; bu
+    durumda tehlike payı korunduğu için zehirli tabanı uygulanmaz, türün ham bölge ağırlığı kullanılır)."""
     q = p * w
     for i in np.nonzero((w < 0.99) & (p > 1e-4))[0]:
-        ay = np.nonzero((CINS == CINS[i]) & (w >= 0.99))[0]
-        if edib.get(labels[i]) in TEHLIKELI:
+        ay = np.nonzero((CINS == CINS[i]) & (w >= 0.99) & VAR)[0]
+        teh = edib.get(labels[i]) in TEHLIKELI
+        if teh:
             ay = [j for j in ay if edib.get(labels[j]) in TEHLIKELI]
         if len(ay):
             j = max(ay, key=lambda k: q[k])
-            q[j] += p[i] * (1 - w[i])
+            wi = HAM[i] if teh else w[i]
+            q[i] = p[i] * wi
+            q[j] += p[i] * (1 - wi)
     return q / q.sum()
 
 
@@ -110,6 +115,8 @@ for c in sys.argv[1:]:
             w = np.array([max({"2": g, "1": az, "0": yok}.get(b.get(l, "2"), 1.0), taban if edib.get(l) in ("POISONOUS", "DEADLY") else 0.0) for l in labels])
             print(f"{c} ağırlık {g}/{az}/{yok} zehirli tabanı {taban}:", json.dumps(olc(yerel, w), ensure_ascii=False))
     w = np.array([max({"2": 1.0, "1": 0.4, "0": 0.08}.get(b.get(l, "2"), 1.0), 0.7 if edib.get(l) in TEHLIKELI else 0.0) for l in labels])
+    HAM = np.array([{"2": 1.0, "1": 0.4, "0": 0.08}.get(b.get(l, "2"), 1.0) for l in labels])
+    VAR = np.array([l in b for l in labels])
     print(f"{c} UYGULAMA + kardeş aktarımı:", json.dumps(olc(yerel, w, aktar=True), ensure_ascii=False))
     if "laetiporus_sulphureus" in P:
         print(f"  {c} Laetiporus sulphureus, aktarımsız / aktarımlı:", json.dumps(olc(["laetiporus_sulphureus"], w), ensure_ascii=False), json.dumps(olc(["laetiporus_sulphureus"], w, aktar=True), ensure_ascii=False))

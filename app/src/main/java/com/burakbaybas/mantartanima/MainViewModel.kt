@@ -230,14 +230,17 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         // düşen payı, bölgede görülen aynı cinsten en olası türe (L. sulphureus) aktarılır. Zehirli/ölümcül türün payı
         // yalnızca yine zehirli/ölümcül bir türe gider; böylece tehlike payı hiçbir zaman yenir bir türe geçmez.
         fun danger(id: String) = SpeciesCatalog.find(id)?.edibility.let { it == Edibility.POISONOUS || it == Edibility.DEADLY }
-        val byGenus = all.groupBy { it.label.substringBefore('_') }
+        val byGenus = all.groupBy { RPw.transferGroup(it.label) }
         for ((id, c) in seasoned) {
             val w = rw[id] ?: 1f
             if (w >= 0.99f || c < 1e-4f) continue
-            val target = byGenus[id.substringBefore('_')].orEmpty()
+            val target = byGenus[RPw.transferGroup(id)].orEmpty()
                 .filter { (rw[it.label] ?: 1f) >= 0.99f && RPw.tier(it.label) != null && (!danger(id) || danger(it.label)) }
                 .maxByOrNull { conf[it.label] ?: 0f } ?: continue
-            conf[target.label] = (conf[target.label] ?: 0f) + c * (1f - w)
+            // Tehlike payı yine tehlikeli bir türe geçtiği için zehirli tabanına gerek kalmaz: ham bölge ağırlığı kullanılır
+            val wi = if (danger(id)) RPw.rawWeight(id) else w
+            conf[id] = c * wi
+            conf[target.label] = (conf[target.label] ?: 0f) + c * (1f - wi)
         }
         val weighted = all.map { it.copy(confidence = conf[it.label] ?: 0f) }
         val sum = weighted.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return all
