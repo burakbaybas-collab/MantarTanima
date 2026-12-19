@@ -2492,9 +2492,7 @@ catathelasma_ventricosum	Gilled mushroom. Colour: white, grey. Key features: lar
 chlorencoelia_versiformis	Small disc or cup fungus. Colour: olive, brown. Key features: small and delicate.		여름–가을	Rotting wood, North America	포자문 없음(자낭균)	
 mycena_cyanocephala	Gilled mushroom. Colour: blue. Key features: small and delicate.		가을–겨울	Rotting wood, Australia and New Zealand, New Zealand	흰색	
 boletus_auripes	Bolete with pores. Colour: yellowish brown. Key features: yellow stem, net pattern on the stem.		여름	Under oak, Eastern North America	올리브갈색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
-agaricus_cupreobrunneus	Gilled mushroom. Colour: brown, reddish brown. Key features: ring on the stem.	Agaricus campestris	가을	Grassland and pasture	초콜릿 갈색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
-agaricus_trisulphuratus	Gilled mushroom. Colour: orange. Key features: warts or scales on the cap, small and delicate.		우기(열대)	Leaf and needle litter, Tropical and subtropical forests, Africa	초콜릿 갈색	
-aleurodiscus_berggrenii	Crust fungus spreading on wood. Colour: pink, orange. Key features: on wood.		연중	Rotting wood, New Zealand, Australia and New Zealand	흰색	
+amanita_toxica	Gilled mushroom. Colour: brown, white. Key features: volva (sac) at the base, ring on the stem.	Amanita phalloides	가을–겨울	Under southern beech (Nothofagus), South America	흰색	아마톡신을 함유한 맹독성 버섯이다. 6~24시간 뒤 증상이 시작되어 간부전과 신부전을 일으킨다.
 amanita_caesareoides	Gilled mushroom. Colour: red, orange. Key features: volva (sac) at the base, ring on the stem, striate cap margin.	Amanita muscaria	여름	Mixed forest, East and South Asia	흰색	광대버섯류는 맹독성 종과 혼동할 수 있으므로 전문가에게 맡길 것.
 amanita_calyptratoides	Gilled mushroom. Colour: brown, yellow. Key features: volva (sac) at the base, ring on the stem.		겨울–봄	Under oak, Western North America	흰색	광대버섯류는 맹독성 종과 혼동할 수 있으므로 전문가에게 맡길 것.
 amanita_mutabilis	Gilled mushroom. Colour: white, pink. Key features: bruises or cuts reddish, distinctive smell, bulbous stem base.		여름–가을	Mixed forest, Eastern North America	흰색	광대버섯류는 맹독성 종과 혼동할 수 있으므로 전문가에게 맡길 것.
@@ -2502,21 +2500,45 @@ amanita_ravenelii	Gilled mushroom. Colour: white, cream. Key features: warts or 
 amanita_silvicola	Gilled mushroom. Colour: white. Key features: warts or scales on the cap, bulbous stem base.		가을	Coniferous forest, Western North America	흰색	광대버섯류는 맹독성 종과 혼동할 수 있으므로 전문가에게 맡길 것.
 amanita_sinicoflava	Gilled mushroom. Colour: yellow, brown. Key features: striate cap margin, volva (sac) at the base.	Amanita vaginata	여름–가을	Mixed forest, Eastern North America	흰색	광대버섯류는 맹독성 종과 혼동할 수 있으므로 전문가에게 맡길 것.
 amanita_solaniolens	Gilled mushroom. Colour: cream, brown. Key features: distinctive smell, bulbous stem base.		여름–가을	Coniferous forest, Eastern North America	흰색	광대버섯류는 맹독성 종과 혼동할 수 있으므로 전문가에게 맡길 것.
-amanita_toxica	Gilled mushroom. Colour: brown, white. Key features: volva (sac) at the base, ring on the stem.	Amanita phalloides	가을–겨울	Under southern beech (Nothofagus), South America	흰색	아마톡신을 함유한 맹독성 버섯이다. 6~24시간 뒤 증상이 시작되어 간부전과 신부전을 일으킨다.
+cortinarius_distans	Gilled mushroom. Colour: brown.		가을	Mixed forest, North America	녹갈색	끈적버섯속의 근연종에는 치명적인 오렐라닌 함유 종이 있다. 어느 것도 먹지 말 것.
+cortinarius_pinguis	Gilled mushroom. Colour: yellow, brown. Key features: sticky or slimy cap.		가을	Mixed forest, North America	녹갈색	끈적버섯속의 근연종에는 치명적인 오렐라닌 함유 종이 있다. 어느 것도 먹지 말 것.
+cortinarius_seidliae	Gilled mushroom. Colour: white, purple. Key features: sticky or slimy cap.		가을	Coniferous forest, Western North America	녹갈색	끈적버섯속의 근연종에는 치명적인 오렐라닌 함유 종이 있다. 어느 것도 먹지 말 것.
+entoloma_indigoferum	Gilled mushroom. Colour: blue. Key features: small and delicate.		가을	Coniferous forest, North America	분홍색	포자문이 분홍색인 외대버섯속(Entoloma)은 먹어서는 안 된다. 위장관 중독을 일으킨다.
+entoloma_viridomarginatum	Gilled mushroom. Colour: blue, green. Key features: small and delicate.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	분홍색	포자문이 분홍색인 외대버섯속(Entoloma)은 먹어서는 안 된다. 위장관 중독을 일으킨다.
+hebeloma_victoriense	Gilled mushroom. Colour: cream, brown.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	갈색	위장관 중독을 일으킨다.
+inocybe_ionocephala	Gilled mushroom. Colour: purple, lilac. Key features: small and delicate.		가을	Mixed forest, North America	갈색	땀버섯속(Inocybe) 대부분은 무스카린을 함유한다(발한, 침 흘림, 시야 흐림). 어느 것도 먹지 말 것.
+leucocoprinus_atrodiscus	Gilled mushroom. Colour: white, black. Key features: striate cap margin, small and delicate.		우기(열대)	Leaf and needle litter	흰색	위장관 중독을 일으킨다.
+chlorophyllum_lilaceum	Gilled mushroom. Colour: lilac, white. Key features: warts or scales on the cap, ring on the stem.	Chlorophyllum molybdites	우기(열대)	Grassland and pasture, Australia and New Zealand, East and South Asia	흰색	위장관 중독을 일으킨다.
+maublancomyces_korfii	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap.	Morchella	봄	Rotting wood, Eastern North America	포자문 없음(자낭균)	지로미트린을 함유하는 것으로 여겨진다. 먹지 말 것. 곰보버섯과 혼동할 수 있다.
+maublancomyces_montanus	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap, large and fleshy.	Morchella	봄	Coniferous forest, Western North America	포자문 없음(자낭균)	지로미트린을 함유하는 것으로 여겨진다. 먹지 말 것. 곰보버섯과 혼동할 수 있다.
+neoboletus_subvelutipes	Bolete with pores. Colour: brown, red. Key features: red to orange pores, flesh or pores bruise blue.		여름–가을	Mixed forest, Eastern North America	올리브갈색	관공이 붉고 푸르게 변색하는 그물버섯류는 먹지 말 것. 위장관 중독을 일으킬 수 있다.
+rubroboletus_pulcherrimus	Bolete with pores. Colour: red, brown. Key features: red to orange pores, flesh or pores bruise blue.		가을	Coniferous forest, Western North America	올리브갈색	관공이 붉고 푸르게 변색하는 그물버섯류는 먹지 말 것. 위장관 중독을 일으킬 수 있다.
+psilocybe_neoxalapensis	Gilled mushroom. Colour: brown. Key features: flesh or pores bruise blue, small and delicate.		우기(열대)	Forest soil, Mexico and Central America	자갈색	실로시빈을 함유한다고 보고되었으며 환각과 혼란을 일으킨다. 법적 규제 대상.
+tricholoma_viridiolivaceum	Gilled mushroom. Colour: green, olive.	Tricholoma equestre	가을	Coniferous forest, Western North America	흰색	위장관 중독을 일으킨다.
+agaricus_cupreobrunneus	Gilled mushroom. Colour: brown, reddish brown. Key features: ring on the stem.	Agaricus campestris	가을	Grassland and pasture	초콜릿 갈색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
 armillaria_nabsnona	Gilled mushroom. Colour: brown, orange. Key features: grows in clusters, on wood, ring on the stem.	Galerina marginata	가을	Rotting wood, Western North America	흰색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
+butyriboletus_abieticola	Bolete with pores. Colour: red, yellow. Key features: flesh or pores bruise blue.		여름–가을	Coniferous forest, Western North America	올리브갈색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
+cantharellus_concinnus	Funnel-shaped mushroom with ridges. Colour: orange, yellow. Key features: thick ridges underneath.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	크림색	식용. 독성이 있는 화경버섯속(Omphalotus, 진짜 주름살, 나무에 다발로 남)이나 Hygrophoropsis와 혼동하지 말 것.
+gomphidius_smithii	Gilled mushroom. Colour: grey, cream. Key features: sticky or slimy cap, decurrent gills.		가을	Coniferous forest, Western North America	검은색	Edible; peel off the slimy cap skin. A North American species, collect only if well known.
+hericium_carolinense	Tooth fungus. Colour: white. Key features: spines on the underside, on wood.		가을	Dead hardwood, Eastern North America	흰색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
+macropsalliota_americana	Gilled mushroom. Colour: white, reddish brown. Key features: bruises or cuts reddish, ring on the stem, warts or scales on the cap.	Chlorophyllum molybdites	여름–가을	Rotting wood, North America	흰색	주의해서 식용: 움직이는 턱받이와 무늬 있는 대를 가진 큰 개체만 채취할 것. 독성이 있는 Chlorophyllum molybdites(녹색 포자)와 혼동된다.
+morchella_brunnea	Morel with a honeycomb cap. Colour: brown. Key features: honeycomb-pitted cap.	Gyromitra	봄	Coniferous forest, Western North America	포자문 없음(자낭균)	식용이지만 날것이나 덜 익히면 독성이 있다. 충분히 익힐 것. 속이 비어 있어야 하며 마귀곰보버섯속(Gyromitra)과 혼동하지 말 것.
+neoporphyrellus_alboater	Bolete with pores. Colour: black, grey. Key features: velvety cap.		여름–가을	Under oak, Eastern North America	분홍색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
+scutiger_pes-caprae	Stalked polypore. Colour: brown. Key features: warts or scales on the cap, pores on the underside.		여름–가을	Coniferous forest	흰색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
+suillus_asiaticus	Bolete with pores. Colour: red, purple. Key features: coarsely hairy surface.		가을	Coniferous forest, East and South Asia	갈색	주의해서 식용: 끈적한 갓 껍질을 벗길 것. 일부 사람에게 설사를 일으킬 수 있다.
+suillus_ochraceoroseus	Bolete with pores. Colour: pink, yellow. Key features: coarsely hairy surface.		가을	Coniferous forest, Western North America	갈색	주의해서 식용: 끈적한 갓 껍질을 벗길 것. 일부 사람에게 설사를 일으킬 수 있다.
+agaricus_trisulphuratus	Gilled mushroom. Colour: orange. Key features: warts or scales on the cap, small and delicate.		우기(열대)	Leaf and needle litter, Tropical and subtropical forests, Africa	초콜릿 갈색	
+aleurodiscus_berggrenii	Crust fungus spreading on wood. Colour: pink, orange. Key features: on wood.		연중	Rotting wood, New Zealand, Australia and New Zealand	흰색	
 artomyces_austropiperatus	Coral or club fungus. Colour: cream, brown. Key features: on wood, acrid peppery taste.		가을–겨울	Rotting wood, Australia and New Zealand, New Zealand	흰색	
 austeria_citrea	Crust fungus spreading on wood. Colour: yellow. Key features: spines on the underside, on wood.		연중	Rotting wood, Australia and New Zealand, New Zealand	흰색	
 beenakia_dacostae	Tooth fungus. Colour: brown. Key features: small and delicate.		가을–겨울	Leaf and needle litter, Australia and New Zealand, New Zealand	크림색	
 boletus_vermiculosoides	Bolete with pores. Colour: brown. Key features: flesh or pores bruise blue.	Boletus vermiculosus	여름	Under oak, Eastern North America	올리브갈색	
 bondarzewia_guaitecasensis	Shelf or bracket polypore on wood. Colour: brown, cream. Key features: large and fleshy.		가을–겨울	Under southern beech (Nothofagus), South America	흰색	
 buchwaldoboletus_sphaerocephalus	Bolete with pores. Colour: yellow. Key features: on wood, flesh or pores bruise blue.		여름–가을	Dead conifer wood	올리브갈색	
-butyriboletus_abieticola	Bolete with pores. Colour: red, yellow. Key features: flesh or pores bruise blue.		여름–가을	Coniferous forest, Western North America	올리브갈색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
 callistosporium_pseudofelleum	Gilled mushroom. Colour: yellow, brown. Key features: bitter taste, on wood.		여름–가을	Rotting wood	흰색	
 caloboletus_firmus	Bolete with pores. Colour: white, grey. Key features: red to orange pores, flesh or pores bruise blue, bitter taste.		여름	Under oak, Eastern North America	올리브갈색	관공이 붉고 푸르게 변색하는 그물버섯류는 먹지 말 것. 위장관 중독을 일으킬 수 있다.
 caloboletus_marshii	Bolete with pores. Colour: cream, brown. Key features: bitter taste, flesh or pores bruise blue.		가을	Under oak, Western North America	올리브갈색	
-cantharellus_concinnus	Funnel-shaped mushroom with ridges. Colour: orange, yellow. Key features: thick ridges underneath.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	크림색	식용. 독성이 있는 화경버섯속(Omphalotus, 진짜 주름살, 나무에 다발로 남)이나 Hygrophoropsis와 혼동하지 말 것.
 ceriporia_excelsa	Crust fungus spreading on wood. Colour: pink, red. Key features: pores on the underside, on wood.		연중	Rotting wood	흰색	
-chlorophyllum_lilaceum	Gilled mushroom. Colour: lilac, white. Key features: warts or scales on the cap, ring on the stem.	Chlorophyllum molybdites	우기(열대)	Grassland and pasture, Australia and New Zealand, East and South Asia	흰색	위장관 중독을 일으킨다.
 chromosera_lilacifolia	Gilled mushroom. Colour: yellow, lilac. Key features: sticky or slimy cap, small and delicate.		봄–여름	Dead conifer wood, North America	흰색	
 chromosera_loreleiae	Gilled mushroom. Colour: yellow, lilac. Key features: sticky or slimy cap, small and delicate.		봄–여름	Dead conifer wood	흰색	
 clathrus_crispus	Cage or armed stinkhorn. Colour: red, orange. Key features: lattice- or net-like body, unpleasant smell.		우기(열대)	Forest soil, Tropical and subtropical forests, Mexico and Central America	—	
@@ -2525,16 +2547,11 @@ coltricia_australica	Stalked polypore. Colour: brown, orange. Key features: zone
 cookeina_insititia	Cup fungus. Colour: orange, yellow. Key features: small and delicate, on wood.		우기(열대)	Rotting wood in tropical forests, Tropical and subtropical forests	포자문 없음(자낭균)	
 cookeina_venezuelae	Cup fungus. Colour: orange, yellow. Key features: small and delicate, on wood.		우기(열대)	Rotting wood in tropical forests, Tropical and subtropical forests	포자문 없음(자낭균)	
 coprinopsis_longipes	Gilled mushroom. Colour: brown, white. Key features: striate cap margin.		가을	Rotting wood, Western North America	검은색	
-cortinarius_distans	Gilled mushroom. Colour: brown.		가을	Mixed forest, North America	녹갈색	끈적버섯속의 근연종에는 치명적인 오렐라닌 함유 종이 있다. 어느 것도 먹지 말 것.
-cortinarius_pinguis	Gilled mushroom. Colour: yellow, brown. Key features: sticky or slimy cap.		가을	Mixed forest, North America	녹갈색	끈적버섯속의 근연종에는 치명적인 오렐라닌 함유 종이 있다. 어느 것도 먹지 말 것.
-cortinarius_seidliae	Gilled mushroom. Colour: white, purple. Key features: sticky or slimy cap.		가을	Coniferous forest, Western North America	녹갈색	끈적버섯속의 근연종에는 치명적인 오렐라닌 함유 종이 있다. 어느 것도 먹지 말 것.
 crassisporium_funariophilum	Gilled mushroom. Colour: brown. Key features: small and delicate.		가을–겨울	Burnt ground, Australia and New Zealand, New Zealand	갈색	
 crepidotus_luteolus	Gilled mushroom. Colour: cream, yellow. Key features: stemless or with a lateral stem, small and delicate.		연중	Dead twigs and branches	갈색	
 crepidotus_malachius	Gilled mushroom. Colour: white. Key features: stemless or with a lateral stem.		여름–가을	Rotting wood, North America	갈색	
 cryptomarasmius_corbariensis	Gilled mushroom. Colour: cream. Key features: small and delicate.		연중	Leaf and needle litter	흰색	
 cuphophyllus_cheelii	Gilled mushroom. Colour: grey, brown.		가을–겨울	Grassland and pasture, Australia and New Zealand	흰색	
-entoloma_indigoferum	Gilled mushroom. Colour: blue. Key features: small and delicate.		가을	Coniferous forest, North America	분홍색	포자문이 분홍색인 외대버섯속(Entoloma)은 먹어서는 안 된다. 위장관 중독을 일으킨다.
-entoloma_viridomarginatum	Gilled mushroom. Colour: blue, green. Key features: small and delicate.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	분홍색	포자문이 분홍색인 외대버섯속(Entoloma)은 먹어서는 안 된다. 위장관 중독을 일으킨다.
 ephemerocybe_impatiens	Gilled mushroom. Colour: brown, cream. Key features: striate cap margin, small and delicate.		가을	Rotting wood	검은색	
 fomitopsis_dickinsii	Shelf or bracket polypore on wood. Colour: cream, brown. Key features: pores on the underside.		연중	Rotting wood, East and South Asia	흰색	
 fomitopsis_juniperina	Shelf or bracket polypore on wood. Colour: white, cream. Key features: pores on the underside.		연중	Dead conifer wood, North America	흰색	
@@ -2542,15 +2559,11 @@ fomitopsis_madronae	Shelf or bracket polypore on wood. Colour: white, cream. Key
 geoglossum_cookeianum	Coral or club fungus. Colour: black. Key features: small and delicate.		가을	Grassland and pasture	포자문 없음(자낭균)	
 gloeoporus_pannocinctus	Crust fungus spreading on wood. Colour: white, cream. Key features: pores on the underside, on wood.		연중	Rotting wood	흰색	
 gloioxanthomyces_chromolimoneus	Gilled mushroom. Colour: yellow. Key features: sticky or slimy cap, small and delicate.		가을	Coniferous forest, North America	흰색	
-gomphidius_smithii	Gilled mushroom. Colour: grey, cream. Key features: sticky or slimy cap, decurrent gills.		가을	Coniferous forest, Western North America	검은색	Edible; peel off the slimy cap skin. A North American species, collect only if well known.
 grifola_colensoi	Shelf or bracket polypore on wood. Colour: cream, brown. Key features: grows in clusters.		가을–겨울	Under southern beech (Nothofagus), New Zealand	흰색	
 gymnopilus_punctifolius	Gilled mushroom. Colour: green, blue, brown. Key features: on wood.		가을	Dead conifer wood, Western North America	녹갈색	
 handkea_fumosa	Puffball (internal powdery spore mass). Colour: brown, grey.		가을	Coniferous forest, Western North America	내부의 가루 포자	
-hebeloma_victoriense	Gilled mushroom. Colour: cream, brown.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	갈색	위장관 중독을 일으킨다.
 hemileucoglossum_elongatum	Coral or club fungus. Colour: black. Key features: small and delicate.		가을	Grassland and pasture	포자문 없음(자낭균)	
-hericium_carolinense	Tooth fungus. Colour: white. Key features: spines on the underside, on wood.		가을	Dead hardwood, Eastern North America	흰색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
 hymenoscyphus_serotinus	Small disc or cup fungus. Colour: yellow. Key features: small and delicate.		가을	Dead twigs and branches, Under beech	포자문 없음(자낭균)	
-inocybe_ionocephala	Gilled mushroom. Colour: purple, lilac. Key features: small and delicate.		가을	Mixed forest, North America	갈색	땀버섯속(Inocybe) 대부분은 무스카린을 함유한다(발한, 침 흘림, 시야 흐림). 어느 것도 먹지 말 것.
 laccaria_striatula	Gilled mushroom. Colour: brown, pink. Key features: small and delicate, striate cap margin.		여름–가을	Among mosses	흰색	
 lachnellula_occidentalis	Small disc or cup fungus. Colour: orange, white. Key features: small and delicate, coarsely hairy surface.		연중	Dead conifer wood	포자문 없음(자낭균)	
 lachnum_impudicum	Small disc or cup fungus. Colour: white. Key features: small and delicate, coarsely hairy surface.		연중	Dead twigs and branches	포자문 없음(자낭균)	
@@ -2562,29 +2575,22 @@ lanmaoa_pseudosensibilis	Bolete with pores. Colour: red, yellow. Key features: f
 lanmaoa_rubissima	Bolete with pores. Colour: red. Key features: flesh or pores bruise blue.		여름	Under oak, Eastern North America	올리브갈색	
 lanzia_lanaripes	Small disc or cup fungus. Colour: brown. Key features: small and delicate.		봄	Leaf and needle litter	포자문 없음(자낭균)	
 lentinus_concavus	Gilled mushroom. Colour: cream, brown. Key features: on wood.		우기(열대)	Rotting wood, Australia and New Zealand, East and South Asia	흰색	
-leucocoprinus_atrodiscus	Gilled mushroom. Colour: white, black. Key features: striate cap margin, small and delicate.		우기(열대)	Leaf and needle litter	흰색	위장관 중독을 일으킨다.
 leucopaxillus_eucalyptorum	Gilled mushroom. Colour: white, cream. Key features: large and fleshy.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	흰색	
 lycoperdon_fuligineum	Puffball (internal powdery spore mass). Colour: brown. Key features: small and delicate.		가을	Coniferous forest	내부의 가루 포자	
 macrolepiota_macilenta	Gilled mushroom. Colour: brown, white. Key features: warts or scales on the cap, ring on the stem.	Chlorophyllum molybdites	가을–겨울	Grassland and pasture, Australia and New Zealand	흰색	
-macropsalliota_americana	Gilled mushroom. Colour: white, reddish brown. Key features: bruises or cuts reddish, ring on the stem, warts or scales on the cap.	Chlorophyllum molybdites	여름–가을	Rotting wood, North America	흰색	주의해서 식용: 움직이는 턱받이와 무늬 있는 대를 가진 큰 개체만 채취할 것. 독성이 있는 Chlorophyllum molybdites(녹색 포자)와 혼동된다.
 marasmius_berteroi	Gilled mushroom. Colour: orange, red. Key features: small and delicate.		우기(열대)	Leaf and needle litter, Tropical and subtropical forests, South America	흰색	
 marasmius_hymenogloeus	Gilled mushroom. Colour: brown. Key features: small and delicate.		우기(열대)	Leaf and needle litter, Tropical and subtropical forests	흰색	
-maublancomyces_korfii	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap.	Morchella	봄	Rotting wood, Eastern North America	포자문 없음(자낭균)	지로미트린을 함유하는 것으로 여겨진다. 먹지 말 것. 곰보버섯과 혼동할 수 있다.
-maublancomyces_montanus	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap, large and fleshy.	Morchella	봄	Coniferous forest, Western North America	포자문 없음(자낭균)	지로미트린을 함유하는 것으로 여겨진다. 먹지 말 것. 곰보버섯과 혼동할 수 있다.
 meripilus_crocatus	Shelf or bracket polypore on wood. Colour: cream, brown. Key features: grows in clusters.		여름–가을	Dead hardwood	흰색	
 meripilus_lineatus	Shelf or bracket polypore on wood. Colour: brown. Key features: grows in clusters.		여름–가을	Dead hardwood	흰색	
 mitrula_elegans	Coral or club fungus. Colour: orange, white. Key features: small and delicate.		봄–여름	Among mosses, Leaf and needle litter	포자문 없음(자낭균)	
-morchella_brunnea	Morel with a honeycomb cap. Colour: brown. Key features: honeycomb-pitted cap.	Gyromitra	봄	Coniferous forest, Western North America	포자문 없음(자낭균)	식용이지만 날것이나 덜 익히면 독성이 있다. 충분히 익힐 것. 속이 비어 있어야 하며 마귀곰보버섯속(Gyromitra)과 혼동하지 말 것.
 mutinus_argentinus	Stinkhorn (foul-smelling slimy spore mass). Colour: orange, red. Key features: unpleasant smell.		우기(열대)	Leaf and needle litter, South America	—	
 mycena_californiensis	Gilled mushroom. Colour: brown, orange. Key features: exudes milk (latex) when cut, small and delicate.		가을	Broadleaf forest, Western North America	흰색	
 mycena_chusqueophila	Gilled mushroom. Colour: white. Key features: small and delicate.		우기(열대)	Dead stems of herbaceous plants, South America	흰색	
 mycena_kurramulla	Gilled mushroom. Colour: blue. Key features: small and delicate.		가을–겨울	Rotting wood, Australia and New Zealand	흰색	
 mycena_leana	Gilled mushroom. Colour: orange. Key features: small and delicate, grows in clusters.		여름–가을	Rotting wood, North America	흰색	
 neoalbatrellus_subcaeruleoporus	Stalked polypore. Colour: brown, blue. Key features: pores on the underside.		가을	Coniferous forest, North America	흰색	
-neoboletus_subvelutipes	Bolete with pores. Colour: brown, red. Key features: red to orange pores, flesh or pores bruise blue.		여름–가을	Mixed forest, Eastern North America	올리브갈색	관공이 붉고 푸르게 변색하는 그물버섯류는 먹지 말 것. 위장관 중독을 일으킬 수 있다.
 neocotylidia_diaphana	Funnel-shaped mushroom with ridges. Colour: white. Key features: small and delicate.		여름–가을	Forest soil	흰색	
 neofomitella_hemitephra	Shelf or bracket polypore on wood. Colour: brown, cream. Key features: pores on the underside.		연중	Rotting wood, New Zealand, Australia and New Zealand	흰색	
-neoporphyrellus_alboater	Bolete with pores. Colour: black, grey. Key features: velvety cap.		여름–가을	Under oak, Eastern North America	분홍색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
 onnia_subtriquetra	Stalked polypore. Colour: brown. Key features: velvety cap.		연중	Coniferous forest, North America	갈색	
 oudemansiella_exannulata	Gilled mushroom. Colour: brown, white. Key features: sticky or slimy cap.		여름–가을	Rotting wood, East and South Asia	흰색	
 oudemansiella_incognita	Gilled mushroom. Colour: white, grey. Key features: sticky or slimy cap.		가을–겨울	Rotting wood, New Zealand, Australia and New Zealand	흰색	
@@ -2602,21 +2608,15 @@ podaxis_inyoensis	Secotioid mushroom that stays closed. Colour: white, brown.		�
 porphyrellus_sordidus	Bolete with pores. Colour: brown, olive. Key features: flesh or pores bruise blue.		여름–가을	Mixed forest, Eastern North America	갈색	
 protohydnum_album	Jelly fungus. Colour: white. Key features: gelatinous texture.		연중	Rotting wood	흰색	
 pseudohydnum_tasmanicum	Jelly fungus. Colour: white, grey. Key features: gelatinous texture, spines on the underside.		가을–겨울	Rotting wood, Australia and New Zealand	흰색	
-psilocybe_neoxalapensis	Gilled mushroom. Colour: brown. Key features: flesh or pores bruise blue, small and delicate.		우기(열대)	Forest soil, Mexico and Central America	자갈색	실로시빈을 함유한다고 보고되었으며 환각과 혼란을 일으킨다. 법적 규제 대상.
 rhizocybe_albirhiza	Gilled mushroom. Colour: white, cream.		봄–여름	Coniferous forest, Western North America	흰색	
 rhodocollybia_eucalyptorum	Gilled mushroom. Colour: brown, cream.		가을–겨울	Under eucalyptus (Australia), Australia and New Zealand	크림색	
 ripartites_tricholoma	Gilled mushroom. Colour: white, cream. Key features: coarsely hairy surface.		가을	Coniferous forest, Leaf and needle litter	갈색	
-rubroboletus_pulcherrimus	Bolete with pores. Colour: red, brown. Key features: red to orange pores, flesh or pores bruise blue.		가을	Coniferous forest, Western North America	올리브갈색	관공이 붉고 푸르게 변색하는 그물버섯류는 먹지 말 것. 위장관 중독을 일으킬 수 있다.
 russula_amerorecondita	Gilled mushroom. Colour: brown, yellow. Key features: distinctive smell.		여름–가을	Under oak, Eastern North America	크림색	
 russula_mutabilis	Gilled mushroom. Colour: orange. Key features: bitter taste.		여름–가을	Mixed forest, Eastern North America	크림색	
 russula_pseudointegra	Gilled mushroom. Colour: red, pink. Key features: bitter taste.		여름–가을	Under oak	누르스름한 색	
-scutiger_pes-caprae	Stalked polypore. Colour: brown. Key features: warts or scales on the cap, pores on the underside.		여름–가을	Coniferous forest	흰색	식용으로 보고되었다. 확실히 동정한 경우에만 채취하고 충분히 익힐 것.
 simocybe_serrulata	Gilled mushroom. Colour: brown, olive. Key features: small and delicate, on wood.		여름–가을	Rotting wood	갈색	
 singerocybe_adirondackensis	Gilled mushroom. Colour: white. Key features: decurrent gills.		여름–가을	Coniferous forest, Eastern North America	흰색	
 stereopsis_hiscens	Funnel-shaped mushroom with ridges. Colour: cream, brown. Key features: small and delicate.		가을–겨울	Forest soil, Australia and New Zealand	흰색	
-suillus_asiaticus	Bolete with pores. Colour: red, purple. Key features: coarsely hairy surface.		가을	Coniferous forest, East and South Asia	갈색	주의해서 식용: 끈적한 갓 껍질을 벗길 것. 일부 사람에게 설사를 일으킬 수 있다.
-suillus_ochraceoroseus	Bolete with pores. Colour: pink, yellow. Key features: coarsely hairy surface.		가을	Coniferous forest, Western North America	갈색	주의해서 식용: 끈적한 갓 껍질을 벗길 것. 일부 사람에게 설사를 일으킬 수 있다.
-tricholoma_viridiolivaceum	Gilled mushroom. Colour: green, olive.	Tricholoma equestre	가을	Coniferous forest, Western North America	흰색	위장관 중독을 일으킨다.
 tricholomopsis_ornaticeps	Gilled mushroom. Colour: yellow, reddish brown. Key features: warts or scales on the cap, on wood.		가을–겨울	Rotting wood, Australia and New Zealand, New Zealand	흰색	
 tubaria_punicea	Gilled mushroom. Colour: red, brown.		겨울–봄	Dead hardwood, Western North America	갈색	
 tympanella_galanthina	Gilled mushroom. Colour: white. Key features: warts or scales on the cap.		가을–겨울	Forest soil, New Zealand	갈색	

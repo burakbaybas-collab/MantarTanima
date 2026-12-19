@@ -2492,9 +2492,7 @@ catathelasma_ventricosum	Gilled mushroom. Colour: white, grey. Key features: lar
 chlorencoelia_versiformis	Small disc or cup fungus. Colour: olive, brown. Key features: small and delicate.		夏〜秋	Rotting wood, North America	胞子紋なし（子嚢菌）	
 mycena_cyanocephala	Gilled mushroom. Colour: blue. Key features: small and delicate.		秋〜冬	Rotting wood, Australia and New Zealand, New Zealand	白色	
 boletus_auripes	Bolete with pores. Colour: yellowish brown. Key features: yellow stem, net pattern on the stem.		夏	Under oak, Eastern North America	オリーブ褐色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
-agaricus_cupreobrunneus	Gilled mushroom. Colour: brown, reddish brown. Key features: ring on the stem.	Agaricus campestris	秋	Grassland and pasture	チョコレート褐色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
-agaricus_trisulphuratus	Gilled mushroom. Colour: orange. Key features: warts or scales on the cap, small and delicate.		雨季（熱帯）	Leaf and needle litter, Tropical and subtropical forests, Africa	チョコレート褐色	
-aleurodiscus_berggrenii	Crust fungus spreading on wood. Colour: pink, orange. Key features: on wood.		通年	Rotting wood, New Zealand, Australia and New Zealand	白色	
+amanita_toxica	Gilled mushroom. Colour: brown, white. Key features: volva (sac) at the base, ring on the stem.	Amanita phalloides	秋〜冬	Under southern beech (Nothofagus), South America	白色	アマトキシンを含む猛毒。6〜24時間後に症状が現れ、肝不全と腎不全を起こす。
 amanita_caesareoides	Gilled mushroom. Colour: red, orange. Key features: volva (sac) at the base, ring on the stem, striate cap margin.	Amanita muscaria	夏	Mixed forest, East and South Asia	白色	テングタケ属は猛毒種と間違えやすいため、専門家に任せること。
 amanita_calyptratoides	Gilled mushroom. Colour: brown, yellow. Key features: volva (sac) at the base, ring on the stem.		冬〜春	Under oak, Western North America	白色	テングタケ属は猛毒種と間違えやすいため、専門家に任せること。
 amanita_mutabilis	Gilled mushroom. Colour: white, pink. Key features: bruises or cuts reddish, distinctive smell, bulbous stem base.		夏〜秋	Mixed forest, Eastern North America	白色	テングタケ属は猛毒種と間違えやすいため、専門家に任せること。
@@ -2502,21 +2500,45 @@ amanita_ravenelii	Gilled mushroom. Colour: white, cream. Key features: warts or 
 amanita_silvicola	Gilled mushroom. Colour: white. Key features: warts or scales on the cap, bulbous stem base.		秋	Coniferous forest, Western North America	白色	テングタケ属は猛毒種と間違えやすいため、専門家に任せること。
 amanita_sinicoflava	Gilled mushroom. Colour: yellow, brown. Key features: striate cap margin, volva (sac) at the base.	Amanita vaginata	夏〜秋	Mixed forest, Eastern North America	白色	テングタケ属は猛毒種と間違えやすいため、専門家に任せること。
 amanita_solaniolens	Gilled mushroom. Colour: cream, brown. Key features: distinctive smell, bulbous stem base.		夏〜秋	Coniferous forest, Eastern North America	白色	テングタケ属は猛毒種と間違えやすいため、専門家に任せること。
-amanita_toxica	Gilled mushroom. Colour: brown, white. Key features: volva (sac) at the base, ring on the stem.	Amanita phalloides	秋〜冬	Under southern beech (Nothofagus), South America	白色	アマトキシンを含む猛毒。6〜24時間後に症状が現れ、肝不全と腎不全を起こす。
+cortinarius_distans	Gilled mushroom. Colour: brown.		秋	Mixed forest, North America	さび褐色	フウセンタケ属の近縁には猛毒のオレラニン含有種がある。どれも食べないこと。
+cortinarius_pinguis	Gilled mushroom. Colour: yellow, brown. Key features: sticky or slimy cap.		秋	Mixed forest, North America	さび褐色	フウセンタケ属の近縁には猛毒のオレラニン含有種がある。どれも食べないこと。
+cortinarius_seidliae	Gilled mushroom. Colour: white, purple. Key features: sticky or slimy cap.		秋	Coniferous forest, Western North America	さび褐色	フウセンタケ属の近縁には猛毒のオレラニン含有種がある。どれも食べないこと。
+entoloma_indigoferum	Gilled mushroom. Colour: blue. Key features: small and delicate.		秋	Coniferous forest, North America	ピンク色	胞子紋がピンク色のイッポンシメジ属（Entoloma）は食べてはならない。胃腸系中毒を起こす。
+entoloma_viridomarginatum	Gilled mushroom. Colour: blue, green. Key features: small and delicate.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	ピンク色	胞子紋がピンク色のイッポンシメジ属（Entoloma）は食べてはならない。胃腸系中毒を起こす。
+hebeloma_victoriense	Gilled mushroom. Colour: cream, brown.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	褐色	胃腸系中毒を起こす。
+inocybe_ionocephala	Gilled mushroom. Colour: purple, lilac. Key features: small and delicate.		秋	Mixed forest, North America	褐色	アセタケ属（Inocybe）の多くはムスカリンを含む（発汗、よだれ、かすみ目）。どれも食べないこと。
+leucocoprinus_atrodiscus	Gilled mushroom. Colour: white, black. Key features: striate cap margin, small and delicate.		雨季（熱帯）	Leaf and needle litter	白色	胃腸系中毒を起こす。
+chlorophyllum_lilaceum	Gilled mushroom. Colour: lilac, white. Key features: warts or scales on the cap, ring on the stem.	Chlorophyllum molybdites	雨季（熱帯）	Grassland and pasture, Australia and New Zealand, East and South Asia	白色	胃腸系中毒を起こす。
+maublancomyces_korfii	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap.	Morchella	春	Rotting wood, Eastern North America	胞子紋なし（子嚢菌）	ジロミトリンを含むとされる。食べないこと。アミガサタケと間違えやすい。
+maublancomyces_montanus	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap, large and fleshy.	Morchella	春	Coniferous forest, Western North America	胞子紋なし（子嚢菌）	ジロミトリンを含むとされる。食べないこと。アミガサタケと間違えやすい。
+neoboletus_subvelutipes	Bolete with pores. Colour: brown, red. Key features: red to orange pores, flesh or pores bruise blue.		夏〜秋	Mixed forest, Eastern North America	オリーブ褐色	管孔が赤く、傷つけると青変するイグチ類は食べないこと。胃腸系中毒を起こすことがある。
+rubroboletus_pulcherrimus	Bolete with pores. Colour: red, brown. Key features: red to orange pores, flesh or pores bruise blue.		秋	Coniferous forest, Western North America	オリーブ褐色	管孔が赤く、傷つけると青変するイグチ類は食べないこと。胃腸系中毒を起こすことがある。
+psilocybe_neoxalapensis	Gilled mushroom. Colour: brown. Key features: flesh or pores bruise blue, small and delicate.		雨季（熱帯）	Forest soil, Mexico and Central America	紫褐色	シロシビンを含むと報告され、幻覚と錯乱を起こす。法規制の対象。
+tricholoma_viridiolivaceum	Gilled mushroom. Colour: green, olive.	Tricholoma equestre	秋	Coniferous forest, Western North America	白色	胃腸系中毒を起こす。
+agaricus_cupreobrunneus	Gilled mushroom. Colour: brown, reddish brown. Key features: ring on the stem.	Agaricus campestris	秋	Grassland and pasture	チョコレート褐色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
 armillaria_nabsnona	Gilled mushroom. Colour: brown, orange. Key features: grows in clusters, on wood, ring on the stem.	Galerina marginata	秋	Rotting wood, Western North America	白色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
+butyriboletus_abieticola	Bolete with pores. Colour: red, yellow. Key features: flesh or pores bruise blue.		夏〜秋	Coniferous forest, Western North America	オリーブ褐色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
+cantharellus_concinnus	Funnel-shaped mushroom with ridges. Colour: orange, yellow. Key features: thick ridges underneath.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	クリーム色	食用。有毒なツキヨタケ属（Omphalotus、本物のひだを持ち木に束生）やヒロハアンズタケ属（Hygrophoropsis）と間違えないこと。
+gomphidius_smithii	Gilled mushroom. Colour: grey, cream. Key features: sticky or slimy cap, decurrent gills.		秋	Coniferous forest, Western North America	黒色	Edible; peel off the slimy cap skin. A North American species, collect only if well known.
+hericium_carolinense	Tooth fungus. Colour: white. Key features: spines on the underside, on wood.		秋	Dead hardwood, Eastern North America	白色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
+macropsalliota_americana	Gilled mushroom. Colour: white, reddish brown. Key features: bruises or cuts reddish, ring on the stem, warts or scales on the cap.	Chlorophyllum molybdites	夏〜秋	Rotting wood, North America	白色	注意して食べる：可動性のつばと模様のある柄を持つ大きな個体だけを採ること。有毒なオオシロカラカサタケ（Chlorophyllum molybdites、胞子が緑色）と間違えられる。
+morchella_brunnea	Morel with a honeycomb cap. Colour: brown. Key features: honeycomb-pitted cap.	Gyromitra	春	Coniferous forest, Western North America	胞子紋なし（子嚢菌）	食用だが生や加熱不十分では有毒。十分に加熱すること。内部が空洞であることを確かめ、シャグマアミガサタケ属（Gyromitra）と間違えないこと。
+neoporphyrellus_alboater	Bolete with pores. Colour: black, grey. Key features: velvety cap.		夏〜秋	Under oak, Eastern North America	ピンク色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
+scutiger_pes-caprae	Stalked polypore. Colour: brown. Key features: warts or scales on the cap, pores on the underside.		夏〜秋	Coniferous forest	白色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
+suillus_asiaticus	Bolete with pores. Colour: red, purple. Key features: coarsely hairy surface.		秋	Coniferous forest, East and South Asia	褐色	注意して食べる：ぬめりのある傘の表皮をむくこと。人によっては下痢を起こす。
+suillus_ochraceoroseus	Bolete with pores. Colour: pink, yellow. Key features: coarsely hairy surface.		秋	Coniferous forest, Western North America	褐色	注意して食べる：ぬめりのある傘の表皮をむくこと。人によっては下痢を起こす。
+agaricus_trisulphuratus	Gilled mushroom. Colour: orange. Key features: warts or scales on the cap, small and delicate.		雨季（熱帯）	Leaf and needle litter, Tropical and subtropical forests, Africa	チョコレート褐色	
+aleurodiscus_berggrenii	Crust fungus spreading on wood. Colour: pink, orange. Key features: on wood.		通年	Rotting wood, New Zealand, Australia and New Zealand	白色	
 artomyces_austropiperatus	Coral or club fungus. Colour: cream, brown. Key features: on wood, acrid peppery taste.		秋〜冬	Rotting wood, Australia and New Zealand, New Zealand	白色	
 austeria_citrea	Crust fungus spreading on wood. Colour: yellow. Key features: spines on the underside, on wood.		通年	Rotting wood, Australia and New Zealand, New Zealand	白色	
 beenakia_dacostae	Tooth fungus. Colour: brown. Key features: small and delicate.		秋〜冬	Leaf and needle litter, Australia and New Zealand, New Zealand	クリーム色	
 boletus_vermiculosoides	Bolete with pores. Colour: brown. Key features: flesh or pores bruise blue.	Boletus vermiculosus	夏	Under oak, Eastern North America	オリーブ褐色	
 bondarzewia_guaitecasensis	Shelf or bracket polypore on wood. Colour: brown, cream. Key features: large and fleshy.		秋〜冬	Under southern beech (Nothofagus), South America	白色	
 buchwaldoboletus_sphaerocephalus	Bolete with pores. Colour: yellow. Key features: on wood, flesh or pores bruise blue.		夏〜秋	Dead conifer wood	オリーブ褐色	
-butyriboletus_abieticola	Bolete with pores. Colour: red, yellow. Key features: flesh or pores bruise blue.		夏〜秋	Coniferous forest, Western North America	オリーブ褐色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
 callistosporium_pseudofelleum	Gilled mushroom. Colour: yellow, brown. Key features: bitter taste, on wood.		夏〜秋	Rotting wood	白色	
 caloboletus_firmus	Bolete with pores. Colour: white, grey. Key features: red to orange pores, flesh or pores bruise blue, bitter taste.		夏	Under oak, Eastern North America	オリーブ褐色	管孔が赤く、傷つけると青変するイグチ類は食べないこと。胃腸系中毒を起こすことがある。
 caloboletus_marshii	Bolete with pores. Colour: cream, brown. Key features: bitter taste, flesh or pores bruise blue.		秋	Under oak, Western North America	オリーブ褐色	
-cantharellus_concinnus	Funnel-shaped mushroom with ridges. Colour: orange, yellow. Key features: thick ridges underneath.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	クリーム色	食用。有毒なツキヨタケ属（Omphalotus、本物のひだを持ち木に束生）やヒロハアンズタケ属（Hygrophoropsis）と間違えないこと。
 ceriporia_excelsa	Crust fungus spreading on wood. Colour: pink, red. Key features: pores on the underside, on wood.		通年	Rotting wood	白色	
-chlorophyllum_lilaceum	Gilled mushroom. Colour: lilac, white. Key features: warts or scales on the cap, ring on the stem.	Chlorophyllum molybdites	雨季（熱帯）	Grassland and pasture, Australia and New Zealand, East and South Asia	白色	胃腸系中毒を起こす。
 chromosera_lilacifolia	Gilled mushroom. Colour: yellow, lilac. Key features: sticky or slimy cap, small and delicate.		春〜夏	Dead conifer wood, North America	白色	
 chromosera_loreleiae	Gilled mushroom. Colour: yellow, lilac. Key features: sticky or slimy cap, small and delicate.		春〜夏	Dead conifer wood	白色	
 clathrus_crispus	Cage or armed stinkhorn. Colour: red, orange. Key features: lattice- or net-like body, unpleasant smell.		雨季（熱帯）	Forest soil, Tropical and subtropical forests, Mexico and Central America	—	
@@ -2525,16 +2547,11 @@ coltricia_australica	Stalked polypore. Colour: brown, orange. Key features: zone
 cookeina_insititia	Cup fungus. Colour: orange, yellow. Key features: small and delicate, on wood.		雨季（熱帯）	Rotting wood in tropical forests, Tropical and subtropical forests	胞子紋なし（子嚢菌）	
 cookeina_venezuelae	Cup fungus. Colour: orange, yellow. Key features: small and delicate, on wood.		雨季（熱帯）	Rotting wood in tropical forests, Tropical and subtropical forests	胞子紋なし（子嚢菌）	
 coprinopsis_longipes	Gilled mushroom. Colour: brown, white. Key features: striate cap margin.		秋	Rotting wood, Western North America	黒色	
-cortinarius_distans	Gilled mushroom. Colour: brown.		秋	Mixed forest, North America	さび褐色	フウセンタケ属の近縁には猛毒のオレラニン含有種がある。どれも食べないこと。
-cortinarius_pinguis	Gilled mushroom. Colour: yellow, brown. Key features: sticky or slimy cap.		秋	Mixed forest, North America	さび褐色	フウセンタケ属の近縁には猛毒のオレラニン含有種がある。どれも食べないこと。
-cortinarius_seidliae	Gilled mushroom. Colour: white, purple. Key features: sticky or slimy cap.		秋	Coniferous forest, Western North America	さび褐色	フウセンタケ属の近縁には猛毒のオレラニン含有種がある。どれも食べないこと。
 crassisporium_funariophilum	Gilled mushroom. Colour: brown. Key features: small and delicate.		秋〜冬	Burnt ground, Australia and New Zealand, New Zealand	褐色	
 crepidotus_luteolus	Gilled mushroom. Colour: cream, yellow. Key features: stemless or with a lateral stem, small and delicate.		通年	Dead twigs and branches	褐色	
 crepidotus_malachius	Gilled mushroom. Colour: white. Key features: stemless or with a lateral stem.		夏〜秋	Rotting wood, North America	褐色	
 cryptomarasmius_corbariensis	Gilled mushroom. Colour: cream. Key features: small and delicate.		通年	Leaf and needle litter	白色	
 cuphophyllus_cheelii	Gilled mushroom. Colour: grey, brown.		秋〜冬	Grassland and pasture, Australia and New Zealand	白色	
-entoloma_indigoferum	Gilled mushroom. Colour: blue. Key features: small and delicate.		秋	Coniferous forest, North America	ピンク色	胞子紋がピンク色のイッポンシメジ属（Entoloma）は食べてはならない。胃腸系中毒を起こす。
-entoloma_viridomarginatum	Gilled mushroom. Colour: blue, green. Key features: small and delicate.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	ピンク色	胞子紋がピンク色のイッポンシメジ属（Entoloma）は食べてはならない。胃腸系中毒を起こす。
 ephemerocybe_impatiens	Gilled mushroom. Colour: brown, cream. Key features: striate cap margin, small and delicate.		秋	Rotting wood	黒色	
 fomitopsis_dickinsii	Shelf or bracket polypore on wood. Colour: cream, brown. Key features: pores on the underside.		通年	Rotting wood, East and South Asia	白色	
 fomitopsis_juniperina	Shelf or bracket polypore on wood. Colour: white, cream. Key features: pores on the underside.		通年	Dead conifer wood, North America	白色	
@@ -2542,15 +2559,11 @@ fomitopsis_madronae	Shelf or bracket polypore on wood. Colour: white, cream. Key
 geoglossum_cookeianum	Coral or club fungus. Colour: black. Key features: small and delicate.		秋	Grassland and pasture	胞子紋なし（子嚢菌）	
 gloeoporus_pannocinctus	Crust fungus spreading on wood. Colour: white, cream. Key features: pores on the underside, on wood.		通年	Rotting wood	白色	
 gloioxanthomyces_chromolimoneus	Gilled mushroom. Colour: yellow. Key features: sticky or slimy cap, small and delicate.		秋	Coniferous forest, North America	白色	
-gomphidius_smithii	Gilled mushroom. Colour: grey, cream. Key features: sticky or slimy cap, decurrent gills.		秋	Coniferous forest, Western North America	黒色	Edible; peel off the slimy cap skin. A North American species, collect only if well known.
 grifola_colensoi	Shelf or bracket polypore on wood. Colour: cream, brown. Key features: grows in clusters.		秋〜冬	Under southern beech (Nothofagus), New Zealand	白色	
 gymnopilus_punctifolius	Gilled mushroom. Colour: green, blue, brown. Key features: on wood.		秋	Dead conifer wood, Western North America	さび褐色	
 handkea_fumosa	Puffball (internal powdery spore mass). Colour: brown, grey.		秋	Coniferous forest, Western North America	内部が粉状の胞子	
-hebeloma_victoriense	Gilled mushroom. Colour: cream, brown.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	褐色	胃腸系中毒を起こす。
 hemileucoglossum_elongatum	Coral or club fungus. Colour: black. Key features: small and delicate.		秋	Grassland and pasture	胞子紋なし（子嚢菌）	
-hericium_carolinense	Tooth fungus. Colour: white. Key features: spines on the underside, on wood.		秋	Dead hardwood, Eastern North America	白色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
 hymenoscyphus_serotinus	Small disc or cup fungus. Colour: yellow. Key features: small and delicate.		秋	Dead twigs and branches, Under beech	胞子紋なし（子嚢菌）	
-inocybe_ionocephala	Gilled mushroom. Colour: purple, lilac. Key features: small and delicate.		秋	Mixed forest, North America	褐色	アセタケ属（Inocybe）の多くはムスカリンを含む（発汗、よだれ、かすみ目）。どれも食べないこと。
 laccaria_striatula	Gilled mushroom. Colour: brown, pink. Key features: small and delicate, striate cap margin.		夏〜秋	Among mosses	白色	
 lachnellula_occidentalis	Small disc or cup fungus. Colour: orange, white. Key features: small and delicate, coarsely hairy surface.		通年	Dead conifer wood	胞子紋なし（子嚢菌）	
 lachnum_impudicum	Small disc or cup fungus. Colour: white. Key features: small and delicate, coarsely hairy surface.		通年	Dead twigs and branches	胞子紋なし（子嚢菌）	
@@ -2562,29 +2575,22 @@ lanmaoa_pseudosensibilis	Bolete with pores. Colour: red, yellow. Key features: f
 lanmaoa_rubissima	Bolete with pores. Colour: red. Key features: flesh or pores bruise blue.		夏	Under oak, Eastern North America	オリーブ褐色	
 lanzia_lanaripes	Small disc or cup fungus. Colour: brown. Key features: small and delicate.		春	Leaf and needle litter	胞子紋なし（子嚢菌）	
 lentinus_concavus	Gilled mushroom. Colour: cream, brown. Key features: on wood.		雨季（熱帯）	Rotting wood, Australia and New Zealand, East and South Asia	白色	
-leucocoprinus_atrodiscus	Gilled mushroom. Colour: white, black. Key features: striate cap margin, small and delicate.		雨季（熱帯）	Leaf and needle litter	白色	胃腸系中毒を起こす。
 leucopaxillus_eucalyptorum	Gilled mushroom. Colour: white, cream. Key features: large and fleshy.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	白色	
 lycoperdon_fuligineum	Puffball (internal powdery spore mass). Colour: brown. Key features: small and delicate.		秋	Coniferous forest	内部が粉状の胞子	
 macrolepiota_macilenta	Gilled mushroom. Colour: brown, white. Key features: warts or scales on the cap, ring on the stem.	Chlorophyllum molybdites	秋〜冬	Grassland and pasture, Australia and New Zealand	白色	
-macropsalliota_americana	Gilled mushroom. Colour: white, reddish brown. Key features: bruises or cuts reddish, ring on the stem, warts or scales on the cap.	Chlorophyllum molybdites	夏〜秋	Rotting wood, North America	白色	注意して食べる：可動性のつばと模様のある柄を持つ大きな個体だけを採ること。有毒なオオシロカラカサタケ（Chlorophyllum molybdites、胞子が緑色）と間違えられる。
 marasmius_berteroi	Gilled mushroom. Colour: orange, red. Key features: small and delicate.		雨季（熱帯）	Leaf and needle litter, Tropical and subtropical forests, South America	白色	
 marasmius_hymenogloeus	Gilled mushroom. Colour: brown. Key features: small and delicate.		雨季（熱帯）	Leaf and needle litter, Tropical and subtropical forests	白色	
-maublancomyces_korfii	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap.	Morchella	春	Rotting wood, Eastern North America	胞子紋なし（子嚢菌）	ジロミトリンを含むとされる。食べないこと。アミガサタケと間違えやすい。
-maublancomyces_montanus	False morel with a brain-like cap. Colour: brown. Key features: brain-like folded cap, large and fleshy.	Morchella	春	Coniferous forest, Western North America	胞子紋なし（子嚢菌）	ジロミトリンを含むとされる。食べないこと。アミガサタケと間違えやすい。
 meripilus_crocatus	Shelf or bracket polypore on wood. Colour: cream, brown. Key features: grows in clusters.		夏〜秋	Dead hardwood	白色	
 meripilus_lineatus	Shelf or bracket polypore on wood. Colour: brown. Key features: grows in clusters.		夏〜秋	Dead hardwood	白色	
 mitrula_elegans	Coral or club fungus. Colour: orange, white. Key features: small and delicate.		春〜夏	Among mosses, Leaf and needle litter	胞子紋なし（子嚢菌）	
-morchella_brunnea	Morel with a honeycomb cap. Colour: brown. Key features: honeycomb-pitted cap.	Gyromitra	春	Coniferous forest, Western North America	胞子紋なし（子嚢菌）	食用だが生や加熱不十分では有毒。十分に加熱すること。内部が空洞であることを確かめ、シャグマアミガサタケ属（Gyromitra）と間違えないこと。
 mutinus_argentinus	Stinkhorn (foul-smelling slimy spore mass). Colour: orange, red. Key features: unpleasant smell.		雨季（熱帯）	Leaf and needle litter, South America	—	
 mycena_californiensis	Gilled mushroom. Colour: brown, orange. Key features: exudes milk (latex) when cut, small and delicate.		秋	Broadleaf forest, Western North America	白色	
 mycena_chusqueophila	Gilled mushroom. Colour: white. Key features: small and delicate.		雨季（熱帯）	Dead stems of herbaceous plants, South America	白色	
 mycena_kurramulla	Gilled mushroom. Colour: blue. Key features: small and delicate.		秋〜冬	Rotting wood, Australia and New Zealand	白色	
 mycena_leana	Gilled mushroom. Colour: orange. Key features: small and delicate, grows in clusters.		夏〜秋	Rotting wood, North America	白色	
 neoalbatrellus_subcaeruleoporus	Stalked polypore. Colour: brown, blue. Key features: pores on the underside.		秋	Coniferous forest, North America	白色	
-neoboletus_subvelutipes	Bolete with pores. Colour: brown, red. Key features: red to orange pores, flesh or pores bruise blue.		夏〜秋	Mixed forest, Eastern North America	オリーブ褐色	管孔が赤く、傷つけると青変するイグチ類は食べないこと。胃腸系中毒を起こすことがある。
 neocotylidia_diaphana	Funnel-shaped mushroom with ridges. Colour: white. Key features: small and delicate.		夏〜秋	Forest soil	白色	
 neofomitella_hemitephra	Shelf or bracket polypore on wood. Colour: brown, cream. Key features: pores on the underside.		通年	Rotting wood, New Zealand, Australia and New Zealand	白色	
-neoporphyrellus_alboater	Bolete with pores. Colour: black, grey. Key features: velvety cap.		夏〜秋	Under oak, Eastern North America	ピンク色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
 onnia_subtriquetra	Stalked polypore. Colour: brown. Key features: velvety cap.		通年	Coniferous forest, North America	褐色	
 oudemansiella_exannulata	Gilled mushroom. Colour: brown, white. Key features: sticky or slimy cap.		夏〜秋	Rotting wood, East and South Asia	白色	
 oudemansiella_incognita	Gilled mushroom. Colour: white, grey. Key features: sticky or slimy cap.		秋〜冬	Rotting wood, New Zealand, Australia and New Zealand	白色	
@@ -2602,21 +2608,15 @@ podaxis_inyoensis	Secotioid mushroom that stays closed. Colour: white, brown.		�
 porphyrellus_sordidus	Bolete with pores. Colour: brown, olive. Key features: flesh or pores bruise blue.		夏〜秋	Mixed forest, Eastern North America	褐色	
 protohydnum_album	Jelly fungus. Colour: white. Key features: gelatinous texture.		通年	Rotting wood	白色	
 pseudohydnum_tasmanicum	Jelly fungus. Colour: white, grey. Key features: gelatinous texture, spines on the underside.		秋〜冬	Rotting wood, Australia and New Zealand	白色	
-psilocybe_neoxalapensis	Gilled mushroom. Colour: brown. Key features: flesh or pores bruise blue, small and delicate.		雨季（熱帯）	Forest soil, Mexico and Central America	紫褐色	シロシビンを含むと報告され、幻覚と錯乱を起こす。法規制の対象。
 rhizocybe_albirhiza	Gilled mushroom. Colour: white, cream.		春〜夏	Coniferous forest, Western North America	白色	
 rhodocollybia_eucalyptorum	Gilled mushroom. Colour: brown, cream.		秋〜冬	Under eucalyptus (Australia), Australia and New Zealand	クリーム色	
 ripartites_tricholoma	Gilled mushroom. Colour: white, cream. Key features: coarsely hairy surface.		秋	Coniferous forest, Leaf and needle litter	褐色	
-rubroboletus_pulcherrimus	Bolete with pores. Colour: red, brown. Key features: red to orange pores, flesh or pores bruise blue.		秋	Coniferous forest, Western North America	オリーブ褐色	管孔が赤く、傷つけると青変するイグチ類は食べないこと。胃腸系中毒を起こすことがある。
 russula_amerorecondita	Gilled mushroom. Colour: brown, yellow. Key features: distinctive smell.		夏〜秋	Under oak, Eastern North America	クリーム色	
 russula_mutabilis	Gilled mushroom. Colour: orange. Key features: bitter taste.		夏〜秋	Mixed forest, Eastern North America	クリーム色	
 russula_pseudointegra	Gilled mushroom. Colour: red, pink. Key features: bitter taste.		夏〜秋	Under oak	黄色がかった色	
-scutiger_pes-caprae	Stalked polypore. Colour: brown. Key features: warts or scales on the cap, pores on the underside.		夏〜秋	Coniferous forest	白色	食用と報告されている。確実に同定できた場合にのみ採り、よく加熱すること。
 simocybe_serrulata	Gilled mushroom. Colour: brown, olive. Key features: small and delicate, on wood.		夏〜秋	Rotting wood	褐色	
 singerocybe_adirondackensis	Gilled mushroom. Colour: white. Key features: decurrent gills.		夏〜秋	Coniferous forest, Eastern North America	白色	
 stereopsis_hiscens	Funnel-shaped mushroom with ridges. Colour: cream, brown. Key features: small and delicate.		秋〜冬	Forest soil, Australia and New Zealand	白色	
-suillus_asiaticus	Bolete with pores. Colour: red, purple. Key features: coarsely hairy surface.		秋	Coniferous forest, East and South Asia	褐色	注意して食べる：ぬめりのある傘の表皮をむくこと。人によっては下痢を起こす。
-suillus_ochraceoroseus	Bolete with pores. Colour: pink, yellow. Key features: coarsely hairy surface.		秋	Coniferous forest, Western North America	褐色	注意して食べる：ぬめりのある傘の表皮をむくこと。人によっては下痢を起こす。
-tricholoma_viridiolivaceum	Gilled mushroom. Colour: green, olive.	Tricholoma equestre	秋	Coniferous forest, Western North America	白色	胃腸系中毒を起こす。
 tricholomopsis_ornaticeps	Gilled mushroom. Colour: yellow, reddish brown. Key features: warts or scales on the cap, on wood.		秋〜冬	Rotting wood, Australia and New Zealand, New Zealand	白色	
 tubaria_punicea	Gilled mushroom. Colour: red, brown.		冬〜春	Dead hardwood, Western North America	褐色	
 tympanella_galanthina	Gilled mushroom. Colour: white. Key features: warts or scales on the cap.		秋〜冬	Forest soil, New Zealand	褐色	
