@@ -1,5 +1,7 @@
 package com.burakbaybas.mantartanima.ui
 
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
@@ -996,41 +998,37 @@ private fun confidenceWord(c: Float) = when {
     else -> t("Düşük güven")
 }
 
-/** Tam ekran fotoğraf: iki parmakla yakınlaştırma ve kaydırma, çift dokunuşla 2,5x / 1x; dokununca kapanır. */
+/** Kullanıcının fotoğrafı pencerede: başlık ve kapatma düğmesi üstte; iki parmakla yakınlaştırma, çift dokunuşla 2,5x / 1x. */
 @Composable
 private fun ZoomPhotoDialog(uri: Uri, title: String, onDismiss: () -> Unit) {
     var scale by remember { mutableStateOf(1f) }
     var offset by remember { mutableStateOf(androidx.compose.ui.geometry.Offset.Zero) }
-    androidx.compose.ui.window.Dialog(
-        onDismissRequest = onDismiss,
-        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false),
-    ) {
-        Box(
-            Modifier.fillMaxSize().background(Color.Black)
-                .pointerInput(Unit) {
-                    detectTransformGestures { _, pan, zoom, _ ->
-                        scale = (scale * zoom).coerceIn(1f, 6f)
-                        offset = if (scale == 1f) androidx.compose.ui.geometry.Offset.Zero else offset + pan
+    androidx.compose.ui.window.Dialog(onDismissRequest = onDismiss) {
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White)) {
+            Row(Modifier.fillMaxWidth().padding(start = 14.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(title, fontWeight = FontWeight.Bold, color = Color(0xFF1F2A1F), modifier = Modifier.weight(1f))
+                IconButton(onClick = onDismiss) { Icon(Icons.Filled.Close, t("Kapat"), tint = Color(0xFF1F2A1F)) }
+            }
+            Box(
+                Modifier.fillMaxWidth().clipToBounds().background(Color(0xFFF1F2F4))
+                    .pointerInput(Unit) {
+                        detectTransformGestures { _, pan, zoom, _ ->
+                            scale = (scale * zoom).coerceIn(1f, 6f)
+                            offset = if (scale == 1f) androidx.compose.ui.geometry.Offset.Zero else offset + pan
+                        }
                     }
-                }
-                .pointerInput(Unit) {
-                    detectTapGestures(
-                        onDoubleTap = { if (scale > 1f) { scale = 1f; offset = androidx.compose.ui.geometry.Offset.Zero } else scale = 2.5f },
-                        onTap = { onDismiss() },
-                    )
-                },
-            contentAlignment = Alignment.Center,
-        ) {
-            AsyncImage(
-                model = uri, contentDescription = title, contentScale = ContentScale.Fit,
-                modifier = Modifier.fillMaxSize().graphicsLayer {
-                    scaleX = scale; scaleY = scale; translationX = offset.x; translationY = offset.y
-                },
-            )
-            Text(title, color = Color.White, fontWeight = FontWeight.Bold,
-                modifier = Modifier.align(Alignment.TopStart).padding(16.dp))
-            IconButton(onClick = onDismiss, modifier = Modifier.align(Alignment.TopEnd).padding(8.dp)) {
-                Icon(Icons.Filled.Close, t("Kapat"), tint = Color.White)
+                    .pointerInput(Unit) {
+                        detectTapGestures(onDoubleTap = {
+                            if (scale > 1f) { scale = 1f; offset = androidx.compose.ui.geometry.Offset.Zero } else scale = 2.5f
+                        })
+                    },
+            ) {
+                AsyncImage(
+                    model = uri, contentDescription = title, contentScale = ContentScale.FillWidth,
+                    modifier = Modifier.fillMaxWidth().heightIn(max = 520.dp).graphicsLayer {
+                        scaleX = scale; scaleY = scale; translationX = offset.x; translationY = offset.y
+                    },
+                )
             }
         }
     }
