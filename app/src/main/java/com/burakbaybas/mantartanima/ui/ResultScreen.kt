@@ -129,7 +129,7 @@ fun ResultScreen(
         containerColor = Color.Transparent,
         topBar = {
             TopAppBar(
-                title = { Text(t("Sonuç"), fontWeight = FontWeight.Bold) },
+                title = { Text(t("Tanımlama Sonucu"), fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = t("Geri"))
