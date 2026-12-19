@@ -1,5 +1,10 @@
 package com.burakbaybas.mantartanima.ui
 
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.gestures.detectTransformGestures
 import com.burakbaybas.mantartanima.data.t
 import android.content.Intent
 import android.net.Uri
@@ -115,6 +120,9 @@ fun ResultScreen(
     /** Tür belirsizken olasılığın toplandığı cins ve oranı. */
     genus: Pair<String, Float>? = null,
 ) {
+    // Kullanıcının fotoğrafına dokununca tam ekran, iki parmakla yakınlaştırılabilir görünüm
+    var zoomed by remember { mutableStateOf<PhotoAngle?>(null) }
+    zoomed?.let { a -> photos[a]?.let { ZoomPhotoDialog(it, a.title) { zoomed = null } } }
     Scaffold(
         containerColor = Color.Transparent,
         topBar = {
@@ -161,7 +169,8 @@ fun ResultScreen(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .aspectRatio(1f)
-                                    .clip(RoundedCornerShape(12.dp)),
+                                    .clip(RoundedCornerShape(12.dp))
+                                    .clickable(enabled = photos[angle] != null) { zoomed = angle },
                             )
                             Spacer(Modifier.height(4.dp))
                             Text(angle.title, style = MaterialTheme.typography.labelMedium)
@@ -327,6 +336,11 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
             EdibilityStatusBox(species.edibility, showBadge = rank == 0 || unknown)
             Spacer(Modifier.height(10.dp))
             Text(species.description, style = MaterialTheme.typography.bodyMedium)
+            // Diğer olasılıklarda da örnek fotoğraflar (en olası türünki kartın altında ayrıca gösterilir)
+            if (rank > 0 || unknown) {
+                Spacer(Modifier.height(10.dp))
+                ExamplePhotos(species.id)
+            }
 
             if (species.note.isNotBlank()) {
                 Spacer(Modifier.height(10.dp))
@@ -980,4 +994,44 @@ private fun confidenceWord(c: Float) = when {
     c >= 0.85f -> t("Yüksek güven")
     c >= LOW_CONFIDENCE -> t("Orta güven")
     else -> t("Düşük güven")
+}
+
+/** Tam ekran fotoğraf: iki parmakla yakınlaştırma ve kaydırma, çift dokunuşla 2,5x / 1x; dokununca kapanır. */
+@Composable
+private fun ZoomPhotoDialog(uri: Uri, title: String, onDismiss: () -> Unit) {
+    var scale by remember { mutableStateOf(1f) }
+    var offset by remember { mutableStateOf(androidx.compose.ui.geometry.Offset.Zero) }
+    androidx.compose.ui.window.Dialog(
+        onDismissRequest = onDismiss,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false),
+    ) {
+        Box(
+            Modifier.fillMaxSize().background(Color.Black)
+                .pointerInput(Unit) {
+                    detectTransformGestures { _, pan, zoom, _ ->
+                        scale = (scale * zoom).coerceIn(1f, 6f)
+                        offset = if (scale == 1f) androidx.compose.ui.geometry.Offset.Zero else offset + pan
+                    }
+                }
+                .pointerInput(Unit) {
+                    detectTapGestures(
+                        onDoubleTap = { if (scale > 1f) { scale = 1f; offset = androidx.compose.ui.geometry.Offset.Zero } else scale = 2.5f },
+                        onTap = { onDismiss() },
+                    )
+                },
+            contentAlignment = Alignment.Center,
+        ) {
+            AsyncImage(
+                model = uri, contentDescription = title, contentScale = ContentScale.Fit,
+                modifier = Modifier.fillMaxSize().graphicsLayer {
+                    scaleX = scale; scaleY = scale; translationX = offset.x; translationY = offset.y
+                },
+            )
+            Text(title, color = Color.White, fontWeight = FontWeight.Bold,
+                modifier = Modifier.align(Alignment.TopStart).padding(16.dp))
+            IconButton(onClick = onDismiss, modifier = Modifier.align(Alignment.TopEnd).padding(8.dp)) {
+                Icon(Icons.Filled.Close, t("Kapat"), tint = Color.White)
+            }
+        }
+    }
 }
