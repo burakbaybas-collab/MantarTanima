@@ -115,6 +115,21 @@ private fun PhotoAngle.cardTitle() = when (this) {
     PhotoAngle.BOTTOM -> t("Alttan")
 }
 
+private fun PhotoAngle.tips() = when (this) {
+    PhotoAngle.TOP -> listOf(
+        t("Şapkayı tam üstten, kadrajı dolduracak kadar yakından çekin."),
+        t("Gün ışığında, flaşsız ve gölgesiz çekin."),
+    )
+    PhotoAngle.SIDE -> listOf(
+        t("Sapın dibini toprağı hafifçe açarak gösterin: dipteki kese ya da yumru, ölümcül Amanita türlerini ayırt etmede çok önemlidir."),
+        t("Sapta halka varsa görünsün."),
+    )
+    PhotoAngle.BOTTOM -> listOf(
+        t("Mantarı çevirip lamelleri ya da gözenekleri yakından ve net çekin."),
+        t("Lamellerin sapa nasıl bağlandığı görünsün."),
+    )
+}
+
 private fun PhotoAngle.cardHint() = when (this) {
     PhotoAngle.TOP -> t("Şapka üstü")
     PhotoAngle.SIDE -> t("Şapka ve sap")
@@ -300,6 +315,19 @@ fun HomeScreen(
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 24.dp),
             )
+            // Çekim ipuçları: ayırt edici özellikler (ör. Amanita'da sap dibindeki kese) görünsün
+            Column(
+                Modifier.padding(horizontal = 24.dp, vertical = 6.dp).fillMaxWidth()
+                    .background(Color(0xFFF1F7EC), RoundedCornerShape(10.dp)).padding(10.dp),
+            ) {
+                angle.tips().forEach { tip ->
+                    Row(Modifier.padding(vertical = 2.dp)) {
+                        Text("•", style = MaterialTheme.typography.bodySmall, color = DeepGreen, fontWeight = FontWeight.Bold)
+                        Spacer(Modifier.width(6.dp))
+                        Text(tip, style = MaterialTheme.typography.bodySmall, color = Color(0xFF33373D))
+                    }
+                }
+            }
             Spacer(Modifier.height(8.dp))
             ListItem(
                 headlineContent = { Text(t("Kamera ile çek")) },

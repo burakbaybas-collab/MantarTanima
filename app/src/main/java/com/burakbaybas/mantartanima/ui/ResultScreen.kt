@@ -143,7 +143,11 @@ fun ResultScreen(
         ) {
             if (noMushroom == null && mismatch == null && !isDemo && !predictions.isNullOrEmpty()) {
                 item {
-                    VerdictHeader(verdictOf(predictions.filterIndexed { i, p -> i == 0 || p.confidence >= MIN_SHOWN }), genus)
+                    val sh = predictions.filterIndexed { i, p -> i == 0 || p.confidence >= MIN_SHOWN }
+                    // En olası tür zararsız görünse de diğer olasılıklarda ölümcül tür varsa hükmün açıklaması da başlıkta yazılır
+                    val tE = SpeciesCatalog.find(sh.first().label)?.edibility
+                    val dO = sh.drop(1).any { SpeciesCatalog.find(it.label)?.edibility == Edibility.DEADLY }
+                    VerdictHeader(verdictOf(sh), genus, showSub = dO && tE != Edibility.DEADLY && tE != Edibility.POISONOUS)
                 }
             }
             item {
@@ -196,12 +200,11 @@ fun ResultScreen(
                     val shown = predictions.filterIndexed { i, p -> i == 0 || p.confidence >= MIN_SHOWN }
                     // Hüküm kutusu yalnızca kartta yazmayan önemli bir bilgi varsa gösterilir:
                     // en olası tür zararsız görünse de diğer olasılıklarda ölümcül tür varsa.
-                    val topE = SpeciesCatalog.find(shown.first().label)?.edibility
-                    val deadlyOther = shown.drop(1).any { SpeciesCatalog.find(it.label)?.edibility == Edibility.DEADLY }
-                    if (deadlyOther && topE != Edibility.DEADLY && topE != Edibility.POISONOUS) {
-                        item { VerdictBox(verdictOf(shown)) }
-                    }
                     val unknown = shown.first().confidence < VERY_LOW_CONFIDENCE
+                    if (!unknown) {
+                        val look = lookalikesOf(predictions)
+                        if (look.isNotEmpty()) item { LookalikeRow(look) }
+                    }
                     if (unknown) {
                         item {
                             Text(
@@ -640,7 +643,7 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
 
 /** En üstte: tür adı, Latince adı, oran ve çubuk. */
 @Composable
-private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null) {
+private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null, showSub: Boolean = false) {
     Column(
         Modifier
             .fillMaxWidth()
@@ -688,7 +691,10 @@ private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null) {
                 }
             }
             Spacer(Modifier.width(8.dp))
-            Text("%" + (v.confidence * 100).toInt(), fontWeight = FontWeight.ExtraBold, fontSize = 28.sp, color = v.color)
+            Column(horizontalAlignment = Alignment.End) {
+                Text("%" + (v.confidence * 100).toInt(), fontWeight = FontWeight.ExtraBold, fontSize = 28.sp, color = v.color)
+                Text(confidenceWord(v.confidence), fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF4B5563))
+            }
         }
         Spacer(Modifier.height(10.dp))
         LinearProgressIndicator(
@@ -697,6 +703,19 @@ private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null) {
             color = v.color,
             trackColor = Color.White.copy(alpha = 0.8f),
         )
+        // Hüküm (yenilebilirlik) tür adının hemen altında: sayfayı kaydırmadan görünür
+        Spacer(Modifier.height(10.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            val ic = v.icon
+            if (ic != null) EdibilityIcon(ic, 26.dp, tint = v.color, blink = true)
+            else Icon(Icons.Outlined.Info, null, tint = v.color, modifier = Modifier.size(26.dp))
+            Spacer(Modifier.width(8.dp))
+            Text(v.title, color = v.color, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, lineHeight = 22.sp)
+        }
+        if (showSub) {
+            Spacer(Modifier.height(4.dp))
+            Text(v.sub, fontSize = 14.sp, lineHeight = 18.sp, color = Color(0xFF33373D))
+        }
         if (v.confidence < LOW_CONFIDENCE) {
             Spacer(Modifier.height(8.dp))
             Text(
@@ -934,4 +953,62 @@ private fun GenusNote(genus: Pair<String, Float>?) {
             fontSize = 13.sp, lineHeight = 18.sp, color = fg,
         )
     }
+}
+
+/** Oranın sözlü karşılığı: kullanıcı %59 ile %93 arasındaki farkı daha kolay anlar. */
+private fun confidenceWord(c: Float) = when {
+    c >= 0.85f -> t("Yüksek güven")
+    c >= LOW_CONFIDENCE -> t("Orta güven")
+    else -> t("Düşük güven")
+}
+
+/** Karışabileceği türler: modelin sonraki 3 tahmini (en az %1) ve zorunlu uyarı eşleri; en fazla 4 tür. */
+private fun lookalikesOf(predictions: List<Prediction>): List<Pair<String, Float?>> {
+    val top = predictions.firstOrNull()?.label ?: return emptyList()
+    val fromModel = predictions.drop(1).take(3).filter { it.confidence >= 0.01f }.map { it.label to (it.confidence as Float?) }
+    val pairs = SpeciesCatalog.warningPairs[top].orEmpty().map { it.first to (null as Float?) }
+    return (fromModel + pairs).filter { SpeciesCatalog.find(it.first) != null }.distinctBy { it.first }.take(4)
+}
+
+/** Sonucun altında yan yana örnek fotoğraflı benzer türler; ölümcül tür kırmızı kalın çerçeveyle. Dokununca örnek fotoğraflar açılır. */
+@Composable
+private fun LookalikeRow(items: List<Pair<String, Float?>>) {
+    val context = LocalContext.current
+    var open by remember { mutableStateOf<com.burakbaybas.mantartanima.data.Species?>(null) }
+    Column(Modifier.fillMaxWidth()) {
+        Text(t("Karışabileceği türler"), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = Color(0xFF1F2A1F))
+        Spacer(Modifier.height(6.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            items.forEach { (id, conf) ->
+                val sp = SpeciesCatalog.find(id) ?: return@forEach
+                val st = sp.edibility.style
+                val deadly = sp.edibility == Edibility.DEADLY
+                val img = remember(id) { ExampleCatalog.forSpecies(context, id).take(1).let { loadExampleImages(context, it) }.firstOrNull() }
+                Column(
+                    Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).clickable { open = sp },
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
+                    Box(
+                        Modifier.fillMaxWidth().aspectRatio(1f).clip(RoundedCornerShape(12.dp))
+                            .border(if (deadly) 3.dp else 2.dp, st.color, RoundedCornerShape(12.dp))
+                            .background(st.background),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        if (img != null) androidx.compose.foundation.Image(img, sp.latinName, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+                        else EdibilityIcon(sp.edibility, 30.dp)
+                        Box(Modifier.align(Alignment.TopEnd).padding(4.dp).background(Color.White, RoundedCornerShape(50)).padding(3.dp)) {
+                            EdibilityIcon(sp.edibility, 16.dp)
+                        }
+                    }
+                    Spacer(Modifier.height(4.dp))
+                    Text(sp.latinName, fontSize = 11.sp, lineHeight = 13.sp, fontStyle = FontStyle.Italic, maxLines = 2,
+                        overflow = TextOverflow.Ellipsis, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+                    Text((if (conf != null) "%" + (conf * 100).toInt().coerceAtLeast(1) + " · " else "") + st.label,
+                        fontSize = 11.sp, fontWeight = FontWeight.Bold, color = st.color, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+            }
+            repeat(4 - items.size) { Spacer(Modifier.weight(1f)) }
+        }
+    }
+    open?.let { SpeciesPhotosDialog(it) { open = null } }
 }
