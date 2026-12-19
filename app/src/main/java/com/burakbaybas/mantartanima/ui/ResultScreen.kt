@@ -201,10 +201,6 @@ fun ResultScreen(
                     // Hüküm kutusu yalnızca kartta yazmayan önemli bir bilgi varsa gösterilir:
                     // en olası tür zararsız görünse de diğer olasılıklarda ölümcül tür varsa.
                     val unknown = shown.first().confidence < VERY_LOW_CONFIDENCE
-                    if (!unknown) {
-                        val look = lookalikesOf(predictions)
-                        if (look.isNotEmpty()) item { LookalikeRow(look) }
-                    }
                     if (unknown) {
                         item {
                             Text(
@@ -505,13 +501,37 @@ private fun CompareSection(items: List<Pair<String, String>>) {
         Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).border(1.dp, Color(0xFFE3E7E1), RoundedCornerShape(10.dp)),
     ) {
         items.forEachIndexed { i, (name, diff) ->
-            Column(Modifier.fillMaxWidth().background(if (i % 2 == 0) Color(0xFFF4F7F2) else Color.White)
-                .padding(horizontal = 12.dp, vertical = 8.dp)) {
-                SpeciesLink(name)
-                Text(diff, style = MaterialTheme.typography.bodySmall)
+            Row(Modifier.fillMaxWidth().background(if (i % 2 == 0) Color(0xFFF4F7F2) else Color.White)
+                .padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                CompareThumb(name)
+                Column(Modifier.weight(1f)) {
+                    SpeciesLink(name)
+                    SpeciesCatalog.findByName(name)?.edibility?.style?.let { st ->
+                        Text(st.label, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold, color = st.color)
+                    }
+                    Text(diff, style = MaterialTheme.typography.bodySmall)
+                }
             }
         }
     }
+}
+
+/** Karıştırılabilecek türün örnek fotoğrafı; çerçeve yenilebilirlik renginde (ölümcülde kalın kırmızı). Dokununca fotoğraflar açılır. */
+@Composable
+private fun CompareThumb(name: String) {
+    val context = LocalContext.current
+    val sp = remember(name) { SpeciesCatalog.findByName(name) } ?: return
+    val img = remember(sp.id) { loadExampleImages(context, ExampleCatalog.forSpecies(context, sp.id).take(1)).firstOrNull() } ?: return
+    var open by remember { mutableStateOf(false) }
+    val st = sp.edibility.style
+    androidx.compose.foundation.Image(
+        img, sp.latinName, contentScale = ContentScale.Crop,
+        modifier = Modifier.size(72.dp).clip(RoundedCornerShape(10.dp))
+            .border(if (sp.edibility == Edibility.DEADLY) 3.dp else 2.dp, st.color, RoundedCornerShape(10.dp))
+            .clickable { open = true },
+    )
+    Spacer(Modifier.width(10.dp))
+    if (open) SpeciesPhotosDialog(sp) { open = false }
 }
 
 /** Türün adı; uygulamada kayıtlı bir türse dokununca örnek fotoğrafları açılır. */
@@ -960,55 +980,4 @@ private fun confidenceWord(c: Float) = when {
     c >= 0.85f -> t("Yüksek güven")
     c >= LOW_CONFIDENCE -> t("Orta güven")
     else -> t("Düşük güven")
-}
-
-/** Karışabileceği türler: modelin sonraki 3 tahmini (en az %1) ve zorunlu uyarı eşleri; en fazla 4 tür. */
-private fun lookalikesOf(predictions: List<Prediction>): List<Pair<String, Float?>> {
-    val top = predictions.firstOrNull()?.label ?: return emptyList()
-    val fromModel = predictions.drop(1).take(3).filter { it.confidence >= 0.01f }.map { it.label to (it.confidence as Float?) }
-    val pairs = SpeciesCatalog.warningPairs[top].orEmpty().map { it.first to (null as Float?) }
-    return (fromModel + pairs).filter { SpeciesCatalog.find(it.first) != null }.distinctBy { it.first }.take(4)
-}
-
-/** Sonucun altında yan yana örnek fotoğraflı benzer türler; ölümcül tür kırmızı kalın çerçeveyle. Dokununca örnek fotoğraflar açılır. */
-@Composable
-private fun LookalikeRow(items: List<Pair<String, Float?>>) {
-    val context = LocalContext.current
-    var open by remember { mutableStateOf<com.burakbaybas.mantartanima.data.Species?>(null) }
-    Column(Modifier.fillMaxWidth()) {
-        Text(t("Karışabileceği türler"), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = Color(0xFF1F2A1F))
-        Spacer(Modifier.height(6.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            items.forEach { (id, conf) ->
-                val sp = SpeciesCatalog.find(id) ?: return@forEach
-                val st = sp.edibility.style
-                val deadly = sp.edibility == Edibility.DEADLY
-                val img = remember(id) { ExampleCatalog.forSpecies(context, id).take(1).let { loadExampleImages(context, it) }.firstOrNull() }
-                Column(
-                    Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).clickable { open = sp },
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                ) {
-                    Box(
-                        Modifier.fillMaxWidth().aspectRatio(1f).clip(RoundedCornerShape(12.dp))
-                            .border(if (deadly) 3.dp else 2.dp, st.color, RoundedCornerShape(12.dp))
-                            .background(st.background),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        if (img != null) androidx.compose.foundation.Image(img, sp.latinName, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
-                        else EdibilityIcon(sp.edibility, 30.dp)
-                        Box(Modifier.align(Alignment.TopEnd).padding(4.dp).background(Color.White, RoundedCornerShape(50)).padding(3.dp)) {
-                            EdibilityIcon(sp.edibility, 16.dp)
-                        }
-                    }
-                    Spacer(Modifier.height(4.dp))
-                    Text(sp.latinName, fontSize = 11.sp, lineHeight = 13.sp, fontStyle = FontStyle.Italic, maxLines = 2,
-                        overflow = TextOverflow.Ellipsis, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
-                    Text((if (conf != null) "%" + (conf * 100).toInt().coerceAtLeast(1) + " · " else "") + st.label,
-                        fontSize = 11.sp, fontWeight = FontWeight.Bold, color = st.color, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                }
-            }
-            repeat(4 - items.size) { Spacer(Modifier.weight(1f)) }
-        }
-    }
-    open?.let { SpeciesPhotosDialog(it) { open = null } }
 }
