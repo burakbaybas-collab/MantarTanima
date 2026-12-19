@@ -231,6 +231,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         // yalnızca yine zehirli/ölümcül bir türe gider; böylece tehlike payı hiçbir zaman yenir bir türe geçmez.
         fun danger(id: String) = SpeciesCatalog.find(id)?.edibility.let { it == Edibility.POISONOUS || it == Edibility.DEADLY }
         val byGenus = all.groupBy { RPw.transferGroup(it.label) }
+        val moved = mutableMapOf<String, String>()
         for ((id, c) in seasoned) {
             val w = rw[id] ?: 1f
             if (w >= 0.99f || c < 1e-4f) continue
@@ -241,6 +242,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val wi = if (danger(id)) RPw.rawWeight(id) else w
             conf[id] = c * wi
             conf[target.label] = (conf[target.label] ?: 0f) + c * (1f - wi)
+            moved[id] = target.label
         }
         val weighted = all.map { it.copy(confidence = conf[it.label] ?: 0f) }
         val sum = weighted.sumOf { it.confidence.toDouble() }.toFloat().takeIf { it > 0f } ?: return all
@@ -248,7 +250,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         // Bölge ayarı, modelin çok emin olduğu türü geriye ittiyse kullanıcıya söylenir (yurtdışı fotoğrafları)
         regionHint = all.maxByOrNull { it.confidence }?.let { raw ->
             val sp = SpeciesCatalog.find(raw.label)
-            if (raw.confidence >= 0.5f && out.firstOrNull()?.label != raw.label &&
+            // Payı bölgedeki kardeşine aktarıldıysa (ör. A. basii -> A. caesarea) sonuç zaten o türün yerel karşılığıdır: uyarı gösterilmez
+            if (raw.confidence >= 0.5f && out.firstOrNull()?.label != raw.label && moved[raw.label] != out.firstOrNull()?.label &&
                 com.burakbaybas.mantartanima.data.RegionPrior.weight(sp, raw.label) < 0.99f
             ) t("Fotoğraflar, seçili bölgede kaydı olmayan {0} türüne çok benziyor (bölge ayarı uygulanmadan %{1}). Mantar başka bir ülkede çekildiyse Ayarlar'dan bölgeyi değiştirin.",
                 sp?.latinName ?: raw.label, (raw.confidence * 100).toInt())
