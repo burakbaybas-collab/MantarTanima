@@ -100,3 +100,12 @@ fun t(tr: String, vararg args: Any?): String {
     args.forEachIndexed { i, a -> s = s.replace("{$i}", a?.toString() ?: "") }
     return s
 }
+
+/** Yüzde, dilin kuralıyla: Türkçe "%99", İngilizce "99%", Almanca/Fransızca "99 %". */
+fun pct(v: Float): String = runCatching {
+    java.text.NumberFormat.getPercentInstance(java.util.Locale.forLanguageTag(I18n.lang)).apply { maximumFractionDigits = 0 }
+        .format((v * 100).toInt() / 100.0)
+}.getOrDefault("%" + (v * 100).toInt())
+
+/** Tarih ve ay adları için seçili dilin yerel ayarı. */
+fun appLocale(): java.util.Locale = java.util.Locale.forLanguageTag(I18n.lang)

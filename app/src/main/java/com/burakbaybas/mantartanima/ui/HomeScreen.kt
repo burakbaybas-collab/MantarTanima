@@ -235,11 +235,11 @@ fun HomeScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(Icons.Outlined.Info, t("İpuçları"), tint = DeepGreen.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
-                        var tipFont by remember { mutableStateOf(13.sp) }
+                        // Uzun dillerde iki satıra iner (kesilmez)
                         Text(
                             t("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın"),
-                            fontSize = tipFont, color = Color(0xFF33373D), maxLines = 1, softWrap = false,
-                            onTextLayout = { r -> if (r.hasVisualOverflow && tipFont.value > 9f) tipFont = (tipFont.value - 0.5f).sp },
+                            fontSize = 13.sp, lineHeight = 17.sp, color = Color(0xFF33373D), maxLines = 2,
+                            modifier = Modifier.weight(1f),
                         )
                     }
                 }

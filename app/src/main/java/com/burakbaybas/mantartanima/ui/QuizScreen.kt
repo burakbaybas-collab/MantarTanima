@@ -302,7 +302,7 @@ fun QuizScreen(onBack: () -> Unit) {
                     color = tColor, trackColor = tColor.copy(alpha = 0.15f),
                 )
                 Spacer(Modifier.width(8.dp))
-                Text("${(remaining + 999) / 1000} sn", fontWeight = FontWeight.Bold, color = tColor, fontSize = 14.sp)
+                Text(t("{0} sn", (remaining + 999) / 1000), fontWeight = FontWeight.Bold, color = tColor, fontSize = 14.sp)
             }
             Spacer(Modifier.height(12.dp))
             Text(t("Bu mantar hangisi?"), fontWeight = FontWeight.Bold, fontSize = 18.sp, color = QText)

@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.pct
 import com.burakbaybas.mantartanima.data.t
 import android.content.Intent
 import androidx.activity.compose.BackHandler
@@ -82,7 +83,7 @@ import java.util.Locale
 private val HGreen = Color(0xFF1B5E2E)
 
 fun formatDate(time: Long): String =
-    SimpleDateFormat(t("d MMMM yyyy, HH:mm"), Locale("tr", "TR")).format(Date(time))
+    SimpleDateFormat(t("d MMMM yyyy, HH:mm"), com.burakbaybas.mantartanima.data.appLocale()).format(Date(time))
 
 fun placeText(p: HistoryPlace): String =
     p.name ?: t("%.5f, %.5f").format(Locale.US, p.lat, p.lon)
@@ -315,7 +316,7 @@ private fun HistoryCard(
                         Text(sp.edibility.style.label, color = sp.edibility.style.color, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
                         Spacer(Modifier.width(8.dp))
                     }
-                    if (top != null) Text("%" + (top.confidence * 100).toInt(), fontSize = 12.sp, color = Color(0xFF4B5563))
+                    if (top != null) Text(pct(top.confidence), fontSize = 12.sp, color = Color(0xFF4B5563))
                 }
                 Text(formatDate(e.time), fontSize = 12.sp, color = Color(0xFF4B5563))
                 e.place?.let { p ->

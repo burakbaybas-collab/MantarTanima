@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import com.burakbaybas.mantartanima.data.pct
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.material.icons.filled.Close
@@ -282,7 +283,7 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                     }
                 }
                 Text(
-                    "%%%d".format((prediction.confidence * 100).toInt()),
+                    pct(prediction.confidence),
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                 )
@@ -728,7 +729,7 @@ private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null, showSu
             }
             Spacer(Modifier.width(8.dp))
             Column(horizontalAlignment = Alignment.End) {
-                Text("%" + (v.confidence * 100).toInt(), fontWeight = FontWeight.ExtraBold, fontSize = 28.sp, color = v.color)
+                Text(pct(v.confidence), fontWeight = FontWeight.ExtraBold, fontSize = 28.sp, color = v.color)
                 Text(confidenceWord(v.confidence), fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF4B5563))
             }
         }
