@@ -155,13 +155,26 @@ fun HomeScreen(
     val locationLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { onAnalyze() }
+    var showLocationInfo by remember { mutableStateOf(false) }
+    if (showLocationInfo) {
+        AlertDialog(
+            onDismissRequest = { showLocationInfo = false; onAnalyze() },
+            title = { Text(t("Konum izni")) },
+            text = { Text(t("Konumunuz yalnızca iki şey için kullanılır: bulunduğunuz ülkenin acil durum ve zehir danışma numaralarını göstermek ve tanımlama geçmişinize yer adı eklemek. Konum cihazınızda kalır, hiçbir sunucuda saklanmaz. İzin vermeseniz de tanımlama yapılır.")) },
+            confirmButton = {
+                TextButton(onClick = {
+                    showLocationInfo = false
+                    locationLauncher.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))
+                }) { Text(t("Devam")) }
+            },
+            dismissButton = { TextButton(onClick = { showLocationInfo = false; onAnalyze() }) { Text(t("Şimdi değil")) } },
+        )
+    }
     val analyzeWithLocation: () -> Unit = {
         val prefs = context.getSharedPreferences("ayarlar", android.content.Context.MODE_PRIVATE)
         if (!PlaceFinder.hasPermission(context) && !prefs.getBoolean("konum_soruldu", false)) {
             prefs.edit().putBoolean("konum_soruldu", true).apply()
-            locationLauncher.launch(
-                arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)
-            )
+            showLocationInfo = true   // önce konumun ne için kullanıldığı açıklanır, sonra sistem izni sorulur
         } else {
             onAnalyze()
         }
