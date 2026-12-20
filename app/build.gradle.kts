@@ -90,6 +90,8 @@ dependencies {
     implementation(libs.androidx.material.icons.extended)
     implementation(libs.coil.compose)
     implementation(libs.tensorflow.lite)
+    // Bulgu haritası: OpenStreetMap tabanlı, API anahtarı gerektirmez
+    implementation("org.osmdroid:osmdroid-android:6.1.20")
     debugImplementation(libs.androidx.ui.tooling)
     testImplementation("junit:junit:4.13.2")
 }

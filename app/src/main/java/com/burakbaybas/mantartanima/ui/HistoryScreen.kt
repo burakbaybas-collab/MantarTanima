@@ -1,5 +1,6 @@
 package com.burakbaybas.mantartanima.ui
 
+import androidx.compose.material.icons.automirrored.outlined.List
 import com.burakbaybas.mantartanima.data.pct
 import com.burakbaybas.mantartanima.data.t
 import android.content.Intent
@@ -80,7 +81,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-private val HGreen = Color(0xFF1B5E2E)
+internal val HGreen = Color(0xFF1B5E2E)
 
 fun formatDate(time: Long): String =
     SimpleDateFormat(t("d MMMM yyyy, HH:mm"), com.burakbaybas.mantartanima.data.appLocale()).format(Date(time))
@@ -105,6 +106,7 @@ fun HistoryScreen(
     var selected by remember { mutableStateOf(setOf<Long>()) }
     var exportAsk by remember { mutableStateOf(false) }
     var exporting by remember { mutableStateOf(false) }
+    var showMap by remember { mutableStateOf(false) }
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     fun toggle(id: Long) { selected = if (id in selected) selected - id else selected + id }
@@ -115,7 +117,7 @@ fun HistoryScreen(
         topBar = {
             TopAppBar(
                 title = {
-                    Text(if (selecting) t("{0} seçildi", selected.size) else t("Geçmiş Tanımlamalar"), fontWeight = FontWeight.Bold)
+                    Text(if (selecting) t("{0} seçildi", selected.size) else if (showMap) t("Bulgu Haritam") else t("Geçmiş Tanımlamalar"), fontWeight = FontWeight.Bold)
                 },
                 navigationIcon = {
                     if (selecting) {
@@ -140,10 +142,15 @@ fun HistoryScreen(
                             Text(t("Sil"), color = c, fontWeight = FontWeight.Bold)
                         }
                     } else if (entries.isNotEmpty()) {
-                        IconButton(onClick = { mode = "aktar" }) {
+                        // Liste / harita geçişi
+                        IconButton(onClick = { showMap = !showMap }) {
+                            if (showMap) Icon(Icons.AutoMirrored.Outlined.List, t("Liste"), tint = HGreen)
+                            else Icon(Icons.Outlined.Map, t("Harita"), tint = HGreen)
+                        }
+                        if (!showMap) IconButton(onClick = { mode = "aktar" }) {
                             Icon(Icons.Outlined.Share, t("Dışa aktar"), tint = HGreen)
                         }
-                        IconButton(onClick = { mode = "sil" }) {
+                        if (!showMap) IconButton(onClick = { mode = "sil" }) {
                             Icon(Icons.Outlined.DeleteSweep, t("Kayıtları sil"), tint = Color(0xFFC62828))
                         }
                     }
@@ -167,6 +174,8 @@ fun HistoryScreen(
                     )
                 }
             }
+        } else if (showMap && !selecting) {
+            FindsMap(entries, onOpen = onOpen, modifier = Modifier.padding(padding))
         } else {
             LazyColumn(
                 Modifier.fillMaxSize().padding(padding),
