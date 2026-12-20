@@ -41,11 +41,19 @@ android {
     buildTypes {
         release {
             if (uploadStore != null) signingConfig = signingConfigs.getByName("upload")
-            isMinifyEnabled = false
+            // R8: kod küçültme ve karartma (Play "DEX kodu optimizasyonu" uyarısı)
+            isMinifyEnabled = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+        }
+        // Yayın sürümüyle aynı R8 ayarları, hata ayıklama anahtarıyla imzalı: telefonda denemek için
+        create("kucultulmus") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            applicationIdSuffix = ".kucuk"
+            matchingFallbacks += listOf("release")
         }
     }
 

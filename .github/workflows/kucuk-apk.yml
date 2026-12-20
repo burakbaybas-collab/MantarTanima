@@ -1,0 +1,24 @@
+name: Küçültülmüş (R8) deneme APK'sı
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sed -i 's|<string name="app_name">[^<]*</string>|<string name="app_name">FungiLens R8</string>|' app/src/main/res/values/strings.xml
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: "17"}
+      - uses: gradle/actions/setup-gradle@v4
+        with: {cache-read-only: true}
+      - run: |
+          chmod +x gradlew
+          VERSION_CODE=${{ github.run_number }} VERSION_NAME=1.0.${{ github.run_number }}-r8 ./gradlew assembleKucultulmus --stacktrace
+          cp app/build/outputs/apk/kucultulmus/app-kucultulmus.apk FungiLens-R8.apk
+          ls -la FungiLens-R8.apk
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          NOTES="Play sürümüyle aynı R8 (kod küçültme) ayarlarıyla derlenmiş deneme APK'sı. Mevcut uygulamanın yanına ayrıca kurulur."
+          gh release view r8-surum >/dev/null 2>&1 || gh release create r8-surum --title "R8 deneme sürümü" --notes "$NOTES" --prerelease
+          gh release upload r8-surum FungiLens-R8.apk --clobber
