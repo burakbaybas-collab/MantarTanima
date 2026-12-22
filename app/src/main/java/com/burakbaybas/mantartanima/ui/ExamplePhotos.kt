@@ -320,8 +320,12 @@ private fun SpeciesInfo(species: Species) {
     val rows = buildList {
         tax?.let { tx -> if (tx.family.isNotBlank()) add(t("Aile") to tx.family) }
         if (species.season.isNotBlank()) add(t("Sezon") to species.season)
-        if (species.habitat.isNotBlank()) add(t("Habitat") to species.habitat)
-        if (species.sporePrint.isNotBlank()) add(t("Spor izi") to species.sporePrint)
+        if (com.burakbaybas.mantartanima.data.Pathogens.isPathogen(species.id)) {
+            if (species.habitat.isNotBlank()) add(t("Konukçu") to species.habitat.substringAfter(": "))
+        } else {
+            if (species.habitat.isNotBlank()) add(t("Habitat") to species.habitat)
+            if (species.sporePrint.isNotBlank()) add(t("Spor izi") to species.sporePrint)
+        }
         d?.smell?.takeIf { it.isNotBlank() }?.let { add(t("Koku") to it) }
         d?.taste?.takeIf { it.isNotBlank() }?.let { add(t("Tat") to it) }
         d?.colorChange?.takeIf { it.isNotBlank() }?.let { add(t("Renk değişimi") to it) }

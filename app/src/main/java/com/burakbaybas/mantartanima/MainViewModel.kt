@@ -69,6 +69,10 @@ sealed interface UiState {
     /** Geçmiş tanımalar listesi */
     data object History : UiState
 
+    /** Ekstralar sayfası ve bitki patojenleri atlası. */
+    data object Extras : UiState
+    data object PlantAtlas : UiState
+
     /** Geçmişteki bir tanımanın ayrıntısı */
     data class HistoryDetail(val entry: HistoryEntry) : UiState
 }
@@ -77,6 +81,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     init {
         SpeciesCatalog.load(app)
+        com.burakbaybas.mantartanima.data.Pathogens.load(app)
     }
 
     private val classifier = ClassifierFactory.create(app)
@@ -100,6 +105,44 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun openHistory() {
         _state.value = UiState.History
+    }
+
+    /** Bitki modu: Ekstralar > Bitki Patojeni Mantarlar. Fotoğraf yuvaları Bitki / Yakın çekim / Alt yüz olur. */
+    private val _plantMode = MutableStateFlow(false)
+    val plantMode: StateFlow<Boolean> = _plantMode.asStateFlow()
+
+    /** Ekstralar'daki harita kartından gelindiyse Geçmiş harita görünümüyle açılır. */
+    var historyStartsWithMap = false
+
+    private fun clearPhotos() {
+        decoded.clear()
+        _photos.value = emptyMap()
+        _photoIssues.value = emptyMap()
+    }
+
+    fun openExtras() {
+        if (_plantMode.value) { clearPhotos(); _plantMode.value = false }
+        _state.value = UiState.Extras
+    }
+
+    fun openPlantMode() {
+        if (!_plantMode.value) { clearPhotos(); _plantMode.value = true }
+        _state.value = UiState.Home
+    }
+
+    fun openPlantAtlas() {
+        _state.value = UiState.PlantAtlas
+    }
+
+    fun openHistoryMap() {
+        historyStartsWithMap = true
+        _state.value = UiState.History
+    }
+
+    /** Alt menüdeki Keşfet: her zaman mantar tanımlama ana sayfası. */
+    fun goMainHome() {
+        if (_plantMode.value) { clearPhotos(); _plantMode.value = false }
+        _state.value = UiState.Home
     }
 
     fun openHistoryEntry(entry: HistoryEntry) {
@@ -131,7 +174,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     /** Geri tuşu: ayrıntıdan listeye, diğer her yerden ana sayfaya. */
     fun back() {
-        _state.value = if (_state.value is UiState.HistoryDetail) UiState.History else UiState.Home
+        _state.value = when (_state.value) {
+            is UiState.HistoryDetail -> UiState.History
+            UiState.PlantAtlas -> UiState.Extras
+            UiState.Home -> if (_plantMode.value) { clearPhotos(); _plantMode.value = false; UiState.Extras } else UiState.Home
+            else -> UiState.Home
+        }
     }
 
     /** Sonucu, fotoğrafları ve (izin varsa) konumu geçmişe kaydeder; arka planda çalışır. */
@@ -140,7 +188,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch(Dispatchers.IO) {
             try {
                 val place = PlaceFinder.find(app, uris)
-                HistoryStore.add(app, predictions, PhotoAngle.entries.zip(bitmaps).toMap(), place)
+                HistoryStore.add(app, predictions, PhotoAngle.entries.filter { _photos.value[it] != null }.zip(bitmaps).toMap(), place)
                 _history.value = HistoryStore.load(app)
             } catch (e: Exception) {
                 // Geçmişe kayıt başarısız olsa da tanıma etkilenmez
@@ -172,7 +220,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         com.burakbaybas.mantartanima.data.PhotoQuality.Issue.BLURRY in q -> t("Fotoğraf bulanık görünüyor.")
                         // Genel algılayıcı raf mantarlarını (ör. Trametes) ve kâse mantarlarını tanımayabilir:
                         // tür modeli fotoğraftan yeterince eminse uyarı verilmez
-                        detector != null && !detector.looksLikeMushroom(b) && classifier.singleTop(b) < CLASSIFIER_OVERRIDE ->
+                        !_plantMode.value && detector != null && !detector.looksLikeMushroom(b) && classifier.singleTop(b) < CLASSIFIER_OVERRIDE ->
                             t("Fotoğrafta mantar seçilemiyor; mantara yaklaşın.")
                         else -> null
                     }
@@ -273,9 +321,13 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     private val MIN_SCAN_MS = 4000L
 
+
     fun analyze() {
+        val plant = _plantMode.value
         val uris = PhotoAngle.entries.mapNotNull { _photos.value[it] }
-        if (uris.size < PhotoAngle.entries.size) return
+        // Bitki modunda ilk iki fotoğraf (Bitki, Yakın çekim) yeterli; alt yüz isteğe bağlı
+        if (plant) { if (_photos.value[PhotoAngle.TOP] == null || _photos.value[PhotoAngle.SIDE] == null) return }
+        else if (uris.size < PhotoAngle.entries.size) return
         _state.value = UiState.Analyzing()
         viewModelScope.launch {
             val t0 = android.os.SystemClock.elapsedRealtime()
@@ -286,7 +338,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     val bitmaps = uris.map { decoded[it] ?: decodeBitmap(it) ?: error(t("Fotoğraf açılamadı")) }
                     val hidden = com.burakbaybas.mantartanima.classifier.HiddenSpecies.ids(getApplication())
                     val merged = com.burakbaybas.mantartanima.data.Merged.merge(getApplication(), classifier.classify(bitmaps, topK = Int.MAX_VALUE))
+                    // Ana tanımlama bitki patojenlerini, bitki modu da mantarları göstermez (olasılıklar yeniden dağıtılmaz:
+                    // fotoğraf patojen değilse düşük güven olarak görünür)
                     val ranked = withSeason(merged).filterNot { it.label in hidden }
+                        .filter { com.burakbaybas.mantartanima.data.Pathogens.isPathogen(it.label) == plant }
                     genusHint = genusOf(ranked)
                     if (getApplication<Application>().packageName.endsWith(".deneme")) {
                         val tot = ranked.sumOf { it.confidence.toDouble() }.takeIf { it > 0 } ?: 1.0
@@ -298,14 +353,17 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     }
                     val candidates = ranked.take(8)
                     val predictions = candidates.take(3)
-                    val mushroomPhotos = detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
+                    val mushroomPhotos = if (plant) null else detector?.let { d -> bitmaps.count { d.looksLikeMushroom(it) } }
                     // Genel algılayıcı kâse, kulak ve jöle mantarlarını tanımayabilir. Tür modeli yeterince
                     // eminse sonucu yine gösteririz; ikisi de emin değilse "mantar algılanamadı" deriz.
                     // Hiçbir fotoğrafta mantar görülmediyse tür modeline güvenilmez: aynı sahnenin üç fotoğrafı
                     // (ör. bacak, halı) birleşince tür modeli %70'in üstüne çıkabiliyor. Kullanıcı
                     // "yine de göster" ile tahmini açabilir.
                     val classifierSure = (predictions.firstOrNull()?.confidence ?: 0f) >= CLASSIFIER_OVERRIDE
-                    if (mushroomPhotos != null && (mushroomPhotos == 0 || (mushroomPhotos < MIN_MUSHROOM_PHOTOS && !classifierSure))) {
+                    if (plant) {
+                        if (!classifier.isDemo && predictions.isNotEmpty()) saveToHistory(predictions, uris, bitmaps)
+                        UiState.Result(predictions, classifier.isDemo)
+                    } else if (mushroomPhotos != null && (mushroomPhotos == 0 || (mushroomPhotos < MIN_MUSHROOM_PHOTOS && !classifierSure))) {
                         UiState.NoMushroom(mushroomPhotos, bitmaps.size, predictions)
                     } else if (classifier.photosDisagree) {
                         UiState.Mismatch(classifier.lastPhotoGuesses)

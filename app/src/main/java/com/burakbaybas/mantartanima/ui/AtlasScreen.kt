@@ -25,6 +25,9 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Search
+import androidx.compose.material.icons.outlined.Spa
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
@@ -62,13 +65,14 @@ private fun norm(s: String) = Normalizer.normalize(s.lowercase()
 
 /** Atlas: uygulamanın tanıdığı tüm türlerin listesi; arama, yenilebilirlik filtresi, tür sayfası. */
 @Composable
-fun AtlasScreen() {
+fun AtlasScreen(pathogens: Boolean = false, onBack: (() -> Unit)? = null) {
     val context = LocalContext.current
     // Yalnızca yüklü modelin tanıdığı türler: örnek fotoğrafı hazır olsa da modelde olmayan türler listelenmez
     val all = remember {
         val labels = runCatching { context.assets.open("labels.txt").bufferedReader().useLines { l -> l.map { it.trim() }.filter { it.isNotEmpty() }.toSet() } }.getOrDefault(emptySet())
         val aliases = com.burakbaybas.mantartanima.data.Merged.aliases(context)
-        SpeciesCatalog.all.filter { (labels.isEmpty() || it.id in labels) && it.id !in aliases && ExampleCatalog.forSpecies(context, it.id).isNotEmpty() }
+        SpeciesCatalog.all.filter { (labels.isEmpty() || it.id in labels) && it.id !in aliases && ExampleCatalog.forSpecies(context, it.id).isNotEmpty() &&
+            com.burakbaybas.mantartanima.data.Pathogens.isPathogen(it.id) == pathogens }
     }
     var query by remember { mutableStateOf("") }
     var filter by remember { mutableStateOf<Edibility?>(null) }
@@ -84,8 +88,11 @@ fun AtlasScreen() {
     }
 
     Column(Modifier.fillMaxSize().background(Color(0xFFF7FAF5)).statusBarsPadding()) {
-        Text(t("Atlas"), fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = AGreen,
-            modifier = Modifier.padding(start = 16.dp, top = 12.dp))
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = if (onBack != null) 4.dp else 16.dp, top = 12.dp)) {
+            if (onBack != null) IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, t("Geri"), tint = AGreen) }
+            Text(if (pathogens) t("Bitki Patojeni Mantarlar") else t("Atlas"), fontWeight = FontWeight.ExtraBold,
+                fontSize = if (pathogens) 21.sp else 24.sp, color = AGreen)
+        }
         Text(t("{0} türü inceleyin; dokununca fotoğrafları ve bilgileri açılır.", all.size), fontSize = 13.sp,
             color = Color(0xFF5F6660), modifier = Modifier.padding(horizontal = 16.dp))
         OutlinedTextField(
@@ -98,7 +105,7 @@ fun AtlasScreen() {
                 focusedContainerColor = Color.White),
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
         )
-        Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
+        if (!pathogens) Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             val opts = listOf(null) + listOf(Edibility.EDIBLE, Edibility.EDIBLE_WITH_CAUTION, Edibility.INEDIBLE, Edibility.POISONOUS, Edibility.DEADLY)
             opts.forEach { e ->
@@ -116,6 +123,10 @@ fun AtlasScreen() {
             }
         }
         Text(t("{0} tür", shown.size), fontSize = 12.sp, color = Color(0xFF6B716C), modifier = Modifier.padding(start = 16.dp, top = 6.dp))
+        if (all.isEmpty() && pathogens) Text(
+            t("Bu bölümün türleri ve örnek fotoğrafları, tanıma modeli hazır olduğunda burada görünecek."),
+            fontSize = 14.sp, color = Color(0xFF5F6660), modifier = Modifier.padding(16.dp),
+        )
         LazyColumn(Modifier.fillMaxSize()) {
             items(shown, key = { it.id }) { s -> SpeciesRow(s) { open = s } }
         }
@@ -157,6 +168,10 @@ private fun SpeciesRow(s: Species, onClick: () -> Unit) {
         }
         Spacer(Modifier.width(8.dp))
         val st = s.edibility.style
+        if (com.burakbaybas.mantartanima.data.Pathogens.isPathogen(s.id) && s.edibility != Edibility.POISONOUS && s.edibility != Edibility.DEADLY) {
+            PathogenBadge()
+            return@Row
+        }
         Row(
             Modifier.clip(RoundedCornerShape(50)).background(st.background).border(1.dp, st.border, RoundedCornerShape(50))
                 .padding(horizontal = 8.dp, vertical = 3.dp),
@@ -168,4 +183,18 @@ private fun SpeciesRow(s: Species, onClick: () -> Unit) {
         }
     }
     Spacer(Modifier.height(0.dp))
+}
+
+/** Bitki patojeni türlerde yenebilirlik yerine gösterilen etiket. */
+@Composable
+fun PathogenBadge() {
+    Row(
+        Modifier.clip(RoundedCornerShape(50)).background(Color(0xFFFFF3E0)).border(1.dp, Color(0xFFE8C48A), RoundedCornerShape(50))
+            .padding(horizontal = 8.dp, vertical = 3.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(Icons.Outlined.Spa, null, tint = Color(0xFF9A5B00), modifier = Modifier.size(14.dp))
+        Spacer(Modifier.width(4.dp))
+        Text(t("Bitki patojeni"), color = Color(0xFF9A5B00), fontSize = 11.sp, fontWeight = FontWeight.Bold)
+    }
 }

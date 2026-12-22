@@ -128,15 +128,16 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
     val state by vm.state.collectAsState()
     val photos by vm.photos.collectAsState()
     val history by vm.history.collectAsState()
+    val plantMode by vm.plantMode.collectAsState()
     // Alt menü: 0 Keşfet, 1 Geçmiş, 2 Atlas, 3 Kendini Sına
     var tab by rememberSaveable { mutableIntStateOf(0) }
     LaunchedEffect(state) {
         if (state is UiState.History) tab = 1 else if (tab == 1 && state is UiState.Home) tab = 0
     }
-    val showBar = tab >= 2 || state is UiState.Home || state is UiState.History
+    val showBar = tab >= 2 || state is UiState.Home || state is UiState.History || state is UiState.Extras || state is UiState.PlantAtlas
 
     BackHandler(enabled = tab >= 2) { tab = 0 }
-    BackHandler(enabled = tab < 2 && state !is UiState.Home) { vm.back() }
+    BackHandler(enabled = tab < 2 && (state !is UiState.Home || plantMode)) { vm.back() }
 
     Scaffold(
         containerColor = Color(0xFFF7FAF5),
@@ -156,7 +157,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
                             onClick = {
                                 tab = i
                                 when (i) {
-                                    0 -> if (state !is UiState.Home) vm.backToHome()
+                                    0 -> vm.goMainHome()
                                     1 -> vm.openHistory()
                                 }
                             },
@@ -176,7 +177,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
             when (tab) {
                 2 -> AtlasScreen()
                 3 -> QuizScreen(onBack = { tab = 0 })
-                else -> MainContent(vm, state, photos, history, onOpenTutorial)
+                else -> MainContent(vm, state, photos, history, onOpenTutorial, plantMode)
             }
         }
     }
@@ -189,9 +190,21 @@ private fun MainContent(
     photos: Map<PhotoAngle, Uri>,
     history: List<HistoryEntry>,
     onOpenTutorial: () -> Unit,
+    plantMode: Boolean,
 ) {
     when (val s = state) {
+        UiState.Extras -> com.burakbaybas.mantartanima.ui.ExtrasScreen(
+            onBack = vm::back,
+            onPlant = vm::openPlantMode,
+            onPlantAtlas = vm::openPlantAtlas,
+            onMap = vm::openHistoryMap,
+        )
+        UiState.PlantAtlas -> AtlasScreen(pathogens = true, onBack = vm::back)
         UiState.Home -> HomeScreen(
+            plantMode = plantMode,
+            plantReady = com.burakbaybas.mantartanima.data.Pathogens.modelReady,
+            onOpenExtras = vm::openExtras,
+            onExitPlant = vm::back,
             onOpenTutorial = onOpenTutorial,
             photos = photos,
             photoIssues = vm.photoIssues.collectAsState().value,
@@ -241,6 +254,7 @@ private fun MainContent(
         )
         is UiState.Error -> ErrorScreen(message = s.message, onBack = vm::backToHome)
         UiState.History -> HistoryScreen(
+            initialMap = androidx.compose.runtime.remember { vm.historyStartsWithMap.also { vm.historyStartsWithMap = false } },
             entries = history,
             onBack = vm::backToHome,
             onOpen = vm::openHistoryEntry,

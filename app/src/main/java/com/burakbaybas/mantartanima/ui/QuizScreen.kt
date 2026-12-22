@@ -152,7 +152,7 @@ private object QuizPrefs {
  *  Zor: tüm türler; yanlış seçenekler mümkünse aynı cins/aileden (benzer türleri ayırt etmeyi öğretir). */
 private fun makeRound(context: Context, level: Int): List<Question> {
     val hard = level == 2
-    val pool = SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).size >= 3 }
+    val pool = SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).size >= 3 && !com.burakbaybas.mantartanima.data.Pathogens.isPathogen(it.id) }
     if (pool.size < 4) return emptyList()
     val family = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.family.orEmpty() }
     val order = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.order.orEmpty() }

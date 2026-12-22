@@ -42,6 +42,8 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.GridView
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
@@ -103,19 +105,39 @@ private val FreshGreen = Color(0xFF4E9A2F)
 private val Glass = Color(0xE6FBF8F2)       // buzlu cam kart rengi
 private val PillGlass = Color(0xD9E6EFDC)
 
-private fun PhotoAngle.exampleRes() = when (this) {
+private fun PhotoAngle.exampleRes(plant: Boolean) = if (plant) when (this) {
+    PhotoAngle.TOP -> R.drawable.ill_plant_top
+    PhotoAngle.SIDE -> R.drawable.ill_plant_side
+    PhotoAngle.BOTTOM -> R.drawable.ill_plant_bottom
+} else when (this) {
     PhotoAngle.TOP -> R.drawable.ill_top
     PhotoAngle.SIDE -> R.drawable.ill_side
     PhotoAngle.BOTTOM -> R.drawable.ill_bottom
 }
 
-private fun PhotoAngle.cardTitle() = when (this) {
+private fun PhotoAngle.cardTitle(plant: Boolean) = if (plant) when (this) {
+    PhotoAngle.TOP -> t("Bitki")
+    PhotoAngle.SIDE -> t("Yakın çekim")
+    PhotoAngle.BOTTOM -> t("Alt yüz")
+} else when (this) {
     PhotoAngle.TOP -> t("Üstten")
     PhotoAngle.SIDE -> t("Yandan")
     PhotoAngle.BOTTOM -> t("Alttan")
 }
 
-private fun PhotoAngle.tips() = when (this) {
+private fun PhotoAngle.tips(plant: Boolean) = if (plant) when (this) {
+    PhotoAngle.TOP -> listOf(
+        t("Hastalıklı bitkinin tamamını ya da etkilenen dalı çekin; yaprak biçimi konukçuyu tanımaya yardım eder."),
+        t("Gün ışığında, flaşsız çekin."),
+    )
+    PhotoAngle.SIDE -> listOf(
+        t("Lekeye, püstüle ya da unlu örtüye yaklaşın; kadrajı belirti doldursun."),
+        t("Netlik belirtinin üzerinde olsun."),
+    )
+    PhotoAngle.BOTTOM -> listOf(
+        t("Yaprağı çevirip alt yüzü çekin: pasların çoğu alt yüzde görünür."),
+    )
+} else when (this) {
     PhotoAngle.TOP -> listOf(
         t("Şapkayı tam üstten, kadrajı dolduracak kadar yakından çekin."),
         t("Gün ışığında, flaşsız ve gölgesiz çekin."),
@@ -130,7 +152,11 @@ private fun PhotoAngle.tips() = when (this) {
     )
 }
 
-private fun PhotoAngle.cardHint() = when (this) {
+private fun PhotoAngle.cardHint(plant: Boolean) = if (plant) when (this) {
+    PhotoAngle.TOP -> t("Genel görünüm")
+    PhotoAngle.SIDE -> t("Leke / püstül")
+    PhotoAngle.BOTTOM -> t("İsteğe bağlı")
+} else when (this) {
     PhotoAngle.TOP -> t("Şapka üstü")
     PhotoAngle.SIDE -> t("Şapka ve sap")
     PhotoAngle.BOTTOM -> t("Lameller / gözenekler")
@@ -149,6 +175,10 @@ fun HomeScreen(
     onOpenHistory: () -> Unit = {},
     onOpenTutorial: () -> Unit = {},
     onOpenQuiz: () -> Unit = {},
+    plantMode: Boolean = false,
+    plantReady: Boolean = true,
+    onOpenExtras: () -> Unit = {},
+    onExitPlant: () -> Unit = {},
 ) {
     val context = LocalContext.current
     // Konum izni ilk tanımada bir kez sorulur; verilmese de tanıma yapılır.
@@ -200,7 +230,10 @@ fun HomeScreen(
         if (success && angle != null && uri != null) onPhotoSelected(angle, uri)
     }
 
-    val allReady = PhotoAngle.entries.all { it in photos }
+    // Bitki modunda alt yüz isteğe bağlı: Bitki ve Yakın çekim yeterli
+    val required = if (plantMode) listOf(PhotoAngle.TOP, PhotoAngle.SIDE) else PhotoAngle.entries
+    val readyCount = required.count { it in photos }
+    val allReady = readyCount == required.size && (!plantMode || plantReady)
 
     Box(Modifier.fillMaxSize()) {
         // Orman arka planı + okunabilirlik için açık renk perde
@@ -231,8 +264,18 @@ fun HomeScreen(
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Box(Modifier.fillMaxWidth()) {
+            if (plantMode) {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(onClick = onExitPlant) { Icon(Icons.AutoMirrored.Filled.ArrowBack, t("Geri"), tint = DeepGreen) }
+                    Text(t("Bitki Patojeni Mantarlar"), fontSize = 21.sp, fontWeight = FontWeight.ExtraBold, color = DeepGreen,
+                        maxLines = 1, softWrap = false, modifier = Modifier.weight(1f))
+                }
+            } else Box(Modifier.fillMaxWidth()) {
                 Row(Modifier.align(Alignment.TopEnd), verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        Modifier.size(46.dp).clip(CircleShape).clickable(onClickLabel = t("Ekstralar"), onClick = onOpenExtras),
+                        contentAlignment = Alignment.Center,
+                    ) { Icon(Icons.Outlined.GridView, t("Ekstralar"), tint = DeepGreen, modifier = Modifier.size(28.dp)) }
                     SettingsButton(DeepGreen)
                 }
                 Header()
@@ -241,7 +284,7 @@ fun HomeScreen(
             Surface(
                 shape = RoundedCornerShape(18.dp), color = Glass,
                 border = BorderStroke(1.dp, Color.White.copy(alpha = 0.8f)),
-                onClick = { showTips = true },
+                onClick = { if (!plantMode) showTips = true },
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
@@ -251,7 +294,7 @@ fun HomeScreen(
                         // Tek satır: sığmazsa yazı küçülür (uzun dillerde kesilmez)
                         var tipFont by remember(com.burakbaybas.mantartanima.data.I18n.lang) { mutableStateOf(13.sp) }
                         Text(
-                            t("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın"),
+                            if (plantMode) t("Lekeli bitkiyi ve hastalık belirtisini fotoğraflayın") else t("Doğru teşhis için mantarı 3 farklı açıdan fotoğraflayın"),
                             fontSize = tipFont, color = Color(0xFF33373D), maxLines = 1, softWrap = false,
                             modifier = Modifier.weight(1f),
                             onTextLayout = { r -> if (r.hasVisualOverflow && tipFont.value > 8f) tipFont = (tipFont.value - 0.5f).sp },
@@ -265,6 +308,7 @@ fun HomeScreen(
                 PhotoAngle.entries.forEach { angle ->
                     AngleCard(
                         angle = angle,
+                        plant = plantMode,
                         uri = photos[angle],
                         onPick = { sheetFor = angle },
                         onRemove = { onPhotoRemoved(angle) },
@@ -288,9 +332,17 @@ fun HomeScreen(
 
             AnalyzeButton(
                 enabled = allReady,
-                label = if (allReady) t("Tanımla") else t("Tanımla ({0}/3)", photos.size),
+                label = if (allReady) t("Tanımla") else if (plantMode) t("Tanımla ({0}/2)", readyCount) else t("Tanımla ({0}/3)", photos.size),
                 onClick = analyzeWithLocation,
             )
+            if (plantMode && !plantReady) {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    t("Bu bölümün tanıma modeli hazırlanıyor; güncellemeyle birlikte kullanılabilecek."),
+                    fontSize = 13.sp, color = Color(0xFF8A5A00), textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().background(Color(0xFFFFF4E0), RoundedCornerShape(10.dp)).padding(10.dp),
+                )
+            }
             if (isDemo) {
                 Spacer(Modifier.height(8.dp))
                 Text(
@@ -320,13 +372,13 @@ fun HomeScreen(
     sheetFor?.let { angle ->
         ModalBottomSheet(onDismissRequest = { sheetFor = null }) {
             Text(
-                t("{0} görünüm fotoğrafı", angle.cardTitle()),
+                if (plantMode) angle.cardTitle(true) else t("{0} görünüm fotoğrafı", angle.cardTitle(false)),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold,
                 modifier = Modifier.padding(horizontal = 24.dp, vertical = 4.dp),
             )
             Text(
-                angle.hint,
+                if (plantMode) angle.cardHint(true) else angle.hint,
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 24.dp),
             )
@@ -335,7 +387,7 @@ fun HomeScreen(
                 Modifier.padding(horizontal = 24.dp, vertical = 6.dp).fillMaxWidth()
                     .background(Color(0xFFF1F7EC), RoundedCornerShape(10.dp)).padding(10.dp),
             ) {
-                angle.tips().forEach { tip ->
+                angle.tips(plantMode).forEach { tip ->
                     Row(Modifier.padding(vertical = 2.dp)) {
                         Text("•", style = MaterialTheme.typography.bodySmall, color = DeepGreen, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.width(6.dp))
@@ -432,6 +484,7 @@ private fun Header() {
 @Composable
 private fun AngleCard(
     angle: PhotoAngle,
+    plant: Boolean,
     uri: Uri?,
     onPick: () -> Unit,
     onRemove: () -> Unit,
@@ -484,7 +537,7 @@ private fun AngleCard(
                 }
             } else {
                 Image(
-                    painter = painterResource(angle.exampleRes()),
+                    painter = painterResource(angle.exampleRes(plant)),
                     contentDescription = t("{0} çizimi", angle.title),
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize(),
@@ -493,13 +546,13 @@ private fun AngleCard(
         }
         Spacer(Modifier.height(8.dp))
         Text(
-            angle.cardTitle(),
+            angle.cardTitle(plant),
             style = MaterialTheme.typography.titleSmall,
             fontWeight = FontWeight.Bold,
             color = DeepGreen,
         )
         Text(
-            angle.cardHint(),
+            angle.cardHint(plant),
             style = MaterialTheme.typography.labelSmall,
             color = DeepGreen.copy(alpha = 0.75f),
             textAlign = TextAlign.Center,

@@ -97,6 +97,7 @@ fun HistoryScreen(
     onOpen: (HistoryEntry) -> Unit,
     onDelete: (HistoryEntry) -> Unit,
     onDeleteMany: (List<HistoryEntry>) -> Unit = {},
+    initialMap: Boolean = false,
 ) {
     var toDelete by remember { mutableStateOf<HistoryEntry?>(null) }
     var confirmAll by remember { mutableStateOf(false) }
@@ -106,7 +107,7 @@ fun HistoryScreen(
     var selected by remember { mutableStateOf(setOf<Long>()) }
     var exportAsk by remember { mutableStateOf(false) }
     var exporting by remember { mutableStateOf(false) }
-    var showMap by remember { mutableStateOf(false) }
+    var showMap by remember { mutableStateOf(initialMap) }
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     fun toggle(id: Long) { selected = if (id in selected) selected - id else selected + id }

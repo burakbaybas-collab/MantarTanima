@@ -13,6 +13,7 @@ import android.content.Intent
 import android.net.Uri
 import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.outlined.Checklist
+import androidx.compose.material.icons.outlined.Spa
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.SpanStyle
@@ -397,8 +398,13 @@ private fun PredictionCard(prediction: Prediction, rank: Int, unknown: Boolean =
                 }
                 add(t("Cins") to species.latinName.substringBefore(' '))
                 add(t("Sezon") to species.season)
-                add(t("Habitat") to species.habitat)
-                add(t("Spor izi") to species.sporePrint)
+                if (com.burakbaybas.mantartanima.data.Pathogens.isPathogen(species.id)) {
+                    // Bitki patojeni: "Konukçu: …" satırı; spor izi yok
+                    add(t("Konukçu") to species.habitat.substringAfter(": "))
+                } else {
+                    add(t("Habitat") to species.habitat)
+                    add(t("Spor izi") to species.sporePrint)
+                }
                 species.details?.let { d ->
                     add(t("Koku") to d.smell)
                     add(t("Tat") to d.taste)
@@ -610,6 +616,7 @@ private data class Verdict(
     val otherNames: String? = null,
     val oldName: String? = null,
     val currentName: String? = null,
+    val plant: Boolean = false,
 )
 
 /**
@@ -640,6 +647,20 @@ private fun verdictOf(shown: List<Prediction>): Verdict {
             com.burakbaybas.mantartanima.data.Synonyms.currentOf(sp?.id))
     }
     return when {
+        com.burakbaybas.mantartanima.data.Pathogens.isPathogen(top.label) && e != Edibility.DEADLY && e != Edibility.POISONOUS -> when {
+            veryLow -> V(
+                t("TANINAMADI"),
+                t("Fotoğraftaki belirti tanıdığımız bitki patojenleri arasında olmayabilir. Belirtiye yaklaşarak, iyi ışıkta yeniden çekin."),
+                null, grey.first, grey.second, grey.third).copy(plant = true)
+            low -> V(
+                t("EMİN DEĞİL"),
+                t("Model bu fotoğraflardan emin değil. Aşağıdaki sonuçları yalnızca fikir için kullanın; kesin teşhis için bir bitki koruma uzmanına danışın."),
+                null, grey.first, grey.second, grey.third).copy(plant = true)
+            else -> V(
+                t("BİTKİ HASTALIĞI ETKENİ"),
+                t("Bu mantar bitkide hastalık yapar; yenmez. Konukçu bitki ve korunma önerileri aşağıda."),
+                null, Color(0xFF9A5B00), Color(0xFFFFF3E0), Color(0xFFE8C48A)).copy(plant = true)
+        }
         e == Edibility.DEADLY -> V(
             t("ÖLÜMCÜL ZEHİRLİ – kesinlikle yemeyin"),
             if (low) t("Model tam emin değil, ancak bu mantarı kesinlikle tüketmeyin.")
@@ -697,7 +718,8 @@ private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null, showSu
             }
             Spacer(Modifier.height(8.dp))
             Text(
-                t("Fotoğraftaki mantar veri tabanında olmayabilir ya da bu bir mantar olmayabilir. Mantarı yakından, iyi ışıkta ve kadrajı dolduracak şekilde yeniden çekin. Tanınmayan mantarı yemeyin."),
+                if (v.plant) t("Fotoğraftaki belirti tanıdığımız bitki patojenleri arasında olmayabilir. Belirtiye yaklaşarak, iyi ışıkta yeniden çekin.")
+                else t("Fotoğraftaki mantar veri tabanında olmayabilir ya da bu bir mantar olmayabilir. Mantarı yakından, iyi ışıkta ve kadrajı dolduracak şekilde yeniden çekin. Tanınmayan mantarı yemeyin."),
                 fontSize = 14.sp, lineHeight = 19.sp, color = Color(0xFF4B5563),
             )
             GenusNote(genus)
@@ -745,7 +767,7 @@ private fun VerdictHeader(v: Verdict, genus: Pair<String, Float>? = null, showSu
         Row(verticalAlignment = Alignment.CenterVertically) {
             val ic = v.icon
             if (ic != null) EdibilityIcon(ic, 26.dp, tint = v.color, blink = true)
-            else Icon(Icons.Outlined.Info, null, tint = v.color, modifier = Modifier.size(26.dp))
+            else Icon(if (v.plant) Icons.Outlined.Spa else Icons.Outlined.Info, null, tint = v.color, modifier = Modifier.size(26.dp))
             Spacer(Modifier.width(8.dp))
             Text(v.title, color = v.color, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, lineHeight = 22.sp)
         }
