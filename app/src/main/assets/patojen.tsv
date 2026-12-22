@@ -1,0 +1,104 @@
+id	grup	konukcu	ara_konukcu
+aecidium_clematidis	pas	Clematis	
+aecidium_euphorbiae	pas	Euphorbia	
+aecidium_ficariae	pas	Ficaria verna	
+coleosporium_campanulae	pas	Campanula	Pinus
+coleosporium_tussilaginis	pas	Tussilago farfara	Pinus
+cumminsiella_mirabilissima	pas	Mahonia	
+gymnosporangium_clavariiforme	pas	Juniperus communis	Crataegus
+gymnosporangium_cornutum	pas	Juniperus communis	Sorbus aucuparia
+gymnosporangium_sabinae	pas	Juniperus sabina	Pyrus
+kuehneola_uredinis	pas	Rubus fruticosus	
+melampsora_androsaemi	pas	Hypericum	
+melampsora_euonymi_caprearum	pas	Salix caprea	Euonymus europaeus
+melampsora_euphorbiae	pas	Euphorbia	
+melampsora_pulcherrima	pas	Mercurialis annua	Populus alba
+melampsora_rostrupii	pas	Mercurialis perennis	Populus tremula
+milesia_scolopendrii	pas	Asplenium scolopendrium	Abies
+ochropsora_anemones	pas	Anemone nemorosa	Sorbus
+phragmidium_potentillae	pas	Potentilla	
+phragmidium_rubi_idaei	pas	Rubus idaeus	
+phragmidium_sanguisorbae	pas	Sanguisorba minor	
+phragmidium_violaceum	pas	Rubus fruticosus	
+puccinia_aegopodii	pas	Aegopodium podagraria	
+puccinia_arenariae	pas	Caryophyllaceae	
+puccinia_asarina	pas	Asarum europaeum	
+puccinia_circaeae	pas	Circaea	
+puccinia_convolvuli	pas	Calystegia sepium	
+puccinia_coronata	pas	Poaceae (Avena, Lolium)	Rhamnus, Frangula
+puccinia_glechomatis	pas	Glechoma hederacea	
+puccinia_komarovii	pas	Impatiens parviflora	
+puccinia_lagenophorae	pas	Senecio vulgaris	
+puccinia_lapsanae	pas	Lapsana communis	
+puccinia_malvacearum	pas	Malvaceae (Alcea, Malva)	
+puccinia_oxalidis	pas	Oxalis	Berberis, Mahonia
+puccinia_phragmitis	pas	Phragmites australis	Rumex, Rheum
+puccinia_poarum	pas	Tussilago farfara	Poa
+puccinia_sessilis	pas	Arum, Allium ursinum	Phalaris arundinacea
+puccinia_sii_falcariae	pas	Falcaria vulgaris	
+puccinia_smyrnii	pas	Smyrnium	
+puccinia_suaveolens	pas	Cirsium arvense	
+puccinia_taraxaci	pas	Taraxacum	
+puccinia_urticata	pas	Urtica dioica	Carex
+puccinia_violae	pas	Viola	
+thekopsora_areolata	pas	Prunus padus	Picea
+trachyspora_alchemillae	pas	Alchemilla	
+tranzschelia_anemones	pas	Anemone nemorosa	
+triphragmium_ulmariae	pas	Filipendula ulmaria	
+uromyces_ficariae	pas	Ficaria verna	
+uromyces_hyacinthi	pas	Hyacinthoides non-scripta	
+blumeria_graminicola	kul	Poaceae (Poa)	
+erysiphe_alliariicola	kul	Alliaria petiolata	
+erysiphe_aquilegiae	kul	Aquilegia, Ranunculaceae	
+erysiphe_berberidis	kul	Berberis	
+erysiphe_capreae	kul	Salix	
+erysiphe_circaeae	kul	Circaea	
+erysiphe_convolvuli	kul	Convolvulus, Calystegia	
+erysiphe_corylacearum	kul	Corylus avellana	
+erysiphe_euonymi	kul	Euonymus europaeus	
+erysiphe_euonymicola	kul	Euonymus japonicus	
+erysiphe_heraclei	kul	Apiaceae (Heracleum, Daucus)	
+erysiphe_macleayae	kul	Chelidonium majus, Macleaya	
+erysiphe_necator	kul	Vitis vinifera	
+erysiphe_platani	kul	Platanus	
+erysiphe_polygoni	kul	Polygonum aviculare	
+erysiphe_radulescui	kul	Brassicaceae, Papaver	
+erysiphe_rumicicola	kul	Rumex	
+erysiphe_sambucina	kul	Sambucus	
+erysiphe_trifoliorum	kul	Trifolium, Fabaceae	
+erysiphe_urticae	kul	Urtica	
+golovinomyces_asperifolii	kul	Myosotis, Echium	
+golovinomyces_asperifoliorum	kul	Symphytum, Pulmonaria	
+golovinomyces_asterum	kul	Aster, Symphyotrichum	
+golovinomyces_bolayi	kul	Lactuca, Cichorium	
+golovinomyces_depressus	kul	Arctium	
+golovinomyces_sonchicola	kul	Sonchus	
+golovinomyces_sordidus	kul	Plantago	
+neoerysiphe_galeopsidis	kul	Galeopsis, Lamium, Stachys	
+phyllactinia_fraxini	kul	Fraxinus	
+phyllactinia_guttata	kul	Corylus, Carpinus, Betula	
+podosphaera_aphanis	kul	Fragaria	
+podosphaera_clandestina	kul	Crataegus, Prunus	
+podosphaera_epilobii	kul	Epilobium	
+podosphaera_erigerontis_canadensis	kul	Erigeron canadensis, Asteraceae	
+podosphaera_filipendulae	kul	Filipendula ulmaria	
+podosphaera_macularis	kul	Humulus lupulus	
+podosphaera_pannosa	kul	Rosa	
+podosphaera_taraxacorum	kul	Taraxacum	
+sawadaea_bicornis	kul	Acer campestre, A. pseudoplatanus	
+sawadaea_tulasnei	kul	Acer platanoides	
+urocystis_anemones	rast	Anemone, Ranunculaceae	
+ustilago_cynodontis	rast	Cynodon dactylon	
+taphrina_alni	taph	Alnus incana, A. glutinosa	
+taphrina_betulina	taph	Betula	
+taphrina_deformans	taph	Prunus persica	
+taphrina_padi	taph	Prunus padus	
+taphrina_pruni	taph	Prunus domestica, P. spinosa	
+rhytisma_acerinum	katran	Acer	
+rhytisma_salicinum	katran	Salix	
+lophodermium_pinastri	igne	Pinus	
+epichloe_typhina	epi	Poaceae (Dactylis, Phleum)	
+exobasidium_rhododendri	exo	Rhododendron ferrugineum, R. hirsutum	
+exobasidium_vaccinii	exo	Vaccinium vitis-idaea	
+claviceps_purpurea	ergot	Secale, Poaceae	
+mycosarcoma_maydis	rast	Zea mays	
