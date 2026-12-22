@@ -1,0 +1,1032 @@
+[
+{
+"tur": "Aecidium clematidis",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia clematidis",
+"w": 468,
+"eu": 443,
+"tr": 1
+},
+{
+"tur": "Aecidium euphorbiae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "",
+"w": 388,
+"eu": 380,
+"tr": 0
+},
+{
+"tur": "Aecidium ficariae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "",
+"w": 456,
+"eu": 455,
+"tr": 0
+},
+{
+"tur": "Blumeria graminicola",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Blumeria graminicola",
+"w": 292,
+"eu": 174,
+"tr": 2
+},
+{
+"tur": "Claviceps purpurea",
+"ingilizce_ad": "Rye Ergot",
+"takim": "Hypocreales",
+"familya": "Clavicipitaceae",
+"gbif_kabul": "Claviceps purpurea",
+"w": 1682,
+"eu": 1213,
+"tr": 0
+},
+{
+"tur": "Coleosporium campanulae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Coleosporiaceae",
+"gbif_kabul": "Coleosporium campanulae",
+"w": 584,
+"eu": 529,
+"tr": 1
+},
+{
+"tur": "Coleosporium tussilaginis",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Coleosporiaceae",
+"gbif_kabul": "Coleosporium tussilaginis",
+"w": 1186,
+"eu": 854,
+"tr": 0
+},
+{
+"tur": "Cumminsiella mirabilissima",
+"ingilizce_ad": "mahonia rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Cumminsiella mirabilissima",
+"w": 933,
+"eu": 858,
+"tr": 0
+},
+{
+"tur": "Epichloe typhina",
+"ingilizce_ad": "",
+"takim": "Hypocreales",
+"familya": "Clavicipitaceae",
+"gbif_kabul": "Epichloe typhina",
+"w": 549,
+"eu": 421,
+"tr": 0
+},
+{
+"tur": "Erysiphe alliariicola",
+"ingilizce_ad": "",
+"takim": "",
+"familya": "",
+"gbif_kabul": "",
+"w": 1035,
+"eu": 560,
+"tr": 0
+},
+{
+"tur": "Erysiphe aquilegiae",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe aquilegiae",
+"w": 1794,
+"eu": 932,
+"tr": 0
+},
+{
+"tur": "Erysiphe berberidis",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe berberidis",
+"w": 1622,
+"eu": 1250,
+"tr": 2
+},
+{
+"tur": "Erysiphe capreae",
+"ingilizce_ad": "sallow mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe capreae",
+"w": 1110,
+"eu": 806,
+"tr": 0
+},
+{
+"tur": "Erysiphe circaeae",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe circaeae",
+"w": 309,
+"eu": 309,
+"tr": 0
+},
+{
+"tur": "Erysiphe convolvuli",
+"ingilizce_ad": "Bindweed Powdery Mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe convolvuli",
+"w": 1920,
+"eu": 1209,
+"tr": 9
+},
+{
+"tur": "Erysiphe corylacearum",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe corylacearum",
+"w": 428,
+"eu": 420,
+"tr": 3
+},
+{
+"tur": "Erysiphe euonymi",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe euonymi",
+"w": 350,
+"eu": 311,
+"tr": 0
+},
+{
+"tur": "Erysiphe euonymicola",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe euonymicola",
+"w": 2384,
+"eu": 928,
+"tr": 24
+},
+{
+"tur": "Erysiphe heraclei",
+"ingilizce_ad": "Umbellifer Powdery Mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe heraclei",
+"w": 1957,
+"eu": 1716,
+"tr": 3
+},
+{
+"tur": "Erysiphe macleayae",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe macleayae",
+"w": 666,
+"eu": 595,
+"tr": 0
+},
+{
+"tur": "Erysiphe necator",
+"ingilizce_ad": "Grape Powdery Mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe necator",
+"w": 464,
+"eu": 185,
+"tr": 3
+},
+{
+"tur": "Erysiphe platani",
+"ingilizce_ad": "plane-tree powdery mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe platani",
+"w": 1898,
+"eu": 764,
+"tr": 25
+},
+{
+"tur": "Erysiphe polygoni",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe polygoni",
+"w": 1733,
+"eu": 1165,
+"tr": 8
+},
+{
+"tur": "Erysiphe radulescui",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe cruciferarum",
+"w": 682,
+"eu": 280,
+"tr": 3
+},
+{
+"tur": "Erysiphe rumicicola",
+"ingilizce_ad": "",
+"takim": "",
+"familya": "",
+"gbif_kabul": "",
+"w": 471,
+"eu": 211,
+"tr": 3
+},
+{
+"tur": "Erysiphe sambucina",
+"ingilizce_ad": "",
+"takim": "",
+"familya": "",
+"gbif_kabul": "",
+"w": 430,
+"eu": 423,
+"tr": 0
+},
+{
+"tur": "Erysiphe trifoliorum",
+"ingilizce_ad": "Clover Powdery Mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe trifoliorum",
+"w": 2240,
+"eu": 1183,
+"tr": 3
+},
+{
+"tur": "Erysiphe urticae",
+"ingilizce_ad": "Nettle Powdery Mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Erysiphe urticae",
+"w": 939,
+"eu": 863,
+"tr": 0
+},
+{
+"tur": "Exobasidium rhododendri",
+"ingilizce_ad": "Alpine Rose Apple",
+"takim": "Exobasidiales",
+"familya": "Exobasidiaceae",
+"gbif_kabul": "Exobasidium rhododendri",
+"w": 1463,
+"eu": 1436,
+"tr": 0
+},
+{
+"tur": "Exobasidium vaccinii",
+"ingilizce_ad": "Lingonberry Gall",
+"takim": "Exobasidiales",
+"familya": "Exobasidiaceae",
+"gbif_kabul": "Exobasidium vaccinii",
+"w": 2286,
+"eu": 1946,
+"tr": 0
+},
+{
+"tur": "Golovinomyces asperifolii",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces asperifolii",
+"w": 507,
+"eu": 398,
+"tr": 1
+},
+{
+"tur": "Golovinomyces asperifoliorum",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces asperifoliorum",
+"w": 707,
+"eu": 571,
+"tr": 0
+},
+{
+"tur": "Golovinomyces asterum",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces asterum",
+"w": 1658,
+"eu": 428,
+"tr": 2
+},
+{
+"tur": "Golovinomyces bolayi",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces bolayi",
+"w": 934,
+"eu": 406,
+"tr": 3
+},
+{
+"tur": "Golovinomyces depressus",
+"ingilizce_ad": "burdock mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces depressus",
+"w": 642,
+"eu": 424,
+"tr": 0
+},
+{
+"tur": "Golovinomyces sonchicola",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces sonchicola",
+"w": 1402,
+"eu": 757,
+"tr": 3
+},
+{
+"tur": "Golovinomyces sordidus",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Golovinomyces sordidus",
+"w": 1840,
+"eu": 806,
+"tr": 2
+},
+{
+"tur": "Gymnosporangium clavariiforme",
+"ingilizce_ad": "tongues of fire",
+"takim": "Pucciniales",
+"familya": "Gymnosporangiaceae",
+"gbif_kabul": "Gymnosporangium clavariiforme",
+"w": 1866,
+"eu": 1480,
+"tr": 4
+},
+{
+"tur": "Gymnosporangium cornutum",
+"ingilizce_ad": "rowan crown",
+"takim": "Pucciniales",
+"familya": "Gymnosporangiaceae",
+"gbif_kabul": "Gymnosporangium cornutum",
+"w": 1974,
+"eu": 1887,
+"tr": 0
+},
+{
+"tur": "Gymnosporangium sabinae",
+"ingilizce_ad": "Pear Rust",
+"takim": "Pucciniales",
+"familya": "Gymnosporangiaceae",
+"gbif_kabul": "Gymnosporangium sabinae",
+"w": 4247,
+"eu": 2904,
+"tr": 2
+},
+{
+"tur": "Kuehneola uredinis",
+"ingilizce_ad": "pale bramble rust",
+"takim": "Pucciniales",
+"familya": "Phragmidiaceae",
+"gbif_kabul": "Kuehneola uredinis",
+"w": 1155,
+"eu": 1055,
+"tr": 2
+},
+{
+"tur": "Lophodermium pinastri",
+"ingilizce_ad": "pine needle split",
+"takim": "Rhytismatales",
+"familya": "Rhytismataceae",
+"gbif_kabul": "Lophodermium pinastri",
+"w": 456,
+"eu": 322,
+"tr": 0
+},
+{
+"tur": "Melampsora androsaemi",
+"ingilizce_ad": "",
+"takim": "",
+"familya": "",
+"gbif_kabul": "",
+"w": 369,
+"eu": 340,
+"tr": 0
+},
+{
+"tur": "Melampsora euonymi-caprearum",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Melampsoraceae",
+"gbif_kabul": "Melampsora epitea",
+"w": 301,
+"eu": 300,
+"tr": 0
+},
+{
+"tur": "Melampsora euphorbiae",
+"ingilizce_ad": "Euphorbia Rust",
+"takim": "Pucciniales",
+"familya": "Melampsoraceae",
+"gbif_kabul": "Melampsora euphorbiae",
+"w": 574,
+"eu": 366,
+"tr": 0
+},
+{
+"tur": "Melampsora pulcherrima",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Melampsoraceae",
+"gbif_kabul": "Melampsora pulcherrima",
+"w": 432,
+"eu": 419,
+"tr": 7
+},
+{
+"tur": "Melampsora rostrupii",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Melampsoraceae",
+"gbif_kabul": "Melampsora rostrupii",
+"w": 408,
+"eu": 408,
+"tr": 0
+},
+{
+"tur": "Milesia scolopendrii",
+"ingilizce_ad": "Hart's-tongue Fern Rust",
+"takim": "Pucciniales",
+"familya": "Milesinaceae",
+"gbif_kabul": "Milesina scolopendrii",
+"w": 322,
+"eu": 322,
+"tr": 0
+},
+{
+"tur": "Mycosarcoma maydis",
+"ingilizce_ad": "Corn Smut",
+"takim": "Ustilaginales",
+"familya": "Ustilaginaceae",
+"gbif_kabul": "Mycosarcoma maydis",
+"w": 3194,
+"eu": 1386,
+"tr": 6
+},
+{
+"tur": "Neoerysiphe galeopsidis",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Neoerysiphe galeopsidis",
+"w": 2154,
+"eu": 1126,
+"tr": 6
+},
+{
+"tur": "Ochropsora anemones",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Ochropsoraceae",
+"gbif_kabul": "Ochropsora ariae",
+"w": 362,
+"eu": 360,
+"tr": 0
+},
+{
+"tur": "Phragmidium potentillae",
+"ingilizce_ad": "Cinquefoil Rust",
+"takim": "Pucciniales",
+"familya": "Phragmidiaceae",
+"gbif_kabul": "Phragmidium potentillae",
+"w": 655,
+"eu": 402,
+"tr": 0
+},
+{
+"tur": "Phragmidium rubi-idaei",
+"ingilizce_ad": "Red Raspberry Yellow Rust",
+"takim": "Pucciniales",
+"familya": "Phragmidiaceae",
+"gbif_kabul": "Phragmidium rubi-idaei",
+"w": 497,
+"eu": 459,
+"tr": 0
+},
+{
+"tur": "Phragmidium sanguisorbae",
+"ingilizce_ad": "Salad Burnet Rust",
+"takim": "Pucciniales",
+"familya": "Phragmidiaceae",
+"gbif_kabul": "Phragmidium sanguisorbae",
+"w": 359,
+"eu": 353,
+"tr": 0
+},
+{
+"tur": "Phragmidium violaceum",
+"ingilizce_ad": "Violet Bramble Rust",
+"takim": "Pucciniales",
+"familya": "Phragmidiaceae",
+"gbif_kabul": "Phragmidium violaceum",
+"w": 2711,
+"eu": 2358,
+"tr": 5
+},
+{
+"tur": "Phyllactinia fraxini",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Phyllactinia fraxini",
+"w": 413,
+"eu": 400,
+"tr": 0
+},
+{
+"tur": "Phyllactinia guttata",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Phyllactinia guttata",
+"w": 392,
+"eu": 337,
+"tr": 0
+},
+{
+"tur": "Podosphaera aphanis",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera aphanis",
+"w": 390,
+"eu": 370,
+"tr": 0
+},
+{
+"tur": "Podosphaera clandestina",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera clandestina",
+"w": 422,
+"eu": 399,
+"tr": 3
+},
+{
+"tur": "Podosphaera epilobii",
+"ingilizce_ad": "Willowherb Mildew",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera epilobii",
+"w": 377,
+"eu": 330,
+"tr": 0
+},
+{
+"tur": "Podosphaera erigerontis-canadensis",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera erigerontis-canadensis",
+"w": 304,
+"eu": 145,
+"tr": 2
+},
+{
+"tur": "Podosphaera filipendulae",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera filipendulae",
+"w": 534,
+"eu": 521,
+"tr": 0
+},
+{
+"tur": "Podosphaera macularis",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera macularis",
+"w": 483,
+"eu": 314,
+"tr": 0
+},
+{
+"tur": "Podosphaera pannosa",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Podosphaera pannosa",
+"w": 1590,
+"eu": 634,
+"tr": 3
+},
+{
+"tur": "Podosphaera taraxacorum",
+"ingilizce_ad": "",
+"takim": "",
+"familya": "",
+"gbif_kabul": "",
+"w": 1264,
+"eu": 629,
+"tr": 7
+},
+{
+"tur": "Puccinia aegopodii",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia aegopodii",
+"w": 672,
+"eu": 669,
+"tr": 0
+},
+{
+"tur": "Puccinia arenariae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia arenariae",
+"w": 349,
+"eu": 349,
+"tr": 0
+},
+{
+"tur": "Puccinia asarina",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia asarina",
+"w": 387,
+"eu": 376,
+"tr": 0
+},
+{
+"tur": "Puccinia circaeae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia circaeae",
+"w": 506,
+"eu": 400,
+"tr": 0
+},
+{
+"tur": "Puccinia convolvuli",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia convolvuli",
+"w": 426,
+"eu": 368,
+"tr": 4
+},
+{
+"tur": "Puccinia coronata",
+"ingilizce_ad": "Crown Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia coronata",
+"w": 3067,
+"eu": 1778,
+"tr": 0
+},
+{
+"tur": "Puccinia glechomatis",
+"ingilizce_ad": "ground ivy rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia glechomatis",
+"w": 843,
+"eu": 772,
+"tr": 0
+},
+{
+"tur": "Puccinia komarovii",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia komarovii",
+"w": 340,
+"eu": 340,
+"tr": 0
+},
+{
+"tur": "Puccinia lagenophorae",
+"ingilizce_ad": "Groundsel crown rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia lagenophorae",
+"w": 2499,
+"eu": 1896,
+"tr": 1
+},
+{
+"tur": "Puccinia lapsanae",
+"ingilizce_ad": "Nipplewort Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia lapsanae",
+"w": 626,
+"eu": 516,
+"tr": 0
+},
+{
+"tur": "Puccinia malvacearum",
+"ingilizce_ad": "Hollyhock Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia malvacearum",
+"w": 5542,
+"eu": 3170,
+"tr": 7
+},
+{
+"tur": "Puccinia oxalidis",
+"ingilizce_ad": "Oxalis rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia oxalidis",
+"w": 1173,
+"eu": 252,
+"tr": 5
+},
+{
+"tur": "Puccinia phragmitis",
+"ingilizce_ad": "reed rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia phragmitis",
+"w": 595,
+"eu": 564,
+"tr": 2
+},
+{
+"tur": "Puccinia poarum",
+"ingilizce_ad": "Coltsfoot Gall Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia poarum",
+"w": 399,
+"eu": 365,
+"tr": 0
+},
+{
+"tur": "Puccinia sessilis",
+"ingilizce_ad": "arum rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia sessilis",
+"w": 804,
+"eu": 788,
+"tr": 0
+},
+{
+"tur": "Puccinia sii-falcariae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia sii-falcariae",
+"w": 595,
+"eu": 594,
+"tr": 1
+},
+{
+"tur": "Puccinia smyrnii",
+"ingilizce_ad": "Alexanders Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia smyrnii",
+"w": 946,
+"eu": 931,
+"tr": 24
+},
+{
+"tur": "Puccinia suaveolens",
+"ingilizce_ad": "thistle rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia suaveolens",
+"w": 1508,
+"eu": 1383,
+"tr": 0
+},
+{
+"tur": "Puccinia taraxaci",
+"ingilizce_ad": "dandelion rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia hieracii",
+"w": 467,
+"eu": 358,
+"tr": 0
+},
+{
+"tur": "Puccinia urticata",
+"ingilizce_ad": "Nettle Clustercup Rust fungus",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia urticata",
+"w": 3918,
+"eu": 3759,
+"tr": 0
+},
+{
+"tur": "Puccinia violae",
+"ingilizce_ad": "Violet Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Puccinia violae",
+"w": 1414,
+"eu": 675,
+"tr": 0
+},
+{
+"tur": "Rhytisma acerinum",
+"ingilizce_ad": "Black Tar Spot",
+"takim": "Rhytismatales",
+"familya": "Rhytismataceae",
+"gbif_kabul": "Rhytisma acerinum",
+"w": 20678,
+"eu": 14229,
+"tr": 0
+},
+{
+"tur": "Rhytisma salicinum",
+"ingilizce_ad": "Willow Tar Spot",
+"takim": "Rhytismatales",
+"familya": "Rhytismataceae",
+"gbif_kabul": "Rhytisma salicinum",
+"w": 593,
+"eu": 405,
+"tr": 0
+},
+{
+"tur": "Sawadaea bicornis",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Sawadaea bicornis",
+"w": 3046,
+"eu": 2255,
+"tr": 3
+},
+{
+"tur": "Sawadaea tulasnei",
+"ingilizce_ad": "",
+"takim": "Helotiales",
+"familya": "Erysiphaceae",
+"gbif_kabul": "Sawadaea tulasnei",
+"w": 4698,
+"eu": 3746,
+"tr": 0
+},
+{
+"tur": "Taphrina alni",
+"ingilizce_ad": "alder tongue gall",
+"takim": "Taphrinales",
+"familya": "Taphrinaceae",
+"gbif_kabul": "Taphrina alni",
+"w": 917,
+"eu": 916,
+"tr": 0
+},
+{
+"tur": "Taphrina betulina",
+"ingilizce_ad": "Birch Witch's-broom",
+"takim": "Taphrinales",
+"familya": "Taphrinaceae",
+"gbif_kabul": "Taphrina betulina",
+"w": 854,
+"eu": 793,
+"tr": 0
+},
+{
+"tur": "Taphrina deformans",
+"ingilizce_ad": "Peach Leaf Curl",
+"takim": "Taphrinales",
+"familya": "Taphrinaceae",
+"gbif_kabul": "Taphrina deformans",
+"w": 1520,
+"eu": 726,
+"tr": 5
+},
+{
+"tur": "Taphrina padi",
+"ingilizce_ad": "Bird-Cherry Pocket",
+"takim": "Taphrinales",
+"familya": "Taphrinaceae",
+"gbif_kabul": "Taphrina padi",
+"w": 475,
+"eu": 437,
+"tr": 0
+},
+{
+"tur": "Taphrina pruni",
+"ingilizce_ad": "Pocket Plum",
+"takim": "Taphrinales",
+"familya": "Taphrinaceae",
+"gbif_kabul": "Taphrina pruni",
+"w": 1195,
+"eu": 1160,
+"tr": 0
+},
+{
+"tur": "Thekopsora areolata",
+"ingilizce_ad": "Cherry-Spruce Rust",
+"takim": "Pucciniales",
+"familya": "Pucciniastraceae",
+"gbif_kabul": "Thekopsora areolata",
+"w": 817,
+"eu": 814,
+"tr": 0
+},
+{
+"tur": "Trachyspora alchemillae",
+"ingilizce_ad": "Lady's Mantle Rust",
+"takim": "Pucciniales",
+"familya": "Phragmidiaceae",
+"gbif_kabul": "Trachyspora alchemillae",
+"w": 360,
+"eu": 359,
+"tr": 1
+},
+{
+"tur": "Tranzschelia anemones",
+"ingilizce_ad": "Wood anemone rust fungus",
+"takim": "Pucciniales",
+"familya": "Tranzscheliaceae",
+"gbif_kabul": "Tranzschelia anemones",
+"w": 404,
+"eu": 403,
+"tr": 0
+},
+{
+"tur": "Triphragmium ulmariae",
+"ingilizce_ad": "meadowsweet rust",
+"takim": "Pucciniales",
+"familya": "Raveneliaceae",
+"gbif_kabul": "Triphragmium ulmariae",
+"w": 832,
+"eu": 828,
+"tr": 0
+},
+{
+"tur": "Urocystis anemones",
+"ingilizce_ad": "",
+"takim": "Urocystidales",
+"familya": "Urocystidaceae",
+"gbif_kabul": "Urocystis anemones",
+"w": 338,
+"eu": 337,
+"tr": 0
+},
+{
+"tur": "Uromyces ficariae",
+"ingilizce_ad": "",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Uromyces ficariae",
+"w": 932,
+"eu": 931,
+"tr": 0
+},
+{
+"tur": "Uromyces hyacinthi",
+"ingilizce_ad": "Bluebell rust",
+"takim": "Pucciniales",
+"familya": "Pucciniaceae",
+"gbif_kabul": "Uromyces hyacinthi",
+"w": 743,
+"eu": 709,
+"tr": 0
+},
+{
+"tur": "Ustilago cynodontis",
+"ingilizce_ad": "Bermuda grass smut",
+"takim": "Ustilaginales",
+"familya": "Ustilaginaceae",
+"gbif_kabul": "Ustilago cynodontis",
+"w": 570,
+"eu": 221,
+"tr": 4
+}
+]
