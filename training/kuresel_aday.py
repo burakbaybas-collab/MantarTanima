@@ -10,11 +10,24 @@ import fetch_inat as fi
 import fetch_gbif as fg
 
 MIN_WORLD = int(sys.argv[1]) if len(sys.argv) > 1 else 100
+# İsteğe bağlı: yalnızca belirli takson grupları (ör. "Pucciniales,Erysiphales,Claviceps"); boşsa tüm Fungi
+GRUPLAR = [g.strip() for g in (sys.argv[2] if len(sys.argv) > 2 else "").split(",") if g.strip()]
+
+def taxon_id(name):
+    r = fi.api_get("/taxa", {"q": name, "per_page": 30})
+    for t in r.get("results", []):
+        if t["name"].lower() == name.lower() and t.get("is_active", True):
+            return t["id"]
+    print("UYARI: takson bulunamadı", name, flush=True)
+    return None
+
+ROOT = ",".join(str(i) for i in (taxon_id(g) for g in GRUPLAR) if i) if GRUPLAR else 47170
+print("kök taksonlar", ROOT, flush=True)
 
 def species_counts(extra, stop):
     out, page = {}, 1
     while True:
-        r = fi.api_get("/observations/species_counts", {"taxon_id": 47170, "quality_grade": "research",
+        r = fi.api_get("/observations/species_counts", {"taxon_id": ROOT, "quality_grade": "research",
                        "photos": "true", "per_page": 500, "page": page, **extra})
         res = r.get("results", [])
         for x in res:
@@ -43,7 +56,7 @@ app -= info_only  # bilgi kartı olup modelde olmayanlar aday sayılır
 
 ft = {r["species"]: int(r["photos"] or 0) for r in csv.DictReader(open("training/fungitastic_turler.csv"))}
 
-names = {n for n, v in world.items() if v[0] >= MIN_WORLD} | {n for n, c in ft.items() if c >= 80}
+names = {n for n, v in world.items() if v[0] >= MIN_WORLD} | (set() if GRUPLAR else {n for n, c in ft.items() if c >= 80})
 names = sorted(n for n in names if n.lower() not in app)
 print("aday", len(names), flush=True)
 

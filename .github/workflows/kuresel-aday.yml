@@ -4,6 +4,12 @@ on:
     inputs:
       min_world:
         default: "100"
+      gruplar:
+        description: "Yalnızca bu takson grupları (virgülle; boş = tüm Fungi)"
+        default: ""
+      cikti:
+        description: "Sürüme yüklenecek dosya adı"
+        default: "kuresel_aday.csv"
 permissions:
   contents: write
 jobs:
@@ -18,7 +24,9 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests pillow
-      - run: python training/kuresel_aday.py "${{ inputs.min_world }}"
+      - run: |
+          python training/kuresel_aday.py "${{ inputs.min_world }}" "${{ inputs.gruplar }}"
+          [ "${{ inputs.cikti }}" = "kuresel_aday.csv" ] || cp kuresel_aday.csv "${{ inputs.cikti }}"
       - run: |
           gh release view denetim >/dev/null 2>&1 || gh release create denetim --title "Veri denetimi" --notes "-" --prerelease
-          gh release upload denetim kuresel_aday.csv --clobber
+          gh release upload denetim "${{ inputs.cikti }}" --clobber
