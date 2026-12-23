@@ -38,6 +38,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.EmojiEvents
 import androidx.compose.material.icons.outlined.History
+import androidx.compose.material.icons.outlined.GridView
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
@@ -129,15 +130,19 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
     val photos by vm.photos.collectAsState()
     val history by vm.history.collectAsState()
     val plantMode by vm.plantMode.collectAsState()
-    // Alt menü: 0 Keşfet, 1 Geçmiş, 2 Atlas, 3 Kendini Sına
+    // Alt menü: 0 Keşfet, 1 Geçmiş, 2 Atlas, 4 Ekstralar, 3 Kendini Sına (sırası listede)
     var tab by rememberSaveable { mutableIntStateOf(0) }
-    LaunchedEffect(state) {
-        if (state is UiState.History) tab = 1 else if (tab == 1 && state is UiState.Home) tab = 0
+    LaunchedEffect(state, plantMode) {
+        when {
+            state is UiState.History -> tab = 1
+            plantMode || state is UiState.Extras || state is UiState.PlantAtlas -> if (tab < 2 || tab == 4) tab = 4
+            (tab == 1 || tab == 4) && state is UiState.Home -> tab = 0
+        }
     }
-    val showBar = tab >= 2 || state is UiState.Home || state is UiState.History || state is UiState.Extras || state is UiState.PlantAtlas
+    val showBar = tab == 2 || tab == 3 || state is UiState.Home || state is UiState.History || state is UiState.Extras || state is UiState.PlantAtlas
 
-    BackHandler(enabled = tab >= 2) { tab = 0 }
-    BackHandler(enabled = tab < 2 && (state !is UiState.Home || plantMode)) { vm.back() }
+    BackHandler(enabled = tab == 2 || tab == 3) { tab = 0 }
+    BackHandler(enabled = (tab < 2 || tab == 4) && (state !is UiState.Home || plantMode)) { vm.back() }
 
     Scaffold(
         containerColor = Color(0xFFF7FAF5),
@@ -149,6 +154,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
                         Triple(t("Keşfet"), Icons.Outlined.PhotoCamera, 0),
                         Triple(t("Geçmiş"), Icons.Outlined.History, 1),
                         Triple(t("Atlas"), Icons.AutoMirrored.Outlined.MenuBook, 2),
+                        Triple(t("Ekstralar"), Icons.Outlined.GridView, 4),
                         Triple(t("Kendini Sına"), Icons.Outlined.EmojiEvents, 3),
                     )
                     items.forEach { (label, icon, i) ->
@@ -159,6 +165,7 @@ private fun AppContent(onOpenTutorial: () -> Unit = {}) {
                                 when (i) {
                                     0 -> vm.goMainHome()
                                     1 -> vm.openHistory()
+                                    4 -> vm.openExtras()
                                 }
                             },
                             icon = { Icon(icon, label) },

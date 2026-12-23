@@ -42,7 +42,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.GridView
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.CheckCircle
@@ -272,10 +271,6 @@ fun HomeScreen(
                 }
             } else Box(Modifier.fillMaxWidth()) {
                 Row(Modifier.align(Alignment.TopEnd), verticalAlignment = Alignment.CenterVertically) {
-                    Box(
-                        Modifier.size(46.dp).clip(CircleShape).clickable(onClickLabel = t("Ekstralar"), onClick = onOpenExtras),
-                        contentAlignment = Alignment.Center,
-                    ) { Icon(Icons.Outlined.GridView, t("Ekstralar"), tint = DeepGreen, modifier = Modifier.size(28.dp)) }
                     SettingsButton(DeepGreen)
                 }
                 Header()

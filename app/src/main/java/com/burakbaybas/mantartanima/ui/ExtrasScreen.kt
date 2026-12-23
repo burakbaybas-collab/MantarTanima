@@ -58,8 +58,7 @@ fun ExtrasScreen(onBack: () -> Unit, onPlant: () -> Unit, onPlantAtlas: () -> Un
             .padding(bottom = 16.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = 4.dp, top = 8.dp)) {
-            IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, t("Geri"), tint = XGreen) }
-            Text(t("Ekstralar"), fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = XGreen)
+            Text(t("Ekstralar"), fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = XGreen, modifier = Modifier.padding(start = 12.dp, top = 4.dp))
         }
         Text(t("Ana tanımlamanın dışındaki ek araçlar"), fontSize = 14.sp, color = XSub,
             modifier = Modifier.padding(horizontal = 16.dp))
