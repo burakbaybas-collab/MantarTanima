@@ -46,6 +46,9 @@ def main():
     it.allocate_tensors()
     inp, out = it.get_input_details()[0], it.get_output_details()[0]
     H, W = inp["shape"][1], inp["shape"][2]
+    # Ana tanımlamadaki gibi bitki patojenleri sonuçtan çıkar (assets/patojen.tsv; olasılıklar yeniden dağıtılmaz)
+    pat = {r[0] for r in tsv(f"{A}/patojen.tsv")[1]} if os.path.exists(f"{A}/patojen.tsv") else set()
+    MANTAR = np.array([0.0 if l in pat else 1.0 for l in labels])
 
     TTA = os.environ.get("TTA") == "1"  # 1: fotoğraf ve yatay aynası, olasılıkların ortalaması
 
@@ -58,7 +61,7 @@ def main():
             raw = np.log(np.clip(raw, 1e-12, None))
         z = raw / T
         e = np.exp(z - z.max())
-        return e / e.sum()
+        return (e / e.sum()) * MANTAR
 
     # Uygulamadaki gibi: aynı türün iki etiketi tek türde birleştirilir (assets/birlesik_turler.tsv)
     birlesik = {r[0]: r[1] for r in tsv(f"{A}/birlesik_turler.tsv")[1] if len(r) >= 2 and r[0] in idx and r[1] in idx} if os.path.exists(f"{A}/birlesik_turler.tsv") else {}

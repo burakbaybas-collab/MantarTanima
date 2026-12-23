@@ -20,6 +20,8 @@ def tsv(p):
 
 
 labels = [l.strip() for l in open(f"{A}/labels.txt") if l.strip()]
+_PAT = {l.split("\t")[0] for l in open(f"{A}/patojen.tsv", encoding="utf-8")} if os.path.exists(f"{A}/patojen.tsv") else set()
+MANTAR = np.array([0.0 if l in _PAT else 1.0 for l in labels])
 idx = {l: i for i, l in enumerate(labels)}
 h, rows = tsv(f"{A}/species.tsv")
 edib = {r[0]: r[h.index("edibility")] for r in rows}
@@ -46,7 +48,7 @@ def probs(path):
         raw = np.log(np.clip(raw, 1e-12, None))
     z = raw / T
     e = np.exp(z - z.max())
-    return e / e.sum()
+    return (e / e.sum()) * MANTAR  # bitki patojenleri ana tanımlamada yok
 
 
 P = {}
