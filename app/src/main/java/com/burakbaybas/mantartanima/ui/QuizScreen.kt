@@ -152,7 +152,9 @@ private object QuizPrefs {
  *  Zor: tüm türler; yanlış seçenekler mümkünse aynı cins/aileden (benzer türleri ayırt etmeyi öğretir). */
 private fun makeRound(context: Context, level: Int): List<Question> {
     val hard = level == 2
-    val pool = SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).size >= 3 }
+    // Bitki patojenleri (assets/patojen.tsv) mantar sınavına girmez
+    val pat = runCatching { context.assets.open("patojen.tsv").bufferedReader().readLines().drop(1).map { it.substringBefore('\t') }.toSet() }.getOrDefault(emptySet())
+    val pool = SpeciesCatalog.all.filter { ExampleCatalog.forSpecies(context, it.id).size >= 3 && it.id !in pat }
     if (pool.size < 4) return emptyList()
     val family = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.family.orEmpty() }
     val order = { s: Species -> TaxonomyCatalog.forSpecies(context, s.id)?.order.orEmpty() }
