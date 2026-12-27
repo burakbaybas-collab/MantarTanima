@@ -13,16 +13,27 @@ TRK = {"ky": ">>kir_Cyrl<< ", "tk": ">>tuk_Latn<< "}
 def batches(xs, n):
     for i in range(0, len(xs), n): yield i, xs[i:i + n]
 
+def marian(name):
+    # Eski (zip olmayan) ağırlık dosyası: transformers weights_only=True ile açamıyor; elle yükle
+    from transformers import MarianMTModel, MarianConfig
+    from huggingface_hub import hf_hub_download
+    m = MarianMTModel(MarianConfig.from_pretrained(name))
+    sd = torch.load(hf_hub_download(name, "pytorch_model.bin"), map_location="cpu", weights_only=False)
+    miss, _ = m.load_state_dict(sd, strict=False)
+    m.tie_weights()
+    print(name, "eksik anahtar", [k for k in miss if "lm_head" not in k][:5], flush=True)
+    return m.eval()
+
 if lang in TRK:
-    from transformers import MarianMTModel, MarianTokenizer
+    from transformers import MarianTokenizer
     tok = MarianTokenizer.from_pretrained("Helsinki-NLP/opus-mt-en-trk")
-    mod = MarianMTModel.from_pretrained("Helsinki-NLP/opus-mt-en-trk").eval()
+    mod = marian("Helsinki-NLP/opus-mt-en-trk")
     def tr(xs):
         enc = tok([TRK[lang] + x for x in xs], return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad(): out = mod.generate(**enc, num_beams=3, max_new_tokens=300)
         return tok.batch_decode(out, skip_special_tokens=True)
     rtok = MarianTokenizer.from_pretrained("Helsinki-NLP/opus-mt-trk-en")
-    rmod = MarianMTModel.from_pretrained("Helsinki-NLP/opus-mt-trk-en").eval()
+    rmod = marian("Helsinki-NLP/opus-mt-trk-en")
     def geri(xs):
         enc = rtok(xs, return_tensors="pt", padding=True, truncation=True, max_length=256)
         with torch.no_grad(): out = rmod.generate(**enc, num_beams=2, max_new_tokens=300)
