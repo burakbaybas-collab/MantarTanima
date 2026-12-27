@@ -1,0 +1,35 @@
+name: Tür metni çevirisi
+on:
+  workflow_dispatch:
+    inputs:
+      diller:
+        description: "Virgülle diller (boş: 17 dil)"
+        default: "ja,pt,cs,ko,nl,sv,fi,hu,ro,bg,el,az,ka,uz,kk,ky,tk"
+permissions:
+  contents: write
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      d: ${{ steps.d.outputs.d }}
+    steps:
+      - id: d
+        run: echo "d=$(echo '${{ inputs.diller }}' | python3 -c 'import sys,json;print(json.dumps([x.strip() for x in sys.stdin.read().split(",") if x.strip()]))')" >> $GITHUB_OUTPUT
+  cevir:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 17
+      matrix:
+        dil: ${{ fromJson(needs.liste.outputs.d) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers<5" sentencepiece sacremoses
+      - run: python training/ceviri/ceviri.py ${{ matrix.dil }}
+      - name: Sonucu denetim sürümüne yükle
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release upload denetim ceviri_${{ matrix.dil }}.json --clobber
