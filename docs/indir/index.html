@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FungiLens'i indir</title>
+<meta name="description" content="FungiLens: internetsiz mantar tanımlama. Google Play'den ücretsiz indirin.">
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f7faf5;color:#17502a;
+       display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+  main{padding:32px 24px;max-width:420px}
+  h1{font-size:28px;margin:0 0 8px}
+  p{color:#4d6b3c;font-size:16px;line-height:1.45;margin:0 0 24px}
+  a.btn{display:block;background:#17502a;color:#fff;text-decoration:none;font-weight:700;font-size:18px;
+        padding:16px;border-radius:14px;margin:0 0 12px}
+  a.alt{display:block;color:#17502a;font-size:15px;padding:10px}
+  small{display:block;color:#7a8a70;font-size:13px;margin-top:18px;line-height:1.4}
+</style>
+</head>
+<body>
+<main>
+  <h1>🍄 FungiLens</h1>
+  <p>İnternetsiz mantar tanımlama · 2.577 tür · Ücretsiz</p>
+  <a class="btn" id="ac" href="intent://details?id=com.fungilens.app#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.fungilens.app;end">Google Play'de aç</a>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=com.fungilens.app" target="_blank" rel="noopener">Açılmazsa buraya dokunun</a>
+  <small>Instagram içinden açılmıyorsa sağ üstteki ⋮ menüsünden<br>“Tarayıcıda aç”ı seçin.</small>
+</main>
+<script>
+  // Android'de Play Store uygulamasını doğrudan açmayı dene; olmazsa sayfa düğmeleriyle kalır
+  if (/Android/i.test(navigator.userAgent)) {
+    setTimeout(function () { location.href = document.getElementById('ac').href; }, 300);
+  } else if (/iPhone|iPad/i.test(navigator.userAgent)) {
+    document.getElementById('ac').href = 'https://play.google.com/store/apps/details?id=com.fungilens.app';
+  }
+</script>
+</body>
+</html>
