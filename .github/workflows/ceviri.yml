@@ -30,6 +30,7 @@ jobs:
         with: { python-version: "3.11" }
       - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers<5" sentencepiece sacremoses
       - run: python training/ceviri/ceviri.py ${{ matrix.dil }}
+        env: { TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1" }
       - name: Sonucu denetim sürümüne yükle
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release upload denetim ceviri_${{ matrix.dil }}.json --clobber
