@@ -1,0 +1,44 @@
+name: Tür metni çevirisi (MADLAD)
+on:
+  workflow_dispatch:
+    inputs:
+      diller:
+        default: "ja,pt,cs,ko,nl,sv,fi,hu,ro,bg,el,az,ka,uz,kk,ky,tk"
+      parca:
+        description: "Dil başına parça sayısı"
+        default: "3"
+      sinir:
+        description: "Deneme için parça başına birim sınırı (0: hepsi)"
+        default: "0"
+permissions:
+  contents: write
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.m.outputs.m }}
+    steps:
+      - id: m
+        run: |
+          python3 -c "
+          import json
+          d=[x.strip() for x in '${{ inputs.diller }}'.split(',') if x.strip()]; n=int('${{ inputs.parca }}')
+          print('m='+json.dumps([{'dil':x,'p':i} for x in d for i in range(n)]))" >> $GITHUB_OUTPUT
+  cevir:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJson(needs.liste.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q ctranslate2 sentencepiece huggingface_hub
+      - run: python training/ceviri/ceviri2.py ${{ matrix.dil }} ${{ matrix.p }} ${{ inputs.parca }} ${{ inputs.sinir }}
+      - name: Yükle
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release upload denetim ceviri_${{ matrix.dil }}_${{ matrix.p }}.json --clobber
