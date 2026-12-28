@@ -62,7 +62,7 @@ for k in range(0, len(gl), 32): bo += cevir([res[i] for i in gl[k:k + 32]], "en"
 back, red = {}, 0
 for i, b in zip(gl, bo):
     a = soz(S[i]); r = len(a & soz(b)) / max(1, len(a))
-    if r < 0.45: del res[i]; red += 1; continue
+    if r < 0.6: del res[i]; red += 1; continue
     if i in G: back[i] = b
 print("geri çeviri denetiminde elenen", red, flush=True)
 json.dump({"t": res, "geri": back}, open(f"ceviri_{lang}_{part}.json", "w", encoding="utf-8"), ensure_ascii=False)
