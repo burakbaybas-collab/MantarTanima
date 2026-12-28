@@ -15,7 +15,7 @@ tr = ctranslate2.Translator(path, device="cpu", compute_type="int8", inter_threa
 
 def cevir(xs, tgt):
     toks = [sp.encode(f"<2{tgt}> " + x, out_type=str) for x in xs]
-    out = tr.translate_batch(toks, beam_size=2, max_decoding_length=400, max_batch_size=16)
+    out = tr.translate_batch(toks, beam_size=3, max_decoding_length=400, max_batch_size=16, repetition_penalty=1.15, no_repeat_ngram_size=6)
     return [sp.decode(o.hypotheses[0]) for o in out]
 
 def bol(t):
@@ -39,17 +39,31 @@ res = {}
 for i in idx:
     parts = bol(S[i]); tt = [out.get((i, j), "") for j in range(len(parts))]
     if not all(tt): continue
-    o = " ".join(tt); src = S[i]
+    # art arda tekrarlanan cümleleri at
+    tek = []
+    for x in tt:
+        for c in re.split(r"(?<=[.!?。])\s*", x):
+            c = c.strip()
+            if c and (not tek or c.lower().rstrip(".") != tek[-1].lower().rstrip(".")): tek.append(c)
+    o = " ".join(tek); src = S[i]
+    if any(not (0.3 <= len(x) / max(1, len(p)) <= 2.2) for x, p in zip(tt, parts)) and lang not in ("ja", "ko"): continue
     lats = [w for w in re.findall(r"\b[A-Z][a-z]+\b", src) if w in CINS]
     nums = NUM.findall(src)
     ratio = len(o) / max(1, len(src))
     lo = 0.25 if lang in ("ja", "ko", "zh") else 0.5
     if all(x in o for x in lats) and all(n in o or n.replace(".", ",") in o for n in nums) and lo <= ratio <= 3:
         res[i] = o
-back = {}
-gl = [i for i in idx if i in G and i in res]
-if gl:
-    bo = cevir([res[i] for i in gl], "en")
-    back = {i: b for i, b in zip(gl, bo)}
+# Geri çeviri (tüm birimler): kaynakla içerik sözcüğü örtüşmesi düşükse (uydurma/çarpıtma) birim İngilizce kalır
+DUR = set("a an the and or of on in at to with is are be it its as by for from that this when very not".split())
+def soz(t): return {w[:5] for w in re.findall(r"[a-z]+", t.lower()) if w not in DUR and len(w) > 2}
+gl = sorted(res)
+bo = []
+for k in range(0, len(gl), 32): bo += cevir([res[i] for i in gl[k:k + 32]], "en")
+back, red = {}, 0
+for i, b in zip(gl, bo):
+    a = soz(S[i]); r = len(a & soz(b)) / max(1, len(a))
+    if r < 0.45: del res[i]; red += 1; continue
+    if i in G: back[i] = b
+print("geri çeviri denetiminde elenen", red, flush=True)
 json.dump({"t": res, "geri": back}, open(f"ceviri_{lang}_{part}.json", "w", encoding="utf-8"), ensure_ascii=False)
 print(lang, part, "çevrilen", len(res), "/", len(idx), f"; {time.time() - t0:.0f} sn")
